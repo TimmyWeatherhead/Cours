@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : trajectoire du jet de la buse, lancé à 3 m/s à 30° depuis 0,2 m ; sommet à 0,315 m de haut à x ≈ 0,40 m ; retombée sur la table à 1,06 m de la buse après 0,406 s</title>
+<title id="t">Exercice 5 : trajectoire du jet de la buse, lancé à 3 m/s à 30° depuis 0,2 m ; sommet à 0,315 m de haut à x ≈ 0,40 m ; retombée sur la table à 1,06 m de la buse après 0,4062 s</title>
 <rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="90.0" y1="272.5" x2="660.0" y2="272.5" stroke="#e5e7eb" stroke-width="1"/>
@@ -46,5 +46,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="581.3" y="326.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">impact : 1,06 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.5" y="223.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">buse : 0,2 m, 3 m/s à 30°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : le jet de la buse</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">y = 0,2 + 1,5 t − 4,905 t² ; y = 0 pour t ≈ 0,406 s ; x ≈ 2,598 × 0,406 ≈ 1,06 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">y = 0,2 + 1,5 t − 4,905 t² ; y = 0 pour t ≈ 0,4062 s ; x ≈ 2,598 × 0,4062 ≈ 1,06 m</text>
 </svg>

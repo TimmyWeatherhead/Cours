@@ -7,7 +7,7 @@
 <circle cx="250.0" cy="220.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
 <circle cx="250.0" cy="220.0" r="3" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236" y="244" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
-<path d="M212.4,233.7 A40,40 0 0 0 270.0,254.6" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<path d="M212.4,233.7 A40,40 0 0 0 270.0,254.6" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196" y="266" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
 <circle cx="300" cy="220" r="5" fill="#1f2937"/>
 <line x1="300.0" y1="220.0" x2="300.0" y2="182.5" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>

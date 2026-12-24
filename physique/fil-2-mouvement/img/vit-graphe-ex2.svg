@@ -31,7 +31,7 @@
 <line x1="640.0" y1="180.0" x2="700.6" y2="215.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
 <line x1="710.0" y1="180.0" x2="700.6" y2="215.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="718.0" y="184" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">v1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.6217782649107" y="225.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">v2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="672.0" y="222.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">v2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="250" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Δv vers le centre</text>
 <rect x="560" y="285" width="340" height="140" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="315" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">M1M2 = 2 × 0,2 × sin 15° ≈ 0,104 m</text>

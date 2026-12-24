@@ -13,8 +13,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="307.9275113995613" y="327.70060558490775" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">P ≈ 19,6 N</text>
 <line x1="289.9" y1="180.6" x2="326.7" y2="190.4" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.7292853811748" y="212.41161120331375" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">≈ 5,08 N</text>
-<line x1="258.0" y1="203.1" x2="294.8" y2="65.8" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.79945117445476" y="55.775696184682914" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">R_N ≈ 18,95 N</text>
+<line x1="282.2" y1="209.6" x2="319.0" y2="72.3" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.0" y="62.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">R_N ≈ 18,95 N</text>
 <rect x="650" y="70" width="250" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="102" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sans frottement</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">a = g sin 15°</text>

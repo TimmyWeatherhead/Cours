@@ -15,7 +15,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="229.49923929208182" y="151.73273254807748" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">≈ 1,57 m/s</text>
 <line x1="325.4" y1="153.3" x2="293.2" y2="180.3" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="327.5857776054671" y="190.4376107407499" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">a ≈ 197 m/s²</text>
-<path d="M232.3,196.2 A36,36 0 0 0 184.5,236.3" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<path d="M232.3,196.2 A36,36 0 0 0 184.5,236.3" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="176" y="196" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="270" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">OA = R = 50 mm</text>
 <rect x="520" y="60" width="380" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>

@@ -51,7 +51,7 @@
 <circle cx="366.9" cy="273.0" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.9" y="295.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">3,2</text>
 <circle cx="415.7" cy="285.4" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="409.7" y="325.4" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">3,5 m/s² : 0,73 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="488" y="325.4" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">3,5 m/s² : 0,73 s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : durée du déplacement selon l&#x27;accélération</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">plage admissible : 3,2 ≤ a ≤ 4 m/s² ; choix 3,5 m/s², F = 60 × 3,5 = 210 N</text>
 </svg>

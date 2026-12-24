@@ -3,14 +3,30 @@ id: Timmy-PHY-MVT-MVIT-002
 titre: Mouvements et vitesse moyenne : décrire avant de calculer
 niveau: debutant
 classe: 3ème
+filiere: [collège]
 tags: [3eme, mouvement, trajectoire, vitesse moyenne, relativité du mouvement, conversion d'unités]
+metiers: [Approvisionnement et logistique, Méthodes, Automatisme]
 ordre: 1
-resume: Pour décrire un mouvement, on précise l'objet de référence, la trajectoire et l'évolution de la vitesse. La vitesse moyenne se calcule avec v = d / t, en exprimant la distance en mètres et la durée en secondes.
+resume: Un objet bouge ou reste immobile selon l'objet de référence choisi. Pour décrire son mouvement, on précise le chemin suivi et l'évolution de sa vitesse. La vitesse moyenne est la distance totale divisée par la durée totale, et 1 m/s vaut 3,6 km/h.
 ---
 
 > **Fil rouge 2 (mouvement)** · **Point de départ du fil** · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) (à vitesse constante, la distance est proportionnelle à la durée) · **Sert à** : [vitesse instantanée et vecteur vitesse](mouvement-vitesse-instantanee.md) (2nde), [mouvement uniformément accéléré et chute libre](mrua-chute-libre.md) (1ère)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « Mouvement et interactions » : caractériser un mouvement, relation entre vitesse, distance et durée dans un mouvement uniforme
+
+**À la fin de ce cours, vous saurez :**
+
+- dire si un objet bouge, et par rapport à quoi (exercice 1) ;
+- reconnaître un mouvement uniforme, accéléré ou ralenti (exercice 4) ;
+- calculer une vitesse moyenne, une distance ou une durée (exercices 1, 5 et 6) ;
+- passer d'une unité de vitesse à une autre (exercices 1, 2 et 3) ;
+- régler une vitesse pour tenir une cadence (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -18,7 +34,7 @@ resume: Pour décrire un mouvement, on précise l'objet de référence, la traje
 
 Une pièce posée sur un tapis roulant est-elle en mouvement ? Pour l'opérateur assis au poste de contrôle, oui : elle se rapproche de lui. Pour une autre pièce posée à côté d'elle sur le même tapis, non : leur distance ne change pas. Les deux réponses sont justes, car elles ne sont pas données **par rapport au même objet**.
 
-On ne peut donc décrire un mouvement qu'après avoir choisi un **objet de référence**, que l'on appelle le **référentiel**. À l'atelier, on choisit le plus souvent le sol, ou ce qui est fixé au sol : un bâti de machine, un mur.
+On ne peut donc décrire un mouvement qu'après avoir choisi un **objet de référence**, que l'on appelle le **référentiel**. À l'atelier, on choisit le plus souvent le sol, ou ce qui est fixé au sol : un mur, ou le **bâti** d'une machine, c'est-à-dire sa partie fixe.
 
 C'est ce qu'on appelle la **relativité du mouvement** : un même objet peut être immobile par rapport à un référentiel et en mouvement par rapport à un autre.
 
@@ -31,14 +47,16 @@ On choisit donc un objet de référence : le **référentiel**.
 
 ## Trajectoire et évolution de la vitesse
 
-Une fois le référentiel choisi, on décrit le mouvement par deux caractéristiques.
+Une fois le référentiel choisi, on suit un point de l'objet et on décrit deux choses.
 
-- La **trajectoire** est l'ensemble des positions successives occupées par l'objet. Elle peut être **rectiligne** (une portion de droite, comme le chariot d'un tour) ou **circulaire** (un arc de cercle, comme un point de la périphérie d'une meule).
-- La **vitesse** peut rester constante, augmenter ou diminuer. On dit alors que le mouvement est **uniforme**, **accéléré** ou **ralenti**.
+- La **trajectoire** est l'ensemble des positions successives de ce point. Elle est **rectiligne** si c'est une portion de droite, comme pour le chariot d'un tour. Elle est **circulaire** si c'est un cercle ou un arc de cercle, comme pour un point du bord d'une meule.
+- La **valeur de la vitesse** peut rester constante, augmenter ou diminuer. Le mouvement est alors **uniforme**, **accéléré** ou **ralenti**.
 
-Pour savoir lequel, on relève la position de l'objet à intervalles de temps réguliers, par exemple toutes les secondes. Si les écarts entre deux positions successives sont égaux, le mouvement est uniforme ; s'ils augmentent, il est accéléré ; s'ils diminuent, il est ralenti.
+Pour savoir lequel, on relève la position de l'objet à intervalles de temps égaux, par exemple toutes les secondes. C'est une **chronophotographie**. Si les distances entre deux positions successives sont égales, le mouvement est uniforme ; si elles augmentent, il est accéléré ; si elles diminuent, il est ralenti.
 
 ![Positions d'un chariot relevées chaque seconde : écarts égaux (uniforme), écarts qui grandissent (accéléré), écarts qui diminuent (ralenti)](img/mvt-chrono.svg)
+
+La vitesse a aussi une **direction** et un **sens** : le long de l'allée, vers la gauche ou vers la droite. Un point du bord d'une meule qui tourne régulièrement garde la même valeur de vitesse, mais sa direction change sans arrêt. Son mouvement est **circulaire et uniforme**.
 
 ::: facile
 La **trajectoire** est le chemin suivi par l'objet.
@@ -52,7 +70,7 @@ Elle peut baisser : le mouvement est **ralenti**.
 
 Lorsque la vitesse varie au cours du trajet, on peut tout de même la résumer par un seul nombre : la **vitesse moyenne**. C'est la vitesse constante qu'il aurait fallu garder pour parcourir la même distance dans la même durée.
 
-Elle ne tient compte que de la distance totale et de la durée totale, et ignore tout ce qui s'est passé entre le départ et l'arrivée.
+Elle ne tient compte que de la distance totale et de la durée totale. Elle ne dit rien de ce qui s'est passé entre le départ et l'arrivée.
 
 ```mermaid
 flowchart TB
@@ -71,23 +89,101 @@ Elle oublie les changements de vitesse pendant le trajet.
 
 # Les formules
 
-## La relation entre vitesse, distance et durée
+## La formule de la vitesse moyenne
 
-La vitesse moyenne $v$ d'un objet qui parcourt la distance $d$ pendant la durée $t$ vaut :
+La vitesse moyenne est la distance parcourue pendant chaque unité de durée. On partage donc la distance $d$ entre toutes les secondes du trajet, et partager, c'est diviser :
 
 $$v = \frac{d}{t}$$
 
-Dans le Système international d'unités, la distance s'exprime en mètres (m), la durée en secondes (s) et la vitesse en mètres par seconde (m/s). On en tire les deux autres écritures de la même relation :
+- $d$ est la distance parcourue, en mètres (m) ;
+- $t$ est la durée du parcours, en secondes (s) ;
+- $v$ est la vitesse moyenne, en mètres par seconde (m/s).
 
-$$d = v \times t \qquad t = \frac{d}{v}$$
+Par exemple, un tapis qui avance de 3 m en 10 s a pour vitesse moyenne :
+
+$$v = \frac{3}{10} = 0{,}3 \text{ m/s}$$
+
+On vérifie : 0,3 m chaque seconde, pendant 10 s, redonnent bien 3 m.
 
 **Ce que cela représente.**
 
-- **Données.** Un mouvement uniforme : la vitesse garde la même valeur.
-- **Résultat.** $d = v \times t$ : la distance est **proportionnelle** à la durée. À 0,3 m/s, $d = 0{,}3 \times 10 = 3$ m en 10 s.
-- **Interprétation.** Le graphique de la distance en fonction du temps est une droite qui passe par l'origine ; un objet deux fois plus rapide donne une droite deux fois plus pentue.
+- **Données.** Un tapis roule à vitesse constante, 0,3 m/s : son mouvement est uniforme.
+- **Méthode.** Il avance de 0,3 m chaque seconde. On multiplie par le nombre de secondes : $d = 0{,}3 \times t$.
+- **Résultat.** $d = 3$ m en 10 s, puis $d = 6$ m en 20 s : la distance est **proportionnelle** à la durée.
+- **Interprétation.** Le graphique de la distance en fonction de la durée est une droite qui passe par l'origine. Un tapis deux fois plus rapide donne une droite deux fois plus pentue.
 
 ![Distance en fonction du temps pour un mouvement uniforme : d = 0,3 t, droite passant par l'origine ; en 10 s, 3 m ; à 0,6 m/s la droite est deux fois plus pentue](img/mvt-dt.svg)
+
+::: demonstration À vitesse constante, la distance est proportionnelle à la durée
+
+**Données.** Un objet a un mouvement uniforme. Sa vitesse garde donc la même valeur $v$ pendant tout le trajet. La vitesse est la distance divisée par la durée : c'est sa définition.
+
+**On cherche.** Le lien entre la distance $d$ et la durée $t$, pour n'importe quel morceau du trajet.
+
+**Raisonnement.** Démonstration directe : on applique la définition à un morceau du trajet, puis on isole la distance.
+
+**Étape 1, écrire la définition.** Sur un morceau de durée $t$, non nulle, l'objet parcourt la distance $d$ :
+
+$$v = \frac{d}{t}$$
+
+**Étape 2, isoler la distance.** On multiplie les deux membres par $t$ :
+
+$$v \times t = d$$
+
+**Étape 3, reconnaître la proportionnalité.** Le nombre $v$ est le même pour tous les morceaux du trajet. On passe donc de la durée à la distance en multipliant toujours par ce même nombre.
+
+**Conclusion.** Dans un mouvement uniforme, la distance, en mètres, est proportionnelle à la durée, en secondes. Le coefficient de proportionnalité est la vitesse, en m/s.
+
+**Source.** [Ministère de l'Éducation nationale, *Observer et décrire différents mouvements*, Éduscol, mars 2016, p. 4 et 5, pour les définitions de la vitesse moyenne et du mouvement uniforme](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c3sctesequencesmouvementapportprof-dm614432pdf-81954.pdf)
+
+:::
+
+## Les deux autres écritures
+
+La même relation donne aussi la distance ou la durée.
+
+Pour trouver la **distance** parcourue, on multiplie :
+
+$$d = v \times t$$
+
+Pour trouver la **durée** du trajet, on divise la distance par la vitesse :
+
+$$t = \frac{d}{v}$$
+
+Par exemple, à 0,5 m/s, un chariot met pour parcourir 20 m :
+
+$$t = \frac{20}{0{,}5} = 40 \text{ s}$$
+
+On vérifie : 0,5 m chaque seconde, pendant 40 s, font bien 20 m.
+
+**Ce que cela représente.**
+
+- **Données.** Une vitesse moyenne $v$ et l'une des deux autres grandeurs, $d$ ou $t$.
+- **Méthode.** On choisit l'écriture qui donne la grandeur cherchée : $d = v \times t$ ou $t = d / v$.
+- **Résultat.** $d = v \times t$ donne la distance, en mètres ; $t = d / v$ donne la durée, en secondes.
+- **Interprétation.** Pour une même distance, aller 2 fois plus vite divise la durée par 2.
+
+::: demonstration De v = d / t aux deux autres écritures
+
+**Données.** La vitesse moyenne vaut $v = d / t$. La durée $t$ et la vitesse $v$ ne sont pas nulles.
+
+**On cherche.** L'expression de $d$, puis celle de $t$.
+
+**Raisonnement.** Démonstration directe : on fait la même opération sur les deux membres de l'égalité.
+
+**Étape 1, isoler la distance.** On multiplie les deux membres par $t$ :
+
+$$v \times t = d$$
+
+**Étape 2, isoler la durée.** On divise les deux membres de cette égalité par $v$ :
+
+$$t = \frac{d}{v}$$
+
+**Conclusion.** La distance vaut $d = v \times t$, en mètres, et la durée vaut $t = d / v$, en secondes, si la vitesse est en m/s.
+
+**Source.** [Ministère de l'Éducation nationale, *Comment optimiser une performance en lancer de Vortex ?*, Éduscol, mars 2016, p. 10, pour la relation de départ et ses unités](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4phchmouvementvortexnd593686pdf-78132.pdf)
+
+:::
 
 ## Convertir des mètres par seconde en kilomètres par heure
 
@@ -95,19 +191,43 @@ Une heure compte 3 600 secondes et un kilomètre 1 000 mètres. Un objet qui ava
 
 $$1 \text{ m/s} = 3{,}6 \text{ km/h}$$
 
+Pour passer des m/s aux km/h, on **multiplie** par 3,6. Pour passer des km/h aux m/s, on **divise** par 3,6. Par exemple, 5 m/s valent $5 \times 3{,}6 = 18$ km/h, et 18 km/h valent $18 / 3{,}6 = 5$ m/s.
+
 **Ce que cela représente.**
 
-- **Données.** Une vitesse exprimée en m/s ou en km/h, avec 1 h = 3600 s et 1 km = 1000 m.
-- **Méthode.** En 1 h, soit 3600 s, un objet à 1 m/s parcourt 3600 m, soit 3,6 km : $1 \text{ m/s} = 3{,}6 \text{ km/h}$.
+- **Données.** Une même vitesse, notée $v_{\text{m/s}}$ en m/s et $v_{\text{km/h}}$ en km/h.
+- **Méthode.** On multiplie par 3,6 dans un sens, on divise par 3,6 dans l'autre : $1 \text{ m/s} = 3{,}6 \text{ km/h}$.
 - **Résultat.** $v_{\text{km/h}} = 3{,}6 \times v_{\text{m/s}}$ et $v_{\text{m/s}} = v_{\text{km/h}} / 3{,}6$.
-- **Interprétation.** Une vitesse en km/h est toujours un nombre plus grand que la même vitesse en m/s.
+- **Interprétation.** Pour un objet qui bouge, le nombre en km/h est toujours plus grand que le nombre en m/s. C'est un bon moyen de contrôler une conversion.
+
+::: demonstration D'où vient le nombre 3,6
+
+**Données.** 1 km = 1 000 m et 1 h = 60 min = 3 600 s. Un objet avance à la vitesse constante $v$, en m/s.
+
+**On cherche.** La même vitesse en km/h, c'est-à-dire le nombre de kilomètres parcourus en une heure.
+
+**Raisonnement.** Démonstration directe : on calcule la distance parcourue en une heure, d'abord en mètres, puis en kilomètres.
+
+**Étape 1, la distance en mètres.** On utilise $d = v \times t$ avec $t = 3\,600$ s :
+
+$$d = v \times 3\,600$$
+
+**Étape 2, la distance en kilomètres.** Un kilomètre compte 1 000 m, donc on divise par 1 000 :
+
+$$\frac{v \times 3\,600}{1\,000} = 3{,}6 \times v$$
+
+**Conclusion.** Une vitesse de $v$ mètres par seconde vaut $3{,}6 \times v$ kilomètres par heure. Pour $v = 1$, on trouve 1 m/s = 3,6 km/h.
+
+**Source.** [Rolf Gruetter, *Physique I, leçon 1 : cinématique du mouvement rectiligne*, École polytechnique fédérale de Lausanne, 2013, p. 1-13](https://www.epfl.ch/labs/lifmet/wp-content/uploads/2018/08/g_gr_gruetter_www_course_LeC3A7on_01.pdf) pour l'égalité ; [Bureau international des poids et mesures (BIPM), *Le Système international d'unités*, 9e édition, 2019, tableau 8](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) pour la durée d'une heure.
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $v$ | vitesse moyenne, en m/s | tapis d'alimentation à 0,3 m/s |
 | $d$ | distance parcourue, en m | longueur du tapis, course d'un robot |
 | $t$ | durée du parcours, en s | temps de cycle d'une machine |
-| m/s et km/h | $1 \text{ m/s} = 3{,}6 \text{ km/h}$ | limite de 2 km/h en zone piétonne |
+| m/s et km/h | $1 \text{ m/s} = 3{,}6 \text{ km/h}$ | tapis à 0,3 m/s, soit 1,08 km/h |
 
 # Le lien dans le fil rouge
 
@@ -118,15 +238,26 @@ flowchart TB
     I --> A["Mouvement accéléré,<br/>chute libre (1ère)"]
     A --> P["Mouvement dans<br/>un champ (Tle)"]
     P --> C["Cinématique et<br/>dynamique (BUT)"]
+    click M href "../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md"
+    click I href "mouvement-vitesse-instantanee.md"
+    click A href "mrua-chute-libre.md"
+    click P href "mouvement-parabolique-plan-incline.md"
+    click C href "cinematique-point-solide.md"
 ```
 
 Ce cours ouvre le fil 2. On y apprend à **décrire** un mouvement avant de chercher à l'expliquer. La relation $v = d / t$ n'est qu'une [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) entre distance et durée.
 
-En Seconde, la vitesse moyenne devient [vitesse instantanée](mouvement-vitesse-instantanee.md), calculée sur une durée très courte, et l'on relie l'évolution de la vitesse aux forces grâce au [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md). En Première, on étudie les mouvements dont la vitesse augmente régulièrement, comme la [chute libre](mrua-chute-libre.md). Au BUT, la cinématique décrit le mouvement des pièces de mécanismes complets.
+La suite du fil garde cette division d'une distance par une durée :
+
+- **En Seconde**, la [vitesse instantanée](mouvement-vitesse-instantanee.md) se calcule sur une durée très courte. Le [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md) relie l'évolution de la vitesse aux forces.
+- **En Première**, on étudie les mouvements dont la vitesse augmente régulièrement, comme la [chute libre](mrua-chute-libre.md).
+- **Au BUT**, la [cinématique](cinematique-point-solide.md) décrit le mouvement des pièces de mécanismes complets.
 
 # Exemple travaillé
 
-**Un tapis d'alimentation transporte des pièces sur une longueur de 4,5 m en 15 s.** Le règlement de l'atelier limite la vitesse des convoyeurs à 2 km/h dans la zone où circulent les piétons. Le tapis est-il conforme ?
+**Un tapis d'alimentation transporte des pièces sur une longueur de 4,5 m en 15 s.**
+
+Dans cet atelier, le règlement intérieur limite la vitesse des tapis à 2 km/h dans la zone où circulent les piétons. Le tapis est-il conforme ?
 
 **Étape 1, préciser le référentiel et le mouvement.** On étudie le mouvement d'une pièce par rapport au sol de l'atelier. Sa trajectoire est rectiligne, et l'on suppose son mouvement uniforme.
 
@@ -134,81 +265,69 @@ En Seconde, la vitesse moyenne devient [vitesse instantanée](mouvement-vitesse-
 
 $$v = \frac{d}{t} = \frac{4{,}5}{15} = 0{,}3 \text{ m/s}$$
 
-**Étape 3, convertir en km/h.**
+**Étape 3, convertir en km/h.** On multiplie par 3,6 :
 
 $$v = 0{,}3 \times 3{,}6 = 1{,}08 \text{ km/h}$$
 
-**Étape 4, conclure.** $1{,}08 < 2$ : le tapis respecte la limite. On peut aussi raisonner en m/s : la limite vaut $2 / 3{,}6 \approx 0{,}56$ m/s, et $0{,}3 < 0{,}56$.
+**Étape 4, conclure.** $1{,}08 < 2$ : le tapis respecte la limite.
 
-![Distance parcourue par la pièce en fonction du temps : la droite du tapis passe par (15 s ; 4,5 m) et reste sous la droite de la limite de 2 km/h, soit 0,56 m/s](img/mvt-graphe-ex.svg)
+**Étape 5, contrôler en m/s.** La limite vaut $2 / 3{,}6 \approx 0{,}55$ m/s. On arrondit une limite à ne pas dépasser **vers le bas**, pour ne jamais autoriser une vitesse trop grande. Le tapis roule à 0,3 m/s : il est bien en dessous.
+
+![Distance parcourue par la pièce en fonction du temps : la droite du tapis passe par (15 s ; 4,5 m) et reste sous la droite de la limite de 2 km/h, soit environ 0,55 m/s](img/mvt-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Droite bleue.** C'est le tapis ; elle passe par le point (15 s ; 4,5 m).
-- **Droite rouge.** En pointillés, elle représente un convoyeur qui roulerait exactement à la limite de 2 km/h.
+- **Droite rouge.** En pointillés, elle représente un tapis qui roulerait exactement à la limite de 2 km/h.
 - **Zone verte.** Tant que la droite du tapis y reste, sous la droite rouge, le tapis est conforme.
 - **Interprétation.** Plus une droite est pentue, plus la vitesse est grande.
 
 # Pièges classiques
 
-> **Piège classique** : mélanger les unités. Une distance en kilomètres divisée par une durée en minutes ne donne ni des km/h ni des m/s. La méthode sûre : convertir la distance en mètres et la durée en secondes **avant** le calcul, puis convertir le résultat à la fin si l'énoncé le demande.
+> **Piège classique** : mélanger les unités. **Copie fautive :** « 3 km en 10 min, donc $v = 3 / 10 = 0{,}3$ km/h ». **Diagnostic :** des kilomètres divisés par des minutes ne donnent pas des km/h. **Correction :** on convertit d'abord, 3 000 m en 600 s, puis $v = 3\,000 / 600 = 5$ m/s, soit 18 km/h.
 
-> **Piège n°2** : calculer la vitesse moyenne d'un aller-retour en faisant la moyenne des deux vitesses. Un aller à 1,5 m/s et un retour à 0,6 m/s ne donnent pas 1,05 m/s : le retour, plus lent, dure plus longtemps et pèse davantage. On revient toujours à la définition, distance totale divisée par durée totale (voir l'exercice 6).
+> **Piège n°2** : faire la moyenne des vitesses. **Copie fautive :** « 12 m à 3 m/s, puis 12 m à 1 m/s : la vitesse moyenne vaut 2 m/s ». **Diagnostic :** la partie lente dure plus longtemps, elle compte davantage. **Correction :** les durées sont 4 s et 12 s, donc $v = 24 / 16 = 1{,}5$ m/s.
 
-> **Piège n°3** : oublier le référentiel. Dire « la pièce est immobile » n'a de sens que si l'on précise par rapport à quoi : elle est immobile par rapport au tapis, mais en mouvement par rapport au sol.
+> **Piège n°3** : oublier le référentiel. **Copie fautive :** « la pièce posée sur le tapis est immobile ». **Diagnostic :** on ne sait pas par rapport à quoi. **Correction :** elle est immobile par rapport au tapis, mais en mouvement par rapport au sol.
+
+> **Piège n°4** : convertir dans le mauvais sens. **Copie fautive :** « $0{,}5$ m/s $= 0{,}5 / 3{,}6 \approx 0{,}14$ km/h ». **Diagnostic :** le nombre en km/h doit être le plus grand des deux. **Correction :** on multiplie, $0{,}5 \times 3{,}6 = 1{,}8$ km/h.
+
+> **Piège n°5** : lire une durée comme un nombre décimal. **Copie fautive :** « 2 min 30 s = 2,30 min ». **Diagnostic :** une minute compte 60 secondes, pas 100. **Correction :** 30 s sont une demi-minute, donc la durée vaut 2,5 min, ou $2 \times 60 + 30 = 150$ s.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
+**Les mots de l'atelier.**
+
+- Un chariot **filoguidé** roule sans conducteur en suivant un fil enterré dans le sol.
+- Un véhicule **autoguidé** se dirige lui aussi sans conducteur. Sur les dessins, il est noté AGV (en anglais, *automated guided vehicle*).
+- Un **convoyeur** est un tapis roulant qui transporte des pièces.
+- Le **coulisseau** d'une presse est la partie mobile qui descend sur la pièce.
+- Un **pont roulant** est un appareil de levage qui se déplace sur des rails, en hauteur.
+- La **palettisation** consiste à empiler des colis sur une palette.
+
 ## Exercice 1 — Un chariot filoguidé dans l'allée
 
 **Difficulté : 1/5**
 
-**Énoncé.** Un chariot filoguidé transporte une palette dans une allée droite de l'atelier. Il parcourt 36 m en 1 min, à vitesse constante.
+Un chariot filoguidé transporte une palette dans une allée droite de l'atelier. Il parcourt 36 m en 1 min, à vitesse constante.
 
 1. Par rapport à quel objet la palette est-elle immobile ? Par rapport à quel objet est-elle en mouvement ?
-2. Calculer la vitesse moyenne du chariot en m/s, puis en km/h.
+2. Calculer la vitesse moyenne du chariot en m/s.
+3. Convertir cette vitesse en km/h.
 
 **Solution**
 
 1. **Référentiel.** La palette est immobile par rapport au chariot qui la porte, et en mouvement par rapport au sol de l'atelier.
-2. **Vitesse.** On convertit 1 min en 60 s : $v = 36 / 60 = 0{,}6$ m/s, soit $0{,}6 \times 3{,}6 = 2{,}16$ km/h.
 
-::: demonstration
+2. **Vitesse en m/s.** On convertit d'abord la durée : 1 min = 60 s.
 
-**Données.** Distance $d = 36$ m ; durée $t = 1$ min $= 60$ s.
+   $$v = \frac{d}{t} = \frac{36}{60} = 0{,}6 \text{ m/s}$$
 
-**On cherche.** La vitesse moyenne en m/s et en km/h.
+3. **Conversion.** 1 m/s vaut 3,6 km/h, donc on multiplie par 3,6 :
 
-**Raisonnement.** Démonstration directe : on exprime la distance en mètres et la durée en secondes, puis on applique $v = d / t$.
-
-**Étape 1, la vitesse en m/s.**
-
-$$v = \frac{d}{t} = \frac{36}{60} = 0{,}6 \text{ m/s}$$
-
-**Étape 2, la conversion.** Une vitesse de 1 m/s vaut 3,6 km/h :
-
-$$v = 0{,}6 \times 3{,}6 = 2{,}16 \text{ km/h}$$
-
-**Conclusion.** Le chariot roule à 0,6 m/s, soit 2,16 km/h.
-
-:::
-
-```python run
-DISTANCE_M = 36
-DURATION_S = 60
-MS_TO_KMH = 3.6
-
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-speed = DISTANCE_M / DURATION_S
-print(f"v = {fr(speed, 1)} m/s")
-print(f"v = {fr(speed * MS_TO_KMH)} km/h")
-```
+   $$v = 0{,}6 \times 3{,}6 = 2{,}16 \text{ km/h}$$
 
 ![Exercice 1 : distance parcourue par le chariot filoguidé en fonction du temps ; droite par l'origine qui passe par (60 s ; 36 m) ; vitesse 0,6 m/s, soit 2,16 km/h](img/mvt-chariot.svg)
 
@@ -222,56 +341,31 @@ print(f"v = {fr(speed * MS_TO_KMH)} km/h")
 
 **Difficulté : 2/5**
 
-Sur une perceuse à colonne, le foret descend de 40 mm (approche et perçage compris) en 8 s, à vitesse constante.
+Sur une perceuse à colonne, le **foret** (l'outil qui perce) descend de 40 mm en 8 s, à vitesse constante par rapport au bâti. Cette vitesse de descente s'appelle la **vitesse d'avance**.
 
-1. Calculer la vitesse d'avance moyenne en mm/s.
-2. Exprimer cette vitesse en mm/min, puis en m/min, l'unité utilisée dans les fiches de conditions de coupe.
+1. Calculer la vitesse d'avance en mm/s.
+2. Exprimer cette vitesse en mm/min.
+3. L'exprimer ensuite en m/min.
 
 **Solution**
 
-1. La distance est en millimètres et la durée en secondes :
+1. **En mm/s.** La distance est en millimètres et la durée en secondes :
 
-   $$v = \frac{40}{8} = 5 \text{ mm/s}$$
+   $$v = \frac{d}{t} = \frac{40}{8} = 5 \text{ mm/s}$$
 
-2. En une minute, soit 60 s, le foret parcourt :
+2. **En mm/min.** En une minute, soit 60 s, le foret parcourrait à cette vitesse :
 
-   $$5 \times 60 = 300 \text{ mm}$$
+   $$d = v \times t = 5 \times 60 = 300 \text{ mm}$$
 
-   La vitesse d'avance vaut donc 300 mm/min, c'est-à-dire **0,3 m/min**, puisque 1 m = 1 000 mm.
+   La vitesse d'avance vaut donc 300 mm/min.
 
-::: demonstration
-
-**Données.** $d = 40$ mm ; $t = 8$ s ; mouvement rectiligne uniforme du foret par rapport au bâti.
-
-**Vitesse en mm/s.**
-
-$$v = \frac{d}{t} = \frac{40 \text{ mm}}{8 \text{ s}} = 5 \text{ mm/s}$$
-
-**Conversion en mm/min.** 1 min = 60 s, donc :
-
-$$v = 5 \text{ mm/s} \times 60 \text{ s/min} = 300 \text{ mm/min}$$
-
-**Conversion en m/min.** 1 m = 1 000 mm, donc :
-
-$$v = \frac{300}{1\,000} = 0{,}3 \text{ m/min}$$
-
-**Conclusion.** La vitesse d'avance vaut 5 mm/s, soit 300 mm/min ou 0,3 m/min.
-
-:::
-
-```python run
-d_mm, t_s = 40, 8
-v = d_mm / t_s              # mm/s
-v_mm_min = v * 60           # 60 s dans une minute
-v_m_min = v_mm_min / 1000   # 1000 mm dans un mètre
-print(f"v = {v} mm/s = {v_mm_min:.0f} mm/min = {v_m_min} m/min")
-```
+3. **En m/min.** 1 m = 1 000 mm, donc on divise par 1 000 : $300 / 1\,000 = 0{,}3$ m/min.
 
 ![Course du foret en fonction du temps : droite de 0 à 40 mm en 8 s, pente 5 mm/s (10 mm en 2 s) ; 300 mm/min soit 0,3 m/min](img/mvt-graphe-ex1.svg)
 
 **Sur le graphe.**
 
-- **Droite.** La course du foret passe par l'origine et par le point (8 s ; 40 mm) : le mouvement est uniforme.
+- **Droite.** La **course** du foret, c'est-à-dire la distance descendue, passe par l'origine et par le point (8 s ; 40 mm) : le mouvement est uniforme.
 - **Triangle vert.** Il permet de lire la pente : 10 mm gagnés en 2 s, soit 5 mm chaque seconde.
 - **Interprétation.** Cette pente est la vitesse d'avance du foret, 5 mm/s.
 
@@ -286,36 +380,13 @@ La fiche technique du convoyeur A indique une vitesse de 0,4 m/s. Celle du convo
 
 **Solution**
 
-1. On exprime les deux vitesses dans la même unité. Le convoyeur B parcourt 24 m en 1 min, soit 24 m en 60 s :
+1. **Comparaison.** On exprime les deux vitesses dans la même unité. Le convoyeur B parcourt 24 m en 1 min, soit 24 m en 60 s :
 
    $$v_B = \frac{24}{60} = 0{,}4 \text{ m/s}$$
 
-   Les deux convoyeurs vont **à la même vitesse**.
+   Aucun des deux n'est plus rapide : les convoyeurs vont **à la même vitesse**.
 
-2. Les deux nombres ne sont pas exprimés dans la même unité : comparer 0,4 et 24 reviendrait à comparer des mètres par seconde et des mètres par minute, ce qui ferait croire, à tort, que B est 60 fois plus rapide.
-
-::: demonstration
-
-**Données.** $v_A = 0{,}4$ m/s ; $v_B = 24$ m/min.
-
-**Conversion de $v_B$ en m/s.** On divise la distance parcourue en une minute par 60 s :
-
-$$v_B = \frac{d}{t} = \frac{24 \text{ m}}{60 \text{ s}} = 0{,}4 \text{ m/s}$$
-
-**Comparaison.**
-
-$$v_A = v_B = 0{,}4 \text{ m/s}$$
-
-**Conclusion.** Les deux convoyeurs ont la même vitesse : seules les unités diffèrent.
-
-:::
-
-```python run
-v_A = 0.4          # m/s
-v_B = 24 / 60      # 24 m en 60 s
-print(f"v_A = {v_A} m/s ; v_B = {v_B} m/s")
-print("même vitesse" if abs(v_A - v_B) < 1e-9 else "vitesses différentes")
-```
+2. **Unités.** Le nombre 0,4 compte des mètres par seconde, le nombre 24 des mètres par minute. Les comparer ferait croire, à tort, que B est 60 fois plus rapide.
 
 ![Distance en fonction du temps pour les deux convoyeurs : la droite de A (0,4 m/s) passe par tous les points de B, jusqu'à 24 m en 60 s](img/mvt-graphe-ex2.svg)
 
@@ -329,60 +400,47 @@ print("même vitesse" if abs(v_A - v_B) < 1e-9 else "vitesses différentes")
 
 **Difficulté : 3/5**
 
-**Énoncé.** On filme le coulisseau d'une presse qui descend en ligne droite. Toutes les 0,1 s, ses positions sont 0 ; 2 ; 6 ; 12 et 20 cm.
+On filme le coulisseau d'une presse qui descend en ligne droite. On relève sa position toutes les 0,1 s : 0 cm, 2 cm, 6 cm, 12 cm, puis 20 cm.
 
-1. Calculer la distance parcourue pendant chaque intervalle de 0,1 s. Quelle est la nature du mouvement ?
-2. Calculer la vitesse moyenne pendant le premier et pendant le dernier intervalle, en m/s.
-3. Calculer la vitesse moyenne sur les 0,4 s.
+1. Calculer la distance parcourue pendant chaque intervalle de 0,1 s.
+2. Quelle est la nature du mouvement ? Justifier.
+3. Calculer la vitesse moyenne pendant le premier et pendant le dernier intervalle, en m/s.
+4. Calculer la vitesse moyenne sur les 0,4 s.
 
 **Solution**
 
-1. **Écarts.** 2 ; 4 ; 6 et 8 cm : les écarts augmentent, le mouvement est rectiligne et accéléré.
-2. **Intervalles.** Premier : $0{,}02 / 0{,}1 = 0{,}2$ m/s. Dernier : $0{,}08 / 0{,}1 = 0{,}8$ m/s.
-3. **Sur 0,4 s.** $v = 0{,}20 / 0{,}4 = 0{,}5$ m/s.
+1. **Distances.** On soustrait les positions successives : $2 - 0 = 2$ cm, $6 - 2 = 4$ cm, $12 - 6 = 6$ cm et $20 - 12 = 8$ cm.
 
-::: demonstration
+2. **Nature du mouvement.** La trajectoire est une droite. Les distances parcourues pendant des durées égales augmentent. Le mouvement est rectiligne et accéléré.
 
-**Données.** Positions 0 ; 2 ; 6 ; 12 ; 20 cm, relevées toutes les 0,1 s.
+3. **Premier et dernier intervalles.** 2 cm valent 0,02 m :
 
-**On cherche.** Les écarts, la nature du mouvement et trois vitesses moyennes.
+   $$v_1 = \frac{0{,}02}{0{,}1} = 0{,}2 \text{ m/s}$$
 
-**Raisonnement.** Démonstration directe : on compare les distances parcourues pendant des durées égales, puis on applique $v = d / t$ en mètres et en secondes.
+   8 cm valent 0,08 m :
 
-**Étape 1, les écarts.** On soustrait les positions successives : $2 - 0 = 2$ ; $6 - 2 = 4$ ; $12 - 6 = 6$ ; $20 - 12 = 8$ cm. Ils augmentent : le mouvement est accéléré.
+   $$v_4 = \frac{0{,}08}{0{,}1} = 0{,}8 \text{ m/s}$$
 
-**Étape 2, le premier intervalle.** 2 cm valent 0,02 m :
+4. **Sur toute la durée.** Le coulisseau parcourt 20 cm, soit 0,20 m, en 0,4 s :
 
-$$v_1 = \frac{0{,}02}{0{,}1} = 0{,}2 \text{ m/s}$$
+   $$v = \frac{0{,}20}{0{,}4} = 0{,}5 \text{ m/s}$$
 
-**Étape 3, le dernier intervalle.** 8 cm valent 0,08 m :
-
-$$v_4 = \frac{0{,}08}{0{,}1} = 0{,}8 \text{ m/s}$$
-
-**Étape 4, sur toute la durée.** Le coulisseau parcourt 20 cm, soit 0,20 m, en 0,4 s :
-
-$$v = \frac{0{,}20}{0{,}4} = 0{,}5 \text{ m/s}$$
-
-**Conclusion.** Le mouvement est accéléré ; la vitesse moyenne passe de 0,2 à 0,8 m/s, et vaut 0,5 m/s sur l'ensemble.
-
-:::
+Le programme refait le calcul pour chaque intervalle. Changez les positions pour étudier un autre film.
 
 ```python run
-POSITIONS_CM = (0, 2, 6, 12, 20)
-STEP_S = 0.1
-CM_TO_M = 0.01
+positions = [0, 2, 6, 12, 20]  # positions relevées, en cm
+step = 0.1                     # durée entre deux images, en s
 
+for i in range(1, len(positions)):
+    gap = positions[i] - positions[i - 1]
+    speed = gap / 100 / step
+    shown = f"{speed:.1f}".replace(".", ",")
+    print(f"intervalle {i} : {gap} cm, {shown} m/s")
 
-def fr(value, digits=1):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-gaps = [after - before for before, after in zip(POSITIONS_CM, POSITIONS_CM[1:])]
-print("écarts :", " ; ".join(str(gap) for gap in gaps), "cm")
-for number, gap in enumerate(gaps, start=1):
-    print(f"intervalle {number} : v = {fr(gap * CM_TO_M / STEP_S)} m/s")
-total_time = STEP_S * len(gaps)
-print(f"sur {fr(total_time)} s : v = {fr(POSITIONS_CM[-1] * CM_TO_M / total_time)} m/s")
+total = step * (len(positions) - 1)
+mean_speed = (positions[-1] - positions[0]) / 100 / total
+shown = f"{mean_speed:.1f}".replace(".", ",")
+print(f"sur toute la durée : {shown} m/s")
 ```
 
 ![Exercice 4 : chronophotographie du coulisseau d'une presse toutes les 0,1 s ; positions 0, 2, 6, 12 et 20 cm ; écarts 2, 4, 6 et 8 cm qui augmentent : mouvement accéléré ; vitesse moyenne 0,5 m/s sur 0,4 s](img/mvt-presse.svg)
@@ -391,72 +449,64 @@ print(f"sur {fr(total_time)} s : v = {fr(POSITIONS_CM[-1] * CM_TO_M / total_time
 
 - **Points bleus.** Les positions successives du coulisseau, de plus en plus espacées.
 - **Écarts orange.** 2, 4, 6 puis 8 cm pendant des durées égales.
-- **Interprétation.** Des écarts qui augmentent signent un mouvement accéléré : la vitesse moyenne de 0,5 m/s cache des vitesses de 0,2 à 0,8 m/s.
+- **Interprétation.** Des écarts qui augmentent montrent un mouvement accéléré. La vitesse moyenne de 0,5 m/s cache cette évolution : d'un intervalle à l'autre, la vitesse passe de 0,2 à 0,8 m/s.
 
 ## Exercice 5 — Le trajet d'un pont roulant
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un pont roulant déplace une charge en ligne droite en trois phases. Il démarre et parcourt 4 m en 8 s ; il roule ensuite 10 m à la vitesse constante de 0,8 m/s ; il ralentit enfin et parcourt 2 m en 5 s.
+Un pont roulant déplace une charge en ligne droite en trois phases :
+
+- il démarre et parcourt 4 m en 8 s ;
+- il roule ensuite sur 10 m, à la vitesse constante de 0,8 m/s ;
+- il ralentit enfin et parcourt 2 m en 5 s.
 
 1. Calculer la vitesse moyenne de la première et de la dernière phase.
 2. Calculer la durée de la deuxième phase.
-3. Calculer la vitesse moyenne sur tout le trajet. Est-elle égale à la moyenne des trois vitesses ?
+3. Calculer la vitesse moyenne sur tout le trajet.
+4. Est-elle égale à la moyenne des trois vitesses ? Expliquer.
 
 **Solution**
 
-1. **Phases 1 et 3.** $4 / 8 = 0{,}5$ m/s et $2 / 5 = 0{,}4$ m/s.
-2. **Phase 2.** $t = 10 / 0{,}8 = 12{,}5$ s.
-3. **Trajet.** $d = 4 + 10 + 2 = 16$ m en $8 + 12{,}5 + 5 = 25{,}5$ s : $v \approx 0{,}63$ m/s. La moyenne des trois vitesses donnerait environ 0,57 m/s : ce n'est pas la même chose, car les phases n'ont pas la même durée.
+1. **Phases 1 et 3.** On applique $v = d / t$ à chaque phase : $v_1 = 4 / 8 = 0{,}5$ m/s et $v_3 = 2 / 5 = 0{,}4$ m/s.
 
-::: demonstration
+2. **Phase 2.** On connaît la distance et la vitesse, on cherche la durée :
 
-**Données.** Phase 1 : 4 m en 8 s ; phase 2 : 10 m à 0,8 m/s ; phase 3 : 2 m en 5 s.
+   $$t_2 = \frac{d_2}{v_2} = \frac{10}{0{,}8} = 12{,}5 \text{ s}$$
 
-**On cherche.** Les vitesses des phases 1 et 3, la durée de la phase 2 et la vitesse moyenne du trajet.
+3. **Trajet complet.** On divise la distance totale par la durée totale :
 
-**Raisonnement.** Démonstration directe : on applique $v = d / t$ à chaque phase, puis à la distance totale et à la durée totale.
+   $$v = \frac{4 + 10 + 2}{8 + 12{,}5 + 5} = \frac{16}{25{,}5} \approx 0{,}63 \text{ m/s}$$
 
-**Étape 1, les phases 1 et 3.** $v_1 = 4 / 8 = 0{,}5$ m/s et $v_3 = 2 / 5 = 0{,}4$ m/s.
+4. **Comparaison.** La moyenne des trois vitesses vaut $(0{,}5 + 0{,}8 + 0{,}4) / 3 \approx 0{,}57$ m/s. Ce n'est pas la vitesse moyenne du trajet, car les phases n'ont pas la même durée. La phase rapide dure le plus longtemps : elle compte davantage.
 
-**Étape 2, la phase 2.** On isole la durée dans $v = d / t$ :
-
-$$t_2 = \frac{d_2}{v_2} = \frac{10}{0{,}8} = 12{,}5 \text{ s}$$
-
-**Étape 3, le trajet complet.** Distance totale et durée totale :
-
-$$v = \frac{4 + 10 + 2}{8 + 12{,}5 + 5} = \frac{16}{25{,}5} \approx 0{,}63 \text{ m/s}$$
-
-**Étape 4, la comparaison.** La moyenne des trois vitesses vaut $(0{,}5 + 0{,}8 + 0{,}4) / 3 \approx 0{,}57$ m/s, différente de 0,63 m/s.
-
-**Conclusion.** La vitesse moyenne du trajet vaut environ 0,63 m/s : la phase rapide, la plus longue, compte davantage.
-
-:::
+Le programme refait le calcul. Changez les distances ou les durées pour étudier un autre trajet.
 
 ```python run
-PHASES = ((4, 8), (10, None), (2, 5))   # (distance in m, duration in s)
-CRUISE_SPEED = 0.8                       # m/s, phase 2
+distances = [4, 10, 2]           # en m
+durations = [8, 10 / 0.8, 5]     # en s ; phase 2 : 10 m à 0,8 m/s
 
 
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
 
 
-durations = [time if time else distance / CRUISE_SPEED for distance, time in PHASES]
-speeds = [distance / time for (distance, _), time in zip(PHASES, durations)]
-total_distance = sum(distance for distance, _ in PHASES)
-total_time = sum(durations)
-print("vitesses :", " ; ".join(fr(speed) for speed in speeds), "m/s")
-print(f"durée de la phase 2 : {fr(durations[1], 1)} s")
-print(f"trajet : {total_distance} m en {fr(total_time, 1)} s, v = {fr(total_distance / total_time)} m/s")
-print(f"moyenne des trois vitesses : {fr(sum(speeds) / len(speeds))} m/s")
+speeds = []
+for distance, duration in zip(distances, durations):
+    speeds.append(distance / duration)
+    print(f"{distance} m en {fr(duration, 1)} s : {fr(speeds[-1])} m/s")
+
+mean_speed = sum(distances) / sum(durations)
+print(f"trajet : {sum(distances)} m en {fr(sum(durations), 1)} s")
+print(f"vitesse moyenne : {fr(mean_speed)} m/s")
+print(f"moyenne des trois vitesses : {fr(sum(speeds) / 3)} m/s")
 ```
 
 ![Exercice 5 : distance parcourue par le pont roulant en fonction du temps ; trois segments : 4 m en 8 s, 10 m en 12,5 s à 0,8 m/s, 2 m en 5 s ; 16 m en 25,5 s, vitesse moyenne 0,63 m/s](img/mvt-pont.svg)
 
 **Sur le graphe.**
 
-- **Trois segments bleus.** Le plus pentu est la phase 2, la plus rapide.
+- **Trois segments bleus.** Un segment par phase ; le plus pentu est la phase 2, la plus rapide. Au démarrage et au freinage, le vrai tracé serait courbé : le segment ne montre que la vitesse moyenne de la phase.
 - **Tirets orange.** La droite de l'origine au point (25,5 s ; 16 m) a pour pente la vitesse moyenne, 0,63 m/s.
 - **Interprétation.** La vitesse moyenne relie le départ à l'arrivée : elle ignore le détail des phases.
 
@@ -464,7 +514,7 @@ print(f"moyenne des trois vitesses : {fr(sum(speeds) / len(speeds))} m/s")
 
 **Difficulté : 4/5**
 
-Un robot de palettisation se déplace sur un rail. Sa pince parcourt 1,2 m entre le convoyeur et la palette. L'aller, pince chargée, dure 0,8 s ; le retour, à vide, se fait à la vitesse constante de 0,6 m/s.
+Un robot de palettisation se déplace sur un rail. Sa pince parcourt 1,2 m entre le convoyeur et la palette. L'aller, pince chargée, dure 0,8 s ; le retour, à vide, se fait à la vitesse constante de 0,6 m/s. On ne compte pas le temps de prise et de dépose du colis.
 
 ![Robot de palettisation sur rail : 1,2 m entre le convoyeur et la palette ; aller chargé en 0,8 s, retour à vide à 0,6 m/s](img/mvt-montage.svg)
 
@@ -475,179 +525,196 @@ Un robot de palettisation se déplace sur un rail. Sa pince parcourt 1,2 m entre
 
 **Solution**
 
-1. À l'aller :
+1. **Aller.** On connaît la distance et la durée :
 
    $$v_{\text{aller}} = \frac{1{,}2}{0{,}8} = 1{,}5 \text{ m/s}$$
 
-2. Au retour, on connaît la distance et la vitesse :
+2. **Retour.** On connaît la distance et la vitesse :
 
-   $$t_{\text{retour}} = \frac{d}{v} = \frac{1{,}2}{0{,}6} = 2{,}0 \text{ s}$$
+   $$t_{\text{retour}} = \frac{d}{v} = \frac{1{,}2}{0{,}6} = 2 \text{ s}$$
 
-3. Le cycle dure :
+3. **Cycle.** On additionne les deux durées :
 
-   $$t_{\text{cycle}} = 0{,}8 + 2{,}0 = 2{,}8 \text{ s}$$
+   $$t_{\text{cycle}} = 0{,}8 + 2 = 2{,}8 \text{ s}$$
 
-4. Sur le cycle, la pince parcourt $2 \times 1{,}2 = 2{,}4$ m en 2,8 s :
+4. **Vitesse moyenne.** Sur le cycle, la pince parcourt $2 \times 1{,}2 = 2{,}4$ m en 2,8 s :
 
    $$v_{\text{moy}} = \frac{2{,}4}{2{,}8} \approx 0{,}86 \text{ m/s}$$
 
-   La moyenne des deux vitesses vaudrait $(1{,}5 + 0{,}6) / 2 = 1{,}05$ m/s : c'est faux, car le retour dure deux fois et demie plus longtemps que l'aller.
+   La moyenne des deux vitesses vaudrait $(1{,}5 + 0{,}6) / 2 = 1{,}05$ m/s. Ce n'est pas la vitesse moyenne du cycle, car le retour dure 2,5 fois plus longtemps que l'aller.
 
 ::: demonstration
 
-**Données.** $d = 1{,}2$ m ; $t_{\text{aller}} = 0{,}8$ s ; $v_{\text{retour}} = 0{,}6$ m/s.
+**Données.** Un objet roule à la vitesse $v_1$, puis à la vitesse $v_2$. Les deux parties ont la **même durée** $t$, non nulle.
 
-**Aller.**
+**On cherche.** La vitesse moyenne $v_{\text{moy}}$ sur l'ensemble, pour savoir quand la moyenne des vitesses est juste.
 
-$$v_{\text{aller}} = \frac{d}{t_{\text{aller}}} = \frac{1{,}2}{0{,}8} = 1{,}5 \text{ m/s}$$
+**Raisonnement.** Démonstration directe : on écrit la distance totale et la durée totale, puis on divise.
 
-**Retour.**
+**Étape 1, la distance totale.** On utilise $d = v \times t$ pour chaque partie, puis on met $t$ en facteur :
 
-$$t_{\text{retour}} = \frac{d}{v_{\text{retour}}} = \frac{1{,}2}{0{,}6} = 2{,}0 \text{ s}$$
+$$v_1 \times t + v_2 \times t = (v_1 + v_2) \times t$$
 
-**Cycle.**
+**Étape 2, la vitesse moyenne.** La durée totale vaut $2 \times t$ :
 
-$$t_{\text{cycle}} = t_{\text{aller}} + t_{\text{retour}} = 0{,}8 + 2{,}0 = 2{,}8 \text{ s}$$
+$$v_{\text{moy}} = \frac{(v_1 + v_2) \times t}{2 \times t}$$
 
-**Vitesse moyenne sur le cycle.**
+**Étape 3, simplifier.** On simplifie par $t$, qui n'est pas nul :
 
-$$v_{\text{moy}} = \frac{d_{\text{totale}}}{t_{\text{totale}}} = \frac{2 \times 1{,}2}{2{,}8} = \frac{2{,}4}{2{,}8} \approx 0{,}857 \text{ m/s}$$
+$$v_{\text{moy}} = \frac{v_1 + v_2}{2}$$
 
-**Conclusion.** $v_{\text{moy}} \approx 0{,}86$ m/s, différent de 1,05 m/s, la moyenne des deux vitesses : la vitesse moyenne n'est pas la moyenne des vitesses.
+**Conclusion.** Quand les deux durées sont égales, la vitesse moyenne, en m/s, est la moyenne des deux vitesses. Ici, les durées sont 0,8 s et 2 s : ce raccourci ne s'applique pas.
 
 :::
-
-```python run
-d, t_aller, v_retour = 1.2, 0.8, 0.6
-v_aller = d / t_aller
-t_retour = d / v_retour
-t_cycle = t_aller + t_retour
-v_moy = 2 * d / t_cycle
-print(f"aller : {v_aller:.1f} m/s ; retour : {t_retour:.1f} s ; cycle : {t_cycle:.1f} s")
-print(f"vitesse moyenne : {v_moy:.2f} m/s (et non {(v_aller + v_retour) / 2:.2f} m/s)")
-```
 
 ![Position de la pince au cours du cycle : montée de 0 à 1,2 m en 0,8 s, puis descente jusqu'à 0 en 2,0 s ; cycle de 2,8 s, vitesse moyenne 0,86 m/s](img/mvt-graphe-ex3.svg)
 
 **Sur le graphe.**
 
+- **Axe vertical.** Il donne la position $x$ de la pince, c'est-à-dire sa distance au convoyeur. Elle revient à 0 à la fin du cycle.
 - **Segment orange.** L'aller est très pentu, 1,5 m/s, et court en durée.
-- **Segment violet.** Le retour est moins pentu, 0,6 m/s, et dure 2,0 s : il occupe la plus grande partie du cycle.
-- **Interprétation.** C'est le retour qu'il faudrait accélérer pour gagner en cadence : à 1,5 m/s, le cycle tomberait à 1,6 s.
+- **Segment violet.** Le retour est moins pentu, 0,6 m/s, et dure 2 s : il occupe la plus grande partie du cycle.
+- **Interprétation.** C'est le retour qu'il faudrait accélérer pour gagner en cadence. À 1,5 m/s, il durerait 0,8 s et le cycle tomberait à 1,6 s.
 
 ## Exercice 7 — La tournée d'un véhicule autoguidé (exercice pivot : régler la vitesse)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un véhicule autoguidé fait des allers-retours entre le magasin et une ligne d'assemblage, à 120 m. Il roule à l'aller à 1,2 m/s et au retour à 1,5 m/s, la vitesse maximale autorisée dans cette allée. À la ligne, on le décharge ; cinq mesures de cette durée ont donné 35, 42, 38, 45 et 40 s. La ligne demande 17 livraisons par heure.
+Un véhicule autoguidé fait des allers-retours entre le magasin et une ligne d'assemblage, à 120 m. Il roule à 1,2 m/s à l'aller et à 1,5 m/s au retour. Dans cette allée, il a le droit de rouler jusqu'à 1,5 m/s, à vide comme en charge.
+
+À la ligne, on le décharge ; cinq mesures de cette durée ont donné 35, 42, 38, 45 et 40 s.
+
+Au magasin, il repart aussitôt avec un chariot déjà prêt. On néglige cet arrêt, les démarrages et les freinages. La ligne demande au moins 17 livraisons par heure.
 
 ![Exercice 7 : véhicule autoguidé entre le magasin et la ligne d'assemblage, à 120 m ; aller à 1,2 m/s, retour à 1,5 m/s ; déchargement mesuré de 35 à 45 s ; objectif 17 livraisons par heure](img/mvt-agv.svg)
 
-**Rappel.** [La moyenne d'une série](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) est la somme des valeurs divisée par leur nombre ; la plus grande valeur donne le cas le plus défavorable.
+**Rappel.** [La moyenne d'une série](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) est la somme des valeurs divisée par leur nombre ; la plus grande durée mesurée donne le cas le plus défavorable de la série.
 
 **Rappel.** [À vitesse constante](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md), la distance est proportionnelle à la durée : $d = v \times t$, donc $t = d / v$.
 
 1. Calculer la durée moyenne et la durée maximale du déchargement.
-2. Calculer la durée d'un cycle moyen. Combien de livraisons le véhicule fait-il en une heure ?
+2. Calculer la durée d'un cycle moyen. Combien de livraisons le véhicule fait-il en une heure ? L'objectif est-il tenu ?
 3. On règle l'aller à 1,5 m/s, comme le retour. Reprendre le calcul avec le déchargement le plus long.
 4. Quel réglage choisir ?
 
 **Solution**
 
-1. **Déchargement.** Moyenne $200 / 5 = 40$ s ; maximum 45 s.
-2. **Cycle actuel.** Aller $120 / 1{,}2 = 100$ s, retour $120 / 1{,}5 = 80$ s : cycle moyen $100 + 40 + 80 = 220$ s, soit $3\,600 / 220 \approx 16{,}4$ livraisons par heure, moins que 17.
-3. **Aller à 1,5 m/s.** Aller 80 s ; cycle le plus long $80 + 45 + 80 = 205$ s, soit $3\,600 / 205 \approx 17{,}6$ livraisons par heure.
-4. **Choix.** Même dans le cas le plus défavorable, le nouveau réglage dépasse 17 livraisons par heure.
+1. **Déchargement.** La somme des cinq durées vaut $35 + 42 + 38 + 45 + 40 = 200$ s. La moyenne vaut $200 / 5 = 40$ s, et le maximum 45 s.
 
-**Décision : régler l'aller du véhicule à 1,5 m/s ; il assure alors environ 17,6 livraisons par heure même avec le déchargement le plus long.**
+2. **Réglage actuel.** L'aller dure $120 / 1{,}2 = 100$ s et le retour $120 / 1{,}5 = 80$ s. Un cycle moyen dure donc $100 + 40 + 80 = 220$ s. Une heure compte 3 600 s :
 
-::: demonstration
+   $$N = \frac{3\,600}{220} \approx 16{,}4$$
 
-**Données.** Distance $d = 120$ m ; aller à 1,2 m/s, puis 1,5 m/s ; retour à 1,5 m/s ; déchargements 35, 42, 38, 45 et 40 s ; objectif 17 livraisons par heure.
+   Le véhicule fait environ 16,4 livraisons par heure : l'objectif de 17 n'est pas tenu.
 
-**On cherche.** La durée du cycle et le nombre de livraisons par heure pour les deux réglages.
+3. **Aller à 1,5 m/s.** L'aller dure maintenant 80 s. Avec le déchargement le plus long, un cycle dure $80 + 45 + 80 = 205$ s :
 
-**Raisonnement.** Démonstration directe : chaque trajet dure $t = d / v$ ; un cycle additionne aller, déchargement et retour ; une heure compte 3 600 s.
+   $$N = \frac{3\,600}{205} \approx 17{,}6$$
 
-**Étape 1, le déchargement.** La somme vaut $35 + 42 + 38 + 45 + 40 = 200$ s, donc la moyenne vaut $200 / 5 = 40$ s ; le maximum vaut 45 s.
+   Le véhicule fait environ 17,6 livraisons par heure : l'objectif est tenu.
 
-**Étape 2, les trajets.**
+4. **Choix.** Même avec la plus longue des cinq durées mesurées, le nouveau réglage dépasse 17 livraisons par heure.
 
-$$t_{\text{aller}} = \frac{120}{1{,}2} = 100 \text{ s} \qquad t_{\text{retour}} = \frac{120}{1{,}5} = 80 \text{ s}$$
+   **Contrôle.** Pour 17 livraisons, un cycle doit durer au plus $3\,600 / 17 \approx 211{,}7$ s, arrondi vers le bas. Un cycle de 220 s est trop long, un cycle de 205 s convient.
 
-**Étape 3, le réglage actuel.** Un cycle moyen dure $100 + 40 + 80 = 220$ s ; en une heure :
+**Décision : régler l'aller du véhicule à 1,5 m/s ; il assure alors environ 17,6 livraisons par heure même avec le plus long des déchargements mesurés.**
 
-$$N = \frac{3\,600}{220} \approx 16{,}4 < 17$$
-
-**Étape 4, l'aller à 1,5 m/s.** L'aller dure alors 80 s ; avec le déchargement le plus long, un cycle dure $80 + 45 + 80 = 205$ s :
-
-$$N = \frac{3\,600}{205} \approx 17{,}6 > 17$$
-
-**Conclusion.** Avec l'aller à 1,5 m/s, le véhicule tient l'objectif même dans le cas le plus défavorable.
-
-:::
+Le programme compare les deux réglages. Changez la distance, les vitesses ou les durées pour préparer une autre tournée.
 
 ```python run
-DISTANCE_M = 120
-SPEEDS_GO = (1.2, 1.5)        # m/s, current and new setting
-SPEED_BACK = 1.5              # m/s
-UNLOADING_S = (35, 42, 38, 45, 40)
-SECONDS_PER_HOUR = 3600
-TARGET_PER_HOUR = 17
+distance = 120                  # en m
+speed_back = 1.5                # vitesse au retour, en m/s
+unloading = [35, 42, 38, 45, 40]  # déchargements mesurés, en s
+target = 17                     # livraisons demandées par heure
 
 
 def fr(value, digits=1):
     return f"{value:.{digits}f}".replace(".", ",")
 
 
-mean_unloading = sum(UNLOADING_S) / len(UNLOADING_S)
-print(f"déchargement : moyenne {fr(mean_unloading, 0)} s, maximum {max(UNLOADING_S)} s")
-back = DISTANCE_M / SPEED_BACK
-for speed in SPEEDS_GO:
-    go = DISTANCE_M / speed
-    for label, unloading in (("moyen", mean_unloading), ("le plus long", max(UNLOADING_S))):
-        cycle = go + unloading + back
-        deliveries = SECONDS_PER_HOUR / cycle
-        verdict = "objectif tenu" if deliveries >= TARGET_PER_HOUR else "objectif manqué"
-        print(f"aller à {fr(speed)} m/s, cycle {label} : {fr(cycle, 0)} s, {fr(deliveries)} livraisons/h, {verdict}")
+mean_stop = sum(unloading) / len(unloading)
+for speed_go in [1.2, 1.5]:
+    for name, stop in [("moyen", mean_stop), ("maximal", max(unloading))]:
+        cycle = distance / speed_go + stop + distance / speed_back
+        number = 3600 / cycle
+        verdict = "tenu" if number >= target else "manqué"
+        print(f"aller {fr(speed_go)} m/s, arrêt {name} de {fr(stop, 0)} s")
+        print(f"  cycle {fr(cycle, 0)} s, {fr(number)} par heure : {verdict}")
 ```
 
-![Exercice 7 : position du véhicule autoguidé pendant un cycle ; aller de 120 m, arrêt de déchargement, retour ; avec l'aller à 1,2 m/s et un déchargement moyen de 40 s, le cycle dure 220 s ; avec l'aller à 1,5 m/s et le déchargement le plus long de 45 s, il dure 205 s](img/mvt-agv-graphe.svg)
+![Exercice 7 : position du véhicule autoguidé pendant un cycle ; aller de 120 m, arrêt de déchargement, retour ; avec l'aller à 1,2 m/s et un déchargement moyen de 40 s, le cycle dure 220 s ; avec l'aller à 1,5 m/s et le déchargement le plus long de 45 s, il dure 205 s ; durée maximale d'un cycle : 211,7 s](img/mvt-agv-graphe.svg)
 
 **Sur le graphe.**
 
 - **Tracé bleu.** Le réglage actuel : aller en 100 s, arrêt de 40 s, retour en 80 s ; le cycle finit à 220 s.
 - **Tracé orange.** L'aller à 1,5 m/s, avec l'arrêt le plus long de 45 s ; le cycle finit à 205 s.
-- **Tirets rouges.** La durée maximale d'un cycle pour 17 livraisons par heure, $3\,600 / 17 \approx 212$ s.
-- **Interprétation.** Le tracé orange revient au magasin avant la limite, même dans le pire cas : le réglage convient.
+- **Tirets rouges.** La durée maximale d'un cycle pour 17 livraisons par heure, 211,7 s.
+- **Interprétation.** Le tracé orange revient au magasin avant la limite, même avec l'arrêt le plus long : le réglage convient.
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Un chariot parcourt 24 m en 30 s. Calculez sa vitesse moyenne, en m/s.
+2. Léa affirme : « Un passager assis dans un train qui roule est immobile. » Que manque-t-il à sa phrase ?
+3. Un convoyeur roule à 2,5 m/s. Donnez cette vitesse en km/h.
+4. On relève la position d'un chariot sur un rail droit chaque seconde : 0 cm, 5 cm, 9 cm, 12 cm, 14 cm. Son mouvement est-il uniforme, accéléré ou ralenti ? Justifiez par un calcul.
+5. Cette question vient du cours sur la proportionnalité. Un tapis avance de 6 m en 20 s, à vitesse constante. De combien avance-t-il en 50 s ?
+
+**Solution**
+
+1. **0,8 m/s.** On divise la distance par la durée : 24 divisé par 30. À revoir : [La formule de la vitesse moyenne](#la-formule-de-la-vitesse-moyenne).
+2. **Le référentiel.** Il est immobile par rapport au train, mais en mouvement par rapport aux rails. À revoir : [Un mouvement se décrit par rapport à un objet de référence](#un-mouvement-se-decrit-par-rapport-a-un-objet-de-reference).
+3. **9 km/h.** On multiplie par 3,6. À revoir : [Convertir des mètres par seconde en kilomètres par heure](#convertir-des-metres-par-seconde-en-kilometres-par-heure).
+4. **Ralenti.** Les distances parcourues chaque seconde sont 5, 4, 3 puis 2 cm : elles diminuent. À revoir : [Trajectoire et évolution de la vitesse](#trajectoire-et-evolution-de-la-vitesse).
+5. **15 m.** La durée est multipliée par 2,5, donc la distance aussi. À revoir : [proportionnalité et fonctions](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md).
+
+## L'essentiel
+
 - Un mouvement se décrit par rapport à un référentiel : un même objet peut être immobile pour l'un et en mouvement pour l'autre.
 - On décrit la trajectoire (rectiligne, circulaire) et l'évolution de la vitesse (uniforme, accéléré, ralenti).
-- La vitesse moyenne est la distance totale divisée par la durée totale, en m et en s.
+- La vitesse moyenne est la distance totale divisée par la durée totale :
   - $\boldsymbol{v = \dfrac{d}{t}}$
+- La même relation donne la distance ou la durée :
+  - $\boldsymbol{d = v \times t}$
+  - $\boldsymbol{t = \dfrac{d}{v}}$
+- Pour convertir une vitesse, on multiplie ou on divise par 3,6 :
   - $\boldsymbol{1 \text{ m/s} = 3{,}6 \text{ km/h}}$
-- Pour un mouvement uniforme, la distance est proportionnelle à la durée : sa représentation graphique est une droite passant par l'origine, de pente $v$.
+- Pour un mouvement uniforme, la distance est proportionnelle à la durée : le graphique est une droite qui passe par l'origine, et sa pente est la vitesse.
+- La vitesse moyenne d'un trajet n'est pas, en général, la moyenne des vitesses.
+- Image mentale : des empreintes de pas prises chaque seconde. Des pas égaux, vitesse constante ; des pas qui s'allongent, on accélère.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Dire si un objet bouge | choisir d'abord le référentiel | Ce que la notion représente |
-| Reconnaître la nature d'un mouvement | écarts entre positions : égaux, croissants, décroissants | Ce que la notion représente |
-| Calculer une vitesse moyenne | $v = d / t$, en m et en s | Les formules |
-| Passer des m/s aux km/h | multiplier par 3,6 | Exemple travaillé |
-| Calculer une vitesse en m/s et en km/h | $v = d / t$, puis × 3,6 | Exercice 1 |
-| Convertir une vitesse d'avance | mm/s × 60 = mm/min | Exercice 2 |
+| Reconnaître la nature d'un mouvement | distances parcourues pendant des durées égales : égales, croissantes, décroissantes | Exercice 4 |
+| Calculer une vitesse moyenne | $v = d / t$, avec $d$ en m et $t$ en s | Les formules |
+| Trouver une distance | $d = v \times t$ | Les formules |
+| Trouver une durée de trajet | $t = d / v$ | Exercices 5 et 6 |
+| Passer des m/s aux km/h | multiplier par 3,6 ; diviser dans l'autre sens | Les formules |
+| Passer des mm/s aux mm/min | multiplier par 60 | Exercice 2 |
 | Comparer deux vitesses | les exprimer dans la même unité | Exercice 3 |
-| Lire une chronophotographie | écarts croissants : mouvement accéléré | Exercice 4 |
-| Vitesse moyenne d'un trajet en plusieurs phases | distance totale / durée totale | Exercice 5 |
-| Trouver une durée de trajet | $t = d / v$ | Exercice 6 |
-| Tenir une cadence de livraison | cycle = aller + arrêt + retour, comparé à 3 600 / N | Exercice 7 |
+| Vitesse moyenne d'un trajet en plusieurs phases | distance totale ÷ durée totale, jamais la moyenne des vitesses | Exercices 5 et 6 |
+| Compter des cycles par heure | 3 600 ÷ durée d'un cycle en s | Exercice 7 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Observer et décrire différents mouvements*, Éduscol, mars 2016](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c3sctesequencesmouvementapportprof-dm614432pdf-81954.pdf) : preuve « À vitesse constante, la distance est proportionnelle à la durée ».
+- [Ministère de l'Éducation nationale, *Comment optimiser une performance en lancer de Vortex ?*, Éduscol, mars 2016](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4phchmouvementvortexnd593686pdf-78132.pdf) : preuve « De v = d / t aux deux autres écritures ».
+- [Rolf Gruetter, *Physique I, leçon 1 : cinématique du mouvement rectiligne*, École polytechnique fédérale de Lausanne, 2013](https://www.epfl.ch/labs/lifmet/wp-content/uploads/2018/08/g_gr_gruetter_www_course_LeC3A7on_01.pdf) : preuve « D'où vient le nombre 3,6 », pour l'égalité.
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition, 2019](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : même preuve, pour la durée d'une heure.
+
+## Vidéos et liens
+
+- [Vidéo — Yvan Monka : effectuer des calculs de vitesse](https://youtu.be/1t6fCpwVT6o)
+- [Vidéo — Yvan Monka : convertir des unités de grandeurs quotients](https://youtu.be/5LaL_SJVLoI)
+- [Vidéo — Paul Olivier : décrire un mouvement](https://youtu.be/Zzt6HpCXvnM)
 - [Vidéos : décrire un mouvement, trajectoire et référentiel, 3ème (YouTube)](https://www.youtube.com/results?search_query=d%C3%A9crire+un+mouvement+trajectoire+r%C3%A9f%C3%A9rentiel+3%C3%A8me)
 - [Vidéos : calculer une vitesse moyenne, 3ème (YouTube)](https://www.youtube.com/results?search_query=calculer+une+vitesse+moyenne+3%C3%A8me+physique)
 - [Vidéos : convertir des m/s en km/h (YouTube)](https://www.youtube.com/results?search_query=convertir+m%2Fs+en+km%2Fh)

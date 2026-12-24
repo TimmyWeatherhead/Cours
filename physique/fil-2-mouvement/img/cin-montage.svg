@@ -27,6 +27,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="176.36860279185586" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">manivelle</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="194.36860279185586" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">50 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445.78186608743306" y="150" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">bielle 200 mm</text>
-<path d="M147.4,228.2 A24,24 0 0 0 188.4,235.4" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<path d="M147.4,228.2 A24,24 0 0 0 188.4,235.4" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166" y="272" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">ω</text>
 </svg>

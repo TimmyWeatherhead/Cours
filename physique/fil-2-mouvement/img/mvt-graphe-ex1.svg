@@ -45,5 +45,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="188" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">× 60 s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="214" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">300 mm/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="240" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">= 0,3 m/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="288" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">unité des fiches de coupe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="288" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">1 m = 1 000 mm</text>
 </svg>

@@ -41,7 +41,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.33333333333333" y="67.65217391304344" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">fraise : v0 = 3 m/s</text>
 <rect x="650" y="70" width="250" height="280" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="102" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Équation de trajectoire</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">y ≈ 1 − 0,545 x²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">y = 1 − 0,545 x²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="180" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sans carter :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="204" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">y = 0 pour x ≈ 1,35 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="248" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">en x = 1,2 m :</text>

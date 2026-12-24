@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : freinage du volant, vitesse angulaire qui décroît en ligne droite de ≈ 157,1 rad/s à 0 en ≈ 9,82 s, sous 8 N·m ; l&#x27;aire du triangle vaut ≈ 771 rad, soit 122,7 tours ; énergie dissipée ≈ 6169 J</title>
+<title id="t">Exercice 5 : freinage du volant, vitesse angulaire qui décroît en ligne droite de ≈ 157,1 rad/s à 0 en ≈ 9,82 s, sous 8 N·m ; l&#x27;aire du triangle vaut ≈ 771,1 rad, soit 122,7 tours ; énergie dissipée ≈ 6169 J</title>
 <rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="90.0" y1="272.5" x2="660.0" y2="272.5" stroke="#e5e7eb" stroke-width="1"/>
@@ -43,7 +43,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="117.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">157,1 rad/s</text>
 <circle cx="556.3" cy="340.0" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="568.3" y="324.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">arrêt : 9,82 s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="213.5" y="292.8" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">aire ≈ 771 rad = 122,7 tours</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="213.5" y="292.8" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">aire ≈ 771,1 rad = 122,7 tours</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : le frein arrête le volant</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">−8 / 0,5 = −16 rad/s² ; 157,1 / 16 ≈ 9,82 s ; 8 × 771 ≈ 6169 J = Ec ; 6169 / 9,82 ≈ 628 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">−8 / 0,5 = −16 rad/s² ; 157,08 / 16 ≈ 9,82 s ; 8 × 771,1 ≈ 6169 J = Ec ; 6169 / 9,82 ≈ 628 W</text>
 </svg>

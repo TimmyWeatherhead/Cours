@@ -51,7 +51,7 @@
 <circle cx="565.0" cy="340.0" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="573.0" y="328.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">1 s</text>
 <circle cx="406.7" cy="340.0" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.7" y="320.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">0,67 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418" y="322.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">0,67 s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : deux freinages comparés</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">Δx = 1,5² / (2 × 1,5) = 0,75 m ; F = 300 × 1,5² / (2 × 0,5) = 675 N</text>
 </svg>
