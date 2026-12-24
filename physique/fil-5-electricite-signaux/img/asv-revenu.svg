@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : boucle de régulation du four de revenu ; la consigne de 820 °C est comparée à la mesure du thermocouple, le correcteur calcule la commande, bornée entre 0 et 100 %, qui alimente les résistances du four</title>
+<title id="t">Exercice 7 : boucle de régulation du four de recuit ; la consigne de 820 °C est comparée à la mesure du thermocouple, le correcteur calcule la commande, bornée entre 0 et 100 %, qui alimente les résistances du four</title>
 <rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la boucle du four de revenu</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la boucle du four de recuit</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="135.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">consigne</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="155.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">820 °C</text>
 <line x1="120.0" y1="145.0" x2="175.0" y2="145.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>

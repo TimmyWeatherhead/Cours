@@ -44,7 +44,7 @@
 <line x1="428.0" y1="108.5" x2="428.0" y2="360.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="428.0" cy="108.5" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="148.5" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">0,6 s : 2 851 tr/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152.4" y="157.1" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">tangente</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="157.1" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">tangente</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : 63 % en τ, 95 % en 3τ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">τ = 0,2 s ; t 5 % = 0,2 × ln 20 ≈ 0,6 s</text>
 </svg>

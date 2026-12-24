@@ -130,7 +130,7 @@ $$\sigma = E \, \varepsilon$$
 
 $$U = a \times x + b$$
 
-- **Exercice pivot, choisir le capteur d'un four** : Seul le capteur B garantit la consigne à ± 5 °C ; son résultat s'écrit $850 \pm 2$ °C.
+- **Exercice pivot, choisir le capteur d'un four** : Seul le capteur B convient pour une consigne à ± 5 °C : il la garantit tant que son affichage reste entre 847 et 853 °C. Son résultat s'écrit $850 \pm 2$ °C.
 
 # Pression et statique des fluides *(fil 7, Première)*
 
@@ -190,7 +190,7 @@ $$P = C \, \omega$$
 
 $$U_{\text{eff}} = U_{\max} / \sqrt{2}$$
 
-- **Exercice pivot, le capteur de vibration d'une broche** : Le signal a une crête de 1,2 V, une valeur efficace de 0,85 V, une fréquence de 100 Hz et une période de 10 ms ; il vibre une fois par tour de broche, ce qui désigne un balourd.
+- **Exercice pivot, le capteur de vibration d'une broche** : Le signal a une crête de 1,2 V, une valeur efficace de 0,85 V, une fréquence de 100 Hz et une période de 10 ms ; il vibre une fois par tour de broche, ce qui fait soupçonner un balourd.
 
 # Dilatation thermique *(fil 6, Terminale)*
 

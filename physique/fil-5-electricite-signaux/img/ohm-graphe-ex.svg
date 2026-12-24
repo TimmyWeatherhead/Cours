@@ -2,12 +2,11 @@
 <title id="t">Étuve alimentée en 230 V par un long câble de résistance 1,5 Ω : l'intensité de 4 A crée une chute de tension de 6 V dans le câble, l'étuve reçoit 224 V ; la source fournit 920 W, dont 24 W perdus en chaleur dans le câble et 896 W reçus par l'étuve</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
-<line x1="90.0" y1="170.0" x2="90.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
-<line x1="90.0" y1="206.0" x2="90.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
-<line x1="70.0" y1="194.0" x2="110.0" y2="194.0" stroke="#1f2937" stroke-width="2.5"/>
-<line x1="80.0" y1="206.0" x2="100.0" y2="206.0" stroke="#1f2937" stroke-width="5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116" y="192" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">+</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64" y="204" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">230 V</text>
+<line x1="90.0" y1="170.0" x2="90.0" y2="178.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="90.0" y1="222.0" x2="90.0" y2="230.0" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="90" cy="200" r="22" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M78,200 Q84,188 90,200 T102,200" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="205" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">230 V</text>
 <path d="M90.0,170.0 L90.0,90.0 L210.0,90.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="210.0" y1="90.0" x2="218.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="262.0" y1="90.0" x2="270.0" y2="90.0" stroke="#1f2937" stroke-width="2.5"/>

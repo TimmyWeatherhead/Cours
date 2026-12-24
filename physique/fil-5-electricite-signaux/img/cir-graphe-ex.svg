@@ -23,7 +23,7 @@
 <line x1="263.7" y1="186.3" x2="286.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
 <path d="M275.0,205.0 L275.0,270.0 L75.0,270.0 L75.0,205.0" fill="none" stroke="#1f2937" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 V + 12 V</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionnent</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480" y="30" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Dérivation sous 24 V</text>
 <line x1="380.0" y1="145.0" x2="380.0" y2="169.0" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="380.0" y1="181.0" x2="380.0" y2="205.0" stroke="#1f2937" stroke-width="2.5"/>
@@ -73,5 +73,5 @@
 <line x1="868.7" y1="163.7" x2="891.3" y2="186.3" stroke="#1f2937" stroke-width="2"/>
 <line x1="868.7" y1="186.3" x2="891.3" y2="163.7" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="310" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 V chacun</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="340" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">fonctionnent</text>
 </svg>

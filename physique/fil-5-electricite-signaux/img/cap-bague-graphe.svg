@@ -22,7 +22,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="569.6" y="170.7" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">A : 12,0111 à 12,0209</text>
 <line x1="503.8" y1="243.3" x2="521.8" y2="243.3" stroke="#2563eb" stroke-width="6"/>
 <circle cx="512.8" cy="243.3" r="6" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="531.8" y="247.3" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">B : 12,0146 à 12,0166</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.0" y="247.3" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">B : 12,0146 à 12,0166</text>
 <line x1="198.3" y1="320.0" x2="198.3" y2="90.0" stroke="#059669" stroke-width="2"/>
 <line x1="551.7" y1="320.0" x2="551.7" y2="90.0" stroke="#059669" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="109.2" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tolérance : 11,98 à 12,02 mm</text>

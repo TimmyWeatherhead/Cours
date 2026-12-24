@@ -11,19 +11,19 @@
 <line x1="165.0" y1="182.0" x2="165.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
 <line x1="230.0" y1="182.0" x2="230.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="203.0" font-size="12" fill="#374151" text-anchor="end">10</text>
 <line x1="295.0" y1="182.0" x2="295.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
 <line x1="360.0" y1="182.0" x2="360.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.0" y="203.0" font-size="12" fill="#374151" text-anchor="start">20</text>
 <line x1="425.0" y1="182.0" x2="425.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">25</text>
 <line x1="490.0" y1="182.0" x2="490.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="485.0" y="203.0" font-size="12" fill="#374151" text-anchor="end">30</text>
 <line x1="555.0" y1="182.0" x2="555.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">35</text>
 <line x1="620.0" y1="182.0" x2="620.0" y2="188.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="203.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625.0" y="203.0" font-size="12" fill="#374151" text-anchor="start">40</text>
 <line x1="97.0" y1="302.8" x2="103.0" y2="302.8" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="306.8125" font-size="12" fill="#374151" text-anchor="end">-325</text>
 <line x1="97.0" y1="185.0" x2="103.0" y2="185.0" stroke="#1f2937" stroke-width="1.2"/>
