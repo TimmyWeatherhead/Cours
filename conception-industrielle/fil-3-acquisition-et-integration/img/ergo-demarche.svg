@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" font-family="Arial, Helvetica, sans-serif">
+  <title>L&#x27;achat arrive en troisième position</title>
+  <rect x="4.0" y="4.0" width="912.0" height="272.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;achat arrive en troisième position</text>
+  <rect x="30.0" y="66.0" width="196.0" height="100.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="128.0" y="103.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">1. observer</text>
+  <text x="128.0" y="123.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le travail réel</text>
+  <text x="128.0" y="141.0" font-size="13.5" fill="#1f2937" text-anchor="middle">avec les personnes</text>
+  <polyline points="229.0,116.0 238.0,116.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="247.0,116.0 238.0,120.0 238.0,112.0" fill="#1f2937"/>
+  <rect x="250.0" y="66.0" width="196.0" height="100.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="348.0" y="103.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">2. mesurer</text>
+  <text x="348.0" y="123.0" font-size="13.5" fill="#1f2937" text-anchor="middle">masses, hauteurs</text>
+  <text x="348.0" y="141.0" font-size="13.5" fill="#1f2937" text-anchor="middle">gestes, fréquences</text>
+  <polyline points="449.0,116.0 458.0,116.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="467.0,116.0 458.0,120.0 458.0,112.0" fill="#1f2937"/>
+  <rect x="470.0" y="66.0" width="196.0" height="100.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="568.0" y="103.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">3. agir</text>
+  <text x="568.0" y="123.0" font-size="13.5" fill="#1f2937" text-anchor="middle">supprimer d&#x27;abord</text>
+  <text x="568.0" y="141.0" font-size="13.5" fill="#1f2937" text-anchor="middle">essayer l&#x27;aide</text>
+  <polyline points="669.0,116.0 678.0,116.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="687.0,116.0 678.0,120.0 678.0,112.0" fill="#1f2937"/>
+  <rect x="690.0" y="66.0" width="196.0" height="100.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="788.0" y="103.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">4. remesurer</text>
+  <text x="788.0" y="123.0" font-size="13.5" fill="#1f2937" text-anchor="middle">les mêmes mesures</text>
+  <text x="788.0" y="141.0" font-size="13.5" fill="#1f2937" text-anchor="middle">taux d&#x27;usage</text>
+  <polyline points="788.0,168.0 788.0,206.0 128.0,206.0" fill="none" stroke="#059669" stroke-width="2"/>
+  <polyline points="128.0,206.0 128.0,179.0" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="128.0,170.0 132.0,179.0 124.0,179.0" fill="#059669"/>
+  <text x="460.0" y="230.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">le poste change, on recommence</text>
+  <text x="460.0" y="260.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Commencer par l&#x27;achat, c&#x27;est répondre avant la question.</text>
+</svg>

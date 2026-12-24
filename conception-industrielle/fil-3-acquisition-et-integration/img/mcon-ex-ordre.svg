@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : l&#x27;ordre compte, la protection compte plus</title>
+  <rect x="4.0" y="4.0" width="912.0" height="392.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : l&#x27;ordre compte, la protection compte plus</text>
+  <polyline points="100.0,78.0 100.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="100.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0</text>
+  <polyline points="192.0,78.0 192.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="192.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">1</text>
+  <polyline points="284.0,78.0 284.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="284.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">2</text>
+  <polyline points="376.0,78.0 376.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="376.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">3</text>
+  <polyline points="468.0,78.0 468.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="468.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">4</text>
+  <polyline points="560.0,78.0 560.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="560.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">5</text>
+  <polyline points="652.0,78.0 652.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="652.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">6</text>
+  <polyline points="744.0,78.0 744.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="744.0" y="328.0" font-size="12.5" fill="#1f2937" text-anchor="middle">7</text>
+  <polyline points="100.0,310.0 744.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="314.0" font-size="12.5" fill="#1f2937" text-anchor="end">0</text>
+  <polyline points="100.0,252.0 744.0,252.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="256.0" font-size="12.5" fill="#1f2937" text-anchor="end">10</text>
+  <polyline points="100.0,194.0 744.0,194.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="198.0" font-size="12.5" fill="#1f2937" text-anchor="end">20</text>
+  <polyline points="100.0,136.0 744.0,136.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="140.0" font-size="12.5" fill="#1f2937" text-anchor="end">30</text>
+  <polyline points="100.0,78.0 744.0,78.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="82.0" font-size="12.5" fill="#1f2937" text-anchor="end">40</text>
+  <polyline points="100.0,310.0 757.0,310.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="766.0,310.0 757.0,314.0 757.0,306.0" fill="#1f2937"/>
+  <polyline points="100.0,310.0 100.0,71.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="100.0,62.0 104.0,71.0 96.0,71.0" fill="#1f2937"/>
+  <text x="112.0" y="70.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold">note totale restante</text>
+  <text x="744.0" y="352.0" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="bold">semaines</text>
+  <polyline points="100.0,101.2 468.0,101.2 468.0,194.0 652.0,194.0 652.0,263.6 744.0,263.6 744.0,310.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <polyline points="100.0,101.2 192.0,101.2 192.0,147.6 376.0,147.6 376.0,217.2 744.0,217.2 744.0,310.0" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 4"/>
+  <polyline points="100.0,170.8 192.0,170.8 192.0,217.2 376.0,217.2 376.0,286.8 744.0,286.8 744.0,310.0" fill="none" stroke="#059669" stroke-width="3"/>
+  <text x="495.6" y="89.6" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">A, C, B : aire 192</text>
+  <text x="495.6" y="118.6" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">B, C, A : aire 156 (tirets)</text>
+  <text x="495.6" y="147.6" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">B, C, A et A protégé : aire 72</text>
+  <text x="460.0" y="384.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Notes : A 16, B 8, C 12. Durées : 4, 1 et 2 semaines.</text>
+</svg>

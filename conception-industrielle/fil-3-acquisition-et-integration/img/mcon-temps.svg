@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="290" viewBox="0 0 920 290" font-family="Arial, Helvetica, sans-serif">
+  <title>Trois temps, et le deuxième n&#x27;attend pas</title>
+  <rect x="4.0" y="4.0" width="912.0" height="282.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois temps, et le deuxième n&#x27;attend pas</text>
+  <rect x="40.0" y="74.0" width="250.0" height="120.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="165.0" y="112.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">1. auditer</text>
+  <text x="165.0" y="132.0" font-size="13.5" fill="#1f2937" text-anchor="middle">la règle et le constat</text>
+  <text x="165.0" y="150.0" font-size="13.5" fill="#1f2937" text-anchor="middle">une liste d&#x27;écarts</text>
+  <text x="165.0" y="168.0" font-size="13.5" fill="#1f2937" text-anchor="middle">avec les opérateurs</text>
+  <polyline points="293.0,134.0 318.0,134.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="327.0,134.0 318.0,138.0 318.0,130.0" fill="#1f2937"/>
+  <rect x="330.0" y="74.0" width="250.0" height="120.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="455.0" y="112.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">2. protéger</text>
+  <text x="455.0" y="132.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le jour même</text>
+  <text x="455.0" y="150.0" font-size="13.5" fill="#1f2937" text-anchor="middle">arrêter ou fermer</text>
+  <text x="455.0" y="168.0" font-size="13.5" fill="#1f2937" text-anchor="middle">avec une date de fin</text>
+  <polyline points="583.0,134.0 608.0,134.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="617.0,134.0 608.0,138.0 608.0,130.0" fill="#1f2937"/>
+  <rect x="620.0" y="74.0" width="250.0" height="120.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="745.0" y="112.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">3. corriger</text>
+  <text x="745.0" y="132.0" font-size="13.5" fill="#1f2937" text-anchor="middle">solution définitive</text>
+  <text x="745.0" y="150.0" font-size="13.5" fill="#1f2937" text-anchor="middle">essai et signature</text>
+  <text x="745.0" y="168.0" font-size="13.5" fill="#1f2937" text-anchor="middle">formation</text>
+  <text x="460.0" y="232.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">Entre le 1 et le 3, des gens travaillent : le 2 les protège.</text>
+  <text x="460.0" y="260.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Le provisoire disparaît quand le définitif est prouvé.</text>
+</svg>

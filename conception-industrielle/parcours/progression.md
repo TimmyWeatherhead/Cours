@@ -3,7 +3,7 @@ titre: Progression en conception industrielle, du besoin à la mise en service
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 20 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 23 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
@@ -56,6 +56,9 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 7 | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) | BAC+3 | Demander et vérifier le réseau, les comptes, les mises à jour et les sauvegardes |
 | 8 | [Bâtiment, réseaux et protection d'un site](../fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md) | BAC+3 | Demander les études du sol, de l'amiante et de l'incendie, puis relire les épreuves et les plans |
 | 9 | [Démonter, louer et déplacer un moyen](../fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md) | BAC+3 | Écrire un constat, comparer une location et un achat, lever, attacher et remettre en service |
+| 10 | [Arrêter, céder ou éliminer un moyen](../fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md) | BAC+3 | Comparer quatre issues, écrire l'acte de cession et réunir les preuves d'élimination |
+| 11 | [Mettre en conformité une machine en service](../fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md) | BAC+3 | Relever et classer les écarts, protéger tout de suite et tenir un plan d'action |
+| 12 | [Ergonomie d'un poste de travail](../fil-3-acquisition-et-integration/ergonomie-poste-travail.md) | BAC+3 | Mesurer masses, gestes et postures, puis choisir et essayer une aide |
 
 # Par où commencer
 
@@ -72,6 +75,9 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | La machine sera reliée au réseau | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) |
 | Je pose une machine dans un ancien bâtiment | [Bâtiment, réseaux et protection d'un site](../fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md) |
 | Je dois louer, déménager ou déclarer un sinistre | [Démonter, louer et déplacer un moyen](../fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md) |
+| Une vieille machine prend de la place | [Arrêter, céder ou éliminer un moyen](../fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md) |
+| Une machine ancienne me semble dangereuse | [Mettre en conformité une machine en service](../fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md) |
+| On me demande un bras de levage | [Ergonomie d'un poste de travail](../fil-3-acquisition-et-integration/ergonomie-poste-travail.md) |
 
 # Les liens avec les autres matières
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" font-family="Arial, Helvetica, sans-serif">
+  <title>Le dossier se ferme à la dernière signature</title>
+  <rect x="4.0" y="4.0" width="912.0" height="272.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le dossier se ferme à la dernière signature</text>
+  <rect x="30.0" y="70.0" width="196.0" height="106.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="128.0" y="110.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">1. départ</text>
+  <text x="128.0" y="130.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le producteur signe</text>
+  <text x="128.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">masse estimée</text>
+  <polyline points="229.0,123.0 238.0,123.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="247.0,123.0 238.0,127.0 238.0,119.0" fill="#1f2937"/>
+  <rect x="250.0" y="70.0" width="196.0" height="106.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="348.0" y="110.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">2. transport</text>
+  <text x="348.0" y="130.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le transporteur signe</text>
+  <text x="348.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">date et véhicule</text>
+  <polyline points="449.0,123.0 458.0,123.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="467.0,123.0 458.0,127.0 458.0,119.0" fill="#1f2937"/>
+  <rect x="470.0" y="70.0" width="196.0" height="106.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="568.0" y="110.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">3. arrivée</text>
+  <text x="568.0" y="130.0" font-size="13.5" fill="#1f2937" text-anchor="middle">l&#x27;installation signe</text>
+  <text x="568.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">masse pesée</text>
+  <polyline points="669.0,123.0 678.0,123.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="687.0,123.0 678.0,127.0 678.0,119.0" fill="#1f2937"/>
+  <rect x="690.0" y="70.0" width="196.0" height="106.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="788.0" y="110.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">4. traitement</text>
+  <text x="788.0" y="130.0" font-size="13.5" fill="#1f2937" text-anchor="middle">l&#x27;installation signe</text>
+  <text x="788.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">dossier fermé</text>
+  <text x="350.0" y="216.0" font-size="14.5" fill="#ea580c" text-anchor="middle" font-weight="bold">encore sous votre responsabilité</text>
+  <polyline points="34.0,192.0 666.0,192.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="788.0" y="216.0" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="bold">preuve complète</text>
+  <polyline points="692.0,192.0 884.0,192.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <text x="460.0" y="252.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Le jour du départ, on note la relance dans l&#x27;agenda.</text>
+</svg>

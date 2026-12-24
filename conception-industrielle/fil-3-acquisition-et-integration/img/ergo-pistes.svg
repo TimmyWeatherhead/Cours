@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370" font-family="Arial, Helvetica, sans-serif">
+  <title>Tonnage porté à la main, de 4 à 7 h par jour</title>
+  <rect x="4.0" y="4.0" width="912.0" height="362.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Tonnage porté à la main, de 4 à 7 h par jour</text>
+  <polyline points="378.0,84.0 378.0,296.0" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="378.0" y="76.0" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="bold">0,4</text>
+  <polyline points="570.0,84.0 570.0,296.0" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="570.0" y="76.0" font-size="14.5" fill="#ea580c" text-anchor="middle" font-weight="bold">1</text>
+  <polyline points="762.0,84.0 762.0,296.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="762.0" y="76.0" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">1,6</text>
+  <rect x="250.0" y="94.0" width="537.6" height="34.0" rx="2" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="236.0" y="116.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">poste actuel</text>
+  <text x="797.6" y="116.0" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">1,68</text>
+  <rect x="250.0" y="144.0" width="537.6" height="34.0" rx="2" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="236.0" y="166.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">bacs de 7 kg</text>
+  <text x="797.6" y="166.0" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">1,68</text>
+  <rect x="250.0" y="194.0" width="537.6" height="34.0" rx="2" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="236.0" y="216.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">table seule</text>
+  <text x="797.6" y="216.0" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">1,68</text>
+  <rect x="250.0" y="244.0" width="53.8" height="34.0" rx="2" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="236.0" y="266.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">manipulateur</text>
+  <text x="313.8" y="266.0" font-size="14.5" fill="#059669" text-anchor="start" font-weight="bold">0,17</text>
+  <polyline points="250.0,84.0 250.0,296.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="254.0" y="318.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">minimal</text>
+  <text x="474.0" y="318.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">acceptable</text>
+  <text x="666.0" y="318.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">sous conditions</text>
+  <text x="772.4" y="318.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">inacceptable</text>
+  <text x="460.0" y="350.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Tonnage en t/h. Manipulateur utilisé pour 9 bacs sur 10.</text>
+</svg>

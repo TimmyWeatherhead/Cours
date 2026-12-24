@@ -87,6 +87,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
 - cours : [Bâtiment, réseaux et protection d'un site](conception-industrielle/fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md)
 - cours : [Démonter, louer et déplacer un moyen](conception-industrielle/fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md)
+- cours : [Arrêter, céder ou éliminer un moyen](conception-industrielle/fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md)
+- cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
+- cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
@@ -183,6 +186,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
 - cours : [Bâtiment, réseaux et protection d'un site](conception-industrielle/fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md)
 - cours : [Démonter, louer et déplacer un moyen](conception-industrielle/fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md)
+- cours : [Arrêter, céder ou éliminer un moyen](conception-industrielle/fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md)
+- cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
+- cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 
@@ -205,6 +211,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
 - cours : [Bâtiment, réseaux et protection d'un site](conception-industrielle/fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md)
 - cours : [Démonter, louer et déplacer un moyen](conception-industrielle/fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md)
+- cours : [Arrêter, céder ou éliminer un moyen](conception-industrielle/fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md)
+- cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
+- cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
@@ -263,6 +272,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
+- cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
 
 ## Fonction : Électricité
 
@@ -376,6 +386,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
 - cours : [Bâtiment, réseaux et protection d'un site](conception-industrielle/fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md)
 - cours : [Démonter, louer et déplacer un moyen](conception-industrielle/fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md)
+- cours : [Arrêter, céder ou éliminer un moyen](conception-industrielle/fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md)
+- cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
+- cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
 - cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : la même charge, plus loin</title>
+  <rect x="4.0" y="4.0" width="912.0" height="412.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la même charge, plus loin</text>
+  <polyline points="110.0,80.0 110.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0</text>
+  <polyline points="200.0,80.0 200.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="200.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,1</text>
+  <polyline points="290.0,80.0 290.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="290.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,2</text>
+  <polyline points="380.0,80.0 380.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="380.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,3</text>
+  <polyline points="470.0,80.0 470.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="470.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,4</text>
+  <polyline points="560.0,80.0 560.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="560.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,5</text>
+  <polyline points="650.0,80.0 650.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="650.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,6</text>
+  <polyline points="740.0,80.0 740.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="740.0" y="338.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,7</text>
+  <polyline points="110.0,320.0 740.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="324.0" font-size="12.5" fill="#1f2937" text-anchor="end">0</text>
+  <polyline points="110.0,272.0 740.0,272.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="276.0" font-size="12.5" fill="#1f2937" text-anchor="end">20</text>
+  <polyline points="110.0,224.0 740.0,224.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="228.0" font-size="12.5" fill="#1f2937" text-anchor="end">40</text>
+  <polyline points="110.0,176.0 740.0,176.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="180.0" font-size="12.5" fill="#1f2937" text-anchor="end">60</text>
+  <polyline points="110.0,128.0 740.0,128.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="132.0" font-size="12.5" fill="#1f2937" text-anchor="end">80</text>
+  <polyline points="110.0,80.0 740.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="84.0" font-size="12.5" fill="#1f2937" text-anchor="end">100</text>
+  <polyline points="110.0,320.0 755.0,320.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="764.0,320.0 755.0,324.0 755.0,316.0" fill="#1f2937"/>
+  <polyline points="110.0,320.0 110.0,69.8" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="110.0,60.8 114.0,69.8 106.0,69.8" fill="#1f2937"/>
+  <text x="122.0" y="68.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold">moment (N·m)</text>
+  <text x="740.0" y="362.0" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="bold">distance de la charge (m)</text>
+  <polyline points="110.0,320.0 704.0,86.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="110.0,178.6 740.0,178.6" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="128.0" y="169.6" font-size="14.5" fill="#ea580c" text-anchor="start" font-weight="bold">58,9 : tronc penché de 30°, sans charge</text>
+  <circle cx="335.0" cy="231.7" r="6" fill="#2563eb"/>
+  <text x="347.0" y="249.7" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">36,8</text>
+  <circle cx="650.0" cy="108.1" r="6" fill="#2563eb"/>
+  <text x="662.0" y="126.1" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">88,3</text>
+  <text x="460.0" y="402.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Charge de 15 kg, dos droit. Le croisement est à 0,40 m.</text>
+</svg>
