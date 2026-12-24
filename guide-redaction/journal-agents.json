@@ -6487,6 +6487,16 @@
         "fingerprint": "3504eee25687",
         "invariants": "cff3c1a425aa",
         "drawings": "0577be053a55"
+      },
+      {
+        "agent": "schemas",
+        "pass": 14,
+        "date": "2026-12-24",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Exposant du dessin de la loi de Taylor trop petit (10 px), passé à 12 px ; dessin revu, lisible et sans superposition. Les autres dessins n'ont pas changé depuis la passe précédente.",
+        "fingerprint": "3504eee25687",
+        "invariants": "cff3c1a425aa",
+        "drawings": "bffaabe6c394"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
