@@ -214,4 +214,4 @@ $$\Delta L = \alpha \, L \, \Delta\theta$$
 
 $$Q = S \times v$$
 
-- **Exercice pivot, le cycle de la presse** : Avec 15 L/min, le cycle dure 13,6 s ; il faut au moins 22,7 L/min, et la pompe de 25 L/min donne 9,36 s. En rentrée, 36,4 L/min reviennent au réservoir : la ligne de retour se dimensionne pour ce débit.
+- **Exercice pivot, le cycle de la presse** : Avec 15 L/min, le cycle dure 13,6 s ; il faut au moins 22,71 L/min, et la pompe de 25 L/min donne 9,36 s. En rentrée, 36,4 L/min reviennent au réservoir : la ligne de retour se dimensionne pour ce débit.

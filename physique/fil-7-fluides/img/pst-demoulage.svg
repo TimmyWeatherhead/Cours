@@ -2,19 +2,24 @@
 <title id="t">Exercice 7 : presse de démoulage ; un vérin double effet pousse la pièce dans le moule avec 50 kN en extension, puis l&#x27;arrache avec 30 kN au moins en rentrée ; centrale jusqu&#x27;à 160 bar</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la presse de démoulage</text>
-<rect x="120.0" y="120.0" width="260.0" height="100.0" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">vérin Ø D, tige Ø d</text>
-<rect x="380.0" y="158.0" width="200.0" height="24.0" fill="#6b7280" fill-opacity="0.6" stroke="#6b7280" stroke-width="2"/>
-<rect x="580.0" y="110.0" width="160.0" height="120.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="175.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">moule</text>
-<line x1="600.0" y1="270.0" x2="720.0" y2="270.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="295.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">sortie : 50 kN</text>
-<line x1="560.0" y1="330.0" x2="420.0" y2="330.0" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="355.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">rentrée : ≥ 30 kN</text>
-<rect x="120.0" y="260.0" width="160.0" height="70.0" fill="#1f2937" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">centrale</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="312.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≤ 160 bar</text>
-<line x1="160.0" y1="260.0" x2="160.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="240.0" y1="260.0" x2="240.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la presse de démoulage</text>
+<rect x="120" y="120" width="260" height="100" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250" y="100" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">vérin Ø D, tige Ø d<tspan dy="4" font-size="12">t</tspan></text>
+<rect x="256" y="150" width="324" height="40" fill="#9ca3af" fill-opacity="1" stroke="#6b7280" stroke-width="2"/>
+<rect x="240" y="122" width="16" height="96" fill="#6b7280" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<rect x="580" y="110" width="160" height="120" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<rect x="580" y="140" width="60" height="60" fill="#d1d5db" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610" y="175" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="175" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">moule</text>
+<line x1="600" y1="270" x2="720" y2="270" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="295" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">sortie : 50 kN</text>
+<line x1="560" y1="330" x2="420" y2="330" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490" y="355" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">rentrée : ≥ 30 kN</text>
+<rect x="120" y="275" width="160" height="70" fill="#1f2937" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="305" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">centrale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="327" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≤ 160 bar</text>
+<line x1="160" y1="275" x2="160" y2="222" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="250" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">pour sortir</text>
+<path d="M280,310 L340,310 L340,222" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350" y="250" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">pour rentrer</text>
 </svg>

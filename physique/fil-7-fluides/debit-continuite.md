@@ -3,63 +3,104 @@ id: Timmy-PHY-FLU-DCON-001
 titre: Débit et continuité
 niveau: intermediaire
 classe: Terminale
+filiere: [lycée]
 tags: [terminale, fluides, débit volumique, vitesse moyenne, équation de continuité, conduite, pompe, temps de cycle]
+metiers: [Maintenance, Conception mécanique et calcul, Automatisme]
 ordre: 2
-resume: Le débit est le volume de fluide qui traverse une section chaque seconde, Q = S × v. Un liquide se comprime très peu : ce qui entre d'un côté d'une conduite ressort de l'autre, S1 v1 = S2 v2. Ces deux relations fixent les diamètres des conduites et le temps de cycle d'un vérin.
+resume: Le débit est le volume de fluide qui traverse une section chaque seconde, Q = S × v. Un liquide se comprime très peu, donc ce qui entre dans une conduite pleine en ressort, S1 v1 = S2 v2. On en tire le diamètre d'une conduite, le partage d'un débit entre deux branches et la durée d'une course de vérin.
 ---
 
-> **Fil rouge 7 (fluides et hydraulique)** · **Vient de** : [pression et statique des fluides](pression-statique-fluides.md) (1ère) et [vitesse instantanée](../fil-2-mouvement/mouvement-vitesse-instantanee.md) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : [puissance hydraulique et vérins](puissance-hydraulique-verins.md) (BUT)
+> **Fil rouge 7 (fluides et hydraulique)** · **Vient de** : [pression et statique des fluides](pression-statique-fluides.md) (1ère) et [vitesse instantanée](../fil-2-mouvement/mouvement-vitesse-instantanee.md) · outil mathématique : [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : [puissance hydraulique et vérins](puissance-hydraulique-verins.md) (BUT)
 
 > **Programme officiel** · Programme de spécialité physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019) · « Mouvement et interactions », partie « Modéliser l'écoulement d'un fluide » : débit volumique d'un fluide incompressible, conservation du débit
 
+**À la fin de ce cours, vous saurez :**
+
+- convertir un débit et calculer une vitesse dans une conduite (exercices 1 et 2) ;
+- choisir un diamètre pour ne pas dépasser une vitesse limite (exercices 2 et 4) ;
+- utiliser la conservation du débit, dans une conduite ou à un partage (exercices 3, 4 et 5) ;
+- calculer la durée d'une course de vérin et d'un cycle (exercice 6) ;
+- suivre le niveau d'une cuve par un bilan de volume (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-**Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Terminale (spécialité, 2019), partie « Modéliser l'écoulement d'un fluide », étudie l'écoulement d'un fluide en régime permanent, le débit volumique d'un fluide incompressible et la conservation de ce débit pour déterminer la vitesse du fluide, puis la relation de Bernoulli. Il ne parle ni de conduites qui se partagent en branches, ni de vérins, ni de cavitation : ce cours les ajoute pour les circuits hydrauliques de l'atelier. Le programme de spécialité de Première de cette voie ne traite que des fluides au repos ; celui de Première STI2D ne parle ni de pression ni de débit. En série STI2D, le programme de physique-chimie et mathématiques de Terminale étudie la pression dans un fluide incompressible en équilibre et renvoie la dynamique des fluides à l'enseignement supérieur ; sur ce site, le débit des circuits hydrauliques est repris dans le cours de BUT sur la [puissance hydraulique et les vérins](puissance-hydraulique-verins.md).
+Ouvrez un robinet au-dessus d'un seau : plus il se remplit vite, plus le débit est grand. Pincez le bout d'un tuyau d'arrosage : l'eau sort plus vite. Ce cours explique ces deux observations, puis s'en sert pour les circuits d'huile de l'atelier.
+
+**Place dans les programmes.** Le débit volumique et sa conservation sont au programme de la spécialité physique-chimie de Terminale générale. Ils ne sont ni au programme de Seconde, ni à celui de Première, qui étudie les fluides au repos. Les conduites qui se partagent, les vérins et la cavitation sont ajoutés par ce cours.
 
 ## Le débit : un volume par seconde
 
 <!-- zone-niveau debit-volumique : Seconde → Terminale -->
 ::: niveau Seconde
-Une pompe hydraulique pousse de l'huile dans un tuyau. Pour dire « combien » d'huile elle envoie, on compte le **volume** qui passe en un point du tuyau pendant une durée donnée : c'est le **débit**. Une pompe de 15 L/min envoie 15 litres d'huile chaque minute, soit $15 \div 60 = 0{,}25$ L, c'est-à-dire 250 cm³, chaque seconde. Comme 1 L = $10^{-3}$ m³, cela fait $2{,}5 \times 10^{-4}$ m³ par seconde, noté m³/s. Le débit n'est pas au programme de physique-chimie de Seconde : il est étudié en Terminale, dans la spécialité physique-chimie de la voie générale, sous le nom de débit volumique.
+Une pompe hydraulique pousse de l'huile dans un tuyau. Pour dire « combien » d'huile elle envoie, on compte le **volume** qui passe en un point du tuyau pendant une durée donnée : c'est le **débit**.
 
-On peut relier ce débit à la **vitesse** de l'huile, vue en Seconde pour le mouvement d'un point. Exemple du cours : un tube de diamètre intérieur 12 mm, soit un rayon de 0,6 cm, a une section, l'aire du disque intérieur, de $\pi \times 0{,}6^2 \approx 1{,}131$ cm². L'huile y avance à ≈ 2,21 m/s : en une seconde, la « colonne » d'huile qui passe devant un repère fixé sur le tube est longue de ≈ 221 cm. Son volume est celui d'un cylindre, aire de la base fois longueur : $1{,}131 \times 221 \approx 250$ cm³. On retrouve les 250 cm³ par seconde de la pompe. Ainsi, le débit vaut la section du tube multipliée par la vitesse de l'huile. Cette vitesse est une moyenne : contre la paroi, l'huile va moins vite qu'au centre du tube.
+Une pompe de 15 L/min envoie 15 litres d'huile chaque minute, soit $15 / 60 = 0{,}25$ L chaque seconde, c'est-à-dire 250 cm³. Comme 1 L = $10^{-3}$ m³, cela fait $2{,}5 \times 10^{-4}$ m³ par seconde, noté m³/s.
+
+On relie ce débit à la **vitesse** de l'huile. Un tube de diamètre intérieur 12 mm a un rayon de 0,6 cm. Sa **section**, l'aire du disque intérieur, vaut $\pi \times 0{,}6^2 \approx 1{,}131$ cm². L'huile y avance à ≈ 2,21 m/s, soit ≈ 221 cm chaque seconde.
+
+En une seconde, une « colonne » d'huile longue de ≈ 221 cm passe donc devant un repère fixe. C'est un cylindre : son volume est l'aire de la base fois la longueur, $1{,}131 \times 221 \approx 250$ cm³. On retrouve le débit de la pompe.
+
+Le débit vaut donc la section du tube multipliée par la vitesse de l'huile. Cette vitesse est une moyenne : contre la paroi, l'huile va moins vite qu'au centre du tube.
 :::
 
 ::: niveau Première
-Le cours de Première sur la [pression et la statique des fluides](pression-statique-fluides.md) étudie un fluide **au repos** : masse volumique, pression, forces pressantes $F = P \times S$. Ici, le fluide **s'écoule** dans une conduite. Pour décrire cet écoulement, on compte le volume de fluide qui traverse une section de la conduite chaque seconde : c'est le **débit volumique** $Q$, en m³/s. Sur les catalogues de pompes, il est donné en L/min : 15 L/min valent $15 \times 10^{-3} \div 60 = 2{,}5 \times 10^{-4}$ m³/s, soit 250 cm³ par seconde. Le débit volumique n'est pas au programme de physique-chimie de Première : la spécialité de la voie générale ne traite que des fluides au repos, et le programme de Première STI2D ne parle ni de pression ni de débit. Il est étudié en Terminale, dans la spécialité physique-chimie de la voie générale.
+Le cours sur la [pression et la statique des fluides](pression-statique-fluides.md) étudie un fluide **au repos**. Ici, le fluide **s'écoule** dans une conduite. Le volume qui traverse une section de la conduite chaque seconde est le **débit volumique** $Q$, en m³/s.
 
-Le débit se relie à la vitesse du fluide. En une seconde, la colonne de fluide qui franchit une section de surface $S$ avance d'une longueur égale à la valeur $v$ de la vitesse : son volume vaut $S \times v$. D'où $Q = S \times v$, où $v$ est la vitesse moyenne du fluide dans la section, car le fluide va plus vite au centre que contre la paroi. Exemple du cours : dans un tube de diamètre intérieur 12 mm, de section $S \approx 1{,}131 \times 10^{-4}$ m², les 15 L/min de la pompe avancent à $v = Q / S \approx 2{,}21$ m/s.
+Les catalogues de pompes le donnent en L/min : 15 L/min valent $15 \times 10^{-3} / 60 = 2{,}5 \times 10^{-4}$ m³/s, soit 250 cm³ par seconde.
+
+En une seconde, le fluide qui franchit une section de surface $S$ avance d'une longueur égale à la valeur $v$ de sa vitesse. Il occupe un cylindre de volume $S \times v$. D'où $Q = S \times v$.
+
+Ici, $v$ est la vitesse moyenne du fluide dans la section, car il va plus vite au centre que contre la paroi. Dans un tube de diamètre intérieur 12 mm, $S \approx 1{,}131 \times 10^{-4}$ m², et les 15 L/min avancent à $v = Q / S \approx 2{,}21$ m/s.
 :::
 
 ::: niveau Terminale
 Le **débit volumique** $Q$ est le volume de fluide qui traverse une section en une seconde. On l'exprime en m³/s dans les calculs, en L/min sur les catalogues de pompes : 15 L/min valent $2{,}5 \times 10^{-4}$ m³/s.
 
-En une seconde, la colonne de fluide qui franchit une section de surface $S$ avance de la longueur $v$ : son volume vaut $S \times v$. D'où $Q = S \times v$, avec $v$ la vitesse moyenne du fluide dans la section.
+En une seconde, le fluide qui franchit une section de surface $S$ avance d'une longueur égale à la valeur de sa vitesse $v$. Il occupe un volume $S \times v$. D'où $Q = S \times v$.
+
+Le fluide va plus vite au centre d'un tube que contre la paroi : $v$ est la **vitesse moyenne** dans la section, celle qui donne le bon débit.
 :::
 
 ::: facile
 Le débit dit combien de liquide passe chaque seconde.
-On le mesure en litres par minute.
-Une pompe de 15 litres par minute remplit un seau en moins d'une minute.
+À l'atelier, on le donne souvent en litres par minute.
+Une pompe donne 15 litres par minute.
+Elle remplit un seau de 10 litres en 40 secondes.
 :::
 
 ## La continuité : ce qui entre ressort
 
 <!-- zone-niveau conservation-debit : Seconde → Terminale -->
 ::: niveau Seconde
-Un liquide se comprime très peu : un litre d'huile poussé dans un tuyau occupe toujours un litre. Dans un tuyau sans fuite, tout ce qui entre par un bout ressort donc par l'autre : chaque seconde, le **même volume** d'huile passe en chaque point du tuyau. On dit que le débit se conserve ; cette conservation n'est pas au programme de Seconde : elle est étudiée en Terminale, dans la spécialité physique-chimie de la voie générale.
+Un liquide se comprime très peu : un litre d'huile poussé dans un tuyau occupe toujours presque un litre. Dans un tuyau plein et sans fuite, ce qui entre par un bout ressort donc par l'autre. Chaque seconde, le **même volume** d'huile passe en chaque point du tuyau : le débit se conserve.
 
-Exemple du cours : un tube de diamètre 40 mm, soit un rayon de 2 cm, a une section de $\pi \times 2^2 \approx 12{,}57$ cm². L'huile y avance à 1 m/s, soit 100 cm par seconde : il passe chaque seconde $12{,}57 \times 100 \approx 1\,257$ cm³, soit ≈ 1,26 L. Le tube se raccorde ensuite à un tube de diamètre 20 mm, de rayon 1 cm, de section $\pi \times 1^2 \approx 3{,}14$ cm² : 4 fois plus petite, car le rayon est divisé par 2 et l'aire d'un disque varie comme le carré du rayon. Les mêmes ≈ 1 257 cm³ doivent y passer chaque seconde ; la colonne d'huile est alors longue de $1\,257 \div 3{,}14 \approx 400$ cm : l'huile va à 4 m/s. La vitesse est inversement proportionnelle à la section : une section divisée par 4 donne une vitesse multipliée par 4.
+Prenons un tube de diamètre 40 mm, donc de rayon 2 cm. Sa section vaut $\pi \times 2^2 \approx 12{,}57$ cm². L'huile y avance à 1 m/s, soit 100 cm par seconde. Il passe chaque seconde $12{,}57 \times 100 \approx 1\,257$ cm³, soit ≈ 1,26 L.
+
+Ce tube se raccorde à un tube de diamètre 20 mm, de rayon 1 cm et de section $\pi \times 1^2 \approx 3{,}14$ cm². Le rayon est divisé par 2, donc la section est divisée par 4 : l'aire d'un disque varie comme le carré du rayon.
+
+Les mêmes ≈ 1 257 cm³ doivent y passer chaque seconde. La colonne d'huile est longue de $1\,257 / 3{,}14 \approx 400$ cm : l'huile va à 4 m/s. Une section divisée par 4 donne une vitesse multipliée par 4.
 :::
 
 ::: niveau Première
-En Première, dans la spécialité physique-chimie de la voie générale, la loi fondamentale de la statique des fluides s'applique à un fluide **incompressible** au repos : un liquide dont le volume ne change pas quand on le pousse. On garde ce modèle pour l'huile qui s'écoule. Dans une conduite sans fuite, tout ce qui entre par un bout ressort donc par l'autre : le débit volumique est le **même dans chaque section**. Cette conservation du débit n'est pas au programme de Première : elle est étudiée en Terminale, dans la spécialité physique-chimie de la voie générale.
+En Première, la loi fondamentale de la statique des fluides s'applique à un fluide **incompressible** : son volume ne change pas quand on le pousse. On garde ce modèle pour l'huile qui s'écoule. Dans une conduite pleine et sans fuite, le débit volumique est donc le **même dans chaque section**.
 
-Avec $Q = S \times v$, la conservation du débit entre deux sections s'écrit $S_1 \, v_1 = S_2 \, v_2$ : si la conduite se rétrécit, la valeur de la vitesse du fluide augmente. Exemple du cours : un tube de diamètre 40 mm, où l'huile avance à 1 m/s, se raccorde à un tube de diamètre 20 mm. Le diamètre est divisé par 2, donc la section, proportionnelle au carré du diamètre, est divisée par 4 : de ≈ 12,57 cm² à ≈ 3,14 cm². La vitesse est multipliée par 4 et passe à 4 m/s, et le débit vaut ≈ 1,26 L/s dans les deux tubes.
+Avec $Q = S \times v$, cela s'écrit $S_1 \, v_1 = S_2 \, v_2$ : si la conduite se rétrécit, la vitesse du fluide augmente.
+
+Un tube de diamètre 40 mm, où l'huile avance à 1 m/s, se raccorde à un tube de diamètre 20 mm. Le diamètre est divisé par 2, donc la section est divisée par 4 : elle passe de ≈ 12,57 cm² à ≈ 3,14 cm².
+
+La vitesse est multipliée par 4 : elle passe à 4 m/s. Le débit vaut ≈ 1,26 L/s dans les deux tubes.
 :::
 
 ::: niveau Terminale
-Un liquide se comprime très peu. Dans une conduite sans fuite, tout ce qui entre par un bout ressort par l'autre : le débit est le **même dans chaque section**. Si la conduite se rétrécit, le fluide accélère. Une section divisée par 4 donne une vitesse multipliée par 4.
+Un liquide se comprime très peu : on le dit **incompressible**. L'écoulement est en **régime permanent** quand la vitesse en chaque point ne change pas au cours du temps. Dans une conduite pleine et sans fuite, le débit est alors le **même dans chaque section**.
+
+Si la conduite se rétrécit, le fluide accélère. Une section divisée par 4 donne une vitesse multipliée par 4.
 :::
 
 ![Continuité dans une conduite qui se rétrécit : dans le tube de diamètre 40 mm, l'huile avance à 1 m/s ; dans le tube de diamètre 20 mm, de section 4 fois plus petite, elle avance à 4 m/s ; le débit, ≈ 1,26 L/s, est le même partout](img/deb-tube.svg)
@@ -70,10 +111,8 @@ flowchart TB
     B --> C["Tube Ø 20<br/>v = 4 m/s"]
 ```
 
-> **À retenir** : rétrécir une conduite garde le débit et augmente la vitesse, donc les pertes et le bruit.
-
 ::: facile
-Dans un tuyau, l'huile qui entre doit ressortir.
+Dans un tuyau plein, l'huile qui entre doit ressortir.
 Si le tuyau devient étroit, l'huile va plus vite.
 Le volume qui passe chaque seconde reste le même.
 :::
@@ -82,29 +121,53 @@ Le volume qui passe chaque seconde reste le même.
 
 <!-- zone-niveau noeuds-serie-parallele : Seconde → Terminale -->
 ::: niveau Seconde
-En Seconde, la **loi des nœuds** d'un circuit électrique dit que la somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités de ceux qui en partent. Un circuit hydraulique suit une règle de même forme, avec les débits à la place des intensités. Quand un tuyau se divise en deux branches, l'huile qui arrive se partage, sans se perdre : les débits des deux branches **s'ajoutent** pour redonner le débit d'arrivée. Exemple du cours : une ligne de 25 L/min se partage en une branche de 15 L/min et une branche de 10 L/min, car $15 + 10 = 25$. De même que des dipôles en série sont traversés par le même courant, des éléments placés en série, l'un derrière l'autre, sont traversés par le même débit. Cette loi des nœuds appliquée aux débits n'est pas au programme de physique-chimie du lycée : elle découle de la conservation du débit, étudiée en Terminale.
+Dans un circuit électrique, la **loi des nœuds** dit que les courants qui arrivent à un nœud et ceux qui en partent ont la même somme. Un circuit hydraulique suit une règle de même forme, avec les débits à la place des intensités.
+
+Quand un tuyau se divise en deux branches, l'huile se partage sans se perdre. Les débits des deux branches **s'ajoutent** pour redonner le débit d'arrivée. Une ligne de 25 L/min se partage par exemple en 15 L/min et 10 L/min, car $15 + 10 = 25$.
+
+Des dipôles en série sont traversés par le même courant. De même, des éléments hydrauliques placés l'un derrière l'autre sont traversés par le même débit.
 :::
 
 ::: niveau Première
-Quand une conduite se divise, l'huile qui arrive au point de partage se répartit entre les branches sans se perdre, puisque le liquide est incompressible : les débits des branches **s'ajoutent** pour redonner le débit d'arrivée, $Q = Q_1 + Q_2$. C'est la même forme que la loi des nœuds vue en Seconde pour les intensités des courants électriques. Exemple du cours : une ligne de 25 L/min se partage en une branche de 15 L/min et une branche de 10 L/min. Des éléments placés en série, l'un derrière l'autre, sont traversés par le même débit, comme des dipôles en série par le même courant. Cette loi des nœuds appliquée aux débits n'est pas au programme de physique-chimie du lycée : elle découle de la conservation du débit, étudiée en Terminale.
+Quand une conduite se divise, le liquide incompressible se répartit entre les branches sans se perdre. Les débits des branches **s'ajoutent** pour redonner le débit d'arrivée : $Q = Q_1 + Q_2$. Une ligne de 25 L/min se partage par exemple en 15 L/min et 10 L/min.
+
+C'est la même forme que la loi des nœuds, vue en Seconde pour les intensités électriques. Des éléments placés en série, l'un derrière l'autre, sont traversés par le même débit.
 :::
 
 ::: niveau Terminale
-Quand une conduite se divise, les débits des branches **s'ajoutent** pour redonner le débit d'arrivée : c'est la loi des nœuds, la même qu'en électricité pour les intensités. Le programme de Terminale ne l'écrit pas pour les débits : elle découle de la conservation du débit. Des éléments placés en série, l'un derrière l'autre, sont traversés par le même débit.
+Quand une conduite se divise, les débits des branches **s'ajoutent** pour redonner le débit d'arrivée. C'est la **loi des nœuds**, la même qu'en électricité pour les intensités. Elle découle de la conservation du débit.
+
+Des éléments placés en série, l'un derrière l'autre, sont traversés par le même débit.
 :::
 
 ![Loi des nœuds hydraulique : au nœud, une ligne de 25 L/min se partage en deux branches parallèles de 15 L/min et de 10 L/min ; les débits des branches s'ajoutent, 25 = 15 + 10](img/deb-noeud.svg)
 
+> **À retenir** : rétrécir une conduite sans changer le débit augmente la vitesse. Les frottements, qui font chuter la pression, et le bruit augmentent aussi.
+
 ::: facile
 Un tuyau se partage en 2 tuyaux.
-Les 2 débits ensemble font le débit du départ.
+On ajoute les débits des 2 petits tuyaux.
+On retrouve le débit du départ.
 :::
 
 # Les formules
 
+Dans toute cette partie, le fluide est incompressible, l'écoulement est permanent, et la conduite est pleine et sans fuite.
+
 ## Débit et vitesse
 
-$$Q = S \times v \qquad S = \frac{\pi \, D^2}{4}$$
+Le débit volumique est le produit de la section par la vitesse moyenne :
+
+$$Q = S \times v$$
+
+Pour une conduite ronde de diamètre intérieur $D$, la section est l'aire d'un disque :
+
+$$S = \frac{\pi \, D^2}{4}$$
+
+- $Q$ est le débit volumique, en m³/s ;
+- $S$ est la section intérieure, en m² ;
+- $v$ est la vitesse moyenne du fluide dans la section, en m/s ;
+- $D$ est le diamètre intérieur, en m.
 
 **Ce que cela représente.**
 
@@ -115,26 +178,231 @@ $$Q = S \times v \qquad S = \frac{\pi \, D^2}{4}$$
 
 ![Signification de Q = S v : en une seconde, la colonne d'huile qui franchit une section avance de la longueur v ; son volume vaut S × v ; dans un tube de diamètre 12 mm, S ≈ 1,131 cm², à ≈ 2,21 m/s, cela fait 250 cm³ par seconde, soit 15 L/min](img/deb-colonne.svg)
 
-## La continuité et la loi des nœuds
+::: demonstration Le débit vaut la section fois la vitesse
 
-$$S_1 \, v_1 = S_2 \, v_2 \qquad Q = Q_1 + Q_2$$
+**Données.** Un fluide traverse une section droite de surface $S$, perpendiculaire à la conduite. Sa vitesse moyenne a pour valeur $v$.
+
+**On cherche.** Le débit $Q$, volume qui traverse la section divisé par la durée.
+
+**Raisonnement.** Démonstration directe : on calcule le volume passé pendant une durée $\Delta t$, puis on divise par cette durée.
+
+**Étape 1, la longueur.** Pendant $\Delta t$, le fluide qui vient de franchir la section a avancé de $\ell = v \times \Delta t$.
+
+**Étape 2, le volume.** Ce fluide occupe un cylindre de base $S$ et de longueur $\ell$ :
+
+$$V = S \times \ell = S \times v \times \Delta t$$
+
+**Étape 3, le débit.** On divise par la durée, qui se simplifie :
+
+$$Q = \frac{V}{\Delta t} = S \times v$$
+
+**Conclusion.** Le débit, en m³/s, est le produit de la section, en m², par la vitesse moyenne, en m/s.
+
+**Source.** [Lise Boutenègre et Raphael Rullan, *Modélisation de l'écoulement d'un fluide*, École normale supérieure de Lyon, « Introduction au débit volumique »](https://perso.ens-lyon.fr/raphael.rullan/pperso/fichiers/LP16_Modelisation_fluide_compressed.pdf)
+
+:::
+
+## Le diamètre d'une conduite
+
+On connaît le débit et la vitesse maximale $v_{\max}$. Le diamètre intérieur minimal vaut :
+
+$$D_{\min} = \sqrt{\frac{4 \, Q}{\pi \, v_{\max}}}$$
+
+- $Q$ est en m³/s et $v_{\max}$ en m/s ;
+- $D_{\min}$ est alors en m : on le multiplie par 1 000 pour l'avoir en mm.
+
+**Ce que cela représente.**
+
+- **Données.** Un débit de $2{,}5 \times 10^{-4}$ m³/s et une vitesse d'au plus 4 m/s.
+- **Méthode.** On remplace dans $D_{\min} = \sqrt{4 \, Q / (\pi \, v_{\max})}$.
+- **Résultat.** $D_{\min} \approx 8{,}92 \times 10^{-3}$ m, soit ≈ 8,92 mm.
+- **Interprétation.** On choisit toujours un tube au-dessus de cette valeur, jamais au-dessous : un tube plus étroit donnerait une vitesse trop grande.
+
+**Les vitesses utilisées dans ce cours.** Les exercices prennent 1,5 m/s au plus à l'aspiration et 6 m/s au plus au refoulement. Ce sont des ordres de grandeur, pas des lois : pour un vrai circuit, on suit la notice du constructeur de la pompe.
+
+- **À l'aspiration, avant la pompe.** Si l'huile va trop vite, sa pression baisse trop et des bulles se forment. C'est la **cavitation** : elle use la pompe et fait du bruit.
+- **Au refoulement, après la pompe.** Un tube étroit coûte moins cher et prend moins de place, mais il freine davantage l'huile. On cherche un compromis.
+
+::: demonstration Le plus petit diamètre pour une vitesse limite
+
+**Données.** Une conduite ronde de diamètre intérieur $D$ reçoit un débit $Q$. La vitesse ne doit pas dépasser $v_{\max}$. Ces grandeurs sont positives.
+
+**On cherche.** Le plus petit diamètre possible.
+
+**Raisonnement.** Démonstration directe : on exprime la vitesse avec le diamètre, puis on isole le diamètre dans la condition.
+
+:::: calcul Isoler le diamètre
+- [3] On écrit $v = Q / S$ avec $S = \pi D^2 / 4$ :
+
+  $$v = \frac{4 \, Q}{\pi \, D^2}$$
+
+- [4] La condition est $v \leq v_{\max}$ :
+
+  $$\frac{4 \, Q}{\pi \, D^2} \leq v_{\max}$$
+
+- [4] On multiplie par $D^2$ et on divise par $v_{\max}$, qui sont positifs :
+
+  $$D^2 \geq \frac{4 \, Q}{\pi \, v_{\max}}$$
+
+- [1] La fonction racine carrée est croissante, elle garde le sens de l'inégalité :
+
+  $$D \geq \sqrt{\frac{4 \, Q}{\pi \, v_{\max}}}$$
+
+::::
+
+**Conclusion.** Le diamètre, en m, doit être au moins égal à $D_{\min} = \sqrt{4 \, Q / (\pi \, v_{\max})}$.
+
+**Source.** [Lise Boutenègre et Raphael Rullan, *Modélisation de l'écoulement d'un fluide*, École normale supérieure de Lyon, « Introduction au débit volumique », pour la relation de départ](https://perso.ens-lyon.fr/raphael.rullan/pperso/fichiers/LP16_Modelisation_fluide_compressed.pdf)
+
+:::
+
+## La conservation du débit
+
+Entre deux sections 1 et 2 d'une même conduite, le débit est le même. C'est l'**équation de continuité** :
+
+$$S_1 \, v_1 = S_2 \, v_2$$
+
+- $S_1$ et $S_2$ sont les deux sections, dans la même unité ;
+- $v_1$ et $v_2$ sont les vitesses moyennes dans ces sections, dans la même unité.
+
+Pour deux conduites rondes, on passe directement d'un diamètre à l'autre :
+
+$$v_2 = v_1 \times \left(\frac{D_1}{D_2}\right)^2$$
 
 **Ce que cela représente.**
 
 - **Données.** Un tube de 40 mm, où l'huile va à 1 m/s, se raccorde à un tube de 20 mm.
-- **Méthode.** On écrit l'égalité des débits : $v_2 = v_1 \, S_1 / S_2 = v_1 \, (D_1 / D_2)^2$.
+- **Méthode.** On applique $v_2 = v_1 \times (D_1 / D_2)^2$.
 - **Résultat.** $v_2 = 1 \times (40 / 20)^2 = 4$ m/s ; le débit vaut $Q = S_1 \, v_1 \approx 12{,}57 \times 10^{-4} \times 1 \approx 1{,}26 \times 10^{-3}$ m³/s, soit ≈ 1,26 L/s.
 - **Interprétation.** La continuité est un bilan de volume : rien ne se crée ni ne se perd entre deux sections.
+
+::: demonstration Ce qui entre ressort
+
+**Données.** Une conduite pleine et sans fuite, de section $S_1$ à l'entrée et $S_2$ à la sortie. Le fluide est incompressible et l'écoulement est permanent.
+
+**On cherche.** Le lien entre les vitesses moyennes $v_1$ et $v_2$.
+
+**Raisonnement.** Démonstration directe : on fait le bilan du volume contenu entre les deux sections pendant une durée $\Delta t$.
+
+**Étape 1, ce qui entre et ce qui sort.** D'après la relation $Q = S \times v$, il entre un volume $S_1 \, v_1 \, \Delta t$ et il sort un volume $S_2 \, v_2 \, \Delta t$.
+
+**Étape 2, le bilan.** La conduite reste pleine et le fluide ne se comprime pas. Le volume contenu entre les deux sections ne change donc pas :
+
+$$S_1 \, v_1 \, \Delta t = S_2 \, v_2 \, \Delta t$$
+
+**Étape 3, simplifier.** On divise les deux membres par $\Delta t$, qui n'est pas nul :
+
+$$S_1 \, v_1 = S_2 \, v_2$$
+
+**Étape 4, passer aux diamètres.** On remplace chaque section par $\pi D^2 / 4$, puis on divise les deux membres par $\pi D_2^2 / 4$ :
+
+$$v_2 = v_1 \times \frac{D_1^2}{D_2^2} = v_1 \times \left(\frac{D_1}{D_2}\right)^2$$
+
+**Conclusion.** Le débit, en m³/s, est le même dans les deux sections : la vitesse et la section sont inversement proportionnelles.
+
+**Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 4 « Équations de bilan », École polytechnique fédérale de Lausanne, « Conservation de la masse : exemple »](https://lhe.epfl.ch/cours/bachelor/slides/chapitre4.pdf)
+
+:::
+
+## Le partage d'un débit
+
+Quand une conduite se divise en deux branches, la **loi des nœuds** donne :
+
+$$Q = Q_1 + Q_2$$
+
+- $Q$ est le débit qui arrive au point de partage, le **nœud** ;
+- $Q_1$ et $Q_2$ sont les débits des deux branches, dans la même unité que $Q$.
+
+**Ce que cela représente.**
+
+- **Données.** Une ligne de 25 L/min se partage ; une branche reçoit 15 L/min.
+- **Méthode.** On isole le débit inconnu : $Q_2 = Q - Q_1$.
+- **Résultat.** $Q_2 = 25 - 15 = 10$ L/min.
+- **Interprétation.** La loi donne la somme des débits, pas leur partage : il faut connaître ou mesurer le débit d'une branche.
+
+::: demonstration La loi des nœuds pour les débits
+
+**Données.** Une conduite de débit $Q$ se divise en deux branches de débits $Q_1$ et $Q_2$. Le fluide est incompressible, le nœud est plein et sans fuite.
+
+**On cherche.** Le lien entre les trois débits.
+
+**Raisonnement.** Démonstration directe : on fait le bilan de volume du nœud pendant une durée $\Delta t$, avec une entrée et deux sorties.
+
+**Étape 1, les volumes.** Pendant $\Delta t$, il entre $Q \, \Delta t$ et il sort $Q_1 \, \Delta t$ d'un côté, $Q_2 \, \Delta t$ de l'autre.
+
+**Étape 2, le bilan.** Le volume de fluide contenu dans le nœud ne change pas :
+
+$$Q \, \Delta t = Q_1 \, \Delta t + Q_2 \, \Delta t$$
+
+**Étape 3, simplifier.** On divise tous les termes par $\Delta t$ :
+
+$$Q = Q_1 + Q_2$$
+
+**Conclusion.** Le débit d'arrivée, en m³/s, est la somme des débits des branches. Avec plus de deux branches, on ajoute tous les débits de sortie.
+
+**Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 4 « Équations de bilan », École polytechnique fédérale de Lausanne, « Conservation de la masse : exemple », pour le bilan d'un volume fixe](https://lhe.epfl.ch/cours/bachelor/slides/chapitre4.pdf)
+
+:::
+
+## La durée d'une course de vérin
+
+Un vérin est un cylindre fermé où l'huile pousse un piston. La pompe remplit la chambre ; la course dure :
+
+$$t = \frac{S \times d}{Q}$$
+
+- $S$ est la surface du piston du côté où l'huile arrive, en m² ;
+- $d$ est la course, la distance parcourue par le piston, en m ;
+- $Q$ est le débit envoyé dans la chambre, en m³/s ;
+- $t$ est la durée de la course, en s.
+
+Avec $S$ en cm², $d$ en cm et $Q$ en cm³/s, la durée est aussi en secondes.
+
+**Les deux côtés du piston.** Quand la tige sort, l'huile pousse sur le disque entier, la **face pleine**. Quand la tige rentre, elle pousse sur un anneau, la **face annulaire** : la tige occupe le centre. Avec un piston de diamètre $D$ et une tige de diamètre $D_t$, cette surface vaut :
+
+$$S_{\text{ann}} = \frac{\pi \, (D^2 - D_t^2)}{4}$$
+
+**Ce que cela représente.**
+
+- **Données.** Un piston de 50 cm² parcourt 20 cm ; la pompe envoie 250 cm³/s.
+- **Méthode.** On divise le volume de la chambre par le débit : $t = S \times d / Q$.
+- **Résultat.** $t = 50 \times 20 / 250 = 4$ s.
+- **Interprétation.** La pression ne figure pas dans la formule. Elle doit seulement suffire à pousser la charge ; c'est le débit qui fixe la durée.
+
+::: demonstration La durée d'une course
+
+**Données.** Un piston de surface $S$ parcourt une distance $d$. Toute l'huile de la pompe, de débit constant $Q$, entre dans la chambre. L'huile est incompressible et il n'y a pas de fuite.
+
+**On cherche.** La durée $t$ de la course.
+
+**Raisonnement.** Démonstration directe : le volume libéré par le piston est rempli par l'huile de la pompe.
+
+**Étape 1, le volume libéré.** Le piston libère un volume de base $S$ et de longueur $d$ : $V = S \times d$.
+
+**Étape 2, le volume fourni.** Pendant la durée $t$, la pompe fournit $V = Q \times t$.
+
+**Étape 3, égaler, puis isoler.** Les deux volumes sont égaux :
+
+$$Q \times t = S \times d$$
+
+On divise les deux membres par $Q$, qui n'est pas nul :
+
+$$t = \frac{S \times d}{Q}$$
+
+**Conclusion.** La durée, en s, est le volume de la chambre, en m³, divisé par le débit, en m³/s.
+
+**Source.** [Lise Boutenègre et Raphael Rullan, *Modélisation de l'écoulement d'un fluide*, École normale supérieure de Lyon, « Introduction au débit volumique », pour la définition du débit](https://perso.ens-lyon.fr/raphael.rullan/pperso/fichiers/LP16_Modelisation_fluide_compressed.pdf)
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $Q$ | débit volumique, en m³/s ; 1 L/min $\approx 1{,}667 \times 10^{-5}$ m³/s | pompe de 15 L/min |
-| $S$ | section intérieure de la conduite, en m² | Ø 12 mm : ≈ 1,131 cm² |
-| $v$ | vitesse moyenne du fluide, en m/s | aspiration : 1,5 m/s au plus ; refoulement : 3 à 6 m/s |
-| $D$ | diamètre intérieur, en m | tube Ø 12 ou Ø 16 |
-| $t$ | durée d'une course de vérin, en s | $t = S \, d / Q$ |
-
-**Les vitesses d'usage.** À l'aspiration, on garde $v$ sous 1,5 m/s, sinon la pompe aspire mal et des bulles de vapeur apparaissent : c'est la **cavitation**. Au refoulement, 3 à 6 m/s sont un bon compromis entre les pertes et l'encombrement. Croisées avec $Q = S v$, ces bornes fixent les diamètres de toute la ligne.
+| $S$ | section intérieure de la conduite, ou surface du piston, en m² | Ø 12 mm : ≈ 1,131 cm² |
+| $v$ | vitesse moyenne du fluide, en m/s | ≈ 2,21 m/s dans un tube de 12 mm |
+| $D$, $D_t$ | diamètre intérieur d'une conduite ou d'un cylindre ; diamètre de la tige, en m | tube Ø 12 ; tige Ø 56 |
+| $d$ | course d'un vérin, en m | 200 mm |
+| $V$ | volume de fluide, en m³ ; 1 L $= 10^{-3}$ m³ | réservoir de 120 L |
+| $t$, $\Delta t$ | durée, en s | course de vérin : 4 s |
 
 # Le lien dans le fil rouge
 
@@ -142,7 +410,7 @@ $$S_1 \, v_1 = S_2 \, v_2 \qquad Q = Q_1 + Q_2$$
 flowchart TB
     S["Statique<br/>des fluides (1ère)"] --> N["Débit et<br/>continuité (Tle)"]
     V["Vitesse<br/>instantanée (fil 2)"] --> N
-    I["Intégrales<br/>(maths)"] --> N
+    I["Intégrales<br/>(mathématiques)"] --> N
     N --> H["Puissance hydraulique<br/>et vérins (BUT)"]
     N --> E["Bilans de<br/>puissance (fil 3)"]
     click S href "pression-statique-fluides.md"
@@ -152,29 +420,33 @@ flowchart TB
     click E href "../fil-3-energie-puissance/energetique-bilans-puissance.md"
 ```
 
-La [statique](pression-statique-fluides.md) donnait la force d'un vérin ; le débit donne sa vitesse. La vitesse du fluide est une [vitesse moyenne](../fil-2-mouvement/mouvement-vitesse-instantanee.md) sur la section : au centre d'un tube, le fluide va plus vite que contre la paroi, et le débit exact est l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la vitesse sur la section.
+La [statique des fluides](pression-statique-fluides.md) donnait la force d'un vérin ; le débit donne sa vitesse. Au BUT, le débit multiplié par la pression donne la [puissance hydraulique](puissance-hydraulique-verins.md).
 
-La continuité est un bilan, comme les [bilans de puissance](../fil-3-energie-puissance/energetique-bilans-puissance.md). Au BUT, le débit multiplié par la pression donne la [puissance hydraulique](puissance-hydraulique-verins.md).
+En [mécanique](../fil-2-mouvement/mouvement-vitesse-instantanee.md), une vitesse moyenne se calcule sur une durée. Ici, $v$ est une moyenne sur la **section**, à un instant donné. Après la Terminale, on calcule cette moyenne avec une [intégrale](../../mathematiques/fil-1-linearite/integrales.md) : le débit est l'intégrale de la vitesse sur la section.
+
+La continuité est un bilan de volume, comme les [bilans de puissance](../fil-3-energie-puissance/energetique-bilans-puissance.md) sont des bilans d'énergie : ce qui entre est égal à ce qui sort, pertes comprises.
 
 # Exemple travaillé
 
-**Une pompe de 15 L/min refoule vers un vérin.** On veut une vitesse de 4 m/s au plus dans la conduite. Quel diamètre choisir ?
+**Une pompe de 15 L/min refoule vers un vérin.** On veut une vitesse de 4 m/s au plus dans la conduite. Le magasin a des tubes de diamètre intérieur 8, 12 et 16 mm. Lequel choisir ?
 
-**Étape 1, le débit en m³/s.**
+**Étape 1, le débit en m³/s.** 15 L valent $15 \times 10^{-3}$ m³ et 1 min vaut 60 s :
 
 $$Q = \frac{15 \times 10^{-3}}{60} = 2{,}5 \times 10^{-4} \text{ m}^3/\text{s}$$
 
-**Étape 2, la section minimale.**
+**Étape 2, la section minimale.** Comme $v = Q / S$, la vitesse reste sous 4 m/s si la section est assez grande :
 
-$$S \geq S_{\min} = \frac{Q}{v_{\max}} = \frac{2{,}5 \times 10^{-4}}{4} = 6{,}25 \times 10^{-5} \text{ m}^2 = 0{,}625 \text{ cm}^2$$
+$$S_{\min} = \frac{Q}{v_{\max}} = \frac{2{,}5 \times 10^{-4}}{4} = 6{,}25 \times 10^{-5} \text{ m}^2 = 0{,}625 \text{ cm}^2$$
 
-**Étape 3, le diamètre minimal.** Comme $S = \pi D^2 / 4$ et $D > 0$, la condition $S \geq S_{\min}$ équivaut à $D \geq D_{\min}$, avec :
+**Étape 3, le diamètre minimal.** On isole $D$ dans $S = \pi D^2 / 4$ :
 
 $$D_{\min} = \sqrt{\frac{4 \, S_{\min}}{\pi}} = \sqrt{\frac{4 \times 6{,}25 \times 10^{-5}}{\pi}} \approx 8{,}92 \times 10^{-3} \text{ m}$$
 
-**Étape 4, le choix commercial.** On prend le tube de diamètre intérieur 12 mm, au-dessus de $D_{\min} \approx 8{,}92$ mm. On vérifie la vitesse :
+**Étape 4, le choix du tube.** Le tube de 8 mm est plus petit que $D_{\min} \approx 8{,}92$ mm : on le refuse. Le tube de 12 mm est le plus petit qui convient. Sa section vaut $\pi \times 0{,}012^2 / 4 \approx 1{,}131 \times 10^{-4}$ m² :
 
 $$v = \frac{Q}{S} = \frac{2{,}5 \times 10^{-4}}{1{,}131 \times 10^{-4}} \approx 2{,}21 \text{ m/s}$$
+
+**Étape 5, contrôler.** La vitesse serait de 4 m/s dans un tube de 8,92 mm. La conservation du débit donne $4 \times (8{,}92 / 12)^2 \approx 2{,}21$ m/s dans celui de 12 mm : on retrouve le même résultat.
 
 ![Vitesse de l'huile en fonction du diamètre de la conduite pour 15 L/min : v = 4 Q / (π D²) ; la limite de 4 m/s impose un diamètre minimal D_min ≈ 8,9 mm ; avec le tube commercial de diamètre 12 mm, v ≈ 2,21 m/s](img/deb-graphe-ex.svg)
 
@@ -183,15 +455,19 @@ $$v = \frac{Q}{S} = \frac{2{,}5 \times 10^{-4}}{1{,}131 \times 10^{-4}} \approx 
 - **La courbe bleue.** La vitesse chute vite quand le diamètre augmente.
 - **Le point rouge.** La limite de 4 m/s est atteinte pour ≈ 8,9 mm.
 - **Le point vert.** Le tube de 12 mm donne ≈ 2,21 m/s, bien sous la limite.
-- **Interprétation.** Un diamètre un peu plus grand réduit beaucoup la vitesse, donc les pertes.
+- **Interprétation.** Un diamètre un peu plus grand réduit beaucoup la vitesse, donc les frottements.
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'une pompe crée de la pression. Une pompe crée un débit ; la pression naît de ce qui résiste en aval, la charge du vérin, les conduites, un étrangleur. Conduite bouchée, la pression monterait sans limite : c'est le rôle du **limiteur de pression**.
+> **Piège classique** : mélanger les unités. **Copie fautive :** « 15 L/min dans 1,131 cm², donc $v = 15 / 1{,}131 \approx 13{,}3$ m/s ». **Diagnostic :** des litres par minute divisés par des cm² ne donnent pas des m/s. **Correction :** on convertit en m³/s et en m², et on trouve environ 2,21 m/s.
 
-> **Piège n°2** : confondre série et parallèle. En parallèle, les débits s'ajoutent sous la même pression ; en série, le débit est commun et les chutes de pression s'ajoutent.
+> **Piège n°2** : croire que diviser le diamètre par 2 multiplie la vitesse par 2. **Copie fautive :** « 1 m/s en Ø 40, donc 2 m/s en Ø 20 ». **Diagnostic :** la section dépend du carré du diamètre. **Correction :** la section est divisée par 4, donc la vitesse est multipliée par 4 : 4 m/s.
 
-> **Piège n°3** : oublier la tige du vérin. En rentrée, l'huile pousse sur la face annulaire, plus petite : à même débit, la tige rentre plus vite. Et la chambre arrière rejette alors plus d'huile que la pompe n'en fournit.
+> **Piège n°3** : croire qu'une pompe crée de la pression. **Diagnostic :** une pompe hydraulique envoie un débit ; la pression naît de ce qui résiste après elle, la charge ou les conduites. **Correction :** si la conduite est bouchée, la pression monte jusqu'à la casse. Un **limiteur de pression**, une soupape qui s'ouvre à une pression réglée, l'évite.
+
+> **Piège n°4** : confondre série et parallèle. **Copie fautive :** « deux filtres l'un derrière l'autre, donc chacun reçoit la moitié du débit ». **Diagnostic :** ces filtres sont en série. **Correction :** en série, le débit est le même partout et les chutes de pression s'ajoutent. En parallèle, les débits s'ajoutent et la chute de pression est la même.
+
+> **Piège n°5** : oublier la tige du vérin. **Copie fautive :** « même pompe et même course, donc la rentrée dure autant que la sortie ». **Diagnostic :** en rentrée, l'huile pousse sur la face annulaire, plus petite. **Correction :** la tige rentre plus vite, et l'autre chambre rejette plus d'huile que la pompe n'en fournit.
 
 # Exercices corrigés
 
@@ -201,48 +477,25 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-**Énoncé.** On remplit le réservoir de 120 L d'une centrale hydraulique avec une pompe de transfert de 20 L/min.
+On remplit le réservoir vide d'une centrale hydraulique, de 120 L, avec une pompe de transfert de 20 L/min.
 
 1. Convertir le débit en m³/s.
-2. Calculer la durée du remplissage.
+2. Calculer la durée du remplissage, en minutes puis en secondes.
+3. Que devient cette durée avec un débit deux fois plus grand ?
 
 **Solution**
 
-1. **Conversion.** $20$ L/min $= 0{,}020$ m³ en 60 s, soit $Q \approx 3{,}33 \times 10^{-4}$ m³/s.
-2. **Durée.** $t = V / Q = 120 / 20 = 6$ min, soit 360 s.
+1. **Conversion.** 20 L valent $20 \times 10^{-3}$ m³ et 1 min vaut 60 s :
 
-::: demonstration
+   $$Q = \frac{20 \times 10^{-3}}{60} \approx 3{,}33 \times 10^{-4} \text{ m}^3/\text{s}$$
 
-**Données.** $V = 120$ L $= 0{,}12$ m³ ; $Q = 20$ L/min.
+2. **Durée.** On isole $t$ dans $Q = V / t$. Les litres et les minutes suffisent ici :
 
-**On cherche.** Le débit en m³/s et la durée du remplissage.
+   $$t = \frac{V}{Q} = \frac{120}{20} = 6 \text{ min}$$
 
-**Raisonnement.** Démonstration directe : le débit est un volume par unité de temps, $Q = V / t$ ; on convertit, puis on isole $t$.
+   La durée vaut $6 \times 60 = 360$ s.
 
-**Étape 1, conversion.** 1 L $= 10^{-3}$ m³ et 1 min $= 60$ s :
-
-$$Q = \frac{20 \times 10^{-3}}{60} \approx 3{,}33 \times 10^{-4} \text{ m}^3/\text{s}$$
-
-**Étape 2, durée.** On isole $t$ dans $Q = V / t$ : $t = V / Q = 0{,}12 / (3{,}33 \times 10^{-4}) \approx 360$ s.
-
-**Conclusion.** La pompe débite environ $3{,}33 \times 10^{-4}$ m³/s et remplit le réservoir en 360 s, soit 6 min.
-
-:::
-
-```python run
-VOLUME_L = 120
-FLOW_L_PER_MIN = 20
-
-
-def fr(value, digits=0):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-flow_si = FLOW_L_PER_MIN * 1e-3 / 60
-duration = VOLUME_L * 1e-3 / flow_si
-print(f"débit : {fr(flow_si * 1e4, 2)} × 10^-4 m³/s")
-print(f"durée : {fr(duration)} s, soit {fr(duration / 60)} min")
-```
+3. **Débit doublé.** La durée est divisée par 2 : $120 / 40 = 3$ min.
 
 ![Exercice 1 : volume dans le réservoir en fonction du temps, droite de pente 20 L/min ; 120 L atteints à 6 min](img/deb-reservoir.svg)
 
@@ -256,69 +509,50 @@ print(f"durée : {fr(duration)} s, soit {fr(duration / 60)} min")
 
 **Difficulté : 2/5**
 
-Une pompe aspire 15 L/min dans une conduite de diamètre 25 mm. La vitesse d'aspiration doit rester sous 1,5 m/s.
+Une pompe aspire 15 L/min dans une conduite de diamètre intérieur 25 mm. La vitesse d'aspiration doit rester sous 1,5 m/s.
 
 1. Calculer la vitesse d'aspiration.
 2. Quel diamètre minimal respecte la limite ?
-3. Le tube de 16 mm conviendrait-il ?
+3. Un tube de 16 mm conviendrait-il ?
 
 **Solution**
 
-1. $S = \pi \times 0{,}025^2 / 4 \approx 4{,}91 \times 10^{-4}$ m² et $v = 2{,}5 \times 10^{-4} / (4{,}91 \times 10^{-4}) \approx 0{,}51$ m/s, bien sous 1,5 m/s.
+1. **Vitesse.** 15 L/min valent $2{,}5 \times 10^{-4}$ m³/s. La section vaut $S = \pi \times 0{,}025^2 / 4 \approx 4{,}91 \times 10^{-4}$ m² :
 
-2. $D_{\min} = \sqrt{4 \, Q / (\pi \, v_{\max})} \approx 14{,}6$ mm.
+   $$v = \frac{Q}{S} = \frac{2{,}5 \times 10^{-4}}{4{,}91 \times 10^{-4}} \approx 0{,}51 \text{ m/s}$$
 
-3. Avec 16 mm, $v \approx 1{,}24$ m/s : la limite est tenue, mais de peu. La ligne d'aspiration est plus grosse que la ligne de refoulement : c'est la règle d'atelier.
+   C'est bien sous 1,5 m/s.
 
-::: demonstration
+2. **Diamètre minimal.** On applique la formule du cours :
 
-**Données.** $Q = 2{,}5 \times 10^{-4}$ m³/s ; $v_{\max} = 1{,}5$ m/s ; diamètres 25 mm et 16 mm.
+   $$D_{\min} = \sqrt{\frac{4 \, Q}{\pi \, v_{\max}}} = \sqrt{\frac{4 \times 2{,}5 \times 10^{-4}}{\pi \times 1{,}5}} \approx 0{,}0146 \text{ m}$$
 
-**Raisonnement.** Démonstration directe : des données au résultat, par la relation $Q = S \times v$ appliquée à la section d'un disque, $S = \pi D^2 / 4$.
+   Le diamètre doit être d'au moins 14,6 mm.
 
-:::: calcul Vitesse dans la conduite de 25 mm
-- [3] La vitesse vaut le débit divisé par la section :
+3. **Tube de 16 mm.** Sa section vaut $\pi \times 0{,}016^2 / 4 \approx 2{,}011 \times 10^{-4}$ m² :
 
-  $$v = \frac{Q}{S} = \frac{4 \, Q}{\pi \, D^2}$$
+   $$v = \frac{2{,}5 \times 10^{-4}}{2{,}011 \times 10^{-4}} \approx 1{,}24 \text{ m/s}$$
 
-- [4] $v = 4 \times 2{,}5 \times 10^{-4} / (\pi \times 0{,}025^2) \approx 0{,}509$ m/s.
-- [1] L'huile est aspirée à ≈ 0,51 m/s.
+   La limite est tenue, mais avec peu de marge. On garde le tube de 25 mm.
 
-::::
-
-:::: calcul Diamètre minimal
-- [3] On isole $D$ dans $v_{\max} = 4 Q / (\pi D^2)$ :
-
-  $$D_{\min} = \sqrt{\frac{4 \, Q}{\pi \, v_{\max}}}$$
-
-- [4] $D_{\min} = \sqrt{4 \times 2{,}5 \times 10^{-4} / (\pi \times 1{,}5)} \approx 0{,}0146$ m ; avec 16 mm, $v = 4 \times 2{,}5 \times 10^{-4} / (\pi \times 0{,}016^2) \approx 1{,}24$ m/s.
-- [1] Le diamètre minimal vaut ≈ 14,6 mm ; le tube de 16 mm donne ≈ 1,24 m/s.
-
-::::
-
-**Conclusion.** Dans le tube de 25 mm, l'huile va à ≈ 0,51 m/s ; le diamètre minimal vaut $D_{\min} \approx 14{,}6$ mm, et le tube de 16 mm, à ≈ 1,24 m/s, tiendrait la limite de justesse.
-
-:::
+Le programme compare plusieurs tubes. Changez le débit ou la vitesse limite pour dimensionner une autre conduite.
 
 ```python run
 from math import pi, sqrt
 
-LITRES_PER_CUBIC_METRE = 1000
-SECONDS_PER_MINUTE = 60
-MILLIMETRES_PER_METRE = 1000
+flow_rate = 15 / 1000 / 60  # débit : 15 L/min, en m³/s
+max_speed = 1.5             # vitesse limite, en m/s
 
-flow_rate = 15 / LITRES_PER_CUBIC_METRE / SECONDS_PER_MINUTE  # m³/s
-max_speed = 1.5                                               # m/s
+for diameter_mm in (12, 16, 25):
+    section = pi * (diameter_mm / 1000) ** 2 / 4  # m²
+    speed = flow_rate / section                   # m/s
+    verdict = "accepté" if speed <= max_speed else "refusé"
+    line = f"Ø {diameter_mm} mm : v = {speed:.2f} m/s, {verdict}"
+    print(line.replace(".", ","))
 
-for diameter in (0.025, 0.016):                               # m
-    section = pi * diameter**2 / 4                            # m²
-    speed = flow_rate / section                               # m/s
-    diameter_mm = diameter * MILLIMETRES_PER_METRE
-    print(f"Ø {diameter_mm:.0f} mm : v = {speed:.2f} m/s")
-
-min_diameter = sqrt(4 * flow_rate / (pi * max_speed))         # m
-min_diameter_mm = min_diameter * MILLIMETRES_PER_METRE
-print(f"diamètre minimal : {min_diameter_mm:.1f} mm")
+min_diameter_mm = sqrt(4 * flow_rate / (pi * max_speed)) * 1000
+line = f"diamètre minimal : {min_diameter_mm:.1f} mm"
+print(line.replace(".", ","))
 ```
 
 ![Aspiration d'une pompe de 15 L/min : la vitesse doit rester sous 1,5 m/s ; dans la conduite de diamètre 25 mm, v ≈ 0,51 m/s ; le diamètre minimal vaut ≈ 14,6 mm ; un tube de diamètre 16 mm donnerait ≈ 1,24 m/s](img/deb-graphe-ex1.svg)
@@ -328,13 +562,13 @@ print(f"diamètre minimal : {min_diameter_mm:.1f} mm")
 - **La droite rouge.** La limite d'aspiration, 1,5 m/s.
 - **Le point vert.** Le tube de 25 mm est loin sous la limite.
 - **Le point orange.** Le tube de 16 mm est juste sous la limite.
-- **Interprétation.** À l'aspiration, on préfère la marge : une pompe qui cavite s'use vite et fait du bruit.
+- **Interprétation.** À l'aspiration, on préfère la marge : une pompe qui cavite s'use vite et fait du bruit. C'est pourquoi la conduite d'aspiration est plus grosse que celle de refoulement.
 
 ## Exercice 3 — La branche qui se partage
 
 **Difficulté : 3/5**
 
-Une ligne de 20 L/min se divise en deux branches. Dans la branche A, de diamètre 10 mm, on mesure une vitesse de 2,5 m/s. La branche B a un diamètre de 8 mm.
+Une ligne de 20 L/min se divise en deux branches. Dans la branche A, de diamètre intérieur 10 mm, on mesure une vitesse moyenne de 2,5 m/s. La branche B a un diamètre intérieur de 8 mm.
 
 1. Quel débit passe dans la branche A ?
 2. Quel débit passe dans la branche B ?
@@ -342,62 +576,40 @@ Une ligne de 20 L/min se divise en deux branches. Dans la branche A, de diamètr
 
 **Solution**
 
-1. $Q_A = \pi \times 0{,}01^2 / 4 \times 2{,}5 \approx 1{,}963 \times 10^{-4}$ m³/s, soit ≈ 11,78 L/min.
+1. **Branche A.** Sa section vaut $S_A = \pi \times 0{,}010^2 / 4 \approx 7{,}854 \times 10^{-5}$ m² :
 
-2. $Q_B = Q - Q_A \approx 20 - 11{,}78 = 8{,}22$ L/min.
+   $$Q_A = S_A \, v_A = 7{,}854 \times 10^{-5} \times 2{,}5 \approx 1{,}963 \times 10^{-4} \text{ m}^3/\text{s}$$
 
-3. $v_B = Q_B / S_B \approx 1{,}370 \times 10^{-4} / (5{,}027 \times 10^{-5}) \approx 2{,}73$ m/s.
+   Un m³/s vaut 60 000 L/min. Donc $Q_A \approx 1{,}963 \times 10^{-4} \times 60\,000 \approx 11{,}78$ L/min.
 
-::: demonstration
+2. **Branche B, débit.** La loi des nœuds donne :
 
-**Données.** $Q = 20$ L/min ; $D_A = 10$ mm, $v_A = 2{,}5$ m/s ; $D_B = 8$ mm.
+   $$Q_B = Q - Q_A \approx 20 - 11{,}78 = 8{,}22 \text{ L/min}$$
 
-**Raisonnement.** Démonstration directe : l'huile est incompressible et l'écoulement permanent, donc par la relation $Q = S \times v$ puis la conservation du débit au nœud, $Q = Q_A + Q_B$.
+   En m³/s, $Q_B \approx 8{,}22 / 60\,000 \approx 1{,}370 \times 10^{-4}$.
 
-:::: calcul Débit de la branche A
-- [3] Le débit vaut la section fois la vitesse :
+3. **Branche B, vitesse.** Sa section vaut $S_B = \pi \times 0{,}008^2 / 4 \approx 5{,}027 \times 10^{-5}$ m² :
 
-  $$Q_A = \frac{\pi \, D_A^2}{4} \, v_A$$
-
-- [4] $Q_A \approx 7{,}854 \times 10^{-5} \times 2{,}5 \approx 1{,}963 \times 10^{-4}$ m³/s, soit $1{,}963 \times 10^{-4} \times 60\,000 \approx 11{,}78$ L/min.
-- [1] La branche A reçoit ≈ 11,78 L/min.
-
-::::
-
-:::: calcul Branche B
-- [3] La loi des nœuds, puis la vitesse :
-
-  $$Q_B = Q - Q_A \qquad v_B = \frac{4 \, Q_B}{\pi \, D_B^2}$$
-
-- [4] $Q_B \approx 20 - 11{,}78 = 8{,}22$ L/min, soit $Q_B \approx 1{,}370 \times 10^{-4}$ m³/s ; $v_B \approx 1{,}370 \times 10^{-4} / (5{,}027 \times 10^{-5}) \approx 2{,}73$ m/s.
-- [1] La branche B reçoit ≈ 8,22 L/min à ≈ 2,73 m/s.
-
-::::
-
-**Conclusion.** Les 20 L/min se partagent en ≈ 11,78 L/min dans A et ≈ 8,22 L/min dans B, où l'huile circule à ≈ 2,73 m/s.
-
-:::
+   $$v_B = \frac{Q_B}{S_B} = \frac{1{,}370 \times 10^{-4}}{5{,}027 \times 10^{-5}} \approx 2{,}73 \text{ m/s}$$
 
 ```python run
 from math import pi
 
-LITRES_PER_CUBIC_METRE = 1000
-SECONDS_PER_MINUTE = 60
-M3_PER_S_TO_L_PER_MIN = LITRES_PER_CUBIC_METRE * SECONDS_PER_MINUTE
+TO_L_PER_MIN = 60_000  # 1 m³/s vaut 60 000 L/min
 
-total_flow = 20                              # L/min
-diameter_a, speed_a = 0.010, 2.5             # m, m/s
-diameter_b = 0.008                           # m
+total_flow = 20                # débit de la ligne, en L/min
+diameter_a, speed_a = 10, 2.5  # branche A : mm, m/s
+diameter_b = 8                 # branche B : mm
 
-section_a = pi * diameter_a**2 / 4           # m²
-flow_a = section_a * speed_a                 # m³/s
-flow_a_lpm = flow_a * M3_PER_S_TO_L_PER_MIN  # L/min
-flow_b_lpm = total_flow - flow_a_lpm         # L/min, junction rule
-flow_b = flow_b_lpm / M3_PER_S_TO_L_PER_MIN  # m³/s
-section_b = pi * diameter_b**2 / 4           # m²
-speed_b = flow_b / section_b                 # m/s
-print(f"Q A = {flow_a_lpm:.2f} L/min ; Q B = {flow_b_lpm:.2f} L/min ; "
-      f"v B = {speed_b:.2f} m/s")
+section_a = pi * (diameter_a / 1000) ** 2 / 4  # m²
+section_b = pi * (diameter_b / 1000) ** 2 / 4  # m²
+flow_a = section_a * speed_a * TO_L_PER_MIN    # L/min
+flow_b = total_flow - flow_a                   # loi des nœuds
+speed_b = flow_b / TO_L_PER_MIN / section_b    # m/s
+
+print(f"branche A : {flow_a:.2f} L/min".replace(".", ","))
+print(f"branche B : {flow_b:.2f} L/min".replace(".", ","))
+print(f"vitesse dans B : {speed_b:.2f} m/s".replace(".", ","))
 ```
 
 ![Ligne de 20 L/min partagée en deux branches : la branche A, de diamètre 10 mm, où l'huile va à 2,5 m/s, reçoit ≈ 11,78 L/min ; la branche B, de diamètre 8 mm, reçoit le reste, ≈ 8,22 L/min, à ≈ 2,73 m/s](img/deb-graphe-ex2.svg)
@@ -406,13 +618,13 @@ print(f"Q A = {flow_a_lpm:.2f} L/min ; Q B = {flow_b_lpm:.2f} L/min ; "
 
 - **La branche A.** La mesure de vitesse donne son débit, ≈ 11,78 L/min.
 - **La branche B.** Elle reçoit le reste, ≈ 8,22 L/min.
-- **Interprétation.** La loi des nœuds sert aussi de contrôle : une vitesse mesurée qui donnerait plus de 20 L/min dans A révélerait une erreur de mesure ou une fuite.
+- **Interprétation.** La loi des nœuds sert aussi de contrôle. Si l'on mesurait les deux débits et que leur somme soit sous 20 L/min, il y aurait une fuite ou une erreur de mesure.
 
 ## Exercice 4 — La réduction de la ligne de refoulement
 
 **Difficulté : 3/5**
 
-**Énoncé.** Une ligne de refoulement de diamètre intérieur 16 mm transporte 30 L/min. Pour passer près d'un bâti, on envisage de la réduire à 10 mm sur un tronçon. Au refoulement, la vitesse doit rester sous 6 m/s.
+Une ligne de refoulement de diamètre intérieur 16 mm transporte 30 L/min. Pour passer près d'un bâti, on envisage de la réduire à 10 mm sur un tronçon. La vitesse ne doit pas dépasser 6 m/s.
 
 1. Calculer la vitesse dans le tube de 16 mm.
 2. Calculer la vitesse dans le tronçon de 10 mm. La réduction est-elle acceptable ?
@@ -420,49 +632,38 @@ print(f"Q A = {flow_a_lpm:.2f} L/min ; Q B = {flow_b_lpm:.2f} L/min ; "
 
 **Solution**
 
-1. **Tube de 16 mm.** $Q = 5 \times 10^{-4}$ m³/s et $S \approx 2{,}011 \times 10^{-4}$ m², donc $v \approx 2{,}49$ m/s.
-2. **Tronçon de 10 mm.** $v_2 = 2{,}49 \times (16 / 10)^2 \approx 6{,}37$ m/s : plus que 6 m/s, refusé.
-3. **Tronçon de 12 mm.** $v_3 = 2{,}49 \times (16 / 12)^2 \approx 4{,}42$ m/s : acceptable. On réduit à 12 mm, pas à 10 mm.
+1. **Tube de 16 mm.** $Q = 30 \times 10^{-3} / 60 = 5 \times 10^{-4}$ m³/s et $S_1 = \pi \times 0{,}016^2 / 4 \approx 2{,}0106 \times 10^{-4}$ m² :
 
-::: demonstration
+   $$v_1 = \frac{Q}{S_1} = \frac{5 \times 10^{-4}}{2{,}0106 \times 10^{-4}} \approx 2{,}487 \text{ m/s}$$
 
-**Données.** $Q = 30$ L/min $= 5 \times 10^{-4}$ m³/s ; $D_1 = 16$ mm ; $D_2 = 10$ mm ; $D_3 = 12$ mm ; $v_{\max} = 6$ m/s.
+   La vitesse vaut ≈ 2,49 m/s. On garde 2,487 pour la suite.
 
-**On cherche.** La vitesse dans chaque diamètre, et le plus petit diamètre acceptable parmi 10 et 12 mm.
+2. **Tronçon de 10 mm.** Le débit se conserve :
 
-**Raisonnement.** Démonstration directe : on applique $v = Q / S$, puis la continuité $S_1 v_1 = S_2 v_2$, qui donne $v_2 = v_1 (D_1 / D_2)^2$.
+   $$v_2 = v_1 \times \left(\frac{D_1}{D_2}\right)^2 = 2{,}487 \times \left(\frac{16}{10}\right)^2 \approx 6{,}37 \text{ m/s}$$
 
-**Étape 1, tube de 16 mm.**
+   C'est plus que 6 m/s : la réduction à 10 mm est refusée.
 
-$$v_1 = \frac{Q}{S_1} = \frac{4 \times 5 \times 10^{-4}}{\pi \times 0{,}016^2} \approx 2{,}49 \text{ m/s}$$
+3. **Tronçon de 12 mm.** On applique la même relation :
 
-**Étape 2, tronçon de 10 mm.** La continuité donne :
+   $$v_3 = v_1 \times \left(\frac{D_1}{D_3}\right)^2 = 2{,}487 \times \left(\frac{16}{12}\right)^2 \approx 4{,}42 \text{ m/s}$$
 
-$$v_2 = v_1 \left(\frac{D_1}{D_2}\right)^2 = 2{,}49 \times 2{,}56 \approx 6{,}37 \text{ m/s}$$
+   C'est sous 6 m/s : on peut réduire à 12 mm, pas à 10 mm.
 
-**Étape 3, tronçon de 12 mm.** $v_3 = 2{,}49 \times (16 / 12)^2 \approx 4{,}42$ m/s, sous 6 m/s.
-
-**Conclusion.** Le tronçon de 10 mm ferait monter la vitesse à environ 6,37 m/s, au-delà de la limite ; celui de 12 mm la garde à environ 4,42 m/s.
-
-:::
+Le programme refait le calcul pour les trois tubes. Changez le débit ou la limite pour étudier une autre ligne.
 
 ```python run
 from math import pi
 
-FLOW_M3_S = 30e-3 / 60
-DIAMETERS_MM = (16, 10, 12)
-MAX_SPEED = 6
+flow_rate = 30 / 1000 / 60  # débit : 30 L/min, en m³/s
+max_speed = 6               # vitesse limite, en m/s
 
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-for diameter in DIAMETERS_MM:
-    area = pi * (diameter / 1000) ** 2 / 4
-    speed = FLOW_M3_S / area
-    verdict = "acceptable" if speed <= MAX_SPEED else "trop rapide"
-    print(f"Ø {diameter} mm : v = {fr(speed)} m/s ({verdict})")
+for diameter_mm in (16, 12, 10):
+    section = pi * (diameter_mm / 1000) ** 2 / 4  # m²
+    speed = flow_rate / section                   # m/s
+    verdict = "acceptable" if speed <= max_speed else "trop rapide"
+    line = f"Ø {diameter_mm} mm : v = {speed:.2f} m/s, {verdict}"
+    print(line.replace(".", ","))
 ```
 
 ![Exercice 4 : vitesse de l'huile à 30 L/min en fonction du diamètre intérieur, v = 4 Q / (π D²) ; 2,49 m/s pour 16 mm, 4,42 m/s pour 12 mm, 6,37 m/s pour 10 mm ; limite de 6 m/s](img/deb-reduction.svg)
@@ -470,64 +671,73 @@ for diameter in DIAMETERS_MM:
 **Sur le graphe.**
 
 - **La courbe bleue.** La vitesse croît très vite quand le diamètre diminue : elle varie comme $1 / D^2$.
-- **La ligne pointillée.** Au-dessus de 6 m/s, les pertes et le bruit deviennent gênants.
+- **La ligne pointillée.** C'est la limite de l'énoncé, 6 m/s.
 - **Interprétation.** Entre 12 et 10 mm, la courbe franchit la limite : 12 mm est le plus petit diamètre acceptable des deux.
 
 ## Exercice 5 — Les buses d'arrosage de coupe
 
 **Difficulté : 4/5**
 
-**Énoncé.** La pompe d'arrosage d'un tour débite 4 L/min de liquide de coupe, partagé également entre 3 buses de diamètre de sortie 2 mm. Au-delà de 10 m/s, le jet se pulvérise en brouillard, ce qu'on veut éviter.
+La pompe d'arrosage d'un tour débite 4 L/min de liquide de coupe, partagés également entre 3 buses identiques de diamètre de sortie 2 mm. On suppose que le jet se disperse en brouillard au-delà de 10 m/s, ce qu'on veut éviter.
 
-1. Calculer le débit de chaque buse, puis la vitesse du jet.
-2. Une buse se bouche. La pompe garde son débit. Calculer la nouvelle vitesse des jets.
-3. Quel débit de pompe maximal faut-il régler pour rester sous 10 m/s avec une buse bouchée ?
+1. Calculer le débit de chaque buse, puis la vitesse du jet à la sortie.
+2. Une buse se bouche, et la pompe garde son débit. Calculer la nouvelle vitesse des jets.
+3. Quel débit de pompe ne faut-il pas dépasser pour rester sous 10 m/s avec une buse bouchée ?
 
 **Solution**
 
-1. **Trois buses.** $Q_1 = 4 / 3 \approx 1{,}33$ L/min $\approx 2{,}22 \times 10^{-5}$ m³/s ; $S = \pi \times 0{,}001^2 \approx 3{,}14 \times 10^{-6}$ m² ; $v \approx 7{,}07$ m/s.
-2. **Deux buses.** Chaque buse reçoit 2 L/min : $v \approx 10{,}6$ m/s, plus que 10 m/s.
-3. **Réglage.** Avec 2 buses, il faut $Q \le 2 \times 10 \times 3{,}14 \times 10^{-6} \approx 6{,}28 \times 10^{-5}$ m³/s, soit ≈ 3,77 L/min.
+1. **Trois buses.** Chaque buse reçoit $4 / 3 \approx 1{,}33$ L/min, soit :
+
+   $$Q_1 = \frac{4 \times 10^{-3}}{3 \times 60} \approx 2{,}22 \times 10^{-5} \text{ m}^3/\text{s}$$
+
+   La sortie d'une buse a une section $S = \pi \times 0{,}002^2 / 4 \approx 3{,}14 \times 10^{-6}$ m² :
+
+   $$v = \frac{Q_1}{S} = \frac{2{,}22 \times 10^{-5}}{3{,}14 \times 10^{-6}} \approx 7{,}07 \text{ m/s}$$
+
+2. **Deux buses.** Chaque buse reçoit 2 L/min au lieu de $4 / 3$, soit 1,5 fois plus. La section ne change pas, donc la vitesse est multipliée par 1,5 : $1{,}5 \times 7{,}07 \approx 10{,}6$ m/s. C'est plus que 10 m/s : les jets se dispersent.
+
+3. **Débit à ne pas dépasser.** Avec 2 buses ouvertes à 10 m/s :
+
+   $$Q = 2 \times S \times v_{\max} = 2 \times 3{,}14 \times 10^{-6} \times 10 = 6{,}28 \times 10^{-5} \text{ m}^3/\text{s}$$
+
+   Cela fait $6{,}28 \times 10^{-5} \times 60\,000 \approx 3{,}77$ L/min. On règle donc un peu au-dessous, par exemple 3,7 L/min.
 
 ::: demonstration
 
-**Données.** $Q = 4$ L/min ; 3 buses, puis 2 ; $D = 2$ mm ; $v_{\max} = 10$ m/s.
+**Données.** Une pompe de débit $Q$ alimente $n$ buses ouvertes, toutes de section $S$. La vitesse des jets ne doit pas dépasser $v_{\max}$.
 
-**On cherche.** La vitesse des jets avec 3 puis 2 buses, et le débit de pompe maximal avec 2 buses.
+**On cherche.** Le débit maximal de la pompe, pour un nombre quelconque de buses ouvertes.
 
-**Raisonnement.** Démonstration directe : la loi des nœuds partage le débit de la pompe entre les buses ouvertes, puis $v = Q / S$ donne la vitesse de chaque jet.
+**Raisonnement.** Démonstration directe : la loi des nœuds donne le débit d'une buse, puis on écrit la condition sur la vitesse.
 
-**Étape 1, trois buses.** La loi des nœuds donne $Q = 3 Q_1$, soit $Q_1 \approx 2{,}22 \times 10^{-5}$ m³/s. La section vaut $S = \pi D^2 / 4 \approx 3{,}14 \times 10^{-6}$ m² :
+**Étape 1, le débit d'une buse.** Les $n$ débits sont égaux et leur somme vaut $Q$ : chaque buse reçoit $Q / n$.
 
-$$v = \frac{Q_1}{S} = \frac{2{,}22 \times 10^{-5}}{3{,}14 \times 10^{-6}} \approx 7{,}07 \text{ m/s}$$
+**Étape 2, la vitesse du jet.** On divise ce débit par la section de sortie :
 
-**Étape 2, deux buses.** $Q = 2 Q_1'$, donc $Q_1' = 1{,}5 \, Q_1$ et $v' = 1{,}5 \times 7{,}07 \approx 10{,}6$ m/s.
+$$v = \frac{Q}{n \, S}$$
 
-**Étape 3, débit maximal.** Il faut $Q / 2 \le v_{\max} \, S$, soit $Q \le 2 \times 10 \times 3{,}14 \times 10^{-6} \approx 6{,}28 \times 10^{-5}$ m³/s, environ 3,77 L/min.
+**Étape 3, la condition.** On veut $v \leq v_{\max}$. On multiplie les deux membres par $n \, S$, qui est positif :
 
-**Conclusion.** Avec 3 buses, les jets sortent à environ 7,07 m/s ; si une buse se bouche, ils passent à environ 10,6 m/s et se pulvérisent. Régler la pompe à 3,77 L/min au plus évite ce brouillard.
+$$Q \leq n \times S \times v_{\max}$$
+
+**Conclusion.** Le débit maximal est proportionnel au nombre de buses ouvertes. Il vaut ≈ 5,65 L/min avec 3 buses et ≈ 3,77 L/min avec 2.
 
 :::
 
 ```python run
 from math import pi
 
-PUMP_L_PER_MIN = 4
-NOZZLE_DIAMETER_M = 0.002
-MAX_SPEED = 10
+pump_flow = 4        # débit de la pompe, en L/min
+nozzle_diameter = 2  # diamètre de sortie d'une buse, en mm
+max_speed = 10       # vitesse limite du jet, en m/s
 
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-area = pi * NOZZLE_DIAMETER_M ** 2 / 4
-pump_si = PUMP_L_PER_MIN * 1e-3 / 60
+section = pi * (nozzle_diameter / 1000) ** 2 / 4  # m²
 for open_nozzles in (3, 2):
-    speed = pump_si / open_nozzles / area
-    print(f"{open_nozzles} buses : v = {fr(speed)} m/s")
-max_flow = 2 * MAX_SPEED * area
-print(f"débit maximal avec 2 buses : {fr(max_flow * 60e3)} L/min")
+    speed = pump_flow / 60_000 / open_nozzles / section
+    max_flow = open_nozzles * section * max_speed * 60_000
+    line = f"{open_nozzles} buses : v = {speed:.2f} m/s, "
+    line += f"débit maximal {max_flow:.2f} L/min"
+    print(line.replace(".", ","))
 ```
 
 ![Exercice 5 : vitesse des jets en fonction du débit de la pompe ; avec 3 buses, 7,07 m/s à 4 L/min ; avec 2 buses, 10,6 m/s à 4 L/min ; limite de 10 m/s atteinte à 3,77 L/min avec 2 buses](img/deb-buses.svg)
@@ -536,107 +746,107 @@ print(f"débit maximal avec 2 buses : {fr(max_flow * 60e3)} L/min")
 
 - **Les deux droites.** La vitesse est proportionnelle au débit ; avec 2 buses, la pente est 1,5 fois plus forte.
 - **Les points à 4 L/min.** 7,07 m/s avec 3 buses, 10,6 m/s avec 2.
-- **Interprétation.** La droite des 2 buses croise la limite à 3,77 L/min : c'est le réglage qui protège contre une buse bouchée.
+- **Interprétation.** La droite des 2 buses croise la limite vers 3,77 L/min : un réglage au-dessous protège même si une buse se bouche.
 
 ## Exercice 6 — Le cycle de la presse
 
 **Difficulté : 4/5**
 
-La presse du cours de Première a un vérin de diamètre 100 mm, tige 56 mm, course 200 mm. Chaque cycle comprend la sortie de la tige, 3 s de travail, puis la rentrée. On veut un cycle de 10 s au plus. La ligne de refoulement a un diamètre de 12 mm.
+La presse du cours sur la [pression et la statique des fluides](pression-statique-fluides.md) a un vérin de diamètre 100 mm. Sa tige a un diamètre de 56 mm et sa course vaut 200 mm. Chaque cycle comprend la sortie de la tige, 3 s de travail, puis la rentrée.
 
-![Circuit de la presse : une pompe aspire l'huile du réservoir et la refoule dans une ligne de diamètre 12 mm vers un distributeur, qui alimente le vérin de diamètre 100 mm, tige 56 mm, course 200 mm ; l'huile chassée du vérin retourne au réservoir](img/deb-montage.svg)
+On veut un cycle de 10 s au plus. La ligne de refoulement a un diamètre intérieur de 12 mm. Tout le débit de la pompe va au vérin pendant les courses, et on néglige les fuites.
 
-1. Avec une pompe de 15 L/min, calculer les durées de sortie et de rentrée, puis la durée du cycle.
-2. Quel débit minimal faut-il pour 10 s ? On choisit une pompe de 25 L/min : durée du cycle et vitesse dans la ligne ?
-3. Pendant la rentrée, quel débit sort de la chambre arrière du vérin ?
+![Circuit de la presse pendant la sortie de la tige : une pompe aspire l'huile du réservoir et la refoule dans une ligne de diamètre 12 mm vers un distributeur, qui alimente la face pleine du vérin de diamètre 100 mm, tige 56 mm, course 200 mm ; l'huile chassée du côté de la tige repasse par le distributeur et retourne au réservoir](img/deb-montage.svg)
+
+Le **distributeur** est la vanne qui envoie l'huile d'un côté ou de l'autre du piston.
+
+1. Calculer la surface de la face pleine et celle de la face annulaire.
+2. Avec une pompe de 15 L/min, calculer les durées de sortie et de rentrée, puis la durée du cycle.
+3. Quel débit minimal faut-il pour un cycle de 10 s ?
+4. On choisit une pompe de 25 L/min. Calculer la durée du cycle et la vitesse dans la ligne.
+5. Pendant la rentrée, quel débit sort de la chambre côté face pleine ?
 
 **Solution**
 
-1. Volumes : ≈ 1 571 cm³ en sortie, ≈ 1 078 cm³ en rentrée ; à 250 cm³/s, ≈ 6,28 s et ≈ 4,31 s. Le cycle dure $6{,}28 + 3 + 4{,}31 \approx 13{,}6$ s : trop long.
+1. **Surfaces.** On travaille en cm. La face pleine vaut $S = \pi \times 10^2 / 4 \approx 78{,}54$ cm². On retire la section de la tige pour la face annulaire :
 
-2. Les deux courses doivent tenir en 7 s : $Q \geq 2\,649 / 7 \approx 378$ cm³/s, soit ≈ 22,7 L/min. Avec 25 L/min, ≈ 416,7 cm³/s : ≈ 3,77 s et ≈ 2,59 s, cycle de ≈ 9,36 s. Dans la ligne, $v = 416{,}7 / 1{,}131 \approx 368$ cm/s, soit ≈ 3,68 m/s.
+   $$S_{\text{ann}} = \frac{\pi \times (10^2 - 5{,}6^2)}{4} \approx 53{,}91 \text{ cm}^2$$
 
-3. La tige rentre à $416{,}7 / 53{,}91 \approx 7{,}73$ cm/s ; la face pleine chasse $78{,}54 \times 7{,}73 \approx 607$ cm³/s, soit ≈ 36,4 L/min, plus que la pompe ne débite.
+2. **Pompe de 15 L/min.** Elle envoie 250 cm³/s. Les volumes à remplir valent $78{,}54 \times 20 \approx 1\,571$ cm³ en sortie et $53{,}91 \times 20 \approx 1\,078$ cm³ en rentrée.
+
+   - Sortie : $1\,571 / 250 \approx 6{,}28$ s.
+   - Rentrée : $1\,078 / 250 \approx 4{,}31$ s.
+   - Cycle : $6{,}28 + 3 + 4{,}31 \approx 13{,}6$ s, trop long.
+
+3. **Débit minimal.** Il reste $10 - 3 = 7$ s pour les deux courses :
+
+   $$Q_{\min} = \frac{1\,571 + 1\,078}{7} \approx 378{,}4 \text{ cm}^3/\text{s}$$
+
+   Un cm³/s vaut 0,06 L/min : il faut au moins $378{,}4 \times 0{,}06 \approx 22{,}71$ L/min.
+
+4. **Pompe de 25 L/min.** Elle envoie $25\,000 / 60 \approx 416{,}7$ cm³/s.
+
+   - Sortie : $1\,571 / 416{,}7 \approx 3{,}77$ s.
+   - Rentrée : $1\,078 / 416{,}7 \approx 2{,}59$ s.
+   - Cycle : $3{,}77 + 3 + 2{,}59 = 9{,}36$ s, sous les 10 s demandées.
+   - Vitesse dans la ligne, de section 1,131 cm² : $416{,}7 / 1{,}131 \approx 368$ cm/s, soit ≈ 3,68 m/s.
+
+5. **Débit chassé en rentrée.** La tige rentre à $416{,}7 / 53{,}91 \approx 7{,}73$ cm/s. La face pleine chasse donc $78{,}54 \times 7{,}73 \approx 607$ cm³/s, soit $607 \times 0{,}06 \approx 36{,}4$ L/min. C'est plus que le débit de la pompe.
 
 ::: demonstration
 
-**Données.** $S \approx 78{,}54$ cm² ; $S_{\text{ann}} \approx 53{,}91$ cm² ; course 20 cm ; travail 3 s ; 15 L/min = 250 cm³/s ; 25 L/min ≈ 416,7 cm³/s ; ligne de ≈ 1,131 cm².
+**Données.** Un vérin a un piston de diamètre $D$ et une tige de diamètre $D_t$. En rentrée, la pompe envoie un débit $Q$ du côté de la tige. L'huile est incompressible.
 
-**Raisonnement.** Démonstration directe : l'huile est incompressible, donc le volume balayé par le piston est celui que la pompe fournit, $V = S \times d = Q \times t$ ; puis la conservation du débit dans chaque chambre.
+**On cherche.** Le débit $Q_r$ chassé par la face pleine pendant la rentrée.
 
-:::: calcul Cycle avec 15 L/min
-- [3] Une course dure le volume balayé divisé par le débit :
+**Raisonnement.** Démonstration directe : les deux faces du piston avancent à la même vitesse, car elles appartiennent à la même pièce.
 
-  $$t = \frac{S \times d}{Q}$$
+**Étape 1, la vitesse du piston.** Du côté de la tige, $Q = S_{\text{ann}} \times v$, donc :
 
-- [4] $t_{\text{sortie}} = 1\,571 / 250 \approx 6{,}28$ s ; $t_{\text{rentrée}} = 1\,078 / 250 \approx 4{,}31$ s ; cycle $6{,}28 + 3 + 4{,}31 \approx 13{,}6$ s.
-- [1] Avec 15 L/min, le cycle dure ≈ 13,6 s.
+$$v = \frac{Q}{S_{\text{ann}}}$$
 
-::::
+**Étape 2, le débit chassé.** La face pleine avance à la même vitesse et pousse l'huile :
 
-:::: calcul Débit pour 10 s
-- [3] Les deux courses doivent tenir dans le temps restant :
+$$Q_r = S \times v = Q \times \frac{S}{S_{\text{ann}}}$$
 
-  $$Q_{\min} = \frac{V_{\text{sortie}} + V_{\text{rentrée}}}{10 - 3}$$
+**Étape 3, passer aux diamètres.** On remplace les deux surfaces, et le facteur $\pi / 4$ se simplifie :
 
-- [4] $Q_{\min} = (1\,571 + 1\,078) / 7 \approx 378$ cm³/s $\approx 22{,}7$ L/min ; avec 416,7 cm³/s : $1\,571 / 416{,}7 \approx 3{,}77$ s et $1\,078 / 416{,}7 \approx 2{,}59$ s, cycle ≈ 9,36 s ; $v = 416{,}7 / 1{,}131 \approx 368$ cm/s.
-- [1] Il faut au moins ≈ 22,7 L/min ; avec 25 L/min, le cycle dure ≈ 9,36 s et l'huile va à ≈ 3,68 m/s dans la ligne.
+$$Q_r = Q \times \frac{D^2}{D^2 - D_t^2}$$
 
-::::
-
-:::: calcul Débit chassé en rentrée
-- [3] La continuité dans chaque chambre donne :
-
-  $$v_{\text{tige}} = \frac{Q}{S_{\text{ann}}} \qquad Q_{\text{retour}} = S \times v_{\text{tige}}$$
-
-- [4] $v_{\text{tige}} = 416{,}7 / 53{,}91 \approx 7{,}73$ cm/s ; $Q_{\text{retour}} = 78{,}54 \times 7{,}73 \approx 607$ cm³/s $\approx 36{,}4$ L/min.
-- [1] En rentrée, la chambre arrière rejette ≈ 36,4 L/min.
-
-::::
-
-**Conclusion.** Avec 15 L/min, le cycle dure ≈ 13,6 s ; il faut au moins ≈ 22,7 L/min, et la pompe de 25 L/min donne ≈ 9,36 s. En rentrée, ≈ 36,4 L/min reviennent au réservoir : la ligne de retour se dimensionne pour ce débit.
+**Conclusion.** Le débit chassé, dans la même unité que $Q$, est toujours plus grand que celui de la pompe. Ici, $100^2 / (100^2 - 56^2) \approx 1{,}457$ et $25 \times 1{,}457 \approx 36{,}4$ L/min : la ligne de retour se dimensionne pour ce débit.
 
 :::
+
+Le programme compare les deux pompes. Changez la course, la tige ou le temps de travail pour étudier une autre presse.
 
 ```python run
 from math import pi
 
-CUBIC_CENTIMETRES_PER_LITRE = 1000
-SECONDS_PER_MINUTE = 60
-L_PER_MIN_TO_CM3_PER_S = CUBIC_CENTIMETRES_PER_LITRE / SECONDS_PER_MINUTE
+bore, rod, stroke = 10, 5.6, 20  # piston, tige, course, en cm
+work_time = 3                    # temps de travail, en s
+target_time = 10                 # durée de cycle visée, en s
 
-bore = 10                  # cm, piston diameter
-rod = 5.6                  # cm, rod diameter
-stroke = 20                # cm
-work_time = 3              # s
-target_cycle_time = 10     # s
-chosen_pump_lpm = 25       # L/min
+full_area = pi * bore**2 / 4                # face pleine, cm²
+annular_area = pi * (bore**2 - rod**2) / 4  # face annulaire, cm²
 
-full_area = pi * bore**2 / 4                  # cm²
-annular_area = pi * (bore**2 - rod**2) / 4    # cm²
-extend_volume = full_area * stroke            # cm³
-retract_volume = annular_area * stroke        # cm³
+for pump in (15, 25):         # débit de la pompe, en L/min
+    flow = pump * 1000 / 60   # en cm³/s
+    extend = full_area * stroke / flow
+    retract = annular_area * stroke / flow
+    cycle = extend + work_time + retract
+    returned = pump * full_area / annular_area
+    line = f"{pump} L/min : sortie {extend:.2f} s, "
+    line += f"rentrée {retract:.2f} s, cycle {cycle:.2f} s, "
+    line += f"retour {returned:.1f} L/min"
+    print(line.replace(".", ","))
 
-for pump_lpm in (15, chosen_pump_lpm):        # L/min
-    pump_flow = pump_lpm * L_PER_MIN_TO_CM3_PER_S    # cm³/s
-    extend_time = extend_volume / pump_flow          # s
-    retract_time = retract_volume / pump_flow        # s
-    cycle_time = extend_time + work_time + retract_time
-    print(f"{pump_lpm} L/min : sortie {extend_time:.2f} s, "
-          f"rentrée {retract_time:.2f} s, cycle {cycle_time:.2f} s")
-
-stroke_volumes = extend_volume + retract_volume                # cm³
-min_flow = stroke_volumes / (target_cycle_time - work_time)    # cm³/s
-chosen_flow = chosen_pump_lpm * L_PER_MIN_TO_CM3_PER_S         # cm³/s
-rod_speed = chosen_flow / annular_area                         # cm/s
-return_flow = full_area * rod_speed                            # cm³/s
-min_flow_lpm = min_flow / L_PER_MIN_TO_CM3_PER_S
-return_flow_lpm = return_flow / L_PER_MIN_TO_CM3_PER_S
-print(f"débit minimal : {min_flow_lpm:.1f} L/min ; "
-      f"retour en rentrée : {return_flow_lpm:.1f} L/min")
+volumes = (full_area + annular_area) * stroke      # cm³
+min_flow = volumes / (target_time - work_time)     # cm³/s
+line = f"débit minimal : {min_flow * 0.06:.2f} L/min"
+print(line.replace(".", ","))
 ```
 
-![Chronogramme du cycle de la presse : avec la pompe de 15 L/min, extension ≈ 6,28 s, usinage 3 s, rentrée ≈ 4,31 s, cycle ≈ 13,6 s, au-delà des 10 s demandés ; avec 25 L/min, extension ≈ 3,77 s, usinage 3 s, rentrée ≈ 2,59 s, cycle ≈ 9,36 s](img/deb-graphe-ex3.svg)
+![Chronogramme du cycle de la presse : avec la pompe de 15 L/min, sortie ≈ 6,28 s, travail 3 s, rentrée ≈ 4,31 s, cycle ≈ 13,6 s, au-delà des 10 s demandées ; avec 25 L/min, sortie ≈ 3,77 s, travail 3 s, rentrée ≈ 2,59 s, cycle ≈ 9,36 s](img/deb-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -649,114 +859,175 @@ print(f"débit minimal : {min_flow_lpm:.1f} L/min ; "
 
 **Difficulté : 5/5**
 
-**Énoncé.** Le liquide de coupe d'un îlot d'usinage revient dans une cuve tampon cylindrique de diamètre 0,8 m, au débit de 40 L/min. Une pompe de reprise le renvoie vers la centrale de filtration. La cuve contient 150 L au départ ; l'alarme de débordement se déclenche à 0,9 m de hauteur. Le catalogue propose des pompes de 25, 32 et 45 L/min. La pompe choisie marche en tout ou rien : elle démarre quand le niveau atteint 0,7 m et s'arrête à 0,3 m ; son moteur supporte 6 démarrages par heure au plus.
+Le liquide de coupe d'un îlot d'usinage revient dans une cuve tampon cylindrique, à axe vertical, de diamètre intérieur 0,8 m. Il arrive en continu, au débit $Q_e = 40$ L/min. Une pompe de reprise le renvoie vers la filtration, au débit $Q_s$.
+
+- La cuve contient 150 L au départ. Une alarme se déclenche quand le niveau atteint 0,9 m, avant le débordement.
+- Le catalogue propose des pompes de 25, 32 et 45 L/min.
+- La pompe marche en tout ou rien : elle démarre quand le niveau atteint 0,7 m et s'arrête à 0,3 m.
+- Son moteur supporte 6 démarrages par heure au plus.
 
 ![Exercice 7 : cuve tampon cylindrique de diamètre 0,8 m ; le liquide arrive à 40 L/min ; une pompe de reprise le renvoie vers la filtration ; elle démarre à 0,7 m et s'arrête à 0,3 m ; alarme de débordement à 0,9 m](img/deb-cuve-tampon.svg)
 
 **Rappel.** [Fonctions affines](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : une grandeur qui varie de la même quantité à chaque minute est une fonction affine du temps ; sa représentation est une droite.
 
-**Rappel.** [Dérivée et vitesse](../../mathematiques/fil-1-linearite/derivation-vitesse.md) : la dérivée d'une grandeur par rapport au temps est sa vitesse de variation ; ici, $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$.
+**Rappel.** [Dérivée et vitesse](../../mathematiques/fil-1-linearite/derivation-vitesse.md) : la dérivée d'une grandeur par rapport au temps est sa vitesse de variation. Ici, le volume $V$ de la cuve vérifie $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$ : ce qui entre moins ce qui sort.
 
-1. Calculer la section de la cuve. Sans pompe de reprise, à quelle vitesse le niveau monte-t-il, en cm/min ? En combien de temps l'alarme se déclenche-t-elle ?
-2. Pour chaque pompe du catalogue, calculer $Q_e - Q_s$ quand elle tourne. Laquelle empêche le débordement ?
-3. Avec la pompe retenue, calculer la durée d'une vidange de 0,7 m à 0,3 m, celle du remplissage pompe arrêtée, puis le nombre de démarrages par heure.
+1. Calculer la section de la cuve. Sans pompe de reprise, à quelle vitesse le niveau monte-t-il, en cm/min ?
+2. Toujours sans pompe, au bout de combien de temps l'alarme se déclenche-t-elle ?
+3. Pour chaque pompe du catalogue, calculer $Q_e - Q_s$ quand elle tourne. Laquelle peut faire baisser le niveau ?
+4. Avec la pompe retenue, calculer la durée d'une vidange de 0,7 m à 0,3 m, puis celle du remplissage, pompe arrêtée.
+5. Calculer le nombre de démarrages par heure et conclure.
 
 **Solution**
 
-1. **Sans pompe.** $S = \pi \times 0{,}8^2 / 4 \approx 0{,}503$ m² ; $\mathrm{d}h / \mathrm{d}t = Q / S \approx 7{,}96$ cm/min. Le volume à 0,9 m vaut ≈ 452,4 L : il manque ≈ 302,4 L, remplis en ≈ 7,56 min.
-2. **Pompes.** $40 - 25 = +15$ L/min et $40 - 32 = +8$ L/min : le niveau monte quand même. $40 - 45 = -5$ L/min : seule la pompe de 45 L/min fait baisser le niveau.
-3. **Cycle.** Entre 0,3 m et 0,7 m, la cuve contient ≈ 201,1 L. Vidange : $201{,}1 / 5 \approx 40{,}2$ min ; remplissage : $201{,}1 / 40 \approx 5{,}03$ min ; cycle ≈ 45,2 min, soit ≈ 1,33 démarrage par heure.
+1. **Montée du niveau.** La section vaut $S = \pi \times 0{,}8^2 / 4 \approx 0{,}5027$ m². Le volume est $V = S \times h$, donc la hauteur $h$ augmente à la vitesse :
 
-**Décision : pompe de reprise de 45 L/min, pilotée par les niveaux 0,3 m et 0,7 m ; environ 1,33 démarrage par heure, sous la limite de 6.**
+   $$\frac{\mathrm{d}h}{\mathrm{d}t} = \frac{Q_e}{S} = \frac{40 \times 10^{-3}}{0{,}5027} \approx 0{,}0796 \text{ m/min}$$
+
+   Le niveau monte de ≈ 7,96 cm par minute.
+
+2. **Alarme.** Le volume à 0,9 m vaut $0{,}5027 \times 0{,}9 \approx 0{,}4524$ m³, soit 452,4 L. Il manque $452{,}4 - 150 = 302{,}4$ L. L'alarme se déclenche au bout de $302{,}4 / 40 = 7{,}56$ min.
+
+3. **Pompes.** Le niveau baisse seulement si $Q_e - Q_s$ est négatif.
+
+   - 25 L/min : $40 - 25 = +15$ L/min, le niveau monte encore.
+   - 32 L/min : $40 - 32 = +8$ L/min, il monte encore.
+   - 45 L/min : $40 - 45 = -5$ L/min, il baisse. C'est la seule pompe qui convient.
+
+4. **Vidange et remplissage.** Entre 0,3 m et 0,7 m, la cuve contient $0{,}5027 \times 0{,}4 \approx 0{,}2011$ m³, soit 201,1 L.
+
+   - Pompe en marche, le volume baisse de 5 L/min : $201{,}1 / 5 \approx 40{,}2$ min.
+   - Pompe arrêtée, il augmente de 40 L/min : $201{,}1 / 40 \approx 5{,}03$ min.
+
+5. **Démarrages.** Un cycle dure $40{,}2 + 5{,}03 \approx 45{,}2$ min. La pompe démarre une fois par cycle, soit $60 / 45{,}2 \approx 1{,}33$ démarrage par heure en moyenne, bien sous la limite de 6.
+
+**Décision : pompe de reprise de 45 L/min, commandée par les niveaux 0,3 m et 0,7 m.**
 
 ::: demonstration
 
-**Données.** $D = 0{,}8$ m ; $Q_e = 40$ L/min ; $V_0 = 150$ L ; alarme à 0,9 m ; pompes de 25, 32, 45 L/min ; démarrage à 0,7 m, arrêt à 0,3 m ; 6 démarrages par heure au plus.
+**Données.** Un volume $V_c$ sépare les niveaux d'arrêt et de démarrage. Le débit d'arrivée $Q_e$ et le débit de la pompe $Q_s$ sont constants, avec $Q_s > Q_e$.
 
-**On cherche.** La pompe qui empêche le débordement et son nombre de démarrages par heure.
+**On cherche.** La durée $T$ d'un cycle, donc le temps entre deux démarrages.
 
-**Raisonnement.** Démonstration directe : le bilan de volume de la cuve donne $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$ ; les débits sont constants, donc le volume est une fonction affine du temps dans chaque phase.
+**Raisonnement.** Démonstration directe : on intègre le bilan de volume dans chaque phase, puis on ajoute les deux durées.
 
-**Étape 1, sans pompe.** La section vaut $S \approx 0{,}503$ m², et le niveau monte à :
+:::: calcul Le volume pendant une phase
+- [3] Le bilan de volume donne la dérivée de $V$, qui est constante :
 
-$$\frac{\mathrm{d}h}{\mathrm{d}t} = \frac{Q_e}{S} = \frac{40 \times 10^{-3}}{0{,}503} \approx 0{,}0796 \text{ m/min}$$
+  $$\frac{\mathrm{d}V}{\mathrm{d}t} = Q_e - Q_s$$
 
-Le volume à 0,9 m vaut $0{,}503 \times 0{,}9 \approx 0{,}4524$ m³ ; il manque ≈ 302,4 L, remplis en $302{,}4 / 40 \approx 7{,}56$ min.
+- [4] Une fonction de dérivée constante est affine ; $V_0$ est le volume au début de la phase :
 
-**Étape 2, choix de la pompe.** Le niveau baisse seulement si $Q_e - Q_s < 0$, donc si $Q_s > 40$ L/min. Seule la pompe de 45 L/min convient : $\mathrm{d}V / \mathrm{d}t = -5$ L/min.
+  $$V(t) = V_0 + (Q_e - Q_s) \times t$$
 
-**Étape 3, cycle.** Le volume entre 0,3 m et 0,7 m vaut $0{,}503 \times 0{,}4 \approx 0{,}2011$ m³. Pompe en marche, il diminue de 5 L/min : $201{,}1 / 5 \approx 40{,}2$ min. Pompe arrêtée, il augmente de 40 L/min : $201{,}1 / 40 \approx 5{,}03$ min. Un cycle dure ≈ 45,2 min, d'où $60 / 45{,}2 \approx 1{,}33$ démarrage par heure.
+- [1] Le volume varie de $V_c$ au bout d'une durée égale à $V_c$ divisé par la valeur absolue de $Q_e - Q_s$.
 
-**Conclusion.** Sans reprise, la cuve déborde en environ 7,56 min ; les pompes de 25 et 32 L/min ne font que retarder le débordement ; la pompe de 45 L/min tient le niveau avec environ 1,33 démarrage par heure.
+::::
+
+**Étape 1, les deux durées.** Pompe arrêtée, $Q_s$ est remplacé par 0 et le remplissage dure $V_c / Q_e$. Pompe en marche, la vidange dure $V_c / (Q_s - Q_e)$.
+
+**Étape 2, le cycle.** On ajoute les deux durées, puis on réduit au même dénominateur :
+
+$$T = \frac{V_c}{Q_e} + \frac{V_c}{Q_s - Q_e} = \frac{V_c \times Q_s}{Q_e \times (Q_s - Q_e)}$$
+
+**Conclusion.** Avec $V_c = 201{,}1$ L, $Q_e = 40$ L/min et $Q_s = 45$ L/min, on trouve $T = 201{,}1 \times 45 / (40 \times 5) \approx 45{,}2$ min, comme dans la solution.
 
 :::
+
+Le programme essaie les trois pompes. Changez les niveaux ou les débits pour régler une autre cuve.
 
 ```python run
 from math import pi
 
-DIAMETER_M = 0.8
-INFLOW_L_MIN = 40
-START_VOLUME_L = 150
-ALARM_LEVEL_M = 0.9
-PUMPS_L_MIN = (25, 32, 45)
-HIGH_LEVEL_M = 0.7
-LOW_LEVEL_M = 0.3
-MAX_STARTS_PER_HOUR = 6
+diameter = 0.8            # diamètre de la cuve, en m
+inflow = 40               # débit d'arrivée, en L/min
+start_volume = 150        # volume au départ, en L
+alarm_level = 0.9         # niveau d'alarme, en m
+high, low = 0.7, 0.3      # niveaux de démarrage et d'arrêt, en m
 
+litres_per_metre = pi * diameter**2 / 4 * 1000  # litres par m de hauteur
+missing = litres_per_metre * alarm_level - start_volume
+line = f"sans pompe : alarme au bout de {missing / inflow:.2f} min"
+print(line.replace(".", ","))
 
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-area = pi * DIAMETER_M ** 2 / 4
-rise_cm_min = INFLOW_L_MIN * 1e-3 / area * 100
-alarm_volume = area * ALARM_LEVEL_M * 1000
-print(f"section {fr(area, 3)} m² ; montée {fr(rise_cm_min)} cm/min ; "
-      f"alarme en {fr((alarm_volume - START_VOLUME_L) / INFLOW_L_MIN)} min")
-for pump in PUMPS_L_MIN:
-    print(f"pompe {pump} L/min : Qe − Qs = {INFLOW_L_MIN - pump:+d} L/min")
-pump = next(p for p in PUMPS_L_MIN if p > INFLOW_L_MIN)
-band = area * (HIGH_LEVEL_M - LOW_LEVEL_M) * 1000
-emptying = band / (pump - INFLOW_L_MIN)
-filling = band / INFLOW_L_MIN
-starts = 60 / (emptying + filling)
-print(f"pompe {pump} L/min : vidange {fr(emptying, 1)} min ; remplissage {fr(filling)} min ; "
-      f"{fr(starts)} démarrage(s) par heure (limite {MAX_STARTS_PER_HOUR})")
+band = litres_per_metre * (high - low)  # volume entre les niveaux, L
+for pump in (25, 32, 45):
+    if pump <= inflow:
+        print(f"pompe {pump} L/min : le niveau ne baisse pas")
+        continue
+    emptying = band / (pump - inflow)
+    filling = band / inflow
+    starts = 60 / (emptying + filling)
+    line = f"pompe {pump} L/min : vidange {emptying:.1f} min, "
+    line += f"remplissage {filling:.2f} min, "
+    line += f"{starts:.2f} démarrage par heure"
+    print(line.replace(".", ","))
 ```
 
 ![Exercice 7 : hauteur de liquide dans la cuve sur deux cycles avec la pompe de 45 L/min ; le niveau monte de 0,3 m à 0,7 m en ≈ 5,03 min pompe arrêtée, puis redescend en ≈ 40,2 min pompe en marche ; alarme à 0,9 m jamais atteinte](img/deb-cuve-tampon-graphe.svg)
 
 **Sur le graphe.**
 
-- **Les montées raides.** Pompe arrêtée, le niveau monte de 7,96 cm par minute.
-- **Les descentes douces.** Pompe en marche, il ne baisse que de 5 L/min, soit environ 1 cm par minute.
-- **Interprétation.** Le niveau reste entre 0,3 m et 0,7 m, loin de l'alarme : le tout ou rien fait de la cuve un tampon, et le moteur ne démarre qu'un peu plus d'une fois par heure.
+- **Les montées raides.** Pompe arrêtée, le niveau monte de ≈ 7,96 cm par minute.
+- **Les descentes douces.** Pompe en marche, le volume baisse de 5 L/min, donc le niveau d'environ 1 cm par minute.
+- **Interprétation.** Le niveau reste entre 0,3 m et 0,7 m, loin de l'alarme. La cuve sert de tampon : le moteur ne démarre qu'un peu plus d'une fois par heure.
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. De l'huile avance à 3 m/s dans un tube de section 2 cm². Calculez le débit, en litres par seconde.
+2. L'huile va à 0,5 m/s dans un tube de diamètre 30 mm. Le tube se réduit à 10 mm. Quelle est la nouvelle vitesse ?
+3. Lina affirme : « Dans un tuyau plus étroit, l'huile va plus vite, donc le débit est plus grand. » Vrai ou faux ? Justifiez par une phrase.
+4. Un piston de 50 cm² parcourt 30 cm. La pompe envoie 500 cm³/s. Combien de temps dure la course ?
+5. Cette question vient du cours de Première sur la pression. De l'huile à 50 bar pousse sur un piston de 20 cm². Calculez la force.
+
+**Solution**
+
+1. **0,6 L/s.** La section vaut 0,0002 m² ; multipliée par 3 m/s, elle donne 0,0006 m³/s. À revoir : [Débit et vitesse](#debit-et-vitesse).
+2. **4,5 m/s.** Le diamètre est divisé par 3, donc la section par 9 : la vitesse est multipliée par 9. À revoir : [La conservation du débit](#la-conservation-du-debit).
+3. **Faux : le débit reste le même.** La vitesse augmente justement parce que le même volume passe par une section plus petite. À revoir : [La continuité : ce qui entre ressort](#la-continuite-ce-qui-entre-ressort).
+4. **3 s.** Il faut 1 500 cm³ d'huile, à raison de 500 cm³ par seconde. À revoir : [La durée d'une course de vérin](#la-duree-d-une-course-de-verin).
+5. **10 000 N.** 50 bar valent 5 N/mm², et 20 cm² valent 2 000 mm². À revoir : [pression et statique des fluides](pression-statique-fluides.md).
+
+## L'essentiel
+
 - Le débit est un volume par seconde ; il vaut la section fois la vitesse moyenne.
   - $\boldsymbol{Q = S \times v}$
-- Dans une conduite sans fuite, le débit se conserve : la vitesse s'ajuste à la section.
+- Dans une conduite pleine et sans fuite, le débit d'un liquide se conserve : la vitesse s'ajuste à la section.
   - $\boldsymbol{S_1 \, v_1 = S_2 \, v_2}$
-- En parallèle, les débits des branches s'ajoutent.
+- Quand une conduite se partage, les débits des branches s'ajoutent.
   - $\boldsymbol{Q = Q_1 + Q_2}$
-- La durée d'une course de vérin dépend du débit, pas de la pression.
+- La durée d'une course de vérin dépend du débit ; la pression doit seulement suffire à pousser la charge.
   - $\boldsymbol{t = \dfrac{S \times d}{Q}}$
+- Image mentale : un tuyau d'arrosage pincé. Il passe autant d'eau, mais elle sort plus vite.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Convertir un débit | 1 L/min $\approx 1{,}667 \times 10^{-5}$ m³/s | Exercice 1 |
-| Calculer une vitesse | $v = 4 Q / (\pi D^2)$ | Exercice 2 |
-| Choisir un diamètre | $D = \sqrt{4 Q / (\pi v_{\max})}$ | Exemple travaillé |
-| Passer d'un diamètre à un autre | $v_2 = v_1 (D_1 / D_2)^2$ | Exercice 4 |
-| Partager un débit | $Q = Q_1 + Q_2$ | Exercices 3 et 5 |
-| Calculer un temps de cycle | $t = S \, d / Q$ | Exercice 6 |
-| Suivre le niveau d'une cuve | $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$ | Exercice 7 |
+| Convertir un débit | L/min en m³/s : diviser par 60 000 | Exercice 1 |
+| Calculer une vitesse | $v = 4 \, Q / (\pi \, D^2)$, avec $Q$ en m³/s et $D$ en m | Exercice 2 |
+| Choisir un diamètre | $D \geq \sqrt{4 \, Q / (\pi \, v_{\max})}$, puis le tube au-dessus | Exemple travaillé |
+| Passer d'un diamètre à un autre | $v_2 = v_1 \times (D_1 / D_2)^2$ | Exercice 4 |
+| Partager un débit | somme des débits des branches = débit d'arrivée | Exercices 3 et 5 |
+| Calculer la durée d'une course | $t = S \times d / Q$ ; en rentrée, $S_{\text{ann}} = \pi \, (D^2 - D_t^2) / 4$ | Exercice 6 |
+| Trouver le débit chassé en rentrée | débit de la pompe $\times \, D^2 / (D^2 - D_t^2)$ | Exercice 6 |
+| Suivre le volume d'une cuve | $\mathrm{d}V / \mathrm{d}t$ = débit entrant − débit sortant | Exercice 7 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Lise Boutenègre et Raphael Rullan, *Modélisation de l'écoulement d'un fluide*, École normale supérieure de Lyon](https://perso.ens-lyon.fr/raphael.rullan/pperso/fichiers/LP16_Modelisation_fluide_compressed.pdf) : preuves « Le débit vaut la section fois la vitesse », « Le plus petit diamètre pour une vitesse limite » et « La durée d'une course ».
+- [Christophe Ancey, *Mécanique des fluides*, chapitre 4 « Équations de bilan », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre4.pdf) : preuves « Ce qui entre ressort » et « La loi des nœuds pour les débits ».
+
+## Vidéos et liens
+
+- [Vidéo — Florence Raffin : débit volumique et équation de continuité, Terminale](https://www.youtube.com/watch?v=1fcuQmLiII0)
+- [Vidéo — Eric Menonville : écoulement d'un fluide et relation de Bernoulli, Terminale](https://www.youtube.com/watch?v=EbNiszgN-Ng)
 - [Vidéos : débit volumique Q = S v (YouTube)](https://www.youtube.com/results?search_query=d%C3%A9bit+volumique+Q+%3D+S+v+cours)
 - [Vidéos : équation de continuité, conservation du débit (YouTube)](https://www.youtube.com/results?search_query=%C3%A9quation+de+continuit%C3%A9+conservation+du+d%C3%A9bit+fluide)
 - [Vidéos : cavitation d'une pompe (YouTube)](https://www.youtube.com/results?search_query=cavitation+pompe+hydraulique+explication)
