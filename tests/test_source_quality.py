@@ -173,6 +173,15 @@ class TestRepository(unittest.TestCase):
             self.assertEqual(tier.identifier, COMPLEMENT, url)
             self.assertFalse(tier.sufficient)
 
+    def test_real_dila_legal_data_is_official(self):
+        """annuaire : les données juridiques ouvertes de la DILA (LEGI, JORF…) sont une source officielle, dans le domaine « Droit et textes officiels »."""
+        real = repository.load_policy(ROOT)
+        section = next(s for s in real.directory.sections if s.field == 'Droit et textes officiels')
+        self.assertIn('https://www.dila.gouv.fr/services/repertoire-des-informations-publiques/les-donnees-juridiques',
+                      [site.url for site in section.sites])
+        for url in ('https://www.dila.gouv.fr/x', 'https://echanges.dila.gouv.fr/OPENDATA/LEGI/'):
+            self.assertEqual(real.tier_of(url).identifier, OFFICIAL, url)
+
     def test_real_forums_are_refused(self):
         """annuaire : les forums et sites de questions-réponses de l'annuaire (Reddit, Stack Overflow…) sont exclus."""
         real = repository.load_policy(ROOT)
