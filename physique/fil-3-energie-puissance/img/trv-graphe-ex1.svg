@@ -40,7 +40,7 @@
 <circle cx="263.3" cy="100.8" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.3333333333333" y="88.78731966706397" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">30° → ≈ 649,5 J</text>
 <circle cx="610.0" cy="320.0" r="6" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="306.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">90° → 0 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.0" y="306.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">90° → 0 J</text>
 <rect x="680" y="90" width="220" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="122" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">F = 150 N ; AB = 5,0 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="152" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">W = 750 × cos θ</text>

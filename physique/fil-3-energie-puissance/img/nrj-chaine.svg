@@ -17,11 +17,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795.0" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Foret</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795.0" y="122" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">effecteur</text>
 <line x1="192.0" y1="105.0" x2="246.0" y2="105.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="92" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">électrique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.0" y="58" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">électrique</text>
 <line x1="422.0" y1="105.0" x2="476.0" y2="105.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="92" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">mécanique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.0" y="58" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">mécanique</text>
 <line x1="652.0" y1="105.0" x2="706.0" y2="105.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="92" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">mécanique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="679.0" y="58" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">mécanique</text>
 <line x1="335.0" y1="142.0" x2="335.0" y2="188.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.0" y="208" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">chaleur</text>
 <line x1="565.0" y1="142.0" x2="565.0" y2="188.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>

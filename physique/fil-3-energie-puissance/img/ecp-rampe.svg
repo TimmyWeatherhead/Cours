@@ -10,9 +10,9 @@
 <line x1="199.6" y1="279.1" x2="274.8" y2="251.8" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="226.3" y="235.4" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">3 m/s</text>
 <line x1="520.3" y1="195.4" x2="454.5" y2="219.3" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="505.7" y="237.1" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">frottement 4 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449" y="236" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">frottement 4 N</text>
 <line x1="505.6" y1="155.0" x2="439.8" y2="178.9" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.7" y="166.0" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">poids le long : 6,71 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.7" y="166.0" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">poids, le long de la rampe : 6,71 N</text>
 <line x1="568.4" y1="175.0" x2="568.4" y2="320.0" stroke="#6b7280" stroke-width="1" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.4" y="267.5" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">h ≈ 0,287 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0" y="280.7" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">d ≈ 0,840 m</text>

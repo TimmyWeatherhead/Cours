@@ -13,7 +13,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.4" y="345.3" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">poids 1471,5 N</text>
 <line x1="381.4" y1="245.3" x2="367.6" y2="166.5" stroke="#059669" stroke-width="2.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="359.6" y="166.5" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">réaction</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="312.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10°</text>
+<line x1="90.0" y1="320.0" x2="300.0" y2="320.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M220.0,320.0 A130,130 0 0 0 218.0,297.4" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="242.0" y="313.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="300.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">câble : ≈ 3091 J</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="322.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">poids : ≈ −2044 J</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="344.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">frottement : −480 J</text>
