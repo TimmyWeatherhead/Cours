@@ -18,7 +18,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.66666666666663" y="148.1297861351003" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F ≈ 0,63 : déjà en panne</text>
 <line x1="286.7" y1="320.0" x2="286.7" y2="62.9" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
 <circle cx="286.7" cy="225.4" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.6666666666666" y="281.507759278257" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">R(t) = e^(−0,0001 t)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.6666666666666" y="250" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">R(t) = e^(−0,0001 t)</text>
 <line x1="76.0" y1="320.0" x2="714.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="80.0" y1="324.0" x2="80.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716" y="325.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">t (h)</text>

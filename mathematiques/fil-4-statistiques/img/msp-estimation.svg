@@ -33,5 +33,5 @@
 <line x1="429.8" y1="261.6666666666667" x2="588.1" y2="261.6666666666667" stroke="#2563eb" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="509.0" y="253.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">3σ ≈ 0,024</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="429.8" y="78.3" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">x̄ = 50,003 ; σ ≈ 0,0080 ; Cp ≈ 1,67</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113.0" y="236.7" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">50 ± 0,04</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="236.7" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">50 ± 0,04</text>
 </svg>

@@ -29,6 +29,7 @@
 <line x1="608.0" y1="320" x2="608.0" y2="98.6" stroke="#dc2626" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="608.0" y="90.6" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">40,03</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113.0" y="159.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">40 ± 0,03</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="539.0" y="184.3" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">proposée : σ = 0,006</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="539.0" y="241.4" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">actuelle : σ = 0,012, μ = 40,004</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.0" y="184.3" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">proposée : σ = 0,006</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.0" y="241.4" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">actuelle : σ = 0,012</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.0" y="259.4" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">μ = 40,004</text>
 </svg>

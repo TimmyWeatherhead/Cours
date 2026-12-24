@@ -5,7 +5,7 @@
 <line x1="70.0" y1="252.9" x2="410.0" y2="252.9" stroke="#eef0f3" stroke-width="1"/>
 <line x1="70.0" y1="175.7" x2="410.0" y2="175.7" stroke="#eef0f3" stroke-width="1"/>
 <line x1="70.0" y1="98.6" x2="410.0" y2="98.6" stroke="#eef0f3" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Bon lot : p = 0,04</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Lot normal : p = 0,04</text>
 <rect x="80.3" y="73.6" width="23.7" height="256.4" fill="#059669" fill-opacity="0.55" stroke="#059669" stroke-width="1.6"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92.17391304347827" y="67.56455468899253" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,665</text>
 <rect x="117.3" y="223.2" width="23.7" height="106.8" fill="#059669" fill-opacity="0.55" stroke="#059669" stroke-width="1.6"/>
@@ -51,7 +51,7 @@
 <line x1="500.0" y1="252.9" x2="840.0" y2="252.9" stroke="#eef0f3" stroke-width="1"/>
 <line x1="500.0" y1="175.7" x2="840.0" y2="175.7" stroke="#eef0f3" stroke-width="1"/>
 <line x1="500.0" y1="98.6" x2="840.0" y2="98.6" stroke="#eef0f3" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Mauvais lot : p = 0,20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Lot dégradé : p = 0,20</text>
 <rect x="510.3" y="288.6" width="23.7" height="41.4" fill="#059669" fill-opacity="0.55" stroke="#059669" stroke-width="1.6"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.1739130434783" y="282.58424393142855" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,107</text>
 <rect x="547.3" y="226.5" width="23.7" height="103.5" fill="#059669" fill-opacity="0.55" stroke="#059669" stroke-width="1.6"/>
@@ -97,5 +97,5 @@
 <line x1="497.0" y1="98.6" x2="503.0" y2="98.6" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.0" y="102.57142857142856" font-size="12" fill="#374151" text-anchor="end">0,6</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670" y="372" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">accepté (vert) : ≈ 0,376 ; refusé (rouge) : ≈ 0,624</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="404" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Avec la règle « 0 défectueuse », le bon lot serait refusé avec la probabilité 1 − 0,665 ≈ 0,335.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="404" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Avec la règle « 0 défectueuse », le lot normal serait refusé avec la probabilité ≈ 1 − 0,665 = 0,335.</text>
 </svg>

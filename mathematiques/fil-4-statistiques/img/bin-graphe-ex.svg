@@ -38,7 +38,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">1,00</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.83870967741936" y="70.90217689600001" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,904</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.90322580645164" y="298.17369152" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 0,092</text>
-<rect x="136.8" y="296.4" width="168.4" height="37.6" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="4 3"/>
+<rect x="136.8" y="282" width="168.4" height="52" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="4 3"/>
 <line x1="530.0" y1="260.0" x2="850.0" y2="260.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="530.0" y1="190.0" x2="850.0" y2="190.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="530.0" y1="120.0" x2="850.0" y2="120.0" stroke="#eef0f3" stroke-width="1"/>
@@ -68,7 +68,7 @@
 <line x1="527.0" y1="50.0" x2="533.0" y2="50.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">0,100</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="30" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">zoom : k de 1 à 3, P jusqu’à 0,1</text>
-<path d="M309.2,292.4 C440,170 450,200 478,212" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
+<path d="M309.2,280 C440,170 450,200 478,212" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="160" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">zoom</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="385" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">E(X) = 5 × 0,02 = 0,1 défectueuse par échantillon de 5</text>
 </svg>

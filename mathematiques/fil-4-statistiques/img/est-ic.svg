@@ -121,5 +121,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="539.9999999999467" y="428.0" font-size="12" fill="#374151" text-anchor="middle">25,005</text>
 <line x1="690.0" y1="407.0" x2="690.0" y2="413.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="428.0" font-size="12" fill="#374151" text-anchor="middle">25,010</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="455" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">Chaque échantillon : 36 pièces de N(25 ; 0,012²) ; demi-largeur 1,96 × 0,012/√36 ≈ 0,0039 mm. 19 sur 20 contiennent μ ; le n° 9 (rouge) la rate.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="455" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">36 pièces par échantillon ; demi-largeur ≈ 0,0039 mm. 19 intervalles sur 20 contiennent μ ; le n° 9 (rouge) le rate.</text>
 </svg>

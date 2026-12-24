@@ -19,7 +19,7 @@
 <rect x="398.2" y="245.6" width="32" height="84.4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.2" y="239.6" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
 <rect x="472.8" y="144.4" width="32" height="185.6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="488.8" y="138.4" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">11</text>
+<text stroke-linejoin="round" paint-order="stroke" x="488.8" y="160.4" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">11</text>
 <rect x="511.2" y="211.9" width="32" height="118.1" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="527.2" y="205.9" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">7</text>
 <rect x="585.7" y="93.8" width="32" height="236.2" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>

@@ -67,5 +67,5 @@
 <line x1="493.3" y1="147.0" x2="493.3" y2="350.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="493.3" cy="147.0" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="505.3" y="137.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">v = 70 : 8,4 €/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="515.8" y="272.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">g(v) = 0,40 v − 0,004 v²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205" y="270" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">g(v) = 0,40 v − 0,004 v²</text>
 </svg>

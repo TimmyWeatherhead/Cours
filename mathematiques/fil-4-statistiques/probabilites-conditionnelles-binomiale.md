@@ -5,13 +5,28 @@ niveau: intermediaire
 classe: Première
 filiere: [lycée]
 tags: [premiere, probabilités, arbres, conditionnelles, binomiale, échantillon]
+metiers: [Qualité, Qualité fournisseurs, Méthodes]
 ordre: 3
-resume: Les arbres pondérés (probabilités conditionnelles, probabilités totales) et la loi binomiale (n tirages indépendants), l'outil du contrôle par échantillon et des règles d'acceptation d'un lot.
+resume: Une pièce sort mauvaise : de quelle machine vient-elle sans doute ? On contrôle 10 pièces : combien de défauts faut-il attendre ? L'arbre pondéré répond à la première question. La loi binomiale répond à la seconde. Ensemble, ils aident à accepter ou à refuser un lot.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [probabilités simples](probabilites-simples.md), [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [loi normale et échantillonnage](loi-normale-echantillonnage.md), [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md)
+> **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [probabilités simples](probabilites-simples.md), [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [loi normale et échantillonnage](loi-normale-echantillonnage.md), [estimation et tests](estimation-tests-hypothese.md), [maîtrise statistique des procédés (MSP)](msp-capabilite.md)
 
 > **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · probabilités : probabilité conditionnelle P_A(B), arbre pondéré, probabilités totales, indépendance, variable aléatoire, espérance, répétition d'épreuves de Bernoulli (n ≤ 4) ; la loi binomiale pour n quelconque est au programme de terminale
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer une probabilité « sachant que », dans un tableau ou sur un arbre (exercices 1, 2 et 5) ;
+- retrouver la cause la plus probable d'un défaut (exercices 2 et 5) ;
+- calculer la probabilité d'avoir au moins un défaut dans un échantillon (exercices 3, 6 et 7) ;
+- calculer une espérance, c'est-à-dire une moyenne attendue (exercices 4 et 7) ;
+- comparer deux règles pour accepter un lot (exercice 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -21,6 +36,8 @@ Un atelier a deux machines :
 
 - **Machine A.** Elle fait 60 % des pièces, avec 2 % de rebut.
 - **Machine B.** Elle fait 40 % des pièces, avec 5 % de rebut.
+
+Un **rebut** est une pièce trop mauvaise pour être gardée. « 2 % de rebut » veut dire : 2 pièces sur 100, parmi celles de cette machine.
 
 <!-- zone-niveau sachant-sous-population : 3ème → Première -->
 ::: niveau 3ème
@@ -61,7 +78,7 @@ Un rebut vient de A ou de B : on **additionne**, $0{,}012 + 0{,}020 = 0{,}032$. 
 :::
 
 ::: niveau Seconde
-On construit un **arbre pondéré** : une première série de branches pour la machine (A : 0,6 ; B : 0,4), puis, au bout de chacune, le résultat du contrôle (rebut : 0,02 après A, 0,05 après B). Ces deuxièmes branches portent des probabilités conditionnelles, comme $P_B(\text{rebut}) = 0{,}05$.
+On construit un **arbre pondéré**. Les premières branches donnent la machine (A : 0,6 ; B : 0,4). Au bout de chacune, d'autres branches donnent le résultat du contrôle (rebut : 0,02 après A, 0,05 après B). Ces deuxièmes branches portent des probabilités conditionnelles, comme $P_B(\text{rebut}) = 0{,}05$.
 
 Pour suivre un chemin, on **multiplie** : $0{,}4 \times 0{,}05 = 0{,}020$ pour « B et rebut ». Les deux chemins menant à un rebut s'**additionnent** : $0{,}012 + 0{,}020 = 0{,}032$. En Première, cette addition devient la formule des **probabilités totales**.
 :::
@@ -117,16 +134,16 @@ On compte le nombre de pièces défectueuses : il peut valoir 0, 1, 2… jusqu'�
 ::: niveau Seconde
 Un contrôle prélève 10 pièces. On répète 10 fois la même expérience aléatoire, à deux issues : « la pièce est défectueuse », de probabilité $p$, ou son contraire. Les répétitions sont **identiques et indépendantes** : le résultat d'une pièce ne change pas la probabilité des autres.
 
-On compte les pièces défectueuses : de 0 à 10. En Première, ce nombre est une **variable aléatoire** $X$, et l'on calcule sa loi avec un arbre pour 4 répétitions au plus ; en Terminale, la **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
+On compte les pièces défectueuses : de 0 à 10. En Première, ce nombre est une **variable aléatoire** $X$. On calcule sa loi avec un arbre, pour 4 répétitions au plus. En Terminale, la **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
 :::
 
 ::: niveau Première
-Un contrôle prélève 10 pièces.
+Un contrôle prélève 10 pièces : c'est un **échantillon**.
 
 - **Épreuve de Bernoulli.** Chaque prélèvement a deux issues : « succès » (la pièce est défectueuse) avec la probabilité $p$, ou « échec ».
-- **Indépendance.** Le résultat d'une pièce ne change pas la probabilité des autres.
+- **Répétitions identiques et indépendantes.** $p$ est la même pour toutes les pièces, et le résultat d'une pièce ne change pas la probabilité des autres.
 - **Variable aléatoire.** Le nombre $X$ de pièces défectueuses de l'échantillon peut valoir 0, 1, 2… jusqu'à 10.
-- **En première.** On calcule sa loi avec un arbre, pour 4 épreuves au plus.
+- **En première.** On calcule sa **loi**, c'est-à-dire la probabilité de chaque valeur, avec un arbre, pour 4 épreuves au plus.
 - **En terminale.** La **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
 :::
 
@@ -136,18 +153,21 @@ C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échanti
 flowchart TB
     Q["Deux questions"] --> C["On sait d'où<br/>vient la pièce"]
     Q --> R["On répète<br/>n tirages"]
-    C --> A["Arbre : multiplier<br/>sur une branche"]
+    C --> A["Arbre : multiplier<br/>sur un chemin"]
     A --> T["Additionner<br/>les chemins"]
     R --> B["Compter les succès :<br/>arbre, puis loi binomiale"]
     B --> E["Espérance E(X) :<br/>nombre moyen"]
 ```
 
-> **À retenir** : sur un arbre, on **multiplie** le long d'une branche et on **additionne** entre les branches qui mènent au même résultat. Pour des épreuves indépendantes, la probabilité d'un chemin est le produit des probabilités de ses branches.
+> **À retenir** : un **chemin** est une suite de branches.
+>
+> - **Le long d'un chemin.** On **multiplie** les probabilités des branches.
+> - **Entre plusieurs chemins.** On **additionne** ceux qui mènent au même résultat.
 
 ::: facile
 On prend 10 pièces.
 Chaque pièce est bonne ou mauvaise.
-Chaque pièce est indépendante des autres pièces.
+Chaque pièce garde les mêmes chances.
 On compte les pièces mauvaises.
 La **loi binomiale** donne la probabilité de chaque nombre.
 :::
@@ -164,7 +184,7 @@ On en tire la probabilité d'un chemin de l'arbre :
 
 $$P(A \cap B) = P(B) \times P_B(A)$$
 
-Et, si $B$ et $\bar{B}$ séparent toute la production, les probabilités totales :
+On note $\bar{B}$ l'événement contraire de $B$. Chaque pièce réalise $B$ ou $\bar{B}$, jamais les deux. Si leurs probabilités ne sont pas nulles, on a la formule des probabilités totales :
 
 $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
@@ -176,7 +196,7 @@ $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
   $$P(\text{rebut}) = 0{,}012 + 0{,}020 = 0{,}032$$
 
-- **Interprétation.** Un rebut sur 31 environ, toutes machines confondues.
+- **Interprétation.** En moyenne, un rebut pour 31 pièces environ, toutes machines confondues.
 
 ![Arbre pondéré : machine A (0,6) puis conforme (0,98) ou rebut (0,02), machine B (0,4) puis conforme (0,95) ou rebut (0,05) ; produits 0,588, 0,012, 0,380 et 0,020 ; P(rebut) = 0,012 + 0,020 = 0,032](img/bin-arbre.svg)
 
@@ -194,7 +214,7 @@ $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
 ::: demonstration La probabilité conditionnelle et les probabilités totales
 
-**Données.** $N$ pièces de même chance ; $b$ pièces réalisent $B$, avec $b \neq 0$ ; $c$ pièces réalisent $A$ et $B$ à la fois.
+**Données.** $N$ pièces de même chance ; $b$ pièces réalisent $B$, avec $b$ différent de 0 et de $N$ ; $c$ pièces réalisent $A$ et $B$ à la fois.
 
 **On cherche.** Les formules de $P_B(A)$, de $P(A \cap B)$ et de $P(A)$.
 
@@ -220,7 +240,7 @@ On remplace chaque terme par le produit des branches :
 
 $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
-**Conclusion.** On multiplie le long d'un chemin et on additionne les chemins différents. Toutes ces probabilités sont des nombres sans unité.
+**Conclusion.** On multiplie le long d'un chemin et on additionne les chemins différents. Toutes ces probabilités sont des nombres sans unité. Quand les pièces n'ont pas toutes la même chance, la première formule sert de définition, et les étapes 3 et 4 restent vraies.
 
 **Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, première partie, « Probabilités conditionnelles »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
 
@@ -228,7 +248,13 @@ $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
 ## Répétition d'épreuves indépendantes
 
-Quand on répète $n$ fois, de façon indépendante, une épreuve de Bernoulli de paramètre $p$, chaque chemin de l'arbre a pour probabilité le produit de ses branches. En particulier, le chemin « aucun succès » a pour probabilité :
+Deux événements $A$ et $B$ sont **indépendants** quand la probabilité que les deux se réalisent est le produit de leurs probabilités :
+
+$$P(A \cap B) = P(A) \times P(B)$$
+
+Si $P(B) \neq 0$, cela revient à dire que $P_B(A) = P(A)$ : savoir que $B$ est réalisé ne change rien pour $A$. Dans l'atelier, « machine B » et « rebut » ne sont pas indépendants : le rebut passe de 3,2 % à 5 %.
+
+On répète maintenant $n$ fois la même épreuve de Bernoulli, de probabilité de succès $p$, de façon indépendante. Chaque chemin de l'arbre a pour probabilité le produit des probabilités de ses branches. En particulier, le chemin « aucun succès » a pour probabilité :
 
 $$P(X = 0) = (1 - p)^n$$
 
@@ -237,6 +263,8 @@ et, par l'événement contraire :
 $$P(X \geq 1) = 1 - (1 - p)^n$$
 
 L'**espérance** de $X$ est la moyenne de ses valeurs pondérées par leurs probabilités, $E(X) = 0 \times P(X = 0) + 1 \times P(X = 1) + \cdots$ : c'est le nombre moyen de succès.
+
+Attention aux petits lots. Si l'on ne remet pas la pièce prélevée, le lot change un peu à chaque tirage : les épreuves ne sont plus tout à fait indépendantes. Quand le lot est bien plus grand que l'échantillon, cet effet est négligeable.
 
 ::: demonstration Aucun succès, puis au moins un succès
 
@@ -248,7 +276,7 @@ L'**espérance** de $X$ est la moyenne de ses valeurs pondérées par leurs prob
 
 **Étape 1, une épreuve.** L'échec est le contraire du succès. Sa probabilité est $1 - p$.
 
-**Étape 2, le chemin sans succès.** Les épreuves sont indépendantes : les branches portent toujours la même probabilité. Le chemin « $n$ échecs » est un produit de $n$ facteurs égaux :
+**Étape 2, le chemin sans succès.** Les épreuves sont identiques et indépendantes : la branche « échec » porte toujours la même probabilité, $1 - p$. Le chemin « $n$ échecs » est un produit de $n$ facteurs égaux :
 
 $$P(X = 0) = (1 - p) \times (1 - p) \times \cdots \times (1 - p) = (1 - p)^n$$
 
@@ -264,7 +292,7 @@ $$P(X \geq 1) = 1 - P(X = 0) = 1 - (1 - p)^n$$
 
 ## Approfondissement : la loi binomiale (classe de terminale)
 
-On répète $n$ fois, de façon indépendante, une épreuve qui réussit avec la probabilité $p$. Le nombre de succès $X$ suit la loi binomiale $\mathcal{B}(n \,; p)$ :
+On répète $n$ fois, de façon indépendante, une épreuve qui réussit avec la probabilité $p$. Le nombre de succès $X$ suit la **loi binomiale** $\mathcal{B}(n \,; p)$. Le **coefficient binomial** $\binom{n}{k}$, lu « $k$ parmi $n$ », compte les chemins qui ont $k$ succès :
 
 $$P(X = k) = \binom{n}{k}\, p^k\, (1-p)^{n-k}$$
 
@@ -293,7 +321,7 @@ $$E(X) = np \qquad \sigma(X) = \sqrt{np(1-p)}$$
 
   $$\sigma = \sqrt{10 \times 0{,}2 \times 0{,}8} = \sqrt{1{,}6} \approx 1{,}26$$
 
-- **Résultat.** Le bâton le plus haut est en $k = 2$ (≈ 0,302), à l'espérance. La bande de $E - \sigma$ à $E + \sigma$ (de ≈ 0,74 à ≈ 3,26) contient les bâtons 1, 2 et 3, soit ≈ 0,772 de la probabilité.
+- **Résultat.** Le bâton le plus haut est en $k = 2$ (≈ 0,302), à l'espérance. La bande de $E - \sigma$ à $E + \sigma$ (de ≈ 0,74 à ≈ 3,26) contient les bâtons 1, 2 et 3, soit ≈ 0,77 de la probabilité.
 - **Interprétation.** Environ trois échantillons sur quatre contiennent 1 à 3 pièces défectueuses.
 
 ![Diagramme en bâtons de la loi B(10 ; 0,2) : ≈ 0,107, 0,268, 0,302, 0,201, 0,088, 0,026, 0,006 pour k = 0 à 6 ; espérance 2 en pointillé violet ; bande E ± σ de ≈ 0,74 à ≈ 3,26](img/bin-loi.svg)
@@ -312,7 +340,7 @@ $$p^k\,(1 - p)^{n - k}$$
 
 **Étape 2, le nombre de chemins.** Choisir un chemin, c'est choisir les $k$ places des succès parmi les $n$ épreuves. Ce nombre est noté $\binom{n}{k}$.
 
-**Étape 3, additionner.** Les chemins sont incompatibles deux à deux et ont tous la même probabilité. On multiplie :
+**Étape 3, additionner.** Les chemins sont incompatibles deux à deux et ont tous la même probabilité. On multiplie donc la probabilité d'un chemin par leur nombre :
 
 $$P(X = k) = \binom{n}{k}\,p^k\,(1 - p)^{n - k}$$
 
@@ -354,13 +382,15 @@ $$\sigma(X) = \sqrt{n\,p(1 - p)}$$
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $P_B(A)$ | probabilité de $A$ **sachant** $B$ | taux de rebut de la machine B |
+| $\bar{B}$ | contraire de $B$ | la pièce ne vient pas de B |
 | $A \cap B$ | $A$ et $B$ à la fois | la pièce vient de B **et** c'est un rebut |
 | $n$ | nombre de tirages | taille de l'échantillon contrôlé |
 | $p$ | probabilité de succès à chaque tirage | taux de défectueux du lot |
-| $k$ | nombre de succès comptés | défectueuses trouvées |
+| $k$ | une valeur possible de $X$ | 0, 1, 2… défectueuses trouvées |
+| $X$ | nombre de succès, une variable aléatoire | nombre de défectueuses de l'échantillon |
 | $\binom{n}{k}$ | nombre de façons de placer $k$ succès parmi $n$ (terminale) | $\binom{5}{2} = 10$ |
 | $E(X)$ | espérance : nombre moyen de succès ($np$ pour la loi binomiale) | défectueuses attendues par échantillon |
 
@@ -379,7 +409,7 @@ Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage.
 
 - **Loi normale.** Quand $n$ devient grand, les bâtons de la binomiale dessinent une cloche : c'est la [loi normale](loi-normale-echantillonnage.md), au BUT.
 - **Estimation.** [L'estimation](estimation-tests-hypothese.md) utilise la binomiale pour juger un taux de défectueux.
-- **MSP.** La [MSP](msp-capabilite.md) s'en sert pour les cartes de contrôle par attributs.
+- **MSP.** La [maîtrise statistique des procédés](msp-capabilite.md) surveille une machine en continu, avec des échantillons réguliers.
 
 # Exemple travaillé
 
@@ -387,9 +417,9 @@ Les [probabilités simples](probabilites-simples.md) décrivaient **un** tirage.
 
 **Étape 1, reconnaître la situation.** On répète 5 fois la même épreuve de Bernoulli (la pièce est-elle défectueuse ?), de façon indépendante, avec la même probabilité 0,02. $X$ compte les défectueuses (en terminale, on dira que $X$ suit la loi binomiale $\mathcal{B}(5 \,; 0{,}02)$).
 
-**Étape 2, compter les chemins.** La pièce défectueuse peut être la 1re, la 2e… ou la 5e : il y a 5 chemins de l'arbre avec exactement un succès.
+**Étape 2, compter les chemins.** La pièce défectueuse peut être la 1re, la 2e… ou la 5e. Il y a donc 5 chemins avec exactement un succès. On les compte sans dessiner l'arbre, qui aurait 32 chemins.
 
-**Étape 3, calculer.** Chaque façon a la probabilité $0{,}02 \times 0{,}98^4$, avec $0{,}98^4 \approx 0{,}9224$ :
+**Étape 3, calculer.** Chaque chemin a la probabilité $0{,}02 \times 0{,}98^4$, avec $0{,}98^4 \approx 0{,}9224$ :
 
 $$P(X = 1) = 5 \times 0{,}02 \times 0{,}98^4$$
 
@@ -399,14 +429,15 @@ $$P(X = 1) \approx 5 \times 0{,}02 \times 0{,}9224 \approx 0{,}092$$
 
 $$E(X) = 5 \times 0{,}02 = 0{,}1$$
 
-En moyenne, 0,1 défectueuse par échantillon de 5 : sur 100 échantillons, on en trouvera une dizaine en tout.
+En moyenne, on trouve 0,1 défectueuse par échantillon de 5. Pour 100 échantillons, cela fait une dizaine de défectueuses en tout.
 
 ```python run
 from math import comb
 n, p = 5, 0.02
 for k in range(n + 1):
-    print(f"P(X = {k}) = {comb(n, k) * p**k * (1 - p)**(n - k):.6f}")
-print(f"E(X) = {n * p}")
+    probability = comb(n, k) * p**k * (1 - p)**(n - k)
+    print(f"P(X = {k}) ≈ {probability:.7f}".replace(".", ","))
+print(f"E(X) = {n * p:.1f}".replace(".", ","))
 ```
 
 ![1. Loi B(5 ; 0,02) : bâton de ≈ 0,904 en k = 0, ≈ 0,092 en k = 1 (en rouge), les autres invisibles. 2. Zoom sur k = 1 à 3 jusqu'à 0,1 : ≈ 0,0922, ≈ 0,0038 et ≈ 0,00008](img/bin-graphe-ex.svg)
@@ -416,23 +447,39 @@ print(f"E(X) = {n * p}")
 - **Bâton $k = 0$.** Il vaut ≈ 0,904 et écrase tous les autres : 9 échantillons sur 10 ne contiennent aucune défectueuse.
 - **Zoom.** Il agrandit la zone de $k = 1$ à 3 : le bâton rouge, ≈ 0,0922, est la réponse.
 - **Bâtons suivants.** $k = 2$ ne vaut que ≈ 0,0038 ; $k = 3$ (≈ 0,00008) est presque invisible même au zoom.
-- **Interprétation.** Trouver une défectueuse arrive environ une fois sur onze.
+- **Interprétation.** Trouver exactement une défectueuse arrive environ une fois sur onze.
 
 # Pièges classiques
 
-> **Piège classique** : additionner le long d'une branche au lieu de multiplier. La probabilité d'un **chemin** (machine A **puis** rebut) est un produit, $P(A) \times P_A(\text{rebut})$. On n'additionne qu'entre chemins **différents** qui mènent au même résultat.
-
-> **Piège n°2** : confondre $P_B(A)$ et $P_A(B)$. Le taux de rebut de B, $P_B(\text{rebut}) = 0{,}05$, n'est pas la part de B dans les rebuts, $P_{\text{rebut}}(B) = 0{,}625$. La lettre en indice est ce que l'on **sait**.
-
-> **Piège n°3** : confondre « exactement un » et « au moins un ». Au moins une défectueuse se calcule par le contraire :
+> **Piège classique** : additionner le long d'un chemin.
 >
-> $$P(X \geq 1) = 1 - 0{,}98^5 \approx 0{,}096$$
+> - **Copie fautive.** « La pièce vient de A, puis c'est un rebut : $0{,}6 + 0{,}02 = 0{,}62$. »
+> - **Diagnostic.** Un rebut de A serait plus fréquent qu'une pièce de A : c'est impossible.
+> - **Correction.** Le long d'un chemin, on multiplie : $0{,}6 \times 0{,}02 = 0{,}012$. On n'additionne que des chemins différents.
+
+> **Piège n°2** : confondre $P_B(A)$ et $P_A(B)$.
 >
-> C'est un peu plus que $P(X = 1) \approx 0{,}092$ : la différence vient des cas à 2, 3, 4 ou 5 défectueuses. Ces calculs supposent des tirages **indépendants** de même $p$, ce que ne vérifie pas exactement un prélèvement sans remise dans un petit lot.
+> - **Copie fautive.** « B a 5 % de rebut, donc un rebut a 5 % de chances de venir de B. »
+> - **Diagnostic.** La lettre en indice est ce que l'on **sait**. Ici, on sait que la pièce est un rebut.
+> - **Correction.** $P_B(\text{rebut}) = 0{,}05$, mais $P_{\text{rebut}}(B) = 0{,}625$.
 
-> **Piège n°4** : oublier le coefficient binomial. Pour exactement une défectueuse parmi 10, le produit $0{,}04 \times 0{,}96^9 \approx 0{,}028$ est la probabilité d'un seul chemin. La pièce défectueuse peut être à 10 places différentes : la bonne réponse est environ 0,277.
+> **Piège n°3** : confondre « exactement un » et « au moins un ».
+>
+> - **Copie fautive.** « Au moins une défectueuse parmi 5, avec $p = 0{,}02$ : environ 0,092. »
+> - **Diagnostic.** Ce nombre est $P(X = 1)$. Il oublie les cas à 2, 3, 4 ou 5 défectueuses.
+> - **Correction.** On passe par le contraire : $P(X \geq 1) = 1 - 0{,}98^5 \approx 0{,}096$.
 
-> **Piège n°5** : prendre l'espérance pour le résultat le plus sûr. Avec $n = 10$ et $p = 0{,}2$, l'espérance vaut 2. Pourtant, on ne trouve exactement 2 défectueuses que dans 30 % des échantillons environ. L'espérance est une moyenne sur un grand nombre d'échantillons.
+> **Piège n°4** : oublier de compter les chemins.
+>
+> - **Copie fautive.** « Une seule défectueuse parmi 10, avec $p = 0{,}04$ : $0{,}04 \times 0{,}96^9 \approx 0{,}0277$. »
+> - **Diagnostic.** C'est la probabilité d'un seul chemin. La défectueuse peut être à 10 places.
+> - **Correction.** $P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$.
+
+> **Piège n°5** : prendre l'espérance pour un résultat sûr.
+>
+> - **Copie fautive.** « Avec $n = 10$ et $p = 0{,}2$, l'espérance vaut 2 : je trouverai 2 défectueuses. »
+> - **Diagnostic.** L'espérance est une moyenne sur un grand nombre d'échantillons.
+> - **Correction.** On ne trouve exactement 2 défectueuses que dans 30 % des échantillons environ.
 
 # Exercices corrigés
 
@@ -452,7 +499,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 1. **Probabilités simples.** $P(A) = 180 / 300 = 0{,}6$ et $P(A \cap D) = 9 / 300 = 0{,}03$.
 2. **Probabilités conditionnelles.** $P_A(D) = 0{,}03 / 0{,}6 = 0{,}05$ : c'est aussi $9 / 180$. Pour l'aluminium, $3 / 120 = 0{,}025$.
-3. **Comparaison.** L'acier : 5 % de défauts, deux fois plus que l'aluminium, qui en a 2,5 %.
+3. **Comparaison.** L'acier : 5 % de défauts, c'est le double de l'aluminium, qui en a 2,5 %.
 
 ::: demonstration
 
@@ -480,11 +527,11 @@ $$\frac{0{,}03}{0{,}6} = 0{,}05$$
 
 C'est la proportion de défectueuses parmi les pièces en acier : $9 / 180 = 0{,}05$.
 
-**Étape 4, l'aluminium en nombres.** Les pièces en aluminium représentent 0,4 de la production, et $3 / 300 = 0{,}01$ :
+**Étape 4, l'aluminium en nombres.** Les pièces en aluminium forment 0,4 du bac, et $3 / 300 = 0{,}01$ :
 
 $$\frac{0{,}01}{0{,}4} = 0{,}025$$
 
-**Conclusion.** $P(A) = 0{,}6$, $P(A \cap D) = 0{,}03$, $P_A(D) = 0{,}05$ et $P_{\bar{A}}(D) = 0{,}025$ : l'acier a deux fois plus de défauts, en proportion.
+**Conclusion.** $P(A) = 0{,}6$, $P(A \cap D) = 0{,}03$, $P_A(D) = 0{,}05$ et $P_{\bar{A}}(D) = 0{,}025$ : la proportion de défauts de l'acier est le double de celle de l'aluminium.
 
 :::
 
@@ -497,7 +544,8 @@ ALU, ALU_DEFECTIVE = 120, 3
 
 
 def fr(value, digits=3):
-    return f"{float(value):.{digits}f}".rstrip("0").rstrip(".").replace(".", ",")
+    text = f"{float(value):.{digits}f}".rstrip("0").rstrip(".")
+    return text.replace(".", ",")
 
 p_steel = Fraction(STEEL, TOTAL)
 p_steel_and_d = Fraction(STEEL_DEFECTIVE, TOTAL)
@@ -520,7 +568,7 @@ print(f"rapport acier / aluminium : {fr(p_d_given_steel / p_d_given_alu)}")
 
 **Difficulté : 2/5**
 
-L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fait 40 % avec 5 % de rebut.
+Un tour est une machine qui usine des pièces en les faisant tourner. L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fait 40 % avec 5 % de rebut.
 
 1. Quelle est la probabilité qu'une pièce prise au hasard soit un rebut ?
 2. On trouve un rebut. Quelle est la probabilité qu'il vienne de T2 ?
@@ -535,7 +583,7 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
 
    $$P_{\text{rebut}}(\text{T2}) = \frac{P(\text{T2} \cap \text{rebut})}{P(\text{rebut})} = \frac{0{,}020}{0{,}038} \approx 0{,}53$$
 
-   T2 ne fait que 40 % des pièces, mais elle produit **plus de la moitié des rebuts** : c'est elle qu'il faut régler en premier.
+   T2 ne fait que 40 % des pièces, mais il produit **plus de la moitié des rebuts**. Son taux de rebut est aussi le plus élevé : on commence par régler ce tour.
 
 ::: demonstration
 
@@ -586,7 +634,7 @@ print(f"P_R(T2) ≈ {round(p_t2_given_reject, 2)}".replace(".", ","))
 
 **Difficulté : 3/5**
 
-Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
+Dans une grande production, chaque pièce est défectueuse avec la probabilité 0,02, indépendamment des autres. On prélève $n$ pièces, et $X$ est le nombre de défectueuses.
 
 1. Exprimer la probabilité de trouver au moins une défectueuse en fonction de $n$. La calculer pour $n = 5$.
 2. Combien de pièces faut-il prélever pour avoir au moins une chance sur deux d'en trouver une ?
@@ -599,11 +647,11 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
    Pour $n = 5$ : $1 - 0{,}98^5 \approx 1 - 0{,}904 = 0{,}096$.
 
-2. **Une chance sur deux.** On cherche le plus petit $n$ tel que $1 - 0{,}98^n \geq 0{,}5$. On essaie autour de 35 :
+2. **Une chance sur deux.** On cherche le plus petit $n$ tel que $1 - 0{,}98^n \geq 0{,}5$. Cette probabilité augmente avec $n$. On essaie des valeurs à la calculatrice :
 
    $$1 - 0{,}98^{34} \approx 0{,}497 \qquad 1 - 0{,}98^{35} \approx 0{,}507$$
 
-   Il faut prélever **35 pièces**. Avec 5 pièces, on ne détecte une production à 2 % qu'une fois sur dix.
+   Il faut prélever **35 pièces**. Avec 5 pièces seulement, on ne trouve un défaut qu'une fois sur dix environ.
 
 ::: demonstration
 
@@ -660,14 +708,15 @@ while p_at_least_one(n) < TARGET:
     n = n + 1
 print(f"n = 5 : {round(p_at_least_one(5), 3)}".replace(".", ","))
 print("premier n :", n)
-print(f"{round(p_at_least_one(n - 1), 3)} puis {round(p_at_least_one(n), 3)}".replace(".", ","))
+before, after = p_at_least_one(n - 1), p_at_least_one(n)
+print(f"{before:.3f} puis {after:.3f}".replace(".", ","))
 ```
 
 ![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : ≈ 0,096 pour 5 pièces, ≈ 0,497 pour 34, ≈ 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Points.** Chaque point est un nombre entier de pièces, de 5 en 5.
+- **Points.** Chaque point bleu est un nombre entier de pièces, de 5 en 5. Les pointillés guident l'œil.
 - **Courbe.** Elle monte de plus en plus lentement : les premières pièces prélevées apportent le plus.
 - **Interprétation.** La droite rouge à 0,5 est franchie entre 34 pièces (≈ 0,497) et 35 pièces (≈ 0,507).
 
@@ -675,18 +724,20 @@ print(f"{round(p_at_least_one(n - 1), 3)} puis {round(p_at_least_one(n), 3)}".re
 
 **Difficulté : 3/5**
 
-**Énoncé.** Sur une ligne d'usinage, 94 % des pièces sont conformes, 5 % doivent être retouchées et 1 % partent au rebut. Une retouche coûte 4 € et un rebut 30 €. On note $C$ le coût de non-qualité d'une pièce prise au hasard, en euros.
+**Énoncé.** Sur une ligne d'usinage, 94 % des pièces sont conformes, 5 % doivent être retouchées et 1 % partent au rebut. Une retouche coûte 4 € et un rebut 30 €. Une pièce conforme ne coûte rien de plus.
+
+On note $C$ le **coût de non-qualité** d'une pièce prise au hasard, en euros : c'est l'argent perdu à cause des défauts.
 
 1. Donner la loi de probabilité de $C$.
 2. Calculer l'espérance $E(C)$ et l'interpréter.
-3. La ligne produit 2 000 pièces par semaine. Quel budget de non-qualité prévoir ?
-4. Une amélioration divise par deux la part de rebut, qui passe en retouche. Que devient $E(C)$ ?
+3. La ligne produit 2 000 pièces par semaine. Quel coût de non-qualité prévoir, en moyenne ?
+4. Grâce à une amélioration, la moitié des pièces mises au rebut peut être sauvée par une retouche. Que devient $E(C)$ ?
 
 **Solution**
 
 1. **Loi.** $C$ prend la valeur 0 avec la probabilité 0,94, la valeur 4 avec 0,05 et la valeur 30 avec 0,01.
 2. **Espérance.** $E(C) = 0 \times 0{,}94 + 4 \times 0{,}05 + 30 \times 0{,}01 = 0{,}5$ € : en moyenne, chaque pièce coûte 0,50 € de non-qualité.
-3. **Budget.** $2\,000 \times 0{,}5 = 1\,000$ € par semaine.
+3. **Budget.** $2\,000 \times 0{,}5 = 1\,000$ € par semaine, en moyenne.
 4. **Amélioration.** La loi devient 0 (0,94), 4 (0,055), 30 (0,005), et $E(C) = 0{,}22 + 0{,}15 = 0{,}37$ €.
 
 ::: demonstration
@@ -705,7 +756,7 @@ $$E(C) = 0 \times (1 - p_1 - p_2) + c_1\,p_1 + c_2\,p_2 = c_1\,p_1 + c_2\,p_2$$
 
 $$B = N \times E(C)$$
 
-**Étape 3, l'amélioration.** Une part $\delta$ des pièces passe du rebut à la retouche. Les probabilités deviennent $p_1 + \delta$ et $p_2 - \delta$ :
+**Étape 3, l'amélioration.** Une part $\delta$ (lettre grecque « delta ») des pièces passe du rebut à la retouche. Les probabilités deviennent $p_1 + \delta$ et $p_2 - \delta$, et le nouveau coût s'appelle $C'$ :
 
 $$E(C') = c_1\,(p_1 + \delta) + c_2\,(p_2 - \delta)$$
 
@@ -723,7 +774,7 @@ $$2\,000 \times 0{,}5 = 1\,000 \text{ €}$$
 
 $$4 \times 0{,}055 + 30 \times 0{,}005 = 0{,}22 + 0{,}15 = 0{,}37 \text{ €}$$
 
-**Conclusion.** $E(C) = 0{,}50$ € par pièce, soit 1 000 € par semaine ; après l'amélioration, l'espérance est de 0,37 € par pièce.
+**Conclusion.** $E(C) = 0{,}50$ € par pièce, soit 1 000 € par semaine en moyenne ; après l'amélioration, l'espérance est de 0,37 € par pièce.
 
 :::
 
@@ -741,9 +792,15 @@ def expectation(law):
     return sum(value * prob for value, prob in law.items())
 
 print(f"somme des probabilités : {fr(sum(LAW.values()))}")
-print(f"E(C) = {fr(expectation(LAW))} € ; budget : {fr(PARTS_PER_WEEK * expectation(LAW), 0)} € par semaine")
+mean_cost = expectation(LAW)
+print(f"E(C) = {fr(mean_cost)} €")
+print(f"budget : {fr(PARTS_PER_WEEK * mean_cost, 0)} € par semaine")
 moved = LAW[SCRAP_COST] / 2
-improved = {0: LAW[0], REWORK_COST: LAW[REWORK_COST] + moved, SCRAP_COST: LAW[SCRAP_COST] - moved}
+improved = {
+    0: LAW[0],
+    REWORK_COST: LAW[REWORK_COST] + moved,
+    SCRAP_COST: LAW[SCRAP_COST] - moved,
+}
 print(f"après l'amélioration : E(C) = {fr(expectation(improved))} €")
 ```
 
@@ -768,10 +825,10 @@ print(f"après l'amélioration : E(C) = {fr(expectation(improved))} €")
 
 **Solution**
 
-1. **Arbre.** Premier niveau : $D$ (0,02) et $\bar{D}$ (0,98). Second niveau : $P_D(R) = 0{,}98$ et $P_{\bar{D}}(R) = 0{,}03$.
+1. **Arbre.** Premier niveau : $D$ (0,02) et $\bar{D}$ (0,98). Second niveau : $P_D(R) = 0{,}98$ et $P_{\bar{D}}(R) = 0{,}03$. Les deux 0,98 n'ont pas le même sens : le premier est la part de pièces bonnes, le second mesure l'efficacité du poste.
 2. **Probabilités totales.** $P(R) = 0{,}02 \times 0{,}98 + 0{,}98 \times 0{,}03 = 0{,}0196 + 0{,}0294 = 0{,}049$.
 3. **Remonter à la cause.** $P_R(D) = 0{,}0196 / 0{,}049 = 0{,}4$.
-4. **Décision.** Six pièces rejetées sur dix sont bonnes : il vaut mieux les recontrôler à la main que les jeter.
+4. **Décision.** En moyenne, six pièces rejetées sur dix sont bonnes. Les jeter toutes ferait perdre ces pièces bonnes : un second contrôle permet de les sauver.
 
 ::: demonstration
 
@@ -817,8 +874,10 @@ def fr(value, digits=4):
 path_defective = P_DEFECTIVE * P_REJECT_IF_DEFECTIVE
 path_good = (1 - P_DEFECTIVE) * P_REJECT_IF_GOOD
 p_reject = path_defective + path_good
-print(f"chemins : {fr(path_defective)} et {fr(path_good)} ; P(R) = {fr(p_reject)}")
-print(f"P_R(D) = {fr(path_defective / p_reject)} ; pièces rejetées bonnes : {fr(100 * path_good / p_reject, 1)} %")
+share_good = 100 * path_good / p_reject
+print(f"chemins : {fr(path_defective)} et {fr(path_good)}")
+print(f"P(R) = {fr(p_reject)} ; P_R(D) = {fr(path_defective / p_reject)}")
+print(f"pièces rejetées bonnes : {fr(share_good, 1)} %")
 ```
 
 ![Exercice 5 : arbre du contrôle automatique ; défectueuse D (0,02) puis rejetée (0,98) ou acceptée (0,02) ; bonne (0,98) puis rejetée (0,03) ou acceptée (0,97) ; chemins 0,0196, 0,0004, 0,0294 et 0,9506 ; P(rejet) = 0,0196 + 0,0294 = 0,049](img/bin-capteur.svg)
@@ -826,14 +885,14 @@ print(f"P_R(D) = {fr(path_defective / p_reject)} ; pièces rejetées bonnes : {f
 **Sur le graphe.**
 
 - **Chemins orange.** Les deux façons d'être rejetée : 0,0196 par une vraie défectueuse, 0,0294 par une bonne.
-- **Comparaison.** Le chemin des bonnes rejetées est le plus gros des deux, bien que le capteur ne se trompe que 3 fois sur 100.
-- **Interprétation.** Un rejet ne prouve pas le défaut : sur 49 pièces rejetées, environ 19,6 sont défectueuses et 29,4 sont bonnes, en moyenne.
+- **Comparaison.** Le chemin des bonnes rejetées est le plus gros des deux, bien que le poste ne rejette que 3 pièces bonnes sur 100.
+- **Interprétation.** Un rejet ne prouve pas le défaut : sur 10 000 pièces, 490 sont rejetées en moyenne, dont 196 défectueuses et 294 bonnes.
 
 ## Exercice 6 — Choisir une règle d'acceptation
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un client reçoit des lots de pièces. Un lot normal contient 4 % de défectueuses ; un lot dégradé, 20 %. À chaque livraison, il contrôle un échantillon de 10 pièces, et $X$ est le nombre de défectueuses.
+**Énoncé.** Un client reçoit des lots de pièces. Un lot normal contient 4 % de défectueuses ; un lot dégradé, 20 %. À chaque livraison, il contrôle un échantillon de 10 pièces, et $X$ est le nombre de défectueuses. Les lots sont grands : on admet que les 10 tirages sont indépendants.
 
 1. Pour un lot normal, calculer $P(X = 0)$. Approfondissement (terminale) : quelle loi suit $X$ ? Calculer $P(X = 2)$.
 2. Règle 1 : « on refuse le lot dès qu'une pièce est défectueuse ». Avec quelle probabilité refuse-t-on un lot normal ?
@@ -856,7 +915,7 @@ print(f"P_R(D) = {fr(path_defective / p_reject)} ; pièces rejetées bonnes : {f
 
    $$P(X \geq 1) \approx 1 - 0{,}665 = 0{,}335$$
 
-   **Un lot normal sur trois serait refusé** : des retours coûteux pour des lots acceptables.
+   **Un lot normal sur trois environ serait refusé**, alors qu'il est acceptable.
 
 3. **Règle 2.** On accepte si $X \leq 1$. Il y a 10 chemins avec exactement une défectueuse (elle peut être la 1re, la 2e… ou la 10e), chacun de probabilité $0{,}04 \times 0{,}96^9$. Pour un lot normal :
 
@@ -866,11 +925,11 @@ print(f"P_R(D) = {fr(path_defective / p_reject)} ; pièces rejetées bonnes : {f
 
    On ne refuse un lot normal qu'avec la probabilité $\approx 1 - 0{,}942 = 0{,}058$. Pour un lot dégradé, de la même façon avec 0,2 et 0,8 :
 
-   $$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}107 + 0{,}268 = 0{,}376$$
+   $$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}1074 + 0{,}2684 \approx 0{,}376$$
 
    Un lot dégradé est refusé avec la probabilité $\approx 1 - 0{,}376 = 0{,}624$.
 
-4. **Choix.** La règle 1 refuse trop de bons lots (≈ 33,5 %). La règle 2 n'en refuse que ≈ 5,8 % et arrête encore près de deux lots dégradés sur trois.
+4. **Choix.** La règle 1 refuse trop de bons lots (≈ 33,5 %). La règle 2 n'en refuse que ≈ 5,8 %, et elle arrête encore ≈ 62,4 % des lots dégradés. Elle en laisse donc passer plus d'un sur trois : c'est son point faible, à comparer aux ≈ 10,7 % que la règle 1 laisse passer.
 
 ```python run
 from math import comb
@@ -883,15 +942,20 @@ def binomial(n, p, k):
 
 
 for p in (0.04, 0.20):
-    accept_rule_1 = binomial(SAMPLE_SIZE, p, 0)
-    accept_rule_2 = accept_rule_1 + binomial(SAMPLE_SIZE, p, 1)
-    print(f"p = {p:.2f} : règle 1 accepte {accept_rule_1:.3f}, "
-          f"règle 2 accepte {accept_rule_2:.3f}".replace(".", ","))
+    p0 = binomial(SAMPLE_SIZE, p, 0)
+    p1 = binomial(SAMPLE_SIZE, p, 1)
+    lines = [
+        f"p = {p:.2f} : P(X = 0) ≈ {p0:.4f} ; P(X = 1) ≈ {p1:.4f}",
+        f"  règle 1 : accepte {p0:.3f}, refuse {1 - p0:.3f}",
+        f"  règle 2 : accepte {p0 + p1:.3f}, refuse {1 - p0 - p1:.3f}",
+    ]
+    print("\n".join(lines).replace(".", ","))
+print(f"P(X = 2) ≈ {binomial(SAMPLE_SIZE, 0.04, 2):.3f}".replace(".", ","))
 ```
 
 ::: demonstration
 
-**Données.** Échantillon de 10 pièces indépendantes ; probabilité d'une défectueuse 0,04 (lot normal) ou 0,2 (lot dégradé).
+**Données.** Échantillon de 10 pièces indépendantes ; probabilité d'une défectueuse 0,04 (lot normal) ou 0,20 (lot dégradé).
 
 **On cherche.** Les probabilités de refus des deux règles, et la règle à choisir.
 
@@ -917,21 +981,13 @@ La règle 1 refuse avec la probabilité $1 - 0{,}665 = 0{,}335$. La règle 2 acc
 
 **Étape 4, le lot dégradé en nombres.** La règle 2 l'accepte avec la probabilité :
 
-$$0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}376$$
+$$0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}1074 + 0{,}2684 \approx 0{,}376$$
 
 Elle le refuse donc avec la probabilité 0,624 environ.
 
-**Conclusion.** La règle 1 refuse ≈ 33,5 % des lots normaux ; la règle 2 n'en refuse que ≈ 5,8 % et refuse encore ≈ 62,4 % des lots dégradés : on choisit la règle 2.
+**Conclusion.** La règle 1 refuse ≈ 33,5 % des lots normaux. La règle 2 n'en refuse que ≈ 5,8 %, et elle refuse encore ≈ 62,4 % des lots dégradés. On choisit la règle 2.
 
 :::
-
-```python run
-for p in (0.04, 0.2):
-    p0 = (1 - p) ** 10
-    p1 = 10 * p * (1 - p) ** 9
-    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}".replace(".", ","))
-    print(f"  règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}".replace(".", ","))
-```
 
 ![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (≈ 0,665) et k = 1 (≈ 0,277), acceptés à ≈ 0,942 ; rouges k ≥ 2, refusés à ≈ 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts ≈ 0,107 et ≈ 0,268, acceptés à ≈ 0,376 ; refusés à ≈ 0,624](img/bin-graphe-ex3.svg)
 
@@ -939,10 +995,12 @@ for p in (0.04, 0.2):
 
 - **Couleurs.** En vert, les bâtons $k = 0$ et $k = 1$, que la règle 2 accepte ; en rouge, ceux qu'elle refuse.
 - **Lot normal (à gauche).** Presque toute la probabilité est en vert : ≈ 0,942.
-- **Lot dégradé (à droite).** La cloche s'est décalée vers $k = 2$ ; la plus grande part passe en rouge : ≈ 0,624.
+- **Lot dégradé (à droite).** Les bâtons se sont décalés vers $k = 2$ ; la plus grande part passe en rouge : ≈ 0,624.
 - **Interprétation.** La règle 2 accepte le bon lot et refuse le plus souvent le lot dégradé.
 
-**Décision : on adopte la règle 2 (accepter si au plus 1 défectueuse sur 10) : elle ne refuse que ≈ 5,8 % des lots normaux, contre ≈ 33,5 % avec la règle 1, et refuse encore ≈ 62 % des lots dégradés ; pour arrêter davantage de lots dégradés, il faudra un échantillon plus grand.**
+**Décision : on adopte la règle 2, accepter si l'échantillon contient au plus 1 défectueuse sur 10. Elle ne refuse que ≈ 5,8 % des lots normaux, contre ≈ 33,5 % avec la règle 1.**
+
+Pour arrêter plus de lots dégradés sans refuser plus de lots normaux, il faut un échantillon plus grand. Par exemple, avec 20 pièces et au plus 2 défectueuses, la loi binomiale donne ≈ 4,4 % de lots normaux refusés et ≈ 79,4 % de lots dégradés refusés.
 
 ## Exercice 7 — À quelle cadence régler la presse ? (exercice pivot : production)
 
@@ -954,18 +1012,18 @@ for p in (0.04, 0.2):
 
 **Rappel.** La [dérivation](../fil-1-linearite/derivation-vitesse.md) : la dérivée de $a\,v^2 + b\,v$ est $2a\,v + b$ ; si elle passe du signe + au signe − en $v_0$, la fonction atteint un maximum en $v_0$.
 
-**Rappel.** Les [polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) : la parabole de $a\,v^2 + b\,v + c$, avec $a < 0$, a son sommet en $v = -b / (2a)$.
+**Rappel.** Les [polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) : la parabole de $a\,v^2 + b\,v + c$, avec $a < 0$, a son sommet en $v = -b / (2a)$. C'est un moyen de contrôler le résultat.
 
 1. On note $G$ le gain apporté par une pièce. Donner la loi de $G$ et montrer que $E(G) = 0{,}40 - 0{,}004\,v$.
-2. En déduire que le gain moyen par minute vaut $g(v) = 0{,}40\,v - 0{,}004\,v^2$. Calculer $g(70)$.
+2. En déduire que le gain moyen par minute, en euros, vaut $g(v) = 0{,}40\,v - 0{,}004\,v^2$. Calculer $g(70)$.
 3. Étudier les variations de $g$ sur $[0 \,; 100]$ et trouver la cadence qui maximise le gain moyen.
 4. À cette cadence, quelle est la probabilité qu'un échantillon de 4 pièces contienne au moins une pièce défectueuse ?
 
 **Solution**
 
 1. **Loi de $G$.** $G = 0{,}40$ avec la probabilité $1 - 0{,}002\,v$ et $G = -1{,}60$ avec la probabilité $0{,}002\,v$. Donc $E(G) = 0{,}40 (1 - 0{,}002\,v) - 1{,}60 \times 0{,}002\,v = 0{,}40 - 0{,}004\,v$.
-2. **Gain par minute.** On produit $v$ pièces : $g(v) = v\,E(G) = 0{,}40\,v - 0{,}004\,v^2$. À 70 pièces par minute, $g(70) = 28 - 19{,}6 = 8{,}4$ €.
-3. **Maximum.** $g'(v) = 0{,}40 - 0{,}008\,v$ s'annule en $v = 50$, positive avant et négative après : $g(50) = 20 - 10 = 10$ € par minute.
+2. **Gain par minute.** On produit $v$ pièces : $g(v) = v\,E(G) = 0{,}40\,v - 0{,}004\,v^2$. À 70 pièces par minute, $g(70) = 28 - 19{,}6 = 8{,}4$ € par minute.
+3. **Maximum.** $g'(v) = 0{,}40 - 0{,}008\,v$ s'annule en $v = 50$. Elle est positive avant et négative après : $g$ augmente sur $[0 \,; 50]$, puis diminue sur $[50 \,; 100]$. Le maximum vaut $g(50) = 20 - 10 = 10$ € par minute.
 4. **Échantillon.** À $v = 50$, $q = 0{,}1$. La probabilité d'au moins une défectueuse parmi 4 vaut $1 - 0{,}9^4 \approx 0{,}344$.
 
 ::: demonstration
@@ -976,28 +1034,28 @@ for p in (0.04, 0.2):
 
 **Raisonnement.** Démonstration directe : espérance d'une variable à deux valeurs, étude du signe de la dérivée, puis événement contraire sur les pièces de l'échantillon.
 
-**Étape 1, l'espérance de $G$.** On note $a$ le gain d'une pièce bonne, $b$ la perte d'une défectueuse et $q = k\,v$ la probabilité d'une défectueuse :
+**Étape 1, l'espérance de $G$.** On note $m$ le gain d'une pièce bonne, $d$ la perte d'une défectueuse et $q = s\,v$ la probabilité d'une défectueuse, avec $s = 0{,}002$ :
 
-$$E(G) = a\,(1 - k\,v) - b\,k\,v = a - (a + b)\,k\,v$$
+$$E(G) = m\,(1 - s\,v) - d\,s\,v = m - (m + d)\,s\,v$$
 
 **Étape 2, le gain par minute.** On produit $v$ pièces par minute, et chacune apporte en moyenne $E(G)$ :
 
-$$g(v) = v \times E(G) = a\,v - (a + b)\,k\,v^2$$
+$$g(v) = v \times E(G) = m\,v - (m + d)\,s\,v^2$$
 
 **Étape 3, la meilleure cadence.** On cherche où la dérivée change de signe.
 
 :::: calcul La cadence qui annule la dérivée
 - [3] On dérive le polynôme $g$ :
 
-  $$g'(v) = a - 2\,(a + b)\,k\,v$$
+  $$g'(v) = m - 2\,(m + d)\,s\,v$$
 
 - [4] La dérivée s'annule quand :
 
-  $$2\,(a + b)\,k\,v = a$$
+  $$2\,(m + d)\,s\,v = m$$
 
-- [1] On divise par $2\,(a + b)\,k$, qui est positif :
+- [1] On divise par $2\,(m + d)\,s$, qui est positif :
 
-  $$v = \frac{a}{2\,(a + b)\,k}$$
+  $$v = \frac{m}{2\,(m + d)\,s}$$
 
 ::::
 
@@ -1009,7 +1067,7 @@ $$P(X \geq 1) = 1 - (1 - q)^n$$
 
 **Étape 5, les fonctions en nombres.** Le coefficient de $v$ vaut $(0{,}40 + 1{,}60) \times 0{,}002 = 0{,}004$. Donc $E(G) = 0{,}40 - 0{,}004\,v$ et $g(v) = 0{,}40\,v - 0{,}004\,v^2$. À 70 pièces par minute :
 
-$$0{,}40 \times 70 - 0{,}004 \times 4\,900 = 28 - 19{,}6 = 8{,}4 \text{ €}$$
+$$0{,}40 \times 70 - 0{,}004 \times 4\,900 = 28 - 19{,}6 = 8{,}4 \text{ € par minute}$$
 
 **Étape 6, la meilleure cadence en nombres.**
 
@@ -1017,7 +1075,7 @@ $$\frac{0{,}40}{2 \times 0{,}004} = 50 \text{ pièces par minute}$$
 
 Le gain à cette cadence vaut :
 
-$$0{,}40 \times 50 - 0{,}004 \times 2\,500 = 20 - 10 = 10 \text{ €}$$
+$$0{,}40 \times 50 - 0{,}004 \times 2\,500 = 20 - 10 = 10 \text{ € par minute}$$
 
 **Étape 7, l'échantillon en nombres.** À 50 pièces par minute, une pièce est défectueuse avec la probabilité $0{,}002 \times 50 = 0{,}1$ :
 
@@ -1046,53 +1104,82 @@ def gain_per_minute(v):
 best = max(range(0, 101), key=gain_per_minute)
 print(f"g(70) = {fr(gain_per_minute(CURRENT_SPEED))} €/min")
 print(f"maximum : g({best}) = {fr(gain_per_minute(best))} €/min")
-print(f"gain en plus : {fr(60 * (gain_per_minute(best) - gain_per_minute(CURRENT_SPEED)), 0)} € par heure")
+extra = gain_per_minute(best) - gain_per_minute(CURRENT_SPEED)
+print(f"gain en plus : {fr(60 * extra, 0)} € par heure")
+for v in (CURRENT_SPEED, best):
+    good_parts = v * (1 - DEFECT_SLOPE * v)
+    print(f"v = {v} : {fr(good_parts, 1)} pièces bonnes par minute")
 q_best = DEFECT_SLOPE * best
-print(f"q = {fr(q_best, 1)} ; au moins une défectueuse sur {SAMPLE} : {fr(1 - (1 - q_best) ** SAMPLE, 4)}")
+at_least_one = 1 - (1 - q_best) ** SAMPLE
+print(f"q = {fr(q_best, 1)}")
+print(f"au moins une défectueuse sur {SAMPLE} : {fr(at_least_one, 4)}")
 ```
 
 ![Exercice 7 : gain moyen par minute g(v) = 0,40 v − 0,004 v², en euros, pour une cadence v de 0 à 100 pièces par minute ; la parabole culmine à 10 €/min pour v = 50 ; à la cadence actuelle v = 70, g = 8,4 €/min ; g s'annule en v = 100](img/bin-presse-graphe.svg)
 
 **Sur le graphe.**
 
-- **Parabole bleue.** Le gain moyen par minute, tracé à partir de $g(v)$ : nul à l'arrêt, nul aussi à 100 pièces par minute, où les pertes mangent tout.
+- **Parabole bleue.** Le gain moyen par minute, tracé à partir de $g(v)$ : nul à l'arrêt, et nul à 100 pièces par minute, où les pertes annulent les gains.
 - **Point vert.** Le sommet, en $v = 50$ : 10 € par minute.
 - **Point orange.** La cadence actuelle, 70 pièces par minute, ne donne que 8,4 € par minute.
-- **Interprétation.** Aller plus vite produit plus de pièces, mais au-delà de 50 pièces par minute, les défectueuses coûtent plus que ce que rapportent les pièces en plus.
+- **Interprétation.** Au-delà de 50 pièces par minute, les défectueuses en plus coûtent davantage que ce que rapportent les bonnes en plus.
 
-**Décision : on règle la presse à 50 pièces par minute au lieu de 70 ; le gain moyen passe de 8,4 € à 10 € par minute, soit 96 € de plus par heure.**
+**Décision : on règle la presse à 50 pièces par minute au lieu de 70. Le gain moyen passe de 8,4 € à 10 € par minute, soit 96 € de plus par heure.**
+
+Un point reste à vérifier avec les commandes. À 50 pièces par minute, la presse sort 45 pièces bonnes par minute, contre 60,2 à la cadence 70 : le réglage convient si 45 suffisent.
 
 # Ce qu'il faut retenir
 
-- Arbre pondéré : on multiplie le long d'une branche, on additionne les chemins.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. La machine A fait 70 % des pièces, avec 1 % de rebut. La machine B fait 30 % des pièces, avec 4 % de rebut. Quelle est la probabilité qu'une pièce soit un rebut ?
+2. Dans le même atelier, on trouve un rebut. Quelle est la probabilité qu'il vienne de B ?
+3. On prélève 3 pièces, indépendantes. Chacune est défectueuse avec la probabilité 0,1. Quelle est la probabilité d'en trouver au moins une défectueuse ?
+4. Une pièce ne coûte rien de plus 9 fois sur 10. Elle coûte 10 € avec la probabilité 0,08 et 50 € avec la probabilité 0,02. Quelle est l'espérance de ce coût ?
+5. Cette question vient du cours sur les probabilités simples. Un lot de 50 pièces contient 3 défectueuses. On prend une pièce au hasard : quelle est la probabilité qu'elle soit bonne ?
+
+**Solution**
+
+1. **0,019.** 0,7 fois 0,01 donne 0,007, et 0,3 fois 0,04 donne 0,012 : on additionne les deux chemins. À revoir : [L'arbre pondéré](#l-arbre-pondere).
+2. **Environ 0,63.** On divise le chemin de B, 0,012, par le total, 0,019. À revoir : [Remonter à la cause](#remonter-a-la-cause).
+3. **0,271.** La probabilité de n'en trouver aucune est 0,9 au cube, soit 0,729 : on la retire de 1. À revoir : [Répétition d'épreuves indépendantes](#repetition-d-epreuves-independantes).
+4. **1,80 €.** 10 fois 0,08 donne 0,80, et 50 fois 0,02 donne 1. À revoir : [Exercice 4](#exercice-4-le-cout-moyen-de-la-non-qualite).
+5. **0,94.** C'est le contraire de « défectueuse » : 47 pièces bonnes sur 50. À revoir : [Probabilités simples](probabilites-simples.md).
+
+## L'essentiel
+
+- Arbre pondéré : on multiplie le long d'un chemin, on additionne les chemins.
   - $\boldsymbol{P(A \cap B) = P(B) \times P_B(A)}$
   - $\boldsymbol{P(A) = P(B)\,P_B(A) + P(\bar{B})\,P_{\bar{B}}(A)}$
-- Remonter à la cause :
+- Probabilité de $A$ sachant $B$, pour remonter à la cause :
   - $\boldsymbol{P_B(A) = \frac{P(A \cap B)}{P(B)}}$
-- $n$ épreuves indépendantes de probabilité de succès $p$ :
+- Événements indépendants : l'un ne change pas la probabilité de l'autre.
+  - $\boldsymbol{P(A \cap B) = P(A) \times P(B)}$
+- $n$ épreuves indépendantes de probabilité de succès $p$ : aucun succès, puis au moins un, par le contraire.
   - $\boldsymbol{P(X = 0) = (1-p)^n}$
+  - $\boldsymbol{P(X \geq 1) = 1 - (1-p)^n}$
 - En terminale, loi binomiale :
   - $\boldsymbol{P(X = k) = \binom{n}{k}\, p^k (1-p)^{n-k}}$
   - $\boldsymbol{E(X) = np}$
   - $\boldsymbol{\sigma(X) = \sqrt{np(1-p)}}$
-- « Au moins un » : on passe par le contraire.
-  - $\boldsymbol{P(X \geq 1) = 1 - P(X = 0)}$
+- À quoi cela sert : trouver la machine en cause, choisir la taille d'un échantillon, accepter ou refuser un lot.
 - Image mentale : l'arbre pour un parcours, les bâtons pour $n$ tirages.
-- En GMP : diagnostic de machine, taille d'échantillon, règle d'acceptation d'un lot.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Probabilité sachant un événement | $P_A(B) = P(A \cap B) / P(A)$ | Les formules, exercice 1 |
-| Probabilité d'un parcours | $P(B) \times P_B(A)$ | Les formules |
+| Probabilité de $B$ sachant $A$ | $P_A(B) = P(A \cap B) / P(A)$ | Les formules, exercice 1 |
+| Probabilité d'un chemin | produit des probabilités de ses branches | Les formules |
 | Probabilité globale d'un résultat | probabilités totales : somme des chemins | Exercices 2 et 5 |
-| Retrouver la cause | $P_B(A) = \frac{P(A \cap B)}{P(B)}$ | Exercices 2 et 5 |
-| « Exactement $k$ succès » | $\binom{n}{k}p^k(1-p)^{n-k}$ | Exemple travaillé |
-| « Au moins un » | $1 - P(X = 0)$ | Exercices 3 et 7 |
+| Retrouver la cause d'un défaut | chemin de cette cause, divisé par la somme des chemins qui mènent au défaut | Exercices 2 et 5 |
+| « Exactement $k$ succès » sur $n$ | nombre de chemins, fois $p^k(1-p)^{n-k}$ | Exemple travaillé, exercice 6 |
+| « Au moins un succès » sur $n$ | $1 - (1-p)^n$ | Exercices 3, 6 et 7 |
 | Nombre moyen, coût moyen | espérance : valeurs pondérées par leurs probabilités | Les formules, exercices 4 et 7 |
-| Choisir une règle d'acceptation | $P(X \leq c)$ pour un bon et un mauvais lot | Exercice 6 |
-| Régler une cadence | gain moyen $v\,E(G)$, maximum par la dérivée | Exercice 7 |
+| Choisir une règle d'acceptation | probabilité de refuser un bon lot, puis d'accepter un mauvais | Exercice 6 |
+| Régler une cadence $v$ | gain moyen par pièce, fois $v$ ; maximum par la dérivée | Exercice 7 |
 
 # Ressources et liens
 
@@ -1102,10 +1189,10 @@ print(f"q = {fr(q_best, 1)} ; au moins une défectueuse sur {SAMPLE} : {fr(1 - (
 
 ## Vidéos et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Probabilités conditionnelles : tout le cours en vidéo](https://youtu.be/5oBnmZVrOXE)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Le cours : probabilités conditionnelles, première et terminale](https://youtu.be/5oBnmZVrOXE)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une probabilité conditionnelle avec la formule](https://youtu.be/SWmkdKxXf_I)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer les probabilités d'une loi binomiale](https://youtu.be/1gMq2TJwSh0)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une probabilité avec une loi binomiale, terminale](https://youtu.be/1gMq2TJwSh0)
 - [YouTube — probabilités conditionnelles et arbres pondérés](https://www.youtube.com/results?search_query=probabilit%C3%A9s+conditionnelles+arbre+pond%C3%A9r%C3%A9+premi%C3%A8re)
-- [YouTube — loi binomiale, première](https://www.youtube.com/results?search_query=loi+binomiale+premi%C3%A8re+cours)
+- [YouTube — loi binomiale, terminale](https://www.youtube.com/results?search_query=loi+binomiale+terminale+cours)
 - [YouTube — coefficients binomiaux et triangle de Pascal](https://www.youtube.com/results?search_query=coefficient+binomial+triangle+de+pascal)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

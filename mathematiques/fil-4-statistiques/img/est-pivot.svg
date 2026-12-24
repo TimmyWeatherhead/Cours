@@ -22,7 +22,7 @@
 <rect x="744" y="84" width="142" height="84.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815.0" y="132.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">Machine Y</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="190" font-size="14" fill="#374151" text-anchor="middle">50 pièces d'essai</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="218" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">x̄ = 18,012 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="218" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">ȳ = 18,012 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="815" y="242" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">s = 0,006 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="320" font-size="14" fill="#374151" text-anchor="middle">Laquelle est centrée ? Laquelle tient la tolérance ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725" y="320" font-size="14" fill="#374151" text-anchor="middle">Laquelle est décentrée ? Laquelle tient la tolérance ?</text>
 </svg>

@@ -33,5 +33,5 @@
 <line x1="190.0" y1="174.16666666666666" x2="465.0" y2="174.16666666666666" stroke="#6b7280" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="327.5" y="166.2" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">0,025 : 2,08</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="135.0" y="278.3" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Cp ≈ 1,67</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="226.2" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">cote 12 ± 0,02</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="88.0" y="226.2" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">cote 12 ± 0,02</text>
 </svg>

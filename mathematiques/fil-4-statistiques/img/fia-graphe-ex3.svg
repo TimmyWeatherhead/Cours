@@ -49,7 +49,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="262" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">2 000 h : ≈ 0,49 €/h</text>
 <line x1="516.0" y1="310.0" x2="854.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="520.0" y1="314.0" x2="520.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="856" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">T (h)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="856" y="315.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">τ (h)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">coût (€/h)</text>
 <line x1="520.0" y1="307.0" x2="520.0" y2="313.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="328.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
@@ -67,7 +67,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">1,5</text>
 <line x1="517.0" y1="60.0" x2="523.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">2,0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Coût par heure si on change tous les T</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="370" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">C(T) = [500 R(T) + 8 000 F(T)] / ∫₀ᵀ R(t) dt ; sans préventif : 8 000 / 4 465 h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="40" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Coût par heure si on change à l’âge τ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="370" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">C(τ) = [500 R(τ) + 8 000 F(τ)] / aire sous R de 0 à τ ; sans préventif : 8 000 / 4 465 h</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="392" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Le fond de la courbe est plat entre 1 400 et 2 000 h : changer tous les 1 600 h divise le coût par environ 3,8</text>
 </svg>
