@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : la fuite est l&#x27;écart avec la droite</title>
+  <rect x="4.0" y="4.0" width="912.0" height="412.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la fuite est l&#x27;écart avec la droite</text>
+  <polyline points="110.0,80.0 110.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="110.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">8</text>
+  <polyline points="222.0,80.0 222.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="222.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">12</text>
+  <polyline points="334.0,80.0 334.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="334.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">16</text>
+  <polyline points="446.0,80.0 446.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="446.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">20</text>
+  <polyline points="558.0,80.0 558.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="558.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">24</text>
+  <polyline points="670.0,80.0 670.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="670.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">28</text>
+  <polyline points="782.0,80.0 782.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="782.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">32</text>
+  <polyline points="110.0,330.0 782.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="334.0" font-size="12.5" fill="#1f2937" text-anchor="end">6,4</text>
+  <polyline points="110.0,280.0 782.0,280.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="284.0" font-size="12.5" fill="#1f2937" text-anchor="end">6,6</text>
+  <polyline points="110.0,230.0 782.0,230.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="234.0" font-size="12.5" fill="#1f2937" text-anchor="end">6,8</text>
+  <polyline points="110.0,180.0 782.0,180.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="184.0" font-size="12.5" fill="#1f2937" text-anchor="end">7,0</text>
+  <polyline points="110.0,130.0 782.0,130.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="134.0" font-size="12.5" fill="#1f2937" text-anchor="end">7,2</text>
+  <polyline points="110.0,80.0 782.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="102.0" y="84.0" font-size="12.5" fill="#1f2937" text-anchor="end">7,4</text>
+  <polyline points="110.0,330.0 793.0,330.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="802.0,330.0 793.0,334.0 793.0,326.0" fill="#1f2937"/>
+  <polyline points="110.0,330.0 110.0,71.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="110.0,62.0 114.0,71.0 106.0,71.0" fill="#1f2937"/>
+  <text x="772.0" y="372.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">température (°C)</text>
+  <text x="120.0" y="68.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold">pression au manomètre (bar)</text>
+  <polyline points="110.0,261.9 782.0,98.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="222.0,234.6 222.0,280.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="222.0" cy="234.6" r="5" fill="#2563eb"/>
+  <circle cx="222.0" cy="280.0" r="6" fill="#ea580c"/>
+  <text x="234.0" y="296.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">6,60 lu</text>
+  <polyline points="670.0,125.4 670.0,180.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="670.0" cy="125.4" r="5" fill="#2563eb"/>
+  <circle cx="670.0" cy="180.0" r="6" fill="#ea580c"/>
+  <text x="682.0" y="196.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">7,00 lu</text>
+  <circle cx="446.0" cy="180.0" r="6" fill="#7c3aed"/>
+  <text x="456.0" y="202.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">départ : 7,0 à 20 °C</text>
+  <text x="214.0" y="225.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">6,78 attendu</text>
+  <text x="660.0" y="115.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">7,22 attendu</text>
+  <text x="234.0" y="263.5" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="bold">fuite : 0,18 bar</text>
+  <text x="682.0" y="158.5" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="bold">fuite : 0,22</text>
+  <text x="460.0" y="400.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Droite bleue : un réseau étanche suit la température.</text>
+</svg>

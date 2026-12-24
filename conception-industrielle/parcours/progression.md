@@ -3,7 +3,7 @@ titre: Progression en conception industrielle, du besoin à la mise en service
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 18 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 20 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
@@ -54,6 +54,8 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 5 | [Prévention d'un chantier en entreprise](../fil-3-acquisition-et-integration/prevention-chantier.md) | BAC+3 | Préparer l'intervention d'une entreprise extérieure et consigner les énergies |
 | 6 | [Préparer la maintenance d'un moyen neuf](../fil-3-acquisition-et-integration/maintenance-moyen-neuf.md) | BAC+3 | Obtenir le dossier technique, le plan préventif, les pièces et la formation |
 | 7 | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) | BAC+3 | Demander et vérifier le réseau, les comptes, les mises à jour et les sauvegardes |
+| 8 | [Bâtiment, réseaux et protection d'un site](../fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md) | BAC+3 | Demander les études du sol, de l'amiante et de l'incendie, puis relire les épreuves et les plans |
+| 9 | [Démonter, louer et déplacer un moyen](../fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md) | BAC+3 | Écrire un constat, comparer une location et un achat, lever, attacher et remettre en service |
 
 # Par où commencer
 
@@ -68,6 +70,8 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Une entreprise extérieure vient travailler chez nous | [Prévention d'un chantier](../fil-3-acquisition-et-integration/prevention-chantier.md) |
 | Je veux que nos équipes sachent réparer la machine | [Préparer la maintenance](../fil-3-acquisition-et-integration/maintenance-moyen-neuf.md) |
 | La machine sera reliée au réseau | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) |
+| Je pose une machine dans un ancien bâtiment | [Bâtiment, réseaux et protection d'un site](../fil-3-acquisition-et-integration/batiment-reseaux-protection-site.md) |
+| Je dois louer, déménager ou déclarer un sinistre | [Démonter, louer et déplacer un moyen](../fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md) |
 
 # Les liens avec les autres matières
 

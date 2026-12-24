@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="310" viewBox="0 0 920 310" font-family="Arial, Helvetica, sans-serif">
+  <title>Une machine s&#x27;arrête : quatre voies possibles</title>
+  <rect x="4.0" y="4.0" width="912.0" height="302.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une machine s&#x27;arrête : quatre voies possibles</text>
+  <rect x="30.0" y="80.0" width="196.0" height="130.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="128.0" y="123.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">réparer</text>
+  <text x="128.0" y="143.0" font-size="13.5" fill="#1f2937" text-anchor="middle">dommage limité</text>
+  <text x="128.0" y="161.0" font-size="13.5" fill="#1f2937" text-anchor="middle">devis et délai</text>
+  <text x="128.0" y="179.0" font-size="13.5" fill="#1f2937" text-anchor="middle">rapport de panne</text>
+  <rect x="250.0" y="80.0" width="196.0" height="130.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="348.0" y="123.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">louer</text>
+  <text x="348.0" y="143.0" font-size="13.5" fill="#1f2937" text-anchor="middle">besoin court</text>
+  <text x="348.0" y="161.0" font-size="13.5" fill="#1f2937" text-anchor="middle">transport, loyer</text>
+  <text x="348.0" y="179.0" font-size="13.5" fill="#1f2937" text-anchor="middle">contrat de location</text>
+  <rect x="470.0" y="80.0" width="196.0" height="130.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="568.0" y="123.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">déplacer</text>
+  <text x="568.0" y="143.0" font-size="13.5" fill="#1f2937" text-anchor="middle">machine disponible</text>
+  <text x="568.0" y="161.0" font-size="13.5" fill="#1f2937" text-anchor="middle">ailleurs</text>
+  <text x="568.0" y="179.0" font-size="13.5" fill="#1f2937" text-anchor="middle">état des lieux</text>
+  <rect x="690.0" y="80.0" width="196.0" height="130.0" rx="6" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="788.0" y="123.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">remplacer</text>
+  <text x="788.0" y="143.0" font-size="13.5" fill="#1f2937" text-anchor="middle">besoin durable</text>
+  <text x="788.0" y="161.0" font-size="13.5" fill="#1f2937" text-anchor="middle">long délai</text>
+  <text x="788.0" y="179.0" font-size="13.5" fill="#1f2937" text-anchor="middle">demande de moyen</text>
+  <text x="460.0" y="60.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">la première question : pendant combien de temps ?</text>
+  <text x="460.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="middle">On peut combiner deux voies : louer pendant la réparation.</text>
+  <text x="460.0" y="276.0" font-size="13.5" fill="#1f2937" text-anchor="middle">Troisième ligne : le document à demander en premier.</text>
+</svg>

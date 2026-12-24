@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" font-family="Arial, Helvetica, sans-serif">
+  <title>Un constat sert à comparer un avant et un après</title>
+  <rect x="4.0" y="4.0" width="912.0" height="342.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un constat sert à comparer un avant et un après</text>
+  <text x="150.0" y="104.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">sinistre</text>
+  <rect x="260.0" y="62.0" width="250.0" height="68.0" rx="6" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="385.0" y="83.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">avant</text>
+  <text x="385.0" y="103.0" font-size="13.5" fill="#1f2937" text-anchor="middle">anciens relevés</text>
+  <text x="385.0" y="121.0" font-size="13.5" fill="#1f2937" text-anchor="middle">de maintenance</text>
+  <polyline points="516.0,96.0 585.0,96.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="594.0,96.0 585.0,100.0 585.0,92.0" fill="#1f2937"/>
+  <rect x="600.0" y="62.0" width="250.0" height="68.0" rx="6" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="725.0" y="83.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">après</text>
+  <text x="725.0" y="103.0" font-size="13.5" fill="#1f2937" text-anchor="middle">constat</text>
+  <text x="725.0" y="121.0" font-size="13.5" fill="#1f2937" text-anchor="middle">de sinistre</text>
+  <text x="150.0" y="188.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">déménagement</text>
+  <rect x="260.0" y="146.0" width="250.0" height="68.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="385.0" y="167.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">avant</text>
+  <text x="385.0" y="187.0" font-size="13.5" fill="#1f2937" text-anchor="middle">état des lieux</text>
+  <text x="385.0" y="205.0" font-size="13.5" fill="#1f2937" text-anchor="middle">avant démontage</text>
+  <polyline points="516.0,180.0 585.0,180.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="594.0,180.0 585.0,184.0 585.0,176.0" fill="#1f2937"/>
+  <rect x="600.0" y="146.0" width="250.0" height="68.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="725.0" y="167.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">après</text>
+  <text x="725.0" y="187.0" font-size="13.5" fill="#1f2937" text-anchor="middle">contrôle à l&#x27;arrivée</text>
+  <text x="725.0" y="205.0" font-size="13.5" fill="#1f2937" text-anchor="middle">et mêmes mesures</text>
+  <text x="150.0" y="272.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">location</text>
+  <rect x="260.0" y="230.0" width="250.0" height="68.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="385.0" y="251.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">avant</text>
+  <text x="385.0" y="271.0" font-size="13.5" fill="#1f2937" text-anchor="middle">état des lieux</text>
+  <text x="385.0" y="289.0" font-size="13.5" fill="#1f2937" text-anchor="middle">d&#x27;arrivée</text>
+  <polyline points="516.0,264.0 585.0,264.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="594.0,264.0 585.0,268.0 585.0,260.0" fill="#1f2937"/>
+  <rect x="600.0" y="230.0" width="250.0" height="68.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="725.0" y="251.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">après</text>
+  <text x="725.0" y="271.0" font-size="13.5" fill="#1f2937" text-anchor="middle">état des lieux</text>
+  <text x="725.0" y="289.0" font-size="13.5" fill="#1f2937" text-anchor="middle">de retour</text>
+  <text x="460.0" y="332.0" font-size="14" fill="#1f2937" text-anchor="middle">Un seul constat prouve peu. La différence entre les deux dit ce qui a changé.</text>
+</svg>
