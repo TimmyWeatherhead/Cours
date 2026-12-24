@@ -15,7 +15,7 @@
 <line x1="399.2" y1="266.0" x2="459.3" y2="394.9" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="469.3" y="408.9" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">88,9 N</text>
 <line x1="399.2" y1="266.0" x2="459.4" y2="238.0" stroke="#ea580c" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.4" y="228.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">T = 41,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426.0" y="204.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">T = 41,5 N</text>
 <line x1="399.2" y1="266.0" x2="339.1" y2="137.1" stroke="#059669" stroke-width="4" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="333.1" y="129.1" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">R = 88,9 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="130.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">câble : 50 N au plus</text>

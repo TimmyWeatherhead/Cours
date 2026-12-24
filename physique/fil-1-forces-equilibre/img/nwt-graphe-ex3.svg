@@ -9,16 +9,16 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360" y="300" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pièce</text>
 <line x1="180.0" y1="240.0" x2="300.0" y2="240.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="300" cy="240" r="4.5" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="230" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Fc = 600 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="230" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">coupe 600 N</text>
 <line x1="330.0" y1="180.0" x2="330.0" y2="220.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="330" cy="220" r="4.5" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322" y="190" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">200 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322" y="190" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">coupe 200 N</text>
 <line x1="480.0" y1="140.0" x2="480.0" y2="220.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <circle cx="480" cy="220" r="4.5" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490" y="165" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">bride 400 N</text>
 <line x1="420.0" y1="265.0" x2="420.0" y2="280.7" stroke="#374151" stroke-width="3.5" marker-end="url(#ak)"/>
 <circle cx="420.0" cy="265.0" r="4.5" fill="#374151"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428" y="280" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428" y="280" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">P ≈ 78,5 N</text>
 <line x1="660.0" y1="265.0" x2="540.0" y2="265.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
 <circle cx="540" cy="265" r="4.5" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="255" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">butée 600 N</text>

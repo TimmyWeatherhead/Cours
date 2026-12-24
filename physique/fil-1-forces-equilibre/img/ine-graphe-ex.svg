@@ -33,5 +33,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="244" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">R − P = 0 → R ≈ 245,3 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="290" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">4 forces, 2 paires</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="310" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">qui se compensent</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="400" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">P et R : 1 cm pour 40 N ; F et f agrandies 4 fois pour être visibles</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330" y="400" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">P et R à la même échelle ; F et f agrandies 4 fois pour être visibles</text>
 </svg>

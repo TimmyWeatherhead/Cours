@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 4 : caisse de 30 kg sur une rampe à 20°, f = 0,25 ; composante du poids le long de la pente 100,7 N, frottement limite 69,1 N ; tension 169,8 N pour monter, 31,5 N pour retenir</title>
+<title id="t">Exercice 4 : caisse de 30 kg sur une rampe à 20°, f = 0,25 ; composante du poids le long de la pente 100,66 N, frottement limite 69,14 N ; force du câble 169,8 N pour monter, 31,52 N pour retenir</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le frottement change de sens</text>
 <polygon points="40.0,380.0 415.9,380.0 415.9,243.2" fill="#6b7280" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">20°</text>
 <polygon points="186.6,326.6 250.5,303.4 235.4,262.0 171.5,285.3" fill="#2563eb" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">montée : T = 169,8 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">montée : F = 169,8 N</text>
 <line x1="211.0" y1="294.3" x2="125.9" y2="325.3" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="119.9" y="317.3" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">100,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="119.9" y="317.3" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">100,66</text>
 <line x1="227.9" y1="311.6" x2="169.5" y2="332.9" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="163.5" y="356.9" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">69,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="163.5" y="356.9" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">69,14</text>
 <line x1="243.0" y1="282.7" x2="386.6" y2="230.4" stroke="#ea580c" stroke-width="4" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.6" y="220.4" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">169,8</text>
 <polygon points="490.0,380.0 865.9,380.0 865.9,243.2" fill="#6b7280" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">20°</text>
 <polygon points="636.6,326.6 700.5,303.4 685.4,262.0 621.5,285.3" fill="#2563eb" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">retenue : T = 31,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">retenue : F = 31,52 N</text>
 <line x1="661.0" y1="294.3" x2="575.9" y2="325.3" stroke="#7c3aed" stroke-width="3" stroke-dasharray="5 4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="569.9" y="317.3" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">100,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="569.9" y="317.3" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">100,66</text>
 <line x1="677.9" y1="311.6" x2="736.4" y2="290.3" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.4" y="308.3" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">69,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.4" y="308.3" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">69,14</text>
 <line x1="693.0" y1="282.7" x2="719.6" y2="273.0" stroke="#ea580c" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.6" y="263.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">31,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.6" y="263.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">31,52</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="410.0" font-size="12" fill="#6b7280" text-anchor="middle">en N ; f = 0,25 ; violet : composante du poids le long de la pente ; rouge : frottement limite f N</text>
 </svg>

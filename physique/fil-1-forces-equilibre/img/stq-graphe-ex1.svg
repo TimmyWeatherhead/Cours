@@ -37,7 +37,7 @@
 <circle cx="116.2" cy="270.0" r="6" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.15384615384616" y="292.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
 <circle cx="260.8" cy="270.0" r="6" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.7692307692307" y="292.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">Q</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="278" y="294.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">Q</text>
 <circle cx="260.8" cy="197.69" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.76923076923072" y="185.69" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">A</text>
 <circle cx="477.7" cy="197.69" r="6" fill="#059669"/>

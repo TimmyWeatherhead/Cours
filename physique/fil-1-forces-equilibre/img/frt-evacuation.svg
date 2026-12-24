@@ -9,12 +9,12 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434.7" y="250.7" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1,5 m</text>
 <line x1="479.4" y1="347.3" x2="619.4" y2="347.3" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="509.4" y="335.3" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">α</text>
-<circle cx="321.3" cy="223.0" r="11" fill="#ea580c"/>
-<circle cx="432.5" cy="267.9" r="11" fill="#ea580c"/>
+<g transform="translate(317.7 230.3) rotate(22)"><rect x="-16" y="-10" width="32" height="10" fill="#ea580c" stroke="#1f2937" stroke-width="1"/></g>
+<g transform="translate(452.2 284.6) rotate(22)"><rect x="-16" y="-10" width="32" height="10" fill="#ea580c" stroke="#1f2937" stroke-width="1"/></g>
 <rect x="609.4" y="337.3" width="130.0" height="70.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="674.4" y="377.3" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">bac</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">toujours glisser</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="132.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">arriver à 2 m/s au plus</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="170.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">glissement mesuré :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="192.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">16° à 19° (8 essais)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="192.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">16° à 19° (8 bagues)</text>
 </svg>

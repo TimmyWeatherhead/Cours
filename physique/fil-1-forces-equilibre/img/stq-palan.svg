@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : poutre AB de 2 m sur une pivot en A et un appui simple en B ; poids 400 N au milieu ; palan de 3 000 N à la distance x de A ; supports limités à 3 000 N</title>
+<title id="t">Exercice 7 : poutre AB de 2 m sur une pivot en A et un appui simple en B ; poids 400 N au milieu ; palan et sa charge, 3 000 N, à la distance x de A ; supports limités à 3 000 N</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un palan roule sur une poutre</text>
@@ -16,7 +16,7 @@
 <rect x="558.0" y="128.0" width="44.0" height="30.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
 <line x1="580.0" y1="158.0" x2="580.0" y2="192.0" stroke="#1f2937" stroke-width="1.5"/>
 <line x1="580.0" y1="192.0" x2="580.0" y2="300.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="588.0" y="296.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">3 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596.0" y="290.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">3 000 N</text>
 <line x1="160.0" y1="100.0" x2="580.0" y2="100.0" stroke="#1f2937" stroke-width="1.2" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">x</text>
 <line x1="160.0" y1="320.0" x2="760.0" y2="320.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
