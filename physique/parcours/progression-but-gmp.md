@@ -130,7 +130,7 @@ $$\eta = P_{\text{utile}} / P_{\text{absorbée}}$$
 
 $$\tau = m \, c / (h \, S)$$
 
-- **Exercice pivot, la broche d'un centre d'usinage** : À l'air, la broche monte à 53,3 °C en $\tau \approx 12$ min et l'arbre s'allonge de 0,12 mm ; refroidie par eau, elle se stabilise à 23,3 °C en 74 s, mais 12 µm dépassent encore les ± 5 µm admis, soit 1,39 °C : il faut réguler la température.
+- **Exercice pivot, la broche d'un centre d'usinage** : À l'air, la broche monte à 53,3 °C en $\tau \approx 12$ min et l'arbre s'allonge de 0,12 mm ; refroidie par eau, elle tend vers 23,3 °C avec $\tau \approx 74$ s, mais 12 µm dépassent encore les ± 5 µm admis, soit 1,38 °C : il faut réguler la température.
 
 # Puissance hydraulique et vérins *(fil 7, BAC+1)*
 
@@ -190,7 +190,7 @@ $$\varepsilon = \text{consigne} - \text{mesure}$$
 
 $$u = a / \sqrt{3}$$
 
-- **Exercice pivot, le contrôle d'un arbre Ø 50 g6** : Dans l'atelier, la mesure corrigée − 23,55 µm ± 1,52 µm chevauche la limite : on ne peut pas décider. Sans correction, on déclarerait à tort la pièce conforme. En salle, − 23,6 µm ± 1,28 µm prouve la conformité.
+- **Exercice pivot, le contrôle d'un arbre Ø 50 g6** : Dans l'atelier, la mesure corrigée − 23,55 µm ± 1,52 µm chevauche la limite : on ne peut pas décider. Sans correction, on déclarerait la pièce conforme sans l'avoir prouvé. En salle, − 23,6 µm ± 1,28 µm prouve la conformité.
 
 # Écoulement d'un fluide parfait : théorème de Bernoulli *(fil 8, BAC+2)*
 

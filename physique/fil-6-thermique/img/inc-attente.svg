@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : erreur de lecture sans correction en fonction du temps d&#x27;attente, 36 µm à l&#x27;arrivée puis décroissance exponentielle ; elle passe sous 0,5 µm à ≈ 12 830 s ; avec correction immédiate, l&#x27;incertitude-type vaut ≈ 0,416 µm dès l&#x27;arrivée</title>
+<title id="t">Exercice 5 : erreur de lecture sans correction en fonction du temps d&#x27;attente, 36 µm à l&#x27;arrivée puis décroissance exponentielle ; elle passe sous 0,72 µm à ≈ 11 740 s et sous 0,5 µm à ≈ 12 830 s ; avec correction immédiate, l&#x27;erreur restante est au plus de 0,72 µm dès l&#x27;arrivée</title>
 <rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="110.0" y1="360.0" x2="620.0" y2="360.0" stroke="#e5e7eb" stroke-width="1"/>
@@ -32,14 +32,16 @@
 <line x1="110.0" y1="290.1" x2="620.0" y2="290.1" stroke="#dc2626" stroke-width="2" stroke-dasharray="2 3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.0" y="304.1" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">limite 0,5 µm</text>
 <polyline points="110.0,104.4 115.1,106.5 120.2,108.7 125.3,110.9 130.4,113.1 135.5,115.2 140.6,117.4 145.7,119.6 150.8,121.7 155.9,123.9 161.0,126.1 166.1,128.3 171.2,130.4 176.3,132.6 181.4,134.8 186.5,136.9 191.6,139.1 196.7,141.3 201.8,143.5 206.9,145.6 212.0,147.8 217.1,150.0 222.2,152.1 227.3,154.3 232.4,156.5 237.5,158.7 242.6,160.8 247.7,163.0 252.8,165.2 257.9,167.3 263.0,169.5 268.1,171.7 273.2,173.9 278.3,176.0 283.4,178.2 288.5,180.4 293.6,182.5 298.7,184.7 303.8,186.9 308.9,189.1 314.0,191.2 319.1,193.4 324.2,195.6 329.3,197.7 334.4,199.9 339.5,202.1 344.6,204.3 349.7,206.4 354.8,208.6 359.9,210.8 365.0,212.9 370.1,215.1 375.2,217.3 380.3,219.5 385.4,221.6 390.5,223.8 395.6,226.0 400.7,228.1 405.8,230.3 410.9,232.5 416.0,234.7 421.1,236.8 426.2,239.0 431.3,241.2 436.4,243.3 441.5,245.5 446.6,247.7 451.7,249.9 456.8,252.0 461.9,254.2 467.0,256.4 472.1,258.5 477.2,260.7 482.3,262.9 487.4,265.1 492.5,267.2 497.6,269.4 502.7,271.6 507.8,273.7 512.9,275.9 518.0,278.1 523.1,280.3 528.2,282.4 533.3,284.6 538.4,286.8 543.5,288.9 548.6,291.1 553.7,293.3 558.8,295.5 563.9,297.6 569.0,299.8 574.1,302.0 579.2,304.1 584.3,306.3 589.4,308.5 594.5,310.7 599.6,312.8 604.7,315.0 609.8,317.2 614.9,319.3 620.0,321.5" fill="none" stroke="#2563eb" stroke-width="3"/>
-<line x1="110.0" y1="298.1" x2="620.0" y2="298.1" stroke="#059669" stroke-width="2" stroke-dasharray="none"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.0" y="316.1" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">corrigé : 0,416 µm</text>
+<line x1="110.0" y1="274.3" x2="620.0" y2="274.3" stroke="#059669" stroke-width="2" stroke-dasharray="none"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.0" y="272.3" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">corrigé : 0,72 µm au plus</text>
 <circle cx="110.0" cy="104.4" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.0" y="96.4" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">36 µm</text>
 <line x1="110.0" y1="290.1" x2="546.2" y2="290.1" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="546.2" y1="290.1" x2="546.2" y2="360.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="509.0" cy="274.3" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="512.0" y="254.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">≈ 11 740 s</text>
 <circle cx="546.2" cy="290.1" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.2" y="340.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">≈ 12 830 s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : corriger tout de suite plutôt qu&#x27;attendre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : corriger tout de suite ou attendre</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">erreur = 3,6 × 10 e^(−t / 3000) µm ; attente = 3000 ln 72 ≈ 12 830 s</text>
 </svg>

@@ -5,7 +5,7 @@
 <line x1="96.0" y1="290.0" x2="634.0" y2="290.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="100.0" y1="294.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636" y="295.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">θ (°C)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">probabilité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">densité de probabilité</text>
 <line x1="100.0" y1="287.0" x2="100.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="308.0" font-size="12" fill="#374151" text-anchor="middle">19</text>
 <line x1="165.0" y1="287.0" x2="165.0" y2="293.0" stroke="#1f2937" stroke-width="1.2"/>

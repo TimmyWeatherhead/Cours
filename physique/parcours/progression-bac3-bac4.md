@@ -43,4 +43,4 @@ $$\sum F = \rho Q (v_2 - v_1)$$
 
 $$Q = \pi R^4 \Delta p / (8 \mu L)$$
 
-- **Exercice pivot, la dérive de la presse** : Avec 20 µm de jeu, la presse dérive de 16,0 mm/min et chauffe l'huile de 25 W ; pour tenir 5 mm/min, le jeu radial doit rester sous 13,6 µm, ou il faut un joint. À froid, l'huile visqueuse masque le défaut : 1,84 mm/min seulement.
+- **Exercice pivot, la dérive de la presse** : Avec 20 µm de jeu, la presse dérive de 16,0 mm/min et chauffe l'huile de 25 W ; pour tenir 5 mm/min, le jeu radial doit rester sous 13,5 µm, ou il faut un joint. À froid, l'huile visqueuse masque le défaut : 1,84 mm/min seulement.

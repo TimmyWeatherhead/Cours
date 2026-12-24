@@ -34,6 +34,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="139.0" font-size="12" fill="#374151" text-anchor="end">0,02</text>
 <line x1="107.0" y1="60.0" x2="113.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">0,04</text>
+<line x1="107.0" y1="210.0" x2="113.0" y2="210.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="214.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
 <polyline points="110.0,83.8 161.0,109.4 212.0,135.0 263.0,160.6 314.0,186.2 365.0,211.7 416.0,237.3 467.0,262.9 518.0,288.4 569.0,314.0 620.0,339.6" fill="none" stroke="#dc2626" stroke-width="3"/>
 <line x1="110.0" y1="135.0" x2="212.0" y2="135.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="212.0" y1="135.0" x2="212.0" y2="360.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>

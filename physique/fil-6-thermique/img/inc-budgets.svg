@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 4 : budgets d&#x27;incertitude comparés ; atelier : température moyenne ≈ 1,455 µm, écart pièce-étalon ≈ 0,346 µm, répétabilité 0,6 µm, étalon 0,5 µm, U ≈ 3,37 µm ; salle de métrologie : ≈ 0,242 µm, ≈ 0,069 µm, 0,6 µm, 0,5 µm, U ≈ 1,64 µm</title>
+<title id="t">Exercice 4 : budgets d&#x27;incertitude comparés ; atelier : température ≈ 1,455 µm, écart pièce-étalon ≈ 0,346 µm, répétabilité 0,6 µm, étalon 0,5 µm, U ≈ 3,37 µm ; salle de métrologie : ≈ 0,242 µm, ≈ 0,069 µm, 0,6 µm, 0,5 µm, U ≈ 1,64 µm</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : deux budgets d&#x27;incertitude</text>
