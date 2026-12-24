@@ -1212,7 +1212,7 @@ for name, alpha in cases:
 
 **Sur le graphe.**
 
-- **Courbe bleue.** La couronne perd 30 °C dans la première minute : le temps de montage est court.
+- **Courbe bleue.** La couronne perd près de 30 °C dans la première minute : le temps de montage est court.
 - **Ligne violette.** 113,75 °C, le minimum si $\alpha = 12 \times 10^{-6}$ : franchie à 1,31 min (78 s).
 - **Ligne orange.** 122,3 °C, le minimum si $\alpha = 11 \times 10^{-6}$ : franchie à 0,96 min (58 s).
 - **Interprétation.** L'incertitude sur un seul coefficient retire 21 s au monteur : un écart de 8 % sur $\alpha$ coûte 27 % du temps disponible.

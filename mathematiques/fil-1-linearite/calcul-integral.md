@@ -648,7 +648,7 @@ print(text.replace(".", ","))
 **Sur le graphe.**
 
 - **Panneau 1.** La courbe $x\,e^{2x}$ part de 0 et monte jusqu'à $e^2 \approx 7{,}4$ ; l'aire, $(e^2 + 1)/4 \approx 2{,}10$, est surtout concentrée à droite.
-- **Panneau 2.** $x\,e^{x^2}$ explose : $2\,e^4 \approx 109$ en $x = 2$ ; presque toute l'aire de 26,8 est dans le dernier demi-intervalle.
+- **Panneau 2.** $x\,e^{x^2}$ explose : $2\,e^4 \approx 109$ en $x = 2$ ; presque toute l'aire de 26,8 se trouve entre $x = 1$ et $x = 2$.
 - **Interprétation.** Un calcul par rectangles grossiers y serait très imprécis ; le calcul exact ne l'est pas.
 
 ## Exercice 3 — Moment quadratique d'une poutre
@@ -1071,7 +1071,7 @@ print(f"aire sous R2, N = 10⁹ h : {area_2_billion:.0f} h")
 - **Panneau 1.** $R_3$ s'effondre vite, $R_2$ et $R_1$ restent plus haut ; $R_2$ a une longue « queue » qui ne s'écrase presque pas.
 - **Panneau 2.** Axe des $N$ en échelle logarithmique : l'aire sous $R_1$ se stabilise à 8 000 h, celle sous $R_3$ à 1 000 h.
 - **Divergence.** L'aire sous $R_2$, $1000\,\ln(1 + N/1000)$, monte en ligne droite sans se stabiliser ; elle atteint 8 000 h pour $N = 1000\,(e^8 - 1) \approx 3$ millions d'heures.
-- **Interprétation.** Un tel chiffre n'a aucun sens physique : le modèle $R_2$ ne permet pas de calculer un MTBF.
+- **Interprétation.** Un tel chiffre n'a aucun sens physique : le modèle $R_2$ ne permet pas de calculer une MTBF.
 
 **Décision : on retient le fournisseur 1, avec une durée de vie moyenne de 8 000 h. On écarte le fournisseur 3, et on demande au fournisseur 2 un autre modèle de fiabilité.**
 

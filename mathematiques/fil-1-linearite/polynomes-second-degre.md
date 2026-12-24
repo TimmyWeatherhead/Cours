@@ -69,7 +69,7 @@ Après la racine, le signe est celui de $a$.
 
 <!-- zone-niveau definition-trinome : 3ème → Première -->
 ::: niveau 3ème
-Une fonction du second degré calcule une image avec un carré, par exemple $f(x) = x^2 - 2x - 3$. Sa courbe n'est pas une droite : c'est une courbe en forme d'arche, la **parabole**. Elle descend jusqu'à un point bas, le sommet, puis remonte.
+Une fonction du second degré calcule une image avec un carré, par exemple $f(x) = x^2 - 2x - 3$. Sa courbe n'est pas une droite : c'est une courbe en U, la **parabole**. Elle descend jusqu'à un point bas, le sommet, puis remonte.
 :::
 
 ::: niveau Seconde
@@ -500,7 +500,7 @@ Par exemple, $x^2 - 4$ a pour racines $-2$ et $2$ : il est négatif entre $-2$ e
 - **Données.** Les six paraboles du dessin : $a > 0$ en haut, $a < 0$ en bas.
 - **Méthode.** Pour $x^2 - 2x - 3$, on a $a = 1 > 0$ et les racines $x_1 = -1$, $x_2 = 3$.
 - **Résultat.** $x^2 - 2x - 3 < 0$ pour $-1 < x < 3$ et $x^2 - 2x - 3 > 0$ hors de $[-1 \,;\, 3]$ ; pour $-x^2 + 2x + 3$, c'est l'inverse.
-- **Interprétation.** La partie orange, sous l'axe, est toujours entre les racines quand $a > 0$, et à l'extérieur quand $a < 0$.
+- **Interprétation.** Quand il y a deux racines, la partie orange, sous l'axe, est entre elles si $a > 0$, et à l'extérieur si $a < 0$.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -581,7 +581,7 @@ Deux nombres de somme 8 et de produit 12 : 2 et 6. Donc $x^2 - 8x + 12 = (x - 2)
 - **Arc vert.** Au-dessus de la droite $y = 3{,}2$ pour $2 \le x \le 6$ ; la bride occupe $[3 \,;\, 5]$, à l'intérieur.
 - **Interprétation.** Le jet passe la bride : $y(3) = y(5) = 3{,}5$, soit 0,3 cm au-dessus de ses deux arêtes.
 
-**Étape 6, interpréter.** Les trois écritures ont chacune servi : la forme développée pour la buse, la forme canonique pour la hauteur maximale, la forme factorisée pour l'impact et l'inéquation. La bride ne doit pas être reculée au-delà de 6 cm de la buse, sinon elle coupe le jet.
+**Étape 6, interpréter.** Les trois écritures ont chacune servi : la forme développée pour la buse, la forme canonique pour la hauteur maximale, la forme factorisée pour l'impact et l'inéquation. Le bord de la bride ne doit pas dépasser 6 cm de la buse, sinon elle coupe le jet.
 
 # Pièges classiques
 
@@ -989,11 +989,11 @@ def f(x):
 print(f"f(-2) = {f(-2):.0f}, f(6) = {abs(f(6)):.0f}")
 print(f"f(0) = {f(0):.0f}, f(2) = {f(2):.0f}")
 xs = [k / 10 for k in range(-40, 81)]
-positifs = [x for x in xs if f(x) > 0]
+positive = [x for x in xs if f(x) > 0]
 print("f(x) > 0 sur la grille de pas 0,1")
-print(f"de {min(positifs):.1f} à {max(positifs):.1f}".replace(".", ","))
-ecarts = [abs(f(x) - (-0.5 * x**2 + 2 * x + 6)) for x in xs]
-print("formes égales :", max(ecarts) < 1e-9)
+print(f"de {min(positive):.1f} à {max(positive):.1f}".replace(".", ","))
+gaps = [abs(f(x) - (-0.5 * x**2 + 2 * x + 6)) for x in xs]
+print("formes égales :", max(gaps) < 1e-9)
 ```
 
 ![La parabole f(x) = −0,5 (x + 2)(x − 6) pour x de −3 à 7 : racines −2 et 6, point (0 ; 6), sommet (2 ; 8)](img/poly2-racines.svg)
@@ -1255,7 +1255,7 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
 
 1. **Mettre en équation.** On remplace $z_0$ par 1, $v_0$ par 4 et $g$ par 10 :
 
-   $$z(t) = 1 + 4t + \frac{1}{2} \times (-10)\,t^2 = 1 + 4t - 5t^2$$
+   $$z(t) = 1 + 4t - \frac{1}{2} \times 10\,t^2 = 1 + 4t - 5t^2$$
 
 2. **Sommet et racine.** $a = -5 < 0$ : la parabole a un maximum en
 
@@ -1346,9 +1346,9 @@ print(text.replace(".", ","))
 dates = [k / 1000 for k in range(0, 1001)]
 contact = next(t for t in dates if altitude(t) >= 1.6 - 1e-9)
 print(f"première date à 1,6 m : t = {contact:.3f} s".replace(".", ","))
-v_limite = sqrt(12)
-text = (f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte "
-        f"{1 + v_limite ** 2 / 20:.2f} m")
+limit_speed = sqrt(12)
+text = (f"vitesse limite : {limit_speed:.2f} m/s, hauteur atteinte "
+        f"{1 + limit_speed ** 2 / 20:.2f} m")
 print(text.replace(".", ","))
 ```
 
@@ -1385,7 +1385,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 4. **Positif entre les racines, sommet au milieu.** À revoir : [Choisir la bonne écriture](#choisir-la-bonne-ecriture).
    - **Réponse a.** $\boldsymbol{a = -2}$ est négatif, donc $\boldsymbol{f(x) > 0}$ sur $\boldsymbol{]1 \,;\, 7[}$.
    - **Réponse b.** $\boldsymbol{(1 + 7)/2 = 4}$.
-5. **$\boldsymbol{\frac{1}{2{,}1} > \frac{1}{2{,}2}}$.** L'inverse est décroissante pour les nombres positifs : elle change l'ordre. À revoir : [Fonctions de référence et second degré](fonctions-reference-second-degre.md).
+5. **$\boldsymbol{\frac{1}{2{,}1} > \frac{1}{2{,}2}}$.** La fonction inverse est décroissante pour les nombres positifs : elle change l'ordre. À revoir : [Fonctions de référence et second degré](fonctions-reference-second-degre.md).
 
 ## L'essentiel
 

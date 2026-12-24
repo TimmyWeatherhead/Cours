@@ -44,7 +44,7 @@ Ces dépendances dessinent des **courbes**. La forme de la courbe dit déjà com
 ::: facile
 Certaines grandeurs suivent une droite.
 D'autres grandeurs suivent une **courbe**.
-Une voiture roule 2 fois plus vite.
+Un scooter roule 2 fois plus vite.
 Son énergie devient 4 fois plus grande.
 La forme de la courbe montre comment la grandeur change.
 :::
@@ -412,8 +412,8 @@ Deux fois plus vite, le chariot a besoin de 8 cm, et non de 6 : c'est l'effet du
 
 > **Piège n°2** : comparer des inverses de signes contraires.
 >
-> - **Copie fautive.** « L'inverse est décroissante, et $-1 < 1$, donc $\frac{1}{-1} > \frac{1}{1}$. »
-> - **Diagnostic.** L'inverse est décroissante sur chaque morceau, pas d'un morceau à l'autre.
+> - **Copie fautive.** « La fonction inverse est décroissante, et $-1 < 1$, donc $\frac{1}{-1} > \frac{1}{1}$. »
+> - **Diagnostic.** La fonction inverse est décroissante sur chaque morceau, pas d'un morceau à l'autre.
 > - **Correction.** $1/(-1) = -1$ et $1/1 = 1$, donc $1/(-1) < 1/1$. La règle demande deux nombres de même signe.
 
 > **Piège n°3** : additionner des racines carrées.
@@ -453,7 +453,7 @@ Comparer, en utilisant seulement le sens de variation des fonctions de référen
 La méthode est la même à chaque fois. On repère la fonction, puis on cherche un intervalle qui contient les deux nombres et où son sens de variation est connu.
 
 1. Les deux nombres sont des carrés de nombres positifs : $0 \le 2{,}3 < 2{,}4$. Le carré est croissant sur $[0 \,; +\infty[$, il garde l'ordre : $2{,}3^2 < 2{,}4^2$.
-2. Les deux nombres sont des inverses de nombres positifs : $0 < 0{,}8 < 0{,}9$. L'inverse est décroissante sur $]0 \,; +\infty[$, elle inverse l'ordre : $\frac{1}{0{,}8} > \frac{1}{0{,}9}$. Logique : diviser par un nombre plus petit donne un résultat plus grand.
+2. Les deux nombres sont des inverses de nombres positifs : $0 < 0{,}8 < 0{,}9$. La fonction inverse est décroissante sur $]0 \,; +\infty[$, elle inverse l'ordre : $\frac{1}{0{,}8} > \frac{1}{0{,}9}$. Logique : diviser par un nombre plus petit donne un résultat plus grand.
 3. On écrit 7 comme une racine pour comparer ce qui est comparable : $7 = \sqrt{49}$. Comme $49 < 50$ et que la racine est croissante, $\sqrt{50} > 7$.
 
 ::: demonstration
@@ -471,7 +471,7 @@ La méthode est la même à chaque fois. On repère la fonction, puis on cherche
 
   $$u^2 < v^2$$
 
-- [4] L'inverse est décroissante sur $]0 \,; +\infty[$ :
+- [4] La fonction inverse est décroissante sur $]0 \,; +\infty[$ :
 
   $$\frac{1}{u} > \frac{1}{v}$$
 
@@ -542,7 +542,7 @@ $$N(D) = \frac{30\,000}{D}$$
 
 **Raisonnement.** Démonstration directe : on utilise le sens de variation de l'inverse, puis on isole $D$ dans l'inéquation.
 
-**Étape 1, le sens de variation.** Si $0 < D_1 < D_2$, alors $\dfrac{1}{D_1} > \dfrac{1}{D_2}$, car l'inverse est décroissante pour les nombres positifs. On multiplie par $c > 0$ : $N(D_1) > N(D_2)$. Donc $N$ est décroissante.
+**Étape 1, le sens de variation.** Si $0 < D_1 < D_2$, alors $\dfrac{1}{D_1} > \dfrac{1}{D_2}$, car la fonction inverse est décroissante pour les nombres positifs. On multiplie par $c > 0$ : $N(D_1) > N(D_2)$. Donc $N$ est décroissante.
 
 **Étape 2, les formules.** On remplace $D$ par $2D$, puis on résout $N(D) \le N_{\max}$ :
 
@@ -570,14 +570,14 @@ $$D \ge \frac{30\,000}{500} = 60$$
 :::
 
 ```python run
-def vitesse(d):
+def speed(d):
     return 30_000 / d
 
 
-print(f"N(20) = {vitesse(20):.0f} tr/min, N(50) = {vitesse(50):.0f} tr/min")
-print(f"N(40) / N(20) = {vitesse(40) / vitesse(20):.2f}".replace(".", ","))
-plus_petit = next(d for d in range(1, 200) if vitesse(d) <= 500)
-print(f"diamètre minimal : {plus_petit} mm")
+print(f"N(20) = {speed(20):.0f} tr/min, N(50) = {speed(50):.0f} tr/min")
+print(f"N(40) / N(20) = {speed(40) / speed(20):.2f}".replace(".", ","))
+smallest = next(d for d in range(1, 200) if speed(d) <= 500)
+print(f"diamètre minimal : {smallest} mm")
 ```
 
 ![La courbe N(D) = 30 000 / D pour D de 10 à 80 mm : elle descend toujours ; points (20 ; 1 500), (50 ; 600) et (60 ; 500)](img/second-degre-broche.svg)
@@ -646,8 +646,8 @@ Le magasin stocke des plaques de tôle carrées d'aire $A = 0{,}25$ m², $0{,}5$
 
 ```python run
 from math import sqrt
-for aire in (0.25, 0.5, 1):
-    print(f"A = {aire} m² : côté {sqrt(aire):.3f} m".replace(".", ","))
+for area in (0.25, 0.5, 1):
+    print(f"A = {area} m² : côté {sqrt(area):.3f} m".replace(".", ","))
 text = f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}"
 print(text.replace(".", ","))
 ```
@@ -726,16 +726,16 @@ def f(x):
     return 2 * x**2 - 12 * x + 10
 
 
-def avec_carre(x):
+def vertex_form(x):
     return 2 * (x - 3)**2 - 8
 
 
-def en_produit(x):
+def factored_form(x):
     return 2 * (x - 1) * (x - 5)
 
 
 for x in range(0, 7):
-    print(f"x = {x} : {f(x)}, {avec_carre(x)}, {en_produit(x)}")
+    print(f"x = {x} : {f(x)}, {vertex_form(x)}, {factored_form(x)}")
 ```
 
 ![Parabole f(x) = 2x² − 12x + 10 : sommet S(3 ; −8), racines 1 et 5, axe de symétrie x = 3, f(0) = f(6) = 10, zone orange sous l'axe entre 1 et 5](img/second-degre-graphe-ex2.svg)
@@ -820,9 +820,9 @@ def distance(v):
 text = f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m"
 print(text.replace(".", ","))
 print(f"rapport : {distance(20) / distance(10):.2f}".replace(".", ","))
-vitesses = [k / 10 for k in range(0, 401)]
-admises = [v for v in vitesses if distance(v) <= 8 + 1e-9]
-print(f"d(v) ≤ 8 m pour v de {min(admises):.0f} à {max(admises):.0f} km/h")
+speeds = [k / 10 for k in range(0, 401)]
+allowed = [v for v in speeds if distance(v) <= 8 + 1e-9]
+print(f"d(v) ≤ 8 m pour v de {min(allowed):.0f} à {max(allowed):.0f} km/h")
 ```
 
 ![La courbe d(v) = 0,01 v² + 0,2 v pour v de 0 à 30 km/h, la ligne des 8 m, les points (10 ; 3) et (20 ; 8) ; zone verte des vitesses de 0 à 20 km/h](img/second-degre-freinage.svg)
@@ -919,12 +919,12 @@ Il faut $x > 0$ et $30 - 2x > 0$, donc $0 < x < 15$.
 :::
 
 ```python run
-S = lambda x: x * (30 - 2 * x)
+section = lambda x: x * (30 - 2 * x)
 xs = [k / 100 for k in range(1, 1500)]
-meilleur = max(xs, key=S)
-print(f"meilleur pli : {meilleur:.1f} cm".replace(".", ","))
-print(f"section : {S(meilleur):.1f} cm²".replace(".", ","))
-ok = [x for x in xs if S(x) >= 100]
+best = max(xs, key=section)
+print(f"meilleur pli : {best:.1f} cm".replace(".", ","))
+print(f"section : {section(best):.1f} cm²".replace(".", ","))
+ok = [x for x in xs if section(x) >= 100]
 print(f"S(x) ≥ 100 pour x de {min(ok):.0f} à {max(ok):.0f} cm")
 ```
 
@@ -1012,22 +1012,22 @@ Le rectangle existe si $x > 0$ et $h > 0$, donc $0 < x < 60$.
 :::
 
 ```python run
-def hauteur(x):
+def height(x):
     return 40 - 2 * x / 3
 
 
-def aire(x):
-    return x * hauteur(x)
+def area(x):
+    return x * height(x)
 
 
 xs = [k / 10 for k in range(1, 600)]
-meilleur = max(xs, key=aire)
-print(f"meilleur x = {meilleur:.0f} cm, h = {hauteur(meilleur):.0f} cm")
-print(f"aire = {aire(meilleur):.0f} cm²")
-text = f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}"
+best = max(xs, key=area)
+print(f"meilleur x = {best:.0f} cm, h = {height(best):.0f} cm")
+print(f"aire = {area(best):.0f} cm²")
+text = f"part de la chute : {area(best) / (60 * 40 / 2):.2f}"
 print(text.replace(".", ","))
-admis = [x for x in xs if aire(x) >= 450 - 1e-9]
-print(f"aire ≥ 450 cm² pour x de {min(admis):.0f} à {max(admis):.0f} cm")
+allowed = [x for x in xs if area(x) >= 450 - 1e-9]
+print(f"aire ≥ 450 cm² pour x de {min(allowed):.0f} à {max(allowed):.0f} cm")
 ```
 
 ![La parabole A(x) = −(2/3) x² + 40 x pour x de 0 à 60 cm, sommet (30 ; 600), ligne des 450 cm² coupée en x = 15 et x = 45, zone verte entre les deux](img/second-degre-chute-graphe.svg)

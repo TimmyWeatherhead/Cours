@@ -938,7 +938,7 @@ print(text.replace(".", ","))
 
 **Sur le graphe.**
 
-- **Ellipses bleues.** Les lignes d'égale température ; elles sont plus serrées dans la direction $y$, où $T$ varie deux fois plus vite.
+- **Ellipses bleues.** Les lignes d'égale température ; elles sont plus serrées dans la direction $y$ : à la même distance du centre, $T$ y varie deux fois plus vite.
 - **Point violet.** Le capteur, entre les lignes de 60 et 70 °C, à 63 °C.
 - **Flèche orange.** Le gradient, perpendiculaire à la ligne de niveau, pointe vers le centre chaud.
 - **Interprétation.** Se déplacer le long d'une ellipse ne change pas la température ; suivre la flèche la fait monter de 10 °C par cm.

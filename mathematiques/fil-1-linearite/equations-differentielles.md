@@ -10,7 +10,7 @@ ordre: 12
 resume: Une équation qui relie une grandeur à sa vitesse de variation. Premier ordre (démarrage d'un moteur, refroidissement, constante de temps τ), puis second ordre (masse, ressort, amortisseur) et ses trois régimes.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · second degré (fil 1) · nombres complexes (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
+> **Fil rouge 1 (linéarité & modélisation)** · **BUT GMP (S2-S3)**, au service de la mécanique, de l'électricité et des automatismes · **Vient de** : [exponentielle et logarithme](exponentielle-logarithme.md) · [dérivées et différentielles (F111)](derivees-differentielles.md) · [second degré](fonctions-reference-second-degre.md) · [nombres complexes](../fil-3-trigonometrie/nombres-complexes.md) (fil 3) · **Sert à** : [transmissions et vibrations](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md), régulation, dimensionnement des suspensions
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R2.04 et R3.04 au service de la mécanique et des automatismes ; repère : fiche F211 (équations différentielles linéaires du premier ordre et du second ordre à coefficients constants, conditions initiales, applications à la mécanique) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 · l'équation y′ = ay + b est au programme de spécialité de terminale ; Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021) · chapitre « Équations différentielles linéaires » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
@@ -731,7 +731,7 @@ print(f"y(0) = {y(0):.0f} ; y'(0) ≈ {abs(first_derivative(0)):.0f}")
 
   $$R = \sqrt{1^2 + \left(\frac{2}{3}\right)^2} = \sqrt{\frac{13}{9}} \approx 1{,}2$$
 
-- **Zoom.** Comme $|\alpha| = 2$ est grand devant $\beta = 3$, l'oscillation est très vite écrasée : à droite, un zoom vertical (× 9) la montre.
+- **Zoom.** En une période, $2\pi/3 \approx 2{,}09$, le facteur $e^{-2t}$ tombe à 0,015 : l'oscillation est très vite écrasée : à droite, un zoom vertical (× 9) la montre.
 - **Extremums.** $y'(t) = -\frac{13}{3}\,e^{-2t}\sin 3t$ s'annule pour $t = \pi/3 \approx 1{,}05$ (minimum, $y = -e^{-2\pi/3} \approx -0{,}123$) puis $t = 2\pi/3 \approx 2{,}09$ (maximum, $y = e^{-4\pi/3} \approx 0{,}015$).
 - **Interprétation.** En une période, l'amplitude a été divisée par $e^{4\pi/3} \approx 66$.
 
@@ -1037,7 +1037,9 @@ print(text.replace(".", ","))
 
 Une roue de voiture mal équilibrée fait vibrer le volant. À l'atelier, un rotor mal équilibré, on dit qu'il a un **balourd**, secoue de même sa machine et le sol.
 
-La machine a une masse de 50 kg. Ses plots ont une raideur $k = 20\,000$ N/m et son amortisseur est réglé à $c = 800$ N·s/m. Le balourd crée une force verticale $100 \cos(\omega t)$ (N), où $\omega$ est la vitesse de rotation en rad/s. Le déplacement vérifie
+La machine a une masse de 50 kg. Ses plots ont une raideur $k = 20\,000$ N/m et son amortisseur est réglé à $c = 800$ N·s/m. Le balourd crée une force verticale $100 \cos(\omega t)$ (N), où $\omega$ est la vitesse de rotation en rad/s. Pour simplifier, on garde 100 N à toutes les vitesses ; en réalité, cette force grandit avec $\omega^2$.
+
+Le déplacement vérifie
 
 $$50\,x'' + 800\,x' + 20\,000\,x = 100\cos(\omega t)$$
 

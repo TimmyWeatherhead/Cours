@@ -442,10 +442,10 @@ $$\frac{6}{0{,}1} = 60$$
 :::
 
 ```python run
-reel = 240
+real_length = 240
 for e in (2.5, 5):
     k = 1 / e
-    text = f"échelle 1:{e} : k = {k:.1f}, plan = {reel * k:.0f} mm"
+    text = f"échelle 1:{e} : k = {k:.1f}, plan = {real_length * k:.0f} mm"
     print(text.replace(".", ","))
 k10 = 1 / 10
 print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm")
@@ -508,10 +508,10 @@ Il correspond à une évolution de $(1{,}04976 - 1) \times 100 \approx 4{,}98\,\
 :::
 
 ```python run
-prix = 1.20
+price = 1.20
 for t in (8, 8, -10):
-    prix *= 1 + t / 100
-    print(f"évolution {t:+d} % : {prix:.4f} €/kg".replace(".", ","))
+    price *= 1 + t / 100
+    print(f"évolution {t:+d} % : {price:.4f} €/kg".replace(".", ","))
 c = 1.08 * 1.08 * 0.9
 text = f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %"
 print(text.replace(".", ","))
@@ -585,10 +585,10 @@ $$L \leqslant \frac{50}{6{,}2} \approx 8{,}06$$
 :::
 
 ```python run
-longueurs = [0.5, 1.2, 2, 3]
+lengths = [0.5, 1.2, 2, 3]
 masses = [3.1, 7.44, 12.4, 18.6]
-quotients = [round(m / L, 3) for L, m in zip(longueurs, masses)]
-print("quotients m / L :", *quotients)
+quotients = [round(m / L, 3) for L, m in zip(lengths, masses)]
+print("quotients m / L :", *[f"{q}".replace(".", ",") for q in quotients])
 k = quotients[0]
 print(f"barre de 4,5 m : {k * 4.5:.1f} kg".replace(".", ","))
 print(f"longueur maximale pour 50 kg : {50 / k:.2f} m".replace(".", ","))
@@ -756,11 +756,11 @@ Il correspond à une hausse de $(1{,}02 - 1) \times 100 = 2\,\%$.
 :::
 
 ```python run
-apres_remise = 51
-catalogue = apres_remise / 0.85
-ttc = apres_remise * 1.2
-print(f"prix catalogue : {catalogue:.2f} €".replace(".", ","))
-print(f"prix avec la taxe : {ttc:.2f} €".replace(".", ","))
+discounted = 51
+list_price = discounted / 0.85
+price_with_tax = discounted * 1.2
+print(f"prix catalogue : {list_price:.2f} €".replace(".", ","))
+print(f"prix avec la taxe : {price_with_tax:.2f} €".replace(".", ","))
 c = 0.85 * 1.2
 text = f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %"
 print(text.replace(".", ","))
@@ -860,19 +860,21 @@ $$C_A(20\,000) = 60\,000 \qquad C_B(20\,000) = 66\,000$$
 :::
 
 ```python run
-def CA(n): return 2.4 * n + 12_000
+def cost_a(n): return 2.4 * n + 12_000
 
 
-def CB(n): return 3.1 * n + 4_000
+def cost_b(n): return 3.1 * n + 4_000
 
 
-print(f"5000 pièces : {CA(5000):.0f} € (A) contre {CB(5000):.0f} € (B)")
-print(f"une pièce chez B : {CB(5000) / 5000:.2f} €".replace(".", ","))
+print(f"5000 pièces : {cost_a(5000):.0f} € (A) contre "
+      f"{cost_b(5000):.0f} € (B)")
+print(f"une pièce chez B : {cost_b(5000) / 5000:.2f} €".replace(".", ","))
 n0 = 8_000 / 0.7
 print(f"égalité pour n = {n0:.1f}".replace(".", ","))
-premier = next(n for n in range(1, 30_000) if CA(n) < CB(n))
-print("A moins cher à partir de", premier, "pièces")
-print(f"20 000 pièces : {CA(20_000):.0f} € (A) contre {CB(20_000):.0f} € (B)")
+first = next(n for n in range(1, 30_000) if cost_a(n) < cost_b(n))
+print("A moins cher à partir de", first, "pièces")
+print(f"20 000 pièces : {cost_a(20_000):.0f} € (A) contre "
+      f"{cost_b(20_000):.0f} € (B)")
 ```
 
 ![Les deux droites de coût CA(n) = 2,4 n + 12 000 et CB(n) = 3,1 n + 4 000 pour n de 0 à 22 000 : elles se croisent en n ≈ 11 429 ; à 5000 pièces, B est en dessous (19 500 contre 24 000 €) ; à 20 000, A est en dessous (60 000 contre 66 000 €)](img/prop-graphe-ex6.svg)
@@ -981,25 +983,25 @@ import math
 k = 1 / 5
 ab, ac = 60 / k, 80 / k
 bc = math.sqrt(ab ** 2 + ac ** 2)
-contour = (ab + ac + bc) / 1000
+outline = (ab + ac + bc) / 1000
 print(f"AB = {ab:.0f} mm, AC = {ac:.0f} mm, BC = {bc:.0f} mm")
-print(f"contour = {contour:.1f} m".replace(".", ","))
+print(f"contour = {outline:.1f} m".replace(".", ","))
 
 
 def laser(n):
-    return 0.90 * contour * n + 15
+    return 0.90 * outline * n + 15
 
 
-def sous_traitant(n):
+def subcontractor(n):
     return 1.5 * n
 
 
-premier = next(n for n in range(1, 200) if laser(n) < sous_traitant(n))
-n0 = 15 / (1.5 - 0.90 * contour)
+first = next(n for n in range(1, 200) if laser(n) < subcontractor(n))
+n0 = 15 / (1.5 - 0.90 * outline)
 print(f"égalité pour n = {n0:.1f}".replace(".", ","))
-print(f"laser moins cher dès {premier} goussets")
+print(f"laser moins cher dès {first} goussets")
 print(f"100 goussets : laser {laser(100):.0f} €")
-print(f"100 goussets : sous-traitant {sous_traitant(100):.0f} €")
+print(f"100 goussets : sous-traitant {subcontractor(100):.0f} €")
 ```
 
 ![Les droites L(n) = 1,08 n + 15 (laser) et S(n) = 1,5 n (sous-traitant) se croisent en n ≈ 35,7 ; à 100 goussets, le laser coûte 123 € et le sous-traitant 150 €](img/prop-graphe-ex7.svg)

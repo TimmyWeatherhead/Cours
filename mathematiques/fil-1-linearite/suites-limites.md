@@ -18,7 +18,7 @@ resume: Ajouter toujours la même quantité ou multiplier toujours par le même 
 
 - choisir entre suite arithmétique et suite géométrique (exercices 1, 2 et 3) ;
 - calculer une somme de termes (exercices 1 et 2) ;
-- trouver la limite d'une suite (exercices 3, 4, 6 et 7) ;
+- trouver la limite d'une suite (exercices 3 à 7) ;
 - faire une démonstration par récurrence (exercice 5) ;
 - trouver la première étape où un seuil est franchi (exercices 3, 4, 6 et 7).
 
@@ -351,7 +351,7 @@ Pour une suite géométrique, la limite de $q^n$ dépend de la raison :
 
 ::: demonstration La limite de qⁿ
 
-**Données.** Un réel $q$, d'abord avec $q > 1$, puis avec $0 < q < 1$.
+**Données.** Un réel $q$, d'abord avec $q > 1$, puis avec $-1 < q < 1$.
 
 **On cherche.** La limite de $q^n$ quand $n$ tend vers $+\infty$.
 
@@ -376,9 +376,9 @@ Pour une suite géométrique, la limite de $q^n$ dépend de la raison :
 
 **Étape 2, cas $q > 1$.** On pose $q = 1 + b$ avec $b > 0$. Alors $q^n \ge 1 + n\,b$, et $1 + n\,b$ dépasse n'importe quel nombre. Donc $q^n$ tend vers $+\infty$.
 
-**Étape 3, cas $0 < q < 1$.** L'inverse $\dfrac{1}{q}$ est plus grand que 1, donc $\dfrac{1}{q^n}$ tend vers $+\infty$. Son inverse, $q^n$, tend vers 0.
+**Étape 3, cas $0 < q < 1$.** L'inverse $\dfrac{1}{q}$ est plus grand que 1, donc $\dfrac{1}{q^n}$ tend vers $+\infty$. Son inverse, $q^n$, tend vers 0. Si $-1 < q < 0$, la distance à 0 est $|q|^n$ : elle tend aussi vers 0.
 
-**Conclusion.** $q^n$ tend vers $+\infty$ si $q > 1$, et vers 0 si $0 < q < 1$.
+**Conclusion.** $q^n$ tend vers $+\infty$ si $q > 1$, et vers 0 si $-1 < q < 1$ (le cas $q = 0$ est immédiat).
 
 **Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Les suites*, Exo7, partie « Suite géométrique »](https://exo7.emath.fr/cours/ch_suites.pdf)
 
@@ -651,8 +651,8 @@ $$S = 2\,000 \times \frac{1 - 1{,}05^{12}}{1 - 1{,}05} \approx 31\,834{,}25$$
 production = [2000 * 1.05 ** (n - 1) for n in range(1, 13)]
 print(f"12e mois : {production[-1]:.2f} pièces".replace(".", ","))
 print(f"total sur 12 mois : {sum(production):.2f} pièces".replace(".", ","))
-formule = 2000 * (1 - 1.05 ** 12) / (1 - 1.05)
-print(f"formule de la somme : {formule:.2f} pièces".replace(".", ","))
+formula_total = 2000 * (1 - 1.05 ** 12) / (1 - 1.05)
+print(f"formule de la somme : {formula_total:.2f} pièces".replace(".", ","))
 ```
 
 ![Douze barres de production, de 2 000 pièces le premier mois à 3 421 pièces le 12ᵉ mois, chaque barre valant 1,05 fois la précédente](img/suites-production.svg)
@@ -662,7 +662,7 @@ print(f"formule de la somme : {formule:.2f} pièces".replace(".", ","))
 - **Barres.** Chaque barre vaut 1,05 fois la précédente : elles montent un peu plus à chaque mois.
 - **Première et dernière.** 2 000 pièces le premier mois, environ 3 421 le 12ᵉ.
 - **Somme.** L'aire totale des barres représente les 31 834 pièces de l'année.
-- **Interprétation.** Une croissance de 5 % par mois fait presque doubler la production en un an.
+- **Interprétation.** Une hausse de 5 % par mois donne, le 12ᵉ mois, 71 % de pièces de plus que le premier.
 
 ## Exercice 3 — Dépréciation d'un équipement
 
@@ -825,19 +825,19 @@ puis on multiplie par $n > 0$ et on divise par $0{,}5$ : $n \ge 240$.
 :::
 
 ```python run
-def temps_moyen(n):
+def mean_time(n):
     return 2 + 120 / n
 
 
-text = f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min"
+text = f"T(10) = {mean_time(10):.1f} min, T(60) = {mean_time(60):.1f} min"
 print(text.replace(".", ","))
-baisses = [temps_moyen(n + 1) < temps_moyen(n) for n in range(1, 1000)]
-print("décroissante de 1 à 1000 :", all(baisses))
+decreases = [mean_time(n + 1) < mean_time(n) for n in range(1, 1000)]
+print("décroissante de 1 à 1000 :", all(decreases))
 n = 1
-while temps_moyen(n) > 2.5:
+while mean_time(n) > 2.5:
     n += 1
 print(f"premier lot à 2,5 min ou moins : {n} pièces")
-print(f"T(100 000) = {temps_moyen(100_000):.4f} min".replace(".", ","))
+print(f"T(100 000) = {mean_time(100_000):.4f} min".replace(".", ","))
 ```
 
 ![Les points (n ; T(n)) pour des lots de 10 à 300 pièces : de 14 min pour 10 pièces à 4 min pour 60 pièces, puis 2,5 min pour 240 pièces ; ils descendent vers la droite de la limite, 2 min](img/suites-lot.svg)
@@ -1162,7 +1162,7 @@ print(text.replace(".", ","))
 **Sur le graphe.**
 
 - **Points bleus.** La concentration baisse fort au début : chaque cycle retire 20 % de l'écart à 0,1 g/L.
-- **Ligne orange.** Le seuil de 0,5 g/L : le 11ᵉ point est encore au-dessus (0,52), le 12ᵉ en dessous (0,44).
+- **Ligne orange.** Le seuil de 0,5 g/L : après 11 cycles, le point est encore au-dessus (0,52) ; après 12, il est en dessous (0,44).
 - **Ligne verte.** La limite, 0,1 g/L : les points s'en approchent sans l'atteindre.
 - **Interprétation.** Au-delà de 12 cycles, chaque cycle gagne de moins en moins : rincer plus longtemps gaspille de l'eau.
 

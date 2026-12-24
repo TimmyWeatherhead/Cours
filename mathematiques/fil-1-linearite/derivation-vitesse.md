@@ -552,9 +552,9 @@ $$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
 - **Panneau 1.** La sécante orange, de pente 14, est plus raide que la tangente violette, de pente 11 : la courbe se redresse entre 2 et 3 s.
 - **Panneau 2.** La vitesse $v(t) = 6t - 1$ est une droite de pente 6, l'accélération : $v(2) = 11$ m/s, $v(3) = 17$ m/s, et $v(2{,}5) = 6 \times 2{,}5 - 1 = 14$ m/s, la vitesse moyenne.
 - **Aire.** Sous la droite entre 2 et 3, l'aire du trapèze vaut $(11 + 17) / 2 \times 1 = 14$ m : la distance parcourue, idée que reprendra le chapitre [intégrales](integrales.md).
-- **Interprétation.** Le chariot accélère : la vitesse moyenne est atteinte à mi-parcours du temps.
+- **Interprétation.** Le chariot accélère : la vitesse moyenne est atteinte au milieu de l'intervalle de temps.
 
-**Étape 6, interpréter.** La vitesse moyenne (14 m/s) dépasse la vitesse à 2 s (11 m/s) parce que le chariot accélère pendant la seconde de mesure. Les deux ne coïncident que pour un mouvement uniforme, dont la position est une droite.
+**Étape 6, interpréter.** La vitesse moyenne (14 m/s) dépasse la vitesse à 2 s (11 m/s) parce que le chariot accélère pendant la seconde de mesure. Elles restent égales à tout instant seulement si le mouvement est uniforme : la courbe de la position est alors une droite.
 
 # Pièges classiques
 
@@ -805,7 +805,7 @@ print(f"minimum sur la grille : f({x_min:g}) = {f(x_min):g}")
 
 **Difficulté : 3/5**
 
-La broche est l'axe tournant d'une machine : elle entraîne l'outil. Sa vitesse de rotation vaut $N(D) = \dfrac{30\,000}{D}$ , en tours par minute (tr/min), où $D$ est le diamètre de l'outil en mm.
+La broche est l'axe tournant d'une machine : elle entraîne l'outil. Sa vitesse de rotation vaut $N(D) = \dfrac{30\,000}{D}$, en tours par minute (tr/min), où $D$ est le diamètre de l'outil en mm.
 
 1. Pour $h \neq 0$, montrer que le taux de variation de $N$ entre 50 et $50 + h$ vaut $-\dfrac{600}{50 + h}$.
 2. En déduire le nombre dérivé $N'(50)$. Que signifie-t-il pour l'atelier ?

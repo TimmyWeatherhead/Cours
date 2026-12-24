@@ -318,7 +318,7 @@ Ce dernier contient $\sqrt{1+x}$ avec $\alpha = \frac{1}{2}$, et $\dfrac{1}{1+x}
 
 ::::
 
-**Conclusion.** On retrouve les coefficients du tableau. On admet que la somme sans fin redonne exactement la fonction sur l'intervalle indiqué.
+**Conclusion.** On retrouve les coefficients des cinq développements. On admet que la somme sans fin redonne exactement la fonction sur l'intervalle indiqué.
 
 **Source.** [Arnaud Bodin, *Développements limités*, Exo7, partie « DL des fonctions usuelles à l'origine »](https://exo7.emath.fr/cours/ch_dl.pdf)
 

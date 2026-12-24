@@ -213,7 +213,7 @@ Le logarithme transforme un produit en somme, et une puissance en produit :
 $$\ln(a\,b) = \ln a + \ln b \qquad \ln\left(a^n\right) = n \ln a$$
 
 - $a$, $b$, $x$ : des nombres **strictement positifs** ;
-- $n$ : un entier.
+- $n$ : un entier ; on admet que la formule reste vraie pour tout exposant réel (exercice 5).
 
 Par exemple, $\ln 6 = \ln 2 + \ln 3$ et $\ln 8 = \ln\left(2^3\right) = 3 \ln 2$.
 
@@ -1161,8 +1161,9 @@ print(f"puissance maximale {peak_power:.0f} W pour {DAMPER_RATING} W admis")
 text = (f"accès après {access_time:.2f} s ; Ec = "
         f"{kinetic_energy(access_time):.2f} J")
 print(text.replace(".", ","))
-print(f"position à {access_time:.2f} s : {position(access_time):.2f} m ;"
-      f" à 10 s : {position(10):.3f} m < {STOP_DISTANCE} m")
+text = (f"position à {access_time:.2f} s : {position(access_time):.2f} m ;"
+        f" à 10 s : {position(10):.3f} m < {STOP_DISTANCE} m")
+print(text.replace(".", ","))
 ```
 
 ![L'énergie cinétique Ec(t) = 1 000 e^(−t) pour t de 0 à 6 s : 1 000 J au départ, 500 J en t = ln 2 ≈ 0,69 s, sous 5 J à partir de t = ln 200 ≈ 5,30 s (zone verte : accès autorisé)](img/expo-chariot-graphe.svg)
