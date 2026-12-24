@@ -108,6 +108,10 @@ Sites de confiance classés par domaine, puis par niveau de confiance (du plus s
 - **Organisme professionnel ou constructeur (complément)** : [IAF](https://www.iafastro.org) ; [SpaceX](https://www.spacex.com) ; [ArianeGroup](https://www.ariane.group) ; [Rocket Lab](https://www.rocketlab.com) ; [Blue Origin](https://www.blueorigin.com) ; [Arianespace](https://www.arianespace.com)
 - **Veille (presse, blogs, salons, boutiques)** : [SpaceNews](https://spacenews.com) ; [Spaceflight Now](https://spaceflightnow.com) ; [NASASpaceflight.com](https://www.nasaspaceflight.com) ; [Space.com](https://www.space.com) ; [Space Intel Report](https://spaceintelreport.com) ; [Bryce Tech](https://brycetech.com) ; [Heavens Above](https://www.heavens-above.com) (passages visibles) ; [N2YO](https://www.n2yo.com) (suivi satellites) ; [Spaceflight101](https://spaceflight101.com)
 
+### Droit et textes officiels
+
+- **Source officielle** : [DILA, données juridiques ouvertes](https://www.dila.gouv.fr/services/repertoire-des-informations-publiques/les-donnees-juridiques) (bases XML de Légifrance, dont LEGI pour les codes, lois et règlements consolidés, puis JORF, KALI, CASS, JADE, CONSTIT, CNIL, CIRCULAIRES ; stock complet et mise à jour quotidienne sur echanges.dila.gouv.fr/OPENDATA ; licence Etalab 2.0)
+
 ### Mathématiques et enseignement
 
 - **Site pédagogique (complément)** : [PUBLIMATH](https://publimath.fr) (catalogue ADIREM-APMEP des publications sur l'enseignement des mathématiques, brochures IREM et articles ; trouver un document, puis citer le document lui-même)
