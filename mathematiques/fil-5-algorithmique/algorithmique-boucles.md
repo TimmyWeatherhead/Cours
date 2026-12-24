@@ -5,13 +5,28 @@ niveau: debutant
 classe: Seconde
 filiere: [lycée]
 tags: [seconde, algorithme, boucle, condition, organigramme, Python, contrôle qualité]
+metiers: [Programmation machine-outil, Automatisme, Qualité]
 ordre: 2
-resume: Quand une formule ne se remonte plus à la main, on fait essayer la machine. Séquence, condition et boucle suffisent pour compter des pièces conformes, cumuler un temps de cycle ou approcher une solution par essais.
+resume: Un ordinateur sait répéter le même geste des milliers de fois sans se tromper. Il faut lui dire quoi répéter et quand s'arrêter. Avec trois briques, la séquence, la condition et la boucle, vous saurez cumuler un temps, trier des pièces ou approcher une solution par essais.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [équations et calcul littéral](equations-calcul-litteral.md) · **Sert à** : [dichotomie](dichotomie.md) (Tle) → [moindres carrés](moindres-carres.md) (BUT), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4), programmation des commandes numériques
+> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [équations et calcul littéral](equations-calcul-litteral.md) · **Sert à** : [dichotomie](dichotomie.md) (Tle) → [moindres carrés](moindres-carres.md) (BUT), [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4), [boucles en Python](../../informatique/python/boucles-python.md) (BUT)
 
 > **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · algorithmique et programmation : variables et affectation, instruction conditionnelle, boucle bornée, boucle non bornée
+
+**À la fin de ce cours, vous saurez :**
+
+- suivre un programme à la main, tour par tour (exercices 1 et 2) ;
+- choisir entre une boucle `for` et une boucle `while` (exercices 1, 4 et 5) ;
+- prévoir quand une boucle `while` s'arrête (exercices 3, 4 et 7) ;
+- calculer une somme, une moyenne et un maximum en un seul passage (exercice 5) ;
+- trier des pièces avec une condition (exercice 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -23,13 +38,13 @@ Au cours précédent, on remontait une formule en défaisant ses opérations. Ç
 
 On peut pourtant **essayer** : $2 \times 2 \times 2 = 8$, trop petit ; $3 \times 3 \times 3 = 27$, trop grand ; l'arête est entre 2 et 3 dm. On essaie 2,5, puis 2,7… À la main, c'est long.
 
-Dans Scratch, le bloc « répéter jusqu'à » fait ces essais à notre place, très vite, à condition de lui dire exactement **quoi répéter** (ajouter un petit pas à $x$) et **quand s'arrêter** (quand le cube atteint 20). Une telle liste d'instructions s'appelle un **algorithme**.
+Dans Scratch, le bloc « répéter jusqu'à » fait ces essais à notre place, très vite. Il faut lui dire exactement **quoi répéter** (ajouter un petit pas à $x$) et **quand s'arrêter** (quand le cube atteint 20). Une telle liste d'instructions s'appelle un **algorithme**.
 :::
 
 ::: niveau Seconde
 Au cours précédent, on remontait une formule en défaisant ses opérations. Ça ne marche pas toujours. Un réservoir cubique doit contenir 20 litres, soit 20 dm³ : quelle arête lui donner ? Il faut un nombre $x$ tel que $x^3 = 20$, et aucune opération apprise en 3ème ne défait « mettre au cube ».
 
-On peut pourtant s'en sortir en **essayant** : $2^3 = 8$, trop petit ; $3^3 = 27$, trop grand ; la réponse est entre 2 et 3. On essaie 2,5, puis 2,7… C'est long à la main, mais une machine fait ça très vite, à condition de lui dire exactement **quoi répéter** et **quand s'arrêter**. C'est ce qu'on appelle un **algorithme**.
+On peut pourtant s'en sortir en **essayant** : $2^3 = 8$, trop petit ; $3^3 = 27$, trop grand ; l'arête est entre 2 et 3 dm. On essaie 2,5, puis 2,7… C'est long à la main, mais une machine le fait très vite. Il faut lui dire exactement **quoi répéter** et **quand s'arrêter**. Une telle liste d'instructions s'appelle un **algorithme**.
 :::
 
 ::: facile
@@ -73,7 +88,7 @@ En Python, « ajouter 15 à temps » s'écrit `temps = temps + 15` et se lit « 
 ::: niveau Seconde
 Les valeurs que l'algorithme manipule sont rangées dans des **variables** : une boîte qui porte un nom (`temps`, `x`, `conformes`) et dont le contenu peut changer à chaque tour.
 
-Donner une valeur à une variable s'appelle une **affectation**. En Python, `s = s + i` se lit « $s$ prend la valeur $s + i$ » : ce n'est pas une équation.
+Donner une valeur à une variable s'appelle une **affectation**. On la note $s \leftarrow s + i$ dans un algorithme écrit en français, et `s = s + i` en Python. Les deux se lisent « $s$ prend la valeur $s + i$ » : ce n'est pas une équation.
 :::
 
 ::: facile
@@ -131,18 +146,46 @@ for i in range(n):    # i prend les valeurs 0, 1, 2, ..., n-1
 
 `range(n)` fournit les **n** entiers de 0 à $n - 1$. La variable `i` sert de compteur : elle dit à quel tour on en est.
 
+Si chaque tour ajoute la même quantité $r$ à une variable qui valait $v_0$ avant la boucle, elle vaut après $n$ tours :
+
+$$v = v_0 + n \times r$$
+
+- $v_0$ : la valeur de la variable avant la boucle ;
+- $r$ : la quantité ajoutée à chaque tour ;
+- $n$ : le nombre de tours.
+
+Par exemple, une variable part de 5 et gagne 2 à chaque tour. Après 10 tours, elle vaut $5 + 10 \times 2 = 25$.
+
+::: demonstration La valeur après n tours
+
+**Données.** Une variable vaut $v_0$ avant la boucle. La boucle `for i in range(n)` ajoute $r$ à cette variable à chaque tour.
+
+**On cherche.** La valeur $v$ de la variable après la boucle.
+
+**Raisonnement.** Démonstration directe : on compte les tours, puis les ajouts.
+
+**Étape 1, compter les tours.** La variable `i` prend les valeurs $0, 1, \ldots, n - 1$. De 1 à $n - 1$, il y a $n - 1$ entiers ; avec le 0, cela fait $n$ valeurs, donc $n$ tours.
+
+**Étape 2, compter les ajouts.** Après un tour, la variable vaut $v_0 + r$. Après deux tours, elle vaut $v_0 + 2r$. Chaque tour ajoute $r$ une fois de plus.
+
+**Conclusion.** Après $n$ tours, on a ajouté $n$ fois $r$, donc $v = v_0 + n \times r$, dans l'unité de la variable.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf), « Calcul du terme général d'une suite arithmétique », démonstration au programme. Pour les valeurs de `range(n)` : [Jean-Philippe Préaux, *Bases de programmation en Python*, cours de classe préparatoire, site d'Aix-Marseille Université, partie « Boucle for »](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Chapitre2_programmation.pdf)
+
+:::
+
 **Ce que cela représente.**
 
-- **Données.** Une platine : 12 s de perçage et 3 s de déplacement par trou, soit $12 + 3 = 15$ s par tour.
-- **Méthode.** On suit le programme dans un **tableau d'état** : une ligne par tour, une colonne par variable ; à chaque tour, `temps` prend la valeur `temps + 15`, soit $T_i = T_{i-1} + 15$.
-- **Résultat.** `temps` vaut 15, puis 30, puis 45… (dessin) : après le tour numéro $i$, $T = 15 \times (i + 1)$.
+- **Données.** Une platine, c'est-à-dire une plaque épaisse : 12 s de perçage et 3 s de déplacement par trou, soit $12 + 3 = 15$ s par tour.
+- **Méthode.** On suit le programme dans un **tableau d'état** : une ligne par tour, une colonne par variable. À chaque tour, `temps` prend la valeur `temps + 15`. La formule s'applique avec $v_0 = 0$ et $r = 15$.
+- **Résultat.** `temps` vaut 15, puis 30, puis 45… (dessin). Après $n$ tours, $T = 15 \times n$, en secondes. Attention : au tour numéro $n$, `i` vaut $n - 1$.
 - **Interprétation.** Le tableau d'état rend visible ce que la boucle fait en mémoire, tour après tour.
 
 ![1. Une platine de 40 trous en 5 rangées de 8, percés dans l'ordre en aller-retour. 2. Le tableau d'état des trois premiers tours : i = 0, 1, 2 et temps = 15, 30, 45 s](img/boucles-for.svg)
 
 ## La boucle non bornée « tant que » : on s'arrête quand c'est fini
 
-Quand on ne sait pas d'avance combien de tours il faudra, on répète **tant qu'**une condition est vraie, avec une **boucle non bornée**, écrite `while` en Python :
+Quand on ne sait pas d'avance combien de tours il faudra, on répète **tant qu'**une condition est vraie. C'est une **boucle non bornée**, écrite `while` en Python :
 
 ```python
 x = 1.0
@@ -151,12 +194,61 @@ while x**3 < 20:      # tant que le cube est trop petit...
 print(x)              # premier x tel que x³ ≥ 20
 ```
 
+Avancer ainsi à petits pas s'appelle un **balayage**. Il marche ici parce que la fonction cube est croissante : quand $x$ grandit, $x^3$ grandit aussi. La boucle s'arrête sur la solution exacte $\alpha$ (lettre grecque « alpha ») ou juste après, à moins d'un pas :
+
+$$\alpha \leq x < \alpha + p$$
+
+Le nombre de tours $n$ est le premier entier qui vérifie :
+
+$$n \geq \frac{\alpha - x_0}{p}$$
+
+- $x_0$ : la valeur de départ, plus petite que $\alpha$ ;
+- $p$ : le **pas**, un nombre positif ajouté à chaque tour ;
+- $x$ : la valeur de la variable quand la boucle s'arrête.
+
+Par exemple, on cherche $x^2 = 49$ à partir de 0, avec un pas de 2. La solution est $\alpha = 7$ et $7 / 2 = 3{,}5$ : la boucle fait 4 tours et s'arrête à 8.
+
+::: demonstration L'arrêt d'un balayage
+
+**Données.** Une fonction $f$ strictement croissante sur l'intervalle parcouru, une cible $c$ et le nombre $\alpha$ tel que $f(\alpha) = c$. La boucle part de $x_0 < \alpha$ et ajoute $p > 0$ tant que $f(x) < c$.
+
+**On cherche.** La valeur finale de $x$ et le nombre $n$ de tours.
+
+**Raisonnement.** Démonstration directe : on traduit la condition de la boucle en une comparaison entre $x$ et $\alpha$, puis on isole $n$.
+
+**Étape 1, après $k$ tours.** On a ajouté $k$ fois le pas : $x = x_0 + k \times p$.
+
+**Étape 2, l'arrêt.** On compare le dernier essai et celui d'avant.
+
+:::: calcul De la condition au nombre de tours
+- [3] Comme $f(\alpha) = c$, la condition $f(x) < c$ s'écrit :
+
+  $$f(x) < f(\alpha)$$
+
+- [4] La fonction $f$ est strictement croissante : les nombres se rangent dans le même ordre que leurs images. La boucle continue donc tant que $x < \alpha$.
+- [4] Après $n - 1$ tours, la condition est encore vraie ; après $n$ tours, elle est fausse :
+
+  $$x_0 + (n - 1) \times p < \alpha \leq x_0 + n \times p$$
+
+- [3] La valeur finale est $x = x_0 + n \times p$. L'inégalité de gauche s'écrit donc $x - p < \alpha$, c'est-à-dire $x < \alpha + p$.
+- [1] On retire $x_0$, puis on divise par $p$, qui est positif :
+
+  $$n - 1 < \frac{\alpha - x_0}{p} \leq n$$
+
+::::
+
+**Conclusion.** La valeur finale vérifie $\alpha \leq x < \alpha + p$, et $n$ est le premier entier au moins égal à $(\alpha - x_0) / p$. Le nombre $n$ est sans unité.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de mathématiques de seconde générale et technologique*, BO n° 14 du 2 avril 2026](https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A), exemple d'algorithme : encadrer $\sqrt{2}$ par balayage.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** La courbe de $x^3$, la ligne $y = 20$ et les essais $x = 1$ ; 1,5 ; 2 ; 2,5 ; 3.
 - **Méthode.** Tant que $x^3 < 20$, on avance : $1^3 = 1$, $1{,}5^3 = 3{,}375$, $2^3 = 8$, $2{,}5^3 = 15{,}625$, tous $< 20$.
 - **Résultat.** Au cinquième essai, $3^3 = 27 \geq 20$ : la condition est fausse, la boucle s'arrête avec $x = 3$.
-- **Interprétation.** La **racine cubique** $\sqrt[3]{20} \approx 2{,}714$ est entre les deux derniers essais. Avec un pas de 0,01, la boucle ferait 172 tours et s'arrêterait à 2,72.
+- **Interprétation.** La solution exacte, $\alpha \approx 2{,}714$, est entre les deux derniers essais. On l'appelle la **racine cubique** de 20. Avec un pas de 0,01, $(2{,}714 - 1) / 0{,}01 = 171{,}4$ : la boucle ferait 172 tours et s'arrêterait à 2,72.
 
 ![La courbe y = x³ et la ligne y = 20 ; les essais de la boucle à x = 1 ; 1,5 ; 2 ; 2,5 (cube inférieur à 20, on continue) et x = 3 (cube 27, on s'arrête) ; la solution exacte, ≈ 2,714, est entre 2,5 et 3](img/boucles-while.svg)
 
@@ -173,6 +265,8 @@ else:
 
 Les symboles comptent : `<=` (inférieur **ou égal**) inclut la borne, `<` l'exclut.
 
+Chaque valeur a un **type** : entier (`40`), nombre à virgule, dit **flottant** (`24.8`), booléen (`True`, `False`) ou chaîne de caractères, c'est-à-dire du texte (`"conforme"`). En Python, la virgule d'un nombre s'écrit avec un point.
+
 | Brique | Rôle | Exemple atelier |
 |---|---|---|
 | variable | mémoriser une valeur qui change | compteur de pièces, temps cumulé |
@@ -180,6 +274,15 @@ Les symboles comptent : `<=` (inférieur **ou égal**) inclut la borne, `<` l'ex
 | instruction conditionnelle `if` | choisir | « si la cote est hors tolérance, mettre au rebut » |
 | boucle bornée `for` | répéter $n$ fois | percer 40 trous |
 | boucle non bornée `while` | répéter jusqu'à un but | approcher une valeur cible |
+
+| Symbole | Signification | Exemple à l'atelier |
+|---|---|---|
+| $n$ | nombre de tours | 40 trous |
+| $v_0$ | valeur avant la boucle | temps de mise en place |
+| $r$ | quantité ajoutée à chaque tour | 15 s par trou |
+| $x_0$ | premier essai d'un balayage | arête de 1 dm |
+| $p$ | pas du balayage | 0,01 dm |
+| $\alpha$ | solution exacte | arête d'un cube de 20 dm³ |
 
 # Le lien dans le fil rouge
 
@@ -191,9 +294,9 @@ flowchart TB
     D --> M["Moindres carrés :<br/>ajuster"]
 ```
 
-Le cours sur les [équations](equations-calcul-litteral.md) remontait une formule **exactement**. La boucle résout **par essais**, ce qui marche même quand la formule ne se remonte pas. Les [statistiques](../fil-4-statistiques/statistiques-descriptives.md) du fil 4 rejoignent ici : compter, additionner, faire une moyenne, ce sont des boucles.
+Le cours sur les [équations](equations-calcul-litteral.md) remontait une formule **exactement**. La boucle résout **par essais**, ce qui marche même quand la formule ne se remonte pas. Les [statistiques](../fil-4-statistiques/statistiques-descriptives.md) du fil 4 s'en servent aussi : pour compter, additionner ou faire une moyenne, la machine utilise des boucles.
 
-La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) garde la même boucle `while`, mais au lieu d'avancer à petits pas, elle coupe l'intervalle en deux à chaque tour : 20 tours suffisent là où il en faudrait des milliers. Les [moindres carrés](moindres-carres.md) utilisent des boucles pour ajuster un modèle à des mesures.
+La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) coupe l'intervalle en deux à chaque tour, au lieu d'avancer à petits pas. Sur un intervalle de longueur 1, 10 tours donnent une précision de 0,001 ; un balayage en demanderait jusqu'à 1 000. Les [moindres carrés](moindres-carres.md) utilisent des boucles pour ajuster un modèle à des mesures.
 
 # Bonnes pratiques
 
@@ -202,11 +305,11 @@ La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) garde la m�
 - **Prévoir l'arrêt avant de lancer.** Pour un `while`, on nomme la variable qui change à chaque tour et qui finit par rendre la condition fausse.
 - **Tester sur un petit cas.** On déroule 2 ou 3 tours à la main dans un tableau d'état, puis on compare avec le programme.
 - **Donner des noms du métier.** `conformes` et `rebuts` se relisent sans effort ; `a` et `b` demandent de deviner.
-- **Ajouter une sécurité sur une machine.** Un compteur de tours avec une limite évite qu'une erreur fasse tourner la broche sans fin.
+- **Prévoir une limite de tours.** Un compteur de tours avec un maximum arrête une boucle `while` mal écrite, au lieu de la laisser tourner sans fin.
 
 # Exemple travaillé
 
-**Temps de cycle d'une platine.** Une platine reçoit 40 trous. Le perçage d'un trou dure 12 s, et le déplacement vers le trou suivant 3 s. Combien de temps dure le cycle complet ?
+**Temps de cycle d'une platine.** Une platine reçoit 40 trous. Le perçage d'un trou dure 12 s. Après chaque trou, y compris le dernier, l'outil se déplace pendant 3 s. Combien de temps dure le cycle complet ?
 
 **Étape 1, choisir la boucle.** On connaît le nombre de répétitions, 40 : c'est une boucle `for`.
 
@@ -220,7 +323,7 @@ print(temps, "s")           # après la boucle : on lit le résultat
 print(f"{temps / 60:g} min")
 ```
 
-Le programme affiche 600 s, soit 10 min.
+L'instruction `print` affiche ce qu'on met entre ses parenthèses. Dans un texte précédé de `f`, ce qui est entre accolades est remplacé par sa valeur. Le programme affiche 600 s, soit 10 min.
 
 **Étape 3, vérifier par une formule.** Chaque tour ajoute 15 s, et il y a 40 tours :
 
@@ -234,11 +337,11 @@ $$40 \times (12 + 3) = 40 \times 15 = 600 \text{ s} \;✓$$
 - **Lectures.** $T(20) = 15 \times 20 = 300$ s et $T(40) = 15 \times 40 = 600$ s.
 - **Interprétation.** Chaque tour ajoute la même quantité, 15 s. Avec des trous différents, les marches seraient inégales : la formule ne marcherait plus, mais la boucle, si, en lisant le temps de chaque trou dans une liste.
 
-**Étape 4, interpréter.** Le déplacement compte pour
+**Étape 4, interpréter.** À chaque tour, le déplacement prend 3 s sur 15, soit
 
 $$\frac{3}{15} = 20\,\%$$
 
-du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un vrai levier de productivité.
+du cycle. Même avec des déplacements instantanés, on ne gagnerait donc pas plus de 20 % du temps. Le reste se joue sur le perçage.
 
 ## Comparatif : une formule, une boucle `for` ou une boucle `while` ?
 
@@ -265,21 +368,39 @@ while elapsed + TIME_PER_HOLE <= AVAILABLE:
 print(f"trous percés : {holes} ; temps utilisé : {elapsed} s")
 ```
 
-Le programme affiche 32 trous et 480 s. La condition teste le temps **après** le trou suivant : on ne commence un trou que s'il peut être fini.
+Le programme affiche 32 trous et 480 s. La condition teste le temps **après** le trou suivant : on ne commence un trou que s'il peut être fini. Ici, une division suffit pour vérifier : $480 / 15 = 32$. Avec des durées inégales, il faudrait la boucle.
 
 # Pièges classiques
 
-> **Piège classique** : la boucle infinie. Dans un `while`, si rien ne change la condition, la boucle ne s'arrête jamais.
+> **Piège classique** : attendre une égalité exacte, et tourner sans fin.
 >
-> Autre cas : attendre une égalité exacte. Avec `while x**3 != 20:` et un pas de 0,01, $x^3$ passe de $\approx 19{,}90$ à $\approx 20{,}12$ sans jamais valoir 20 exactement : la boucle tourne sans fin. On écrit plutôt `while x**3 < 20:`.
+> - **Copie fautive.** « Je cherche $x^3 = 20$ par pas de 0,01, avec `while x**3 != 20:`. »
+> - **Diagnostic.** `!=` veut dire « différent de ». Or $x^3$ passe de 19,90 à 20,12 environ, sans jamais valoir 20 : la **boucle** est **infinie**.
+> - **Correction.** On écrit `while x**3 < 20:`. Il faut une condition qui finit par devenir fausse.
 
-> **Piège n°2** : le décalage d'un tour. `for i in range(40)` fait **40** tours, avec `i` de 0 à 39. Croire qu'il en fait 39 ou 41 fausse le compte. Pour vérifier, on fait tourner l'algorithme à la main avec `range(2)` ou `range(3)`.
+> **Piège n°2** : se tromper d'un tour.
+>
+> - **Copie fautive.** « `range(40)` s'arrête à 39, donc la boucle fait 39 tours. »
+> - **Diagnostic.** Le premier tour a lieu avec `i` égal à 0 : il compte aussi.
+> - **Correction.** De 0 à 39, il y a 40 valeurs, donc 40 tours. Pour vérifier, on déroule `range(3)` : 0, 1, 2, soit 3 tours.
 
-> **Piège n°3** : initialiser au mauvais endroit. Si `temps = 0` est écrit **dans** la boucle, le compteur est remis à zéro à chaque tour, et le programme affiche 15 au lieu de 600. Règle : initialiser **avant**, cumuler **dedans**, lire **après**.
+> **Piège n°3** : remettre le compteur à zéro dans la boucle.
+>
+> - **Copie fautive.** La ligne `temps = 0` est écrite **dans** la boucle des 40 trous.
+> - **Diagnostic.** Chaque tour efface le travail du précédent : le programme affiche 15 au lieu de 600.
+> - **Correction.** On initialise **avant** la boucle, on cumule **dedans**, on lit **après**.
 
-> **Piège n°4** : confondre `=` et `==`. Un seul signe, `temps = 0`, **range** la valeur 0 dans la variable. Deux signes, `temps == 0`, **posent la question** « est-ce égal à 0 ? ». Écrire `if n = 3:` provoque une erreur de syntaxe en Python.
+> **Piège n°4** : confondre `=` et `==`.
+>
+> - **Copie fautive.** « Si $n$ vaut 3, j'écris `if n = 3:`. »
+> - **Diagnostic.** Un seul signe **range** une valeur dans la variable. Python refuse cette ligne et signale une erreur de syntaxe.
+> - **Correction.** On écrit `if n == 3:`. Deux signes **posent la question** « est-ce égal à 3 ? ».
 
-> **Piège n°5** : mal décaler une ligne. En Python, c'est le décalage qui dit ce qui est dans la boucle. Si `print(temps)` est décalé sous le `for`, le programme affiche 40 lignes au lieu d'une. Si `temps = temps + 15` n'est pas décalé, il ne s'exécute qu'une fois.
+> **Piège n°5** : mal décaler une ligne. En Python, c'est le décalage qui dit ce qui est dans la boucle.
+>
+> - **Copie fautive.** La ligne `print(temps)` est décalée sous le `for`, comme le cumul.
+> - **Diagnostic.** Elle s'exécute à chaque tour : le programme affiche 40 lignes au lieu d'une.
+> - **Correction.** On ramène `print(temps)` contre la marge. Le cumul, lui, reste décalé : sans aucune ligne décalée sous le `for`, Python signale une erreur.
 
 # Exercices corrigés
 
@@ -309,7 +430,7 @@ for i in range(12):
 
 ::: demonstration
 
-**Données.** Durée de mise en place $t_0 = 10$ s ; durée par vis $p = 4$ s ; nombre de vis $n = 12$. Le programme : $t \leftarrow t_0$, puis $n$ fois $t \leftarrow t + p$.
+**Données.** Durée de mise en place $t_0 = 10$ s ; durée par vis $p = 4$ s ; nombre de vis $n = 12$. Le programme : $t \leftarrow t_0$, puis $n$ fois $t \leftarrow t + p$ (la flèche se lit « prend la valeur »).
 
 **On cherche.** La valeur de $t$ en fin de programme.
 
@@ -420,7 +541,7 @@ print("valeur finale de s :", s)
 **Sur le graphe.**
 
 - **Barres.** La valeur de `s` après chaque tour : 0, 1, 3, 6, 10.
-- **Marches.** La marche entre deux barres vaut `i` : $s_{i} = s_{i-1} + i$, soit $+1$, $+2$, $+3$, $+4$.
+- **Marches.** La marche entre deux barres est la valeur de `i` que le tour ajoute : $+1$, $+2$, $+3$, $+4$.
 - **Interprétation.** Les marches grandissent : ce n'est plus une droite comme dans l'exemple, où l'on ajoutait toujours 15.
 
 ## Exercice 3 — La boucle qui cherche √10
@@ -440,13 +561,13 @@ while x**2 < 10:
 
 **Solution**
 
-1. **Suivre les essais.** On essaie 0 ; 0,5 ; 1 ; 1,5 ; 2 ; 2,5 ; 3 : leurs carrés (0 ; 0,25 ; 1 ; 2,25 ; 4 ; 6,25 ; 9) sont tous inférieurs à 10, donc on continue. Puis $x = 3{,}5$ :
+1. **Suivre les essais.** On essaie 0 ; 0,5 ; 1 ; 1,5 ; 2 ; 2,5 ; 3. Leurs carrés sont 0 ; 0,25 ; 1 ; 2,25 ; 4 ; 6,25 ; 9. Ils sont tous inférieurs à 10, donc on continue. Puis $x = 3{,}5$ :
 
    $$3{,}5^2 = 12{,}25 \ge 10$$
 
    La condition devient fausse : la boucle s'arrête avec $x = 3{,}5$, après 7 tours (7 ajouts de 0,5).
 
-2. **La boucle dépasse.** Elle s'arrête sur le **premier** essai qui dépasse la cible. La vraie solution, $\sqrt{10} \approx 3{,}162$, est entre 3 et 3,5 : l'erreur peut aller jusqu'à un pas, 0,5. Un pas de 0,01 donnerait 3,17, mais en 317 tours. Mieux : couper l'intervalle $[3 ; 3{,}5]$ en deux à chaque tour. C'est la [dichotomie](dichotomie.md), le cours suivant.
+2. **La boucle dépasse.** Elle s'arrête sur le **premier** essai qui atteint ou dépasse la cible. La vraie solution, $\sqrt{10} \approx 3{,}162$, est entre 3 et 3,5. L'erreur est toujours plus petite qu'un pas, ici 0,5. Un pas de 0,01 donnerait 3,17, mais en 317 tours. Mieux : couper l'intervalle $[3 \,;\, 3{,}5]$ en deux à chaque tour. C'est la [dichotomie](dichotomie.md), le cours suivant.
 
 ::: demonstration
 
@@ -489,17 +610,17 @@ $$3{,}5^2 = 12{,}25 \geq 10$$
 
 La boucle s'arrête, et $3 < \sqrt{10} \leq 3{,}5$.
 
-**Conclusion.** La boucle s'arrête avec $x = 3{,}5$ après 7 tours ; cette valeur dépasse $\sqrt{10}$ d'au plus un pas de 0,5.
+**Conclusion.** La boucle s'arrête avec $x = 3{,}5$ après 7 tours ; cette valeur dépasse $\sqrt{10}$ de moins d'un pas, 0,5. Tous ces nombres sont sans unité.
 
 :::
 
 ```python run
 x = 0
-tours = 0
+turns = 0
 while x**2 < 10:
     x = x + 0.5
-    tours = tours + 1
-print(f"x final : {x:g}   tours : {tours}".replace(".", ","))
+    turns = turns + 1
+print(f"x final : {x:g}   tours : {turns}".replace(".", ","))
 print(f"racine de 10 : {10**0.5:.3f}".replace(".", ","))
 ```
 
@@ -508,7 +629,7 @@ print(f"racine de 10 : {10**0.5:.3f}".replace(".", ","))
 **Sur le graphe.**
 
 - **Points verts.** Les essais où $x^2 < 10$ : la boucle continue.
-- **Point orange.** $3{,}5^2 = 12{,}25 \geq 10$ : le premier au-dessus de la ligne, la boucle s'arrête.
+- **Point orange.** $3{,}5^2 = 12{,}25 \geq 10$ : c'est le premier point au-dessus de la ligne, la boucle s'arrête.
 - **Solution exacte.** La courbe croise la ligne en $\sqrt{10} \approx 3{,}162$.
 - **Interprétation.** La boucle a encadré la solution entre 3 et 3,5, sans la trouver.
 
@@ -516,7 +637,7 @@ print(f"racine de 10 : {10**0.5:.3f}".replace(".", ","))
 
 **Difficulté : 3/5**
 
-**Énoncé.** Une meule neuve mesure 300 mm de diamètre. Chaque dressage lui retire 0,8 mm de diamètre. On la change dès que son diamètre passe sous 250 mm.
+**Énoncé.** Une meule neuve mesure 300 mm de diamètre. Pour lui redonner une surface nette, on la **dresse** : chaque dressage retire 0,8 mm de diamètre. On la change dès que son diamètre passe sous 250 mm.
 
 ```python
 d = 300
@@ -526,14 +647,14 @@ while d >= 250:
     n = n + 1
 ```
 
-1. Que comptent les variables `d` et `n` ?
+1. Que représentent les variables `d` et `n` ?
 2. Exprimer $d$ en fonction de $n$, puis trouver par le calcul la valeur de `n` à la sortie de la boucle.
 3. Que vaut `d` à la sortie ?
 
 **Solution**
 
-1. **Les variables.** `d` est le diamètre de la meule ; `n` compte les dressages.
-2. **Le calcul.** Après $n$ dressages, $d = 300 - 0{,}8n$. La boucle s'arrête au premier $n$ tel que $300 - 0{,}8n < 250$, c'est-à-dire $0{,}8n > 50$, soit $n > 62{,}5$. Donc $n = 63$.
+1. **Les variables.** `d` est le diamètre de la meule, en millimètres ; `n` compte les dressages.
+2. **Le calcul.** Après $n$ dressages, $d = 300 - 0{,}8n$. La boucle s'arrête au premier $n$ tel que $300 - 0{,}8n < 250$, c'est-à-dire $0{,}8n > 50$, soit $n > 62{,}5$. Donc $n = 63$ : on change la meule après le 63e dressage.
 3. **Diamètre final.** $d = 300 - 0{,}8 \times 63 = 249{,}6$ mm.
 
 ::: demonstration
@@ -604,7 +725,12 @@ print(f"n = {n} dressages ; d = {d:.1f} mm".replace(".", ","))
 
 58 ; 61 ; 57 ; 63 ; 59 ; 60 ; 66 ; 58 ; 57 ; 62 ; 59 ; 60
 
-1. Écrire un algorithme qui parcourt la liste et calcule, en un seul passage : la durée moyenne, la durée maximale et le numéro du cycle le plus long, et le nombre de cycles de plus de 60 s.
+En Python, on range ces valeurs dans une **liste**, entre crochets. La boucle `for t in durees:` donne à `t` chaque valeur de la liste, dans l'ordre. (Les listes s'étudient en première ; ici, il suffit de savoir les parcourir.)
+
+1. Écrire un algorithme qui parcourt la liste **une seule fois** et donne trois informations :
+   - la durée moyenne ;
+   - la durée maximale et le numéro du cycle le plus long ;
+   - le nombre de cycles de plus de 60 s.
 2. Donner les résultats.
 3. Un élève initialise le maximum à 0. Un autre l'initialise à la première durée de la liste. Les deux méthodes donnent-elles ici le même résultat ? Laquelle est la plus sûre ?
 
@@ -612,10 +738,10 @@ print(f"n = {n} dressages ; d = {d:.1f} mm".replace(".", ","))
 
 1. **L'algorithme.**
    - **Avant la boucle.** Une somme à 0, un compteur à 0, le maximum égal à la première durée et son numéro à 1.
-   - **Dans la boucle, pour chaque cycle.** Ajouter la durée à la somme ; si elle dépasse 60, ajouter 1 au compteur ; si elle dépasse le maximum, la garder avec son numéro.
+   - **Dans la boucle, pour chaque cycle.** Ajouter la durée à la somme. Si elle dépasse 60, ajouter 1 au compteur. Si elle dépasse le maximum, la garder avec son numéro.
    - **Après la boucle.** Diviser la somme par 12.
 2. **Résultats.** La somme vaut 720, donc la moyenne est 60 s. Le maximum est 66 s, au cycle 7. Quatre cycles dépassent 60 s : 61, 63, 66 et 62.
-3. **Initialisation.** Ici, toutes les durées sont positives : les deux méthodes trouvent 66. Mais partir de la première valeur marche toujours, même pour des valeurs négatives (un écart à une cote, par exemple) ; partir de 0 donnerait alors un maximum faux.
+3. **Initialisation.** Ici, toutes les durées sont positives : les deux méthodes trouvent 66. Mais partir de la première valeur marche toujours. Avec des valeurs toutes négatives, comme des écarts sous une cote, partir de 0 donnerait un maximum faux.
 
 ::: demonstration
 
@@ -657,6 +783,7 @@ total = 0
 slow = 0
 longest = CYCLES[0]
 longest_index = 1
+# enumerate numérote les valeurs : 1, 2, 3...
 for number, duration in enumerate(CYCLES, start=1):
     total = total + duration
     if duration > THRESHOLD:
@@ -674,7 +801,8 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 **Sur le graphe.**
 
 - **Barres orange.** Les 4 cycles de plus de 60 s, que le compteur a trouvés.
-- **Ligne violette.** La moyenne, 60 s : les barres qui la dépassent compensent celles qui restent dessous.
+- **Ligne violette.** La moyenne, 60 s. Les écarts au-dessus ($1 + 3 + 6 + 2 = 12$) compensent les écarts au-dessous ($2 + 3 + 1 + 2 + 3 + 1 = 12$).
+- **Axe vertical.** Il commence à 50 s, pour montrer les écarts. La barre de 66 s est dessinée deux fois plus haute que celle de 58 s, mais la durée n'est pas double.
 - **Barre la plus haute.** Le cycle 7, à 66 s : c'est celui qu'il faut analyser en premier.
 - **Interprétation.** Une seule boucle suffit à tirer trois informations d'une liste, si l'on prépare les bonnes variables avant d'y entrer.
 
@@ -682,7 +810,7 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un lot de 10 axes est contrôlé au micromètre. La cote demandée est 25 ± 0,2 mm, bornes comprises. Les mesures, en mm, sont :
+**Énoncé.** On mesure le diamètre d'un lot de 10 axes avec un micromètre. La cote demandée est 25 ± 0,2 mm, bornes comprises. Les mesures, en mm, sont :
 
 25,1 ; 24,9 ; 25,2 ; 24,8 ; 25,0 ; 25,3 ; 24,95 ; 25,05 ; 24,7 ; 25,15
 
@@ -697,17 +825,19 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 1. **L'algorithme.** Une boucle `for` sur les mesures, une condition dans la boucle, deux compteurs initialisés avant :
 
    ```python run
-   cotes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
-   conformes = 0
-   rebuts = 0
-   for c in cotes:
+   sizes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
+   accepted = 0    # compteur des pièces conformes
+   rejected = 0    # compteur des rebuts
+   for c in sizes:
        if 24.8 <= c <= 25.2:
-           conformes = conformes + 1
+           accepted = accepted + 1
        else:
-           rebuts = rebuts + 1
-   print("conformes :", conformes, "rebuts :", rebuts)
-   print(f"taux : {100 * conformes / len(cotes):g} %")
+           rejected = rejected + 1
+   print("conformes :", accepted, "rebuts :", rejected)
+   print(f"taux : {100 * accepted / len(sizes):g} %")
    ```
+
+   `len(sizes)` est le nombre de valeurs de la liste, ici 10.
 
 2. **Le résultat.** Deux pièces sortent de la tolérance : 25,3 (trop grande) et 24,7 (trop petite). Les 8 autres sont conformes :
 
@@ -717,17 +847,17 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 
    $$\frac{6}{10} = 60\,\%$$
 
-   Le choix du symbole, c'est la traduction exacte du contrat qualité.
+   Le symbole doit donc traduire exactement la consigne « bornes comprises ».
 
 3. **La décision.** $80\,\% < 90\,\%$ : **le lot est refusé** en l'état.
 
-   - **Livrer.** On trie le lot à 100 % pour livrer les 8 bonnes pièces, puis on cherche la cause.
-   - **Diagnostic.** Les deux rebuts sont de part et d'autre de la cote ; le réglage moyen est bon, $\bar{c} = 25{,}015$ mm : c'est la **dispersion** qui est trop forte.
-   - **Action.** Regarder l'usure de l'outil, les vibrations ou le bridage, plutôt que de décaler le réglage.
+   - **Livrer.** Toutes les pièces sont déjà mesurées. On met les 2 rebuts de côté, on propose au client les 8 bonnes pièces, puis on cherche la cause.
+   - **Diagnostic.** Les deux rebuts sont de part et d'autre de la cote ; la moyenne des mesures, $\bar{c} = 25{,}015$ mm, est proche de 25 mm. C'est donc la **dispersion**, l'écart entre les pièces, qui paraît trop forte.
+   - **Action.** Décaler le réglage ne servirait à rien : il ferait sortir plus de pièces d'un côté. On cherche plutôt ce qui change d'une pièce à l'autre, comme des vibrations ou un mauvais serrage de la pièce.
 
 ::: demonstration
 
-**Données.** Les $n = 10$ cotes $c$ de la liste, en mm ; cote demandée $c_0 = 25$ mm ; écart admis $e = 0{,}2$ mm, bornes comprises ; le lot est accepté si au moins 90 % des pièces sont conformes.
+**Données.** Les $n = 10$ cotes $c$ de la liste, en mm. La cote demandée est $c_0 = 25$ mm, l'écart admis $e = 0{,}2$ mm, bornes comprises. Le lot est accepté si au moins 90 % des pièces sont conformes.
 
 **On cherche.** Le taux de conformité et la décision.
 
@@ -737,7 +867,7 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 
 $$c_0 - e \leq c \leq c_0 + e$$
 
-**Étape 2, le taux.** On note $k$ le nombre de pièces conformes. Le taux est la part des pièces conformes dans le lot :
+**Étape 2, le taux.** On note $k$ le nombre de pièces conformes. Le taux $\tau$ (lettre grecque « tau ») est la part des pièces conformes dans le lot :
 
 $$\tau = \frac{k}{n}$$
 
@@ -760,14 +890,24 @@ soit 60 %.
 :::
 
 ```python run
-cotes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
-large = sum(1 for c in cotes if 24.8 <= c <= 25.2)
-strict = sum(1 for c in cotes if 24.8 < c < 25.2)
-taux = 100 * large / len(cotes)
-print(f"taux bornes comprises : {taux:g} %")
-print(f"taux bornes exclues : {100 * strict / len(cotes):g} %")
-print(f"moyenne : {sum(cotes) / len(cotes):.3f} mm".replace(".", ","))
-print("lot accepté" if taux >= 90 else "lot refusé")
+sizes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
+included = 0    # bornes comprises
+excluded = 0    # bornes exclues
+total = 0
+for c in sizes:
+    total = total + c
+    if 24.8 <= c <= 25.2:
+        included = included + 1
+    if 24.8 < c < 25.2:
+        excluded = excluded + 1
+rate = 100 * included / len(sizes)
+print(f"taux bornes comprises : {rate:g} %")
+print(f"taux bornes exclues : {100 * excluded / len(sizes):g} %")
+print(f"moyenne : {total / len(sizes):.3f} mm".replace(".", ","))
+if rate >= 90:
+    print("lot accepté")
+else:
+    print("lot refusé")
 ```
 
 ![Les 10 cotes du lot en fonction du numéro de pièce, avec la bande de tolérance de 24,8 à 25,2 mm : 8 points dans la bande (dont deux sur les bornes), 25,3 au-dessus et 24,7 en dessous](img/boucles-graphe-ex3.svg)
@@ -779,41 +919,44 @@ print("lot accepté" if taux >= 90 else "lot refusé")
 - **Hors bande.** La pièce 6 sort par le haut (25,3), la pièce 9 par le bas (24,7).
 - **Interprétation.** La dispersion déborde des deux côtés, alors que le centre du nuage reste proche de 25.
 
-**Une boucle et une condition suffisent à trier un lot ; mais c'est l'écriture exacte de la condition, `<` ou `<=`, qui fait le contrat qualité.**
+**Une boucle et une condition suffisent à trier un lot ; mais la condition, `<` ou `<=`, doit traduire exactement la tolérance demandée.**
 
 ## Exercice 7 — Régler un tour avant que l'outil ne s'use trop (exercice pivot : usure d'outil)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un tour usine des axes de cote $25 \pm 0{,}2$ mm. À cause de l'usure de l'outil, la pièce numéro $k$ après un réglage mesure $24{,}85 + 0{,}013k$ mm : la première mesure 24,863 mm.
+**Énoncé.** Un tour usine des axes de diamètre $25 \pm 0{,}2$ mm, bornes comprises. L'outil s'use et enlève de moins en moins de matière : les axes sont de plus en plus gros. La pièce numéro $k$ après un réglage mesure $24{,}85 + 0{,}013k$ mm ; la première mesure donc 24,863 mm.
 
-Le régleur recentre la machine dès qu'une pièce mesurée dépasse un seuil $S$ ; la pièce suivante repart alors à 24,863 mm. Une pièce prend 1 min, un réglage 5 min.
+Chaque pièce est mesurée. Le régleur recentre la machine dès qu'une pièce dépasse un seuil $S$ ; la pièce suivante repart alors à 24,863 mm. Une pièce prend 1 min, un réglage 5 min.
 
 ![Exercice 7 : la cote d'un axe sur l'intervalle de tolérance de 24,8 à 25,2 mm ; réglage à 24,85 mm ; l'usure ajoute 0,013 mm par pièce ; le régleur recentre dès qu'une pièce dépasse le seuil S, 25,15 mm ou 25,19 mm ; 1 min par pièce, 5 min par réglage](img/boucles-usure.svg)
 
-**Rappel.** Résoudre une inéquation se fait comme pour une [équation](equations-calcul-litteral.md) : on fait la même opération des deux côtés, et le sens ne change pas quand on ajoute un nombre ou qu'on multiplie par un nombre positif.
+**Rappel.** Résoudre une inéquation se fait comme pour une [équation](equations-calcul-litteral.md) : on fait la même opération des deux côtés. Le sens ne change pas quand on ajoute un nombre, ni quand on multiplie ou divise par un nombre positif.
 
 **Rappel.** La [moyenne](../fil-4-statistiques/statistiques-descriptives.md) d'une série est la somme de ses valeurs divisée par leur nombre.
 
 1. Écrire une boucle `while` qui trouve le numéro de la première pièce qui dépasse $S = 25{,}15$ mm.
 2. Retrouver ce numéro en résolvant une inéquation.
 3. Calculer la cote moyenne des pièces d'un cycle, du premier réglage au suivant.
-4. Pour réduire les arrêts, on propose $S = 25{,}19$ mm. Combien de pièces par heure gagne-t-on ? Que se passe-t-il pour la dernière pièce du cycle ?
+4. Pour réduire les arrêts, on propose $S = 25{,}19$ mm. Combien de pièces par heure gagne-t-on ? Que se passe-t-il pour la dernière pièce du cycle ? Et si l'on ne compte que les bonnes pièces ?
 
 **Solution**
 
-1. **La boucle.** On part de $k = 0$ et d'une cote nulle ; tant que la cote ne dépasse pas $S$, on ajoute 1 à $k$ et on recalcule la cote. La boucle s'arrête à $k = 24$ : la 24e pièce mesure 25,162 mm.
+1. **La boucle.** On part de $k = 0$ et d'une cote mise à 0. Tant que la cote ne dépasse pas $S$, on ajoute 1 à $k$ et on recalcule la cote. La boucle s'arrête à $k = 24$ : la 24e pièce mesure 25,162 mm.
 2. **L'inéquation.** $24{,}85 + 0{,}013k > 25{,}15$ donne $0{,}013k > 0{,}3$, puis $k > 23{,}08$. Le premier entier qui convient est 24.
-3. **La moyenne.** Les cotes montent régulièrement de 24,863 à 25,162 mm : leur moyenne est celle des deux extrêmes, $(24{,}863 + 25{,}162) / 2 = 25{,}0125$ mm, presque au centre de la tolérance.
-4. **Seuil à 25,19 mm.** $k > 26{,}15$, donc le cycle compte 27 pièces. Le rendement passe de $24 / 29 \times 60 \approx 49{,}7$ à $27 / 32 \times 60 \approx 50{,}6$ pièces par heure. Mais la 27e pièce mesure 25,201 mm : elle sort de la tolérance.
+3. **La moyenne.** Les cotes montent régulièrement de 24,863 à 25,162 mm. Leur moyenne est donc celle des deux extrêmes : $(24{,}863 + 25{,}162) / 2 = 25{,}0125$ mm. Elle est presque au centre de la tolérance.
+4. **Seuil à 25,19 mm.** L'inéquation donne $k > 26{,}15$, donc le cycle compte 27 pièces.
+   - **Toutes les pièces.** La cadence passe de $24 / 29 \times 60 \approx 49{,}66$ à $27 / 32 \times 60 \approx 50{,}63$ pièces par heure : environ 1 de plus.
+   - **Dernière pièce.** La 27e mesure 25,201 mm : elle sort de la tolérance.
+   - **Bonnes pièces.** Il en reste 26 par cycle, soit $26 / 32 \times 60 = 48{,}75$ par heure. On en perd environ 0,9 par heure au lieu d'en gagner.
 
 ::: demonstration
 
 **Données.** Cote de réglage $c_0 = 24{,}85$ mm ; usure par pièce $u = 0{,}013$ mm ; cote de la pièce $k$ : $c_k = c_0 + u\,k$. Tolérance $[24{,}8 \,;\, 25{,}2]$ ; seuil $S = 25{,}15$ ou $25{,}19$ mm ; durée d'une pièce $t_p = 1$ min, d'un réglage $t_r = 5$ min.
 
-**On cherche.** La pièce qui déclenche le réglage, la moyenne d'un cycle et le rendement pour chaque seuil.
+**On cherche.** La pièce qui déclenche le réglage, la moyenne d'un cycle et la cadence pour chaque seuil.
 
-**Raisonnement.** Démonstration directe : on résout l'inéquation d'arrêt de la boucle, on exprime une moyenne et un rendement avec des lettres, puis on remplace.
+**Raisonnement.** Démonstration directe : on résout l'inéquation d'arrêt de la boucle, on exprime une moyenne et une cadence avec des lettres, puis on remplace.
 
 **Étape 1, l'arrêt.** La boucle s'arrête à la première pièce qui vérifie $c_0 + u\,k > S$. On retire $c_0$, puis on divise par $u$, qui est positif :
 
@@ -825,7 +968,7 @@ On note $n$ le premier entier qui convient : le cycle compte $n$ pièces.
 
 $$\bar{c} = \frac{c_1 + c_n}{2}$$
 
-**Étape 3, le rendement.** Un cycle dure $n\,t_p + t_r$ minutes et donne $n$ pièces. Par heure, soit 60 minutes :
+**Étape 3, la cadence.** Un cycle dure $n\,t_p + t_r$ minutes et donne $n$ pièces. Par heure, soit 60 minutes, la cadence $R$ vaut :
 
 $$R = \frac{60\,n}{n\,t_p + t_r}$$
 
@@ -837,17 +980,19 @@ Donc $n = 24$, et la dernière pièce mesure $24{,}85 + 0{,}013 \times 24 = 25{,
 
 $$\bar{c} = \frac{24{,}863 + 25{,}162}{2} = 25{,}0125 \text{ mm}$$
 
-Le rendement vaut :
+La cadence vaut :
 
-$$R = \frac{60 \times 24}{24 + 5} \approx 49{,}7 \text{ pièces par heure}$$
+$$R = \frac{60 \times 24}{24 + 5} \approx 49{,}66 \text{ pièces par heure}$$
 
 **Étape 5, application au seuil de 25,19 mm.**
 
 $$k > \frac{25{,}19 - 24{,}85}{0{,}013} \approx 26{,}15$$
 
-Donc $n = 27$. Le cycle dure 32 min, soit un rendement d'environ 50,6 pièces par heure. La 27e pièce mesure $24{,}85 + 0{,}013 \times 27 = 25{,}201$ mm, au-dessus de 25,2 mm.
+Donc $n = 27$. Le cycle dure 32 min, soit une cadence d'environ 50,63 pièces par heure. La 27e pièce mesure $24{,}85 + 0{,}013 \times 27 = 25{,}201$ mm, au-dessus de 25,2 mm. Il reste 26 bonnes pièces par cycle :
 
-**Conclusion.** Avec $S = 25{,}15$ mm, la 24e pièce déclenche le réglage, la moyenne vaut 25,0125 mm et toutes les pièces sont bonnes. Le seuil de 25,19 mm ne gagne qu'environ 0,9 pièce par heure et produit une pièce hors tolérance à chaque cycle.
+$$\frac{60 \times 26}{32} = 48{,}75 \text{ bonnes pièces par heure}$$
+
+**Conclusion.** Avec $S = 25{,}15$ mm, la 24e pièce déclenche le réglage, la moyenne vaut 25,0125 mm et toutes les pièces sont bonnes. Le seuil de 25,19 mm produit une pièce hors tolérance à chaque cycle. Il fait baisser la cadence en bonnes pièces de 49,66 à 48,75 par heure.
 
 :::
 
@@ -860,6 +1005,7 @@ SETTING_TIME = 5       # min
 MINUTES_PER_HOUR = 60
 
 
+# def crée une fonction : on l'appelle ensuite par son nom
 def fr(value, digits=3):
     return f"{value:.{digits}f}".replace(".", ",")
 
@@ -872,13 +1018,27 @@ def cycle(threshold):
         size = START + WEAR * k
     return k, size
 
+
 for threshold in (25.15, 25.19):
     parts, last = cycle(threshold)
-    sizes = [START + WEAR * k for k in range(1, parts + 1)]
-    rate = parts / (parts * PART_TIME + SETTING_TIME) * MINUTES_PER_HOUR
-    print(f"S = {fr(threshold, 2)} : {parts} pièces, dernière à {fr(last)} mm, moyenne {fr(sum(sizes) / parts, 4)} mm")
-    print(f"   {fr(rate, 1)} pièces par heure ; dernière pièce bonne : {'oui' if last <= UPPER else 'non'}")
+    total = 0
+    good = 0
+    for k in range(1, parts + 1):
+        size = START + WEAR * k
+        total = total + size
+        if size <= UPPER:
+            good = good + 1
+    minutes = parts * PART_TIME + SETTING_TIME
+    rate = parts / minutes * MINUTES_PER_HOUR
+    good_rate = good / minutes * MINUTES_PER_HOUR
+    print(f"S = {fr(threshold, 2)} : {parts} pièces, "
+          f"dernière à {fr(last)} mm")
+    print(f"   moyenne {fr(total / parts, 4)} mm")
+    print(f"   {fr(rate)} pièces par heure, "
+          f"dont {fr(good_rate)} bonnes")
 ```
+
+Le programme affiche 50,625 et 49,655 pièces par heure ; l'écart est de 0,97.
 
 ![Exercice 7 : cote de chaque pièce sur deux cycles ; seuil S = 25,15 (bleu) : la 24e pièce, à 25,162 mm, déclenche le réglage ; seuil S = 25,19 (orange) : la 27e pièce sort à 25,201 mm, au-dessus de la limite 25,2 ; moyenne d'un cycle à S = 25,15 : 25,0125 mm](img/boucles-usure-graphe.svg)
 
@@ -888,20 +1048,44 @@ for threshold in (25.15, 25.19):
 - **Point bleu marqué.** La 24e pièce, à 25,162 mm, juste au-dessus de la ligne violette du seuil.
 - **Cercles orange.** Avec $S = 25{,}19$ mm, la montée continue jusqu'à la 27e pièce, à 25,201 mm, au-dessus de la limite rouge.
 - **Ligne verte.** La moyenne d'un cycle, 25,0125 mm, presque au centre de la tolérance.
-- **Interprétation.** Le seuil doit laisser au moins un pas d'usure de marge sous la limite de tolérance.
+- **Interprétation.** Pour être sûr que la pièce qui déclenche le réglage est bonne, le seuil doit rester au moins 0,013 mm sous la limite : $25{,}2 - 0{,}013 = 25{,}187$ mm au plus.
 
-**Décision : on garde le seuil de 25,15 mm ; le seuil de 25,19 mm ne gagne qu'environ une pièce par heure et fait sortir une pièce de la tolérance à chaque cycle.**
+**Décision : on garde le seuil de 25,15 mm. Celui de 25,19 mm fait sortir une pièce de la tolérance à chaque cycle et donne moins de bonnes pièces par heure.**
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours ni lancer de programme, puis ouvrez les réponses.
+
+1. Hugo affirme : « `for i in range(6)` donne à `i` les valeurs de 1 à 6. » Vrai ou faux ? Combien de tours fait la boucle ?
+2. Avant la boucle, `t` vaut 20. La boucle `for i in range(8)` contient la seule ligne `t = t + 5`. Combien vaut `t` à la fin ?
+3. Avant la boucle, `x` vaut 0. La boucle `while x**2 < 30` contient la seule ligne `x = x + 1`. Combien vaut `x` à la fin ?
+4. Une pièce est bonne si `39.9 <= c <= 40.1`. On mesure 40,1 ; 39,85 ; 40,0 ; 39,9.
+   - **Question a.** Combien de pièces sont bonnes ?
+   - **Question b.** Et si l'on écrit `39.9 < c < 40.1` ?
+5. Cette question vient du cours sur les équations. Quel est le premier entier $\boldsymbol{n}$ tel que $\boldsymbol{12 + 3n > 50}$ ?
+
+**Solution**
+
+1. **Faux, mais il y a bien 6 tours.** `i` prend les valeurs 0, 1, 2, 3, 4, 5. À revoir : [La boucle bornée](#la-boucle-bornee-pour-un-nombre-de-tours-connu).
+2. **60.** Huit tours ajoutent chacun 5 : $\boldsymbol{20 + 8 \times 5 = 60}$. À revoir : [La boucle bornée](#la-boucle-bornee-pour-un-nombre-de-tours-connu).
+3. **6.** $\boldsymbol{5^2 = 25}$ est inférieur à 30, la boucle continue ; $\boldsymbol{6^2 = 36}$ ne l'est plus, elle s'arrête. À revoir : [La boucle non bornée](#la-boucle-non-bornee-tant-que-on-s-arrete-quand-c-est-fini).
+4. **Tout dépend des bornes.** À revoir : [L'instruction conditionnelle](#l-instruction-conditionnelle-choisir-un-chemin).
+   - **Réponse a.** 3 pièces : 40,1 ; 40,0 ; 39,9. Les bornes sont comprises.
+   - **Réponse b.** 1 seule pièce : 40,0. Les bornes sont exclues.
+5. **13.** On retire 12, puis on divise par 3 : $\boldsymbol{n > 38 / 3}$, et $\boldsymbol{38 / 3 \approx 12{,}67}$. À revoir : [équations et calcul littéral](equations-calcul-litteral.md).
+
+## L'essentiel
+
 - Un algorithme, c'est séquence + instruction conditionnelle + boucle.
-- Boucle bornée `for` quand le nombre de tours est connu, boucle non bornée `while` quand on s'arrête sur une condition.
+- On connaît le nombre de tours : boucle bornée `for`. On s'arrête sur une condition : boucle non bornée `while`.
 - `for i in range(n)` fait $n$ tours, avec $i$ allant de 0 à $n - 1$.
-- `while condition` répète tant que la condition est vraie.
-- Initialiser avant, cumuler dedans, lire après.
-- La boucle résout par essais ce que la formule ne sait pas remonter ; elle s'arrête sur le premier essai qui dépasse.
+- Initialiser avant, cumuler dedans, lire après. Si chaque tour ajoute $r$ à une variable qui valait $v_0$ :
+  - $\boldsymbol{v = v_0 + n \times r}$
+- `while` répète tant que la condition est vraie. Un balayage de pas $p$ s'arrête juste après la solution $\alpha$ :
+  - $\boldsymbol{\alpha \leq x < \alpha + p}$
 - Image mentale : l'opérateur qui répète le même geste et coche une case à chaque pièce.
-- En GMP : temps de cycle, tri de pièces, programmes de commande numérique, calculs numériques.
 
 # Récapitulatif / antisèche
 
@@ -909,9 +1093,10 @@ for threshold in (25.15, 25.19):
 |---|---|---|
 | Répéter $n$ fois une action | `for i in range(n)` | Les formules, exercice 1 |
 | Répéter jusqu'à une cible | `while condition` | Les formules, exercice 3 |
-| Cumuler une somme | initialiser avant, cumuler dedans, lire après | Exemple travaillé |
+| Cumuler une somme | initialiser avant, cumuler dedans, lire après | Exemple travaillé, exercice 1 |
 | Suivre un programme à la main | tableau d'état, une ligne par tour | Exercice 2 |
 | Prévoir l'arrêt d'une boucle `while` | résoudre l'inéquation de la condition | Exercices 4 et 7 |
+| Compter les tours d'un balayage | premier entier au moins égal à (solution − départ) / pas | Les formules, exercice 3 |
 | Moyenne, maximum et compteur en un passage | préparer les variables avant la boucle | Exercice 5 |
 | Compter des pièces conformes | boucle + condition + compteur | Exercice 6 |
 | Éviter la boucle infinie | une condition qui finit par devenir fausse, `<` plutôt que `!=` | Piège classique |
@@ -930,10 +1115,21 @@ for threshold in (25.15, 25.19):
 
 **Comment vérifier un programme sans l'exécuter ?** On remplit un tableau d'état : une colonne par variable, une ligne par tour. Si la dernière ligne donne le résultat attendu sur un petit cas, la boucle est bien écrite.
 
-**Une machine à commande numérique utilise-t-elle des boucles ?** Oui : un cycle de perçage répété sur une grille de trous est une boucle bornée, et une reprise d'ébauche « jusqu'à la cote » suit l'idée d'une boucle non bornée.
+**Une machine à commande numérique utilise-t-elle des boucles ?** Oui, l'idée est la même. Percer tous les trous d'une grille, c'est une boucle bornée. Enlever de la matière, passe après passe, jusqu'à la bonne dimension, c'est une boucle non bornée.
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de mathématiques de seconde générale et technologique*, BO n° 14 du 2 avril 2026](https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A) : preuve « L'arrêt d'un balayage ».
+- [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf) : preuve « La valeur après n tours ».
+- [Jean-Philippe Préaux, *Bases de programmation en Python*, cours de classe préparatoire, site d'Aix-Marseille Université](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Chapitre2_programmation.pdf) : valeurs de `range(n)`, boucles `for` et `while`.
+
+## Vidéos et liens
+
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Utiliser l'instruction conditionnelle](https://youtu.be/V8BpSU-3qhU)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Utiliser les boucles](https://youtu.be/i_imOJ9Vw0U)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Créer un compteur](https://youtu.be/6m04wQqKBBc)
 - [YouTube — boucles for et while en Python, seconde](https://www.youtube.com/results?search_query=boucle+for+while+python+seconde)
 - [YouTube — algorithmique et organigrammes, cours et exemples](https://www.youtube.com/results?search_query=algorithmique+organigramme+seconde)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

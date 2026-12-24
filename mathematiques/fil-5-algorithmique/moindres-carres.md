@@ -5,13 +5,28 @@ niveau: avance
 classe: BAC+1
 filiere: [BUT]
 tags: [but-gmp, F115, moindres carrés, régression linéaire, étalonnage, résidus, capteur]
+metiers: [Maintenance, Qualité, Méthodes, Développement avec l'IA]
 ordre: 4
-resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à résoudre ; on cherche la droite qui passe au plus près de tous les points, celle qui rend minimale la somme des carrés des écarts. À l'atelier, c'est l'étalonnage d'un capteur.
+resume: Des mesures ne tombent presque jamais toutes sur une même droite. Ce cours apprend à calculer la droite qui passe au plus près de tous les points, puis à juger si elle est bonne. On s'en sert pour étalonner un capteur, prévoir l'usure d'un outil ou suivre une dérive.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [polynômes d'interpolation et d'ajustement](polynomes-interpolation-ajustement.md) · [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [MSP et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur MMT](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
+> **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115** · **Vient de** : [dichotomie](dichotomie.md) · [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · [fonctions de référence et second degré](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [polynômes d'interpolation et d'ajustement](polynomes-interpolation-ajustement.md) · [estimation et tests](../fil-4-statistiques/estimation-tests-hypothese.md), [maîtrise statistique des processus (MSP) et capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4), [mesure sur machine à mesurer tridimensionnelle (MMT)](../fil-7-dimensionnel/mmt-incertitude-mesure.md) et [contrôle géométrique](../fil-7-dimensionnel/controle-geometrique-mmt.md) (fil 7), étalonnage
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques) et R1.07 « Métrologie » ; repère : fiche F115 « Mathématiques : probabilités / statistiques » (statistique descriptive ; l'ajustement affine n'y est pas nommé) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer la droite des moindres carrés d'une série de points (exercices 1 et 2) ;
+- juger un ajustement avec ses résidus et son coefficient $r^2$ (exercice 3) ;
+- choisir un modèle adapté : droite par l'origine, loi en puissance (exercices 4 et 5) ;
+- étalonner un capteur et l'utiliser pour lire une force (exercices 3 et 6) ;
+- prévoir une dérive avec une marge de sécurité (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -19,7 +34,7 @@ resume: Quand les mesures sont bruitées, il n'y a plus d'équation exacte à r�
 
 <!-- zone-niveau mesures-presque-alignees : Première → BAC+1 -->
 ::: niveau Première
-Pour étalonner un capteur de force, on lui applique des forces connues, 0, 100, 200 et 300 N, et on lit la tension qu'il affiche : 0 ; 1,52 ; 3,05 et 4,56 V.
+Un capteur de force traduit une force en tension électrique. Pour savoir lire cette tension, on l'**étalonne** : on lui applique des forces connues, 0, 100, 200 et 300 N. On lit alors 0 ; 1,52 ; 3,05 et 4,56 V.
 
 On place ces quatre points dans un repère, la force en abscisse et la tension en ordonnée, comme pour un tableau de valeurs. Ces points isolés, qu'aucune courbe ne relie, forment ce qu'on appelle un **nuage de points**.
 
@@ -29,15 +44,19 @@ On cherche donc la droite qui passe **au plus près** de tous les points à la f
 :::
 
 ::: niveau Terminale
-Pour étalonner un capteur de force, on applique 0, 100, 200 et 300 N et on lit 0 ; 1,52 ; 3,05 et 4,56 V. En théorie, la tension est proportionnelle à la force, $U = aF$ : les quatre points placés dans un repère, la force en abscisse et la tension en ordonnée, devraient être **alignés**.
+**Étalonner** un capteur de force, c'est lui appliquer des forces connues et noter la tension qu'il donne. Pour 0, 100, 200 et 300 N, on lit 0 ; 1,52 ; 3,05 et 4,56 V.
 
-En pratique, les accroissements valent 1,52 V, 1,53 V puis 1,51 V au lieu d'être égaux : chaque lecture porte une petite erreur (bruit électrique, frottement, arrondi de l'appareil). Aucune droite ne passe par les quatre points : le problème n'a pas de solution exacte.
+En théorie, la tension est proportionnelle à la force, $U = aF$. On place la force en abscisse et la tension en ordonnée : les quatre points devraient être **alignés**.
+
+En pratique, les accroissements valent 1,52 V, 1,53 V puis 1,51 V au lieu d'être égaux. Chaque lecture porte une petite erreur : bruit électrique, frottement, arrondi de l'appareil. Aucune droite ne passe par les quatre points : le problème n'a pas de solution exacte.
 
 On cherche un **compromis** : la droite la plus proche de tous les points à la fois, en précisant ce que « la plus proche » veut dire.
 :::
 
 ::: niveau BAC+1
-Pour étalonner un capteur de force, on lui applique des efforts connus (0, 100, 200, 300 N) et on lit la tension qu'il donne. En théorie, la tension est proportionnelle à la force : les points devraient être **alignés**. En pratique, chaque lecture a une petite erreur (bruit électrique, frottement, arrondi de l'appareil) : les points sont **presque** alignés.
+**Étalonner** un capteur de force, c'est lui appliquer des forces connues et noter la tension qu'il donne. Pour 0, 100, 200 et 300 N, on lit 0 ; 1,52 ; 3,05 et 4,56 V.
+
+En théorie, la tension est proportionnelle à la force : les points devraient être **alignés**. En pratique, chaque lecture a une petite erreur (bruit électrique, frottement, arrondi de l'appareil) : les points sont **presque** alignés.
 
 Aucune droite ne passe par tous les points. On ne peut donc plus « résoudre » ; on cherche la droite qui passe **au plus près** de tous les points à la fois. C'est un **compromis**, et il faut dire précisément ce qu'on appelle « au plus près ».
 :::
@@ -114,7 +133,11 @@ flowchart TB
     D --> I["Inverser :<br/>tension → force"]
 ```
 
-> **À retenir** : la droite des moindres carrés est celle dont **la somme des carrés des résidus** est la plus petite. Elle passe toujours par le point moyen $(\bar{x} ; \bar{y})$, et sa pente se calcule avec les écarts aux moyennes.
+> **À retenir** :
+>
+> - **Résidu.** C'est l'écart vertical entre un point et la droite.
+> - **Droite des moindres carrés.** Parmi toutes les droites, c'est celle dont la somme des carrés des résidus est la plus petite.
+> - **Point moyen.** Elle passe toujours par le point $(\bar{x} \,; \bar{y})$, dont les coordonnées sont les deux moyennes.
 
 ::: facile
 Un carré est toujours positif ou nul.
@@ -127,7 +150,7 @@ La méthode corrige donc surtout les grands écarts.
 
 ## La pente et l'ordonnée à l'origine
 
-Pour $n$ points $(x_i ; y_i)$, on calcule d'abord les moyennes $\bar{x}$ et $\bar{y}$. La droite des moindres carrés $y = ax + b$ a pour pente
+Pour $n$ points $(x_i ; y_i)$ dont les abscisses ne sont pas toutes égales, on calcule d'abord les moyennes $\bar{x}$ et $\bar{y}$. La droite des moindres carrés $y = ax + b$ a pour pente
 
 $$a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$$
 
@@ -135,7 +158,13 @@ et pour ordonnée à l'origine
 
 $$b = \bar{y} - a\,\bar{x}$$
 
-Le numérateur, divisé par $n$, est la **covariance** de $x$ et $y$ ; le dénominateur, divisé par $n$, est la **variance** de $x$. La seconde formule dit que la droite passe par le **point moyen** $(\bar{x} ; \bar{y})$.
+- $x_i$ et $y_i$ : l'abscisse et l'ordonnée du point numéro $i$ ;
+- $\bar{x}$ et $\bar{y}$ (« x barre » et « y barre ») : les moyennes des abscisses et des ordonnées ;
+- $\sum$ (lettre grecque « sigma ») : on additionne pour tous les points.
+
+Le numérateur, divisé par $n$, est la **covariance** de $x$ et $y$ : elle est positive si $x$ et $y$ augmentent plutôt ensemble. Le dénominateur, divisé par $n$, est la **variance** de $x$. La seconde formule dit que la droite passe par le **point moyen** $(\bar{x} ; \bar{y})$.
+
+Par exemple, les points $(0 \,; 0)$, $(1 \,; 2)$ et $(2 \,; 1)$ ont pour moyennes $\bar{x} = 1$ et $\bar{y} = 1$. La somme des produits vaut $1 + 0 + 0 = 1$ et celle des carrés $1 + 0 + 1 = 2$. Donc $a = 1 / 2 = 0{,}5$ et $b = 1 - 0{,}5 \times 1 = 0{,}5$.
 
 **Ce que cela représente.**
 
@@ -155,7 +184,7 @@ Le numérateur, divisé par $n$, est la **covariance** de $x$ et $y$ ; le dénom
 
 **On cherche.** Les nombres $a$ et $b$ qui rendent $S(a, b)$ minimale.
 
-**Raisonnement.** Démonstration directe : on écrit tout avec les écarts aux moyennes, pour séparer $S$ en deux morceaux qu'on minimise l'un après l'autre.
+**Raisonnement.** Démonstration directe : on écrit tout avec les écarts aux moyennes, pour séparer $S$ en deux morceaux que l'on minimise l'un après l'autre.
 
 **Étape 1, les écarts aux moyennes.** On pose $X_i = x_i - \bar{x}$ et $Y_i = y_i - \bar{y}$. La somme des écarts à une moyenne est nulle : $\sum X_i = 0$ et $\sum Y_i = 0$. On note aussi $d = \bar{y} - a\,\bar{x} - b$.
 
@@ -201,13 +230,20 @@ La droite passe donc par le point moyen.
 
 **Conclusion.** Il existe une seule droite des moindres carrés, et ses coefficients sont ceux de la formule. La pente $a$ a l'unité de $y$ divisée par celle de $x$ ; $b$ a l'unité de $y$.
 
-**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 2, « ajustement du modèle sur des données »](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) (l'auteur annule les dérivées partielles ; on emploie ici le sommet d'une parabole, outil de Première)
+**Source.** [Chantal Menini, *Séries statistiques à deux variables numériques*, préparation au Capes, université de Bordeaux, 2015, partie « Ajustement affine par la méthode des moindres carrés »](https://www.math.u-bordeaux.fr/~cmenini/ressourcesCapes/expose11.pdf), avec la même preuve par le sommet d'une parabole
 
 :::
 
 ## Pourquoi c'est un minimum : une parabole
 
-Si on fait passer la droite par le point moyen et qu'on fait varier sa pente $a$, la somme des carrés des résidus $S(a)$ est un **polynôme du second degré** en $a$. Pour les quatre points ci-dessus :
+On fait passer la droite par le point moyen et on fait varier sa pente $a$. La somme des carrés des résidus $S(a)$ est alors un **polynôme du second degré** en $a$ :
+
+$$S(a) = S(\hat{a}) + (a - \hat{a})^2 \sum (x_i - \bar{x})^2$$
+
+- $\hat{a}$ (« a chapeau ») : la pente des moindres carrés, donnée par la formule précédente ;
+- $S(\hat{a})$ : la plus petite somme possible.
+
+Par exemple, pour les quatre points du dessin précédent, $\hat{a} = 2{,}04$ et $S(\hat{a}) = 0{,}042$ :
 
 $$S(a) = 0{,}042 + 5\,(a - 2{,}04)^2$$
 
@@ -249,24 +285,29 @@ $$Y_i - a\,X_i = (Y_i - \hat{a}\,X_i) - (a - \hat{a})\,X_i$$
 
 **Conclusion.** Le second terme est un carré multiplié par un nombre positif : $S(a) \geq S(\hat{a})$, avec égalité seulement pour $a = \hat{a}$. Dans l'exemple, les trois nombres de la formule sont $S(\hat{a})$, $\sum X_i^2$ et $\hat{a}$.
 
-**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 2, « ajustement du modèle sur des données », pour la droite qui rend la somme minimale](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf)
+**Source.** [Chantal Menini, *Séries statistiques à deux variables numériques*, préparation au Capes, université de Bordeaux, 2015, partie « Ajustement affine par la méthode des moindres carrés »](https://www.math.u-bordeaux.fr/~cmenini/ressourcesCapes/expose11.pdf), pour le polynôme du second degré en $a$
 
 :::
 
 ## La qualité de l'ajustement
 
-On compare ce que la droite n'explique pas (la somme des carrés des résidus) à la dispersion totale des $y_i$ autour de leur moyenne. C'est le **coefficient de détermination** :
+On compare la somme des carrés des résidus à la dispersion totale des $y_i$ autour de leur moyenne. On suppose que les $y_i$ ne sont pas tous égaux. Le résultat est le **coefficient de détermination** :
 
 $$r^2 = 1 - \frac{\sum \big(y_i - (a x_i + b)\big)^2}{\sum (y_i - \bar{y})^2}$$
 
-Il est compris entre 0 et 1. Plus il est proche de 1, plus les points sont proches de la droite.
+- le numérateur : la somme des carrés des résidus de la droite des moindres carrés ;
+- le dénominateur : la somme des carrés des écarts à la moyenne $\bar{y}$.
+
+Il est compris entre 0 et 1. Plus il est proche de 1, plus les résidus sont petits **par rapport à la dispersion des $y_i$**. Un $r^2$ élevé ne prouve ni que la relation est une droite (piège n°4), ni que $x$ est la cause de $y$.
+
+Par exemple, les points $(0 \,; 0)$, $(1 \,; 2)$ et $(2 \,; 1)$ ont pour droite $y = 0{,}5x + 0{,}5$. Les résidus valent $-0{,}5$ ; $1$ ; $-0{,}5$, de somme des carrés 1,5. La dispersion totale vaut 2, donc $r^2 = 1 - 1{,}5 / 2 = 0{,}25$ : ces points sont loin d'être alignés.
 
 **Ce que cela représente.**
 
 - **Données.** La dispersion totale des $y_i$, et la part que la droite laisse dans les résidus.
 - **Méthode.** On retire de 1 la part non expliquée : $r^2 = 1 - \frac{S(\hat{a})}{\sum (y_i - \bar{y})^2}$.
 - **Résultat.** Pour les quatre points du cours, $S(\hat{a}) = 0{,}042$ et $\sum (y_i - \bar{y})^2 = 20{,}85$, donc $r^2 \approx 0{,}998$.
-- **Interprétation.** La droite explique 99,8 % de la dispersion des ordonnées ; les résidus gardent le reste.
+- **Interprétation.** La droite rend compte de 99,8 % de la dispersion des ordonnées ; les résidus gardent le reste.
 
 ::: demonstration Le coefficient r² est compris entre 0 et 1
 
@@ -301,16 +342,16 @@ $$r^2 = \frac{a^2 \sum X_i^2}{\sum Y_i^2}$$
 
 **Conclusion.** On a $0 \leq r^2 \leq 1$. La valeur 1 correspond à des résidus tous nuls : les points sont alignés. Le numérateur et le dénominateur ont la même unité, donc $r^2$ n'a pas d'unité.
 
-**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 4, « Tests dans le modèle linéaire gaussien », pour la somme des carrés résiduelle (1 − r²) fois la somme totale](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf)
+**Source.** [Chantal Menini, *Séries statistiques à deux variables numériques*, préparation au Capes, université de Bordeaux, 2015, partie « Coefficient de corrélation »](https://www.math.u-bordeaux.fr/~cmenini/ressourcesCapes/expose11.pdf)
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $a$ | pente : sensibilité | 0,01521 V par newton |
 | $b$ | ordonnée à l'origine : décalage | tension à vide d'un capteur |
-| $y_i - (a x_i + b)$ | résidu | erreur de linéarité en un point |
-| $r^2$ | qualité de l'ajustement | 0,99999 pour un bon capteur |
+| $y_i - (a x_i + b)$ | résidu | écart entre une mesure et la droite, en volts |
+| $r^2$ | qualité de l'ajustement | 0,999994 pour le capteur de l'exemple |
 | $F = \frac{U - b}{a}$ | droite inversée | lire une force à partir d'une tension |
 
 # Le lien dans le fil rouge
@@ -321,12 +362,15 @@ flowchart TB
     S["Moyenne, variance<br/>(fil 4)"] --> M
     P["Parabole<br/>(fil 1)"] --> M
     M --> E["Estimation<br/>(fil 4)"]
-    M --> Q["MSP,<br/>métrologie"]
+    M --> Q["Étalonnage,<br/>dérive"]
+    M --> C["Courbes :<br/>polynômes"]
 ```
 
 Les cours précédents du fil **résolvaient** : [remonter une formule](equations-calcul-litteral.md) exactement, [boucler](algorithmique-boucles.md) par essais, [couper en deux](dichotomie.md). Ici, la question change : il n'y a **pas** de solution exacte, il y a un compromis optimal. Les outils viennent d'ailleurs : la moyenne et la variance du cours sur l'[écart type](../fil-4-statistiques/ecart-type-dispersion.md), et la parabole du [second degré](../fil-1-linearite/fonctions-reference-second-degre.md).
 
-Ce cours est le point d'arrivée du fil 5 et le pont vers le fil 4. Une pente obtenue par moindres carrés est une **estimation** : l'[estimation et les tests](../fil-4-statistiques/estimation-tests-hypothese.md) diront à quel point on peut lui faire confiance. Et la [MSP](../fil-4-statistiques/msp-capabilite.md) utilise des droites de tendance pour repérer la dérive d'une machine.
+La suite du fil remplace la droite par une courbe : ce sont les [polynômes d'interpolation et d'ajustement](polynomes-interpolation-ajustement.md).
+
+Ce cours mène aussi au fil 4. Une pente obtenue par moindres carrés est une **estimation** : l'[estimation et les tests](../fil-4-statistiques/estimation-tests-hypothese.md) diront à quel point on peut lui faire confiance. La [MSP](../fil-4-statistiques/msp-capabilite.md) repère qu'une machine dérive ; une droite des moindres carrés dit à quelle vitesse, comme dans l'exercice 7.
 
 # Exemple travaillé
 
@@ -390,25 +434,43 @@ print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N".replace(".", ","))
 - **Lecture.** On part de $U = 2{,}40$ V, on rejoint la droite, on descend : $F = (2{,}40 - 0{,}001) / 0{,}01521 \approx 157{,}7$ N.
 - **Interprétation.** C'est la droite lue **à l'envers**. Le point moyen n'est pas la lecture : $157{,}7 - 150 \approx 7{,}7$ N d'écart.
 
-**Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que le capteur est presque parfaitement linéaire sur 0 à 300 N. Le décalage $b = 0{,}001$ V correspond à
+**Étape 6, interpréter.** Le coefficient $r^2 \approx 0{,}999994$ dit que les résidus sont minuscules devant l'étendue des tensions. Le décalage $b = 0{,}001$ V et le plus grand résidu, 0,007 V, se convertissent en newtons :
 
-$$\frac{0{,}001}{0{,}01521} \approx 0{,}07\text{ N}$$
+$$\frac{0{,}001}{0{,}01521} \approx 0{,}07\text{ N} \qquad \frac{0{,}007}{0{,}01521} \approx 0{,}46\text{ N}$$
 
-négligeable ici. L'exercice 6 montre un capteur où il ne l'est plus.
+Le décalage est bien plus petit que le plus grand résidu : on peut le négliger ici. L'exercice 6 montre un capteur où il ne l'est plus.
 
 # Pièges classiques
 
-> **Piège classique** : échanger les axes. Ajuster $U$ en fonction de $F$ minimise les écarts **verticaux** en tension ; ajuster $F$ en fonction de $U$ minimise les écarts en force, et donne une droite **un peu différente** quand les points ne sont pas parfaitement alignés.
+> **Piège classique** : échanger les axes.
 >
-> On met en $x$ la grandeur qu'on impose (la force connue), en $y$ celle qu'on mesure (la tension).
+> - **Copie fautive.** « Ajuster $E$ selon $x$, ou $x$ selon $E$, donne la même droite. »
+> - **Diagnostic.** L'une réduit les écarts verticaux, l'autre les horizontaux. À l'exercice 1, elles valent $E = 1{,}6x + 1{,}5$ et $E = 1{,}625x + 1{,}4375$.
+> - **Correction.** On met en abscisse la grandeur imposée, connue presque sans erreur (la force), et en ordonnée celle qu'on mesure (la tension).
 
-> **Piège n°2** : extrapoler hors de la plage. $r^2 \approx 0{,}99999$ sur 0 à 300 N ne dit rien de ce qui se passe à 500 N : le capteur peut saturer. La droite d'étalonnage ne vaut **que** sur la plage étalonnée.
+> **Piège n°2** : prévoir hors de la plage mesurée.
+>
+> - **Copie fautive.** « $r^2 \approx 0{,}999994$ de 0 à 300 N, donc la droite vaut aussi à 500 N. »
+> - **Diagnostic.** Aucune mesure n'a été faite à 500 N. Le capteur peut y saturer, c'est-à-dire ne plus répondre.
+> - **Correction.** On utilise la droite d'étalonnage dans la plage étalonnée. Au-delà, on refait des mesures.
 
-> **Piège n°3** : forcer $b = 0$. Un capteur n'a jamais exactement 0 V à vide. Imposer une droite qui passe par l'origine, « parce que c'est plus simple », reporte ce décalage dans la pente et fausse **toutes** les mesures. On laisse les moindres carrés calculer $b$, puis on décide s'il est négligeable.
+> **Piège n°3** : forcer $b = 0$ sans raison.
+>
+> - **Copie fautive.** « Je fais passer la droite du capteur par l'origine, c'est plus simple. »
+> - **Diagnostic.** Un capteur a souvent une petite tension à vide. L'ignorer la reporte dans la pente et fausse les forces lues.
+> - **Correction.** On calcule $b$, puis on décide s'il est négligeable. On impose l'origine seulement si la physique le demande (exercice 4).
 
-> **Piège n°4** : juger sur $r^2$ seul. Les points $(0 \,;\, 0)$, $(1 \,;\, 1)$, $(2 \,;\, 4)$, $(3 \,;\, 9)$, $(4 \,;\, 16)$ suivent $y = x^2$, une parabole. Leur droite des moindres carrés, $y = 4x - 2$, a pourtant $r^2 \approx 0{,}92$. Ses résidus, $2$ ; $-1$ ; $-2$ ; $-1$ ; $2$, dessinent un arc : on regarde toujours le graphe des résidus.
+> **Piège n°4** : juger sur $r^2$ seul.
+>
+> - **Copie fautive.** « $r^2 \approx 0{,}92$, donc la droite convient. »
+> - **Diagnostic.** Les points de $y = x^2$ d'abscisses 0 à 4 ont pour droite $y = 4x - 2$, avec ce $r^2$. Les résidus, $2$ ; $-1$ ; $-2$ ; $-1$ ; $2$, dessinent un arc.
+> - **Correction.** On regarde toujours le graphe des résidus.
 
-> **Piège n°5** : garder un point aberrant sans le voir. Les écarts sont mis au carré, donc un point très éloigné pèse énormément. Une faute de frappe, 15,2 au lieu de 1,52, fait basculer toute la droite. On trace le nuage avant de calculer, et on ne supprime un point que si on en connaît la cause.
+> **Piège n°5** : garder un point aberrant sans le voir.
+>
+> - **Copie fautive.** « J'ai saisi 15,2 V au lieu de 1,52 V. Ce n'est qu'un point sur quatre. »
+> - **Diagnostic.** Au carré, un grand écart pèse énormément. La pente du capteur passe de 0,01521 à 0,00153 V/N.
+> - **Correction.** On trace le nuage avant de calculer. On supprime un point seulement si on connaît la cause.
 
 # Exercices corrigés
 
@@ -432,7 +494,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 1. **Point moyen.** $\bar{x} = 2{,}5$ et $\bar{E} = 22 / 4 = 5{,}5$.
 2. **La droite.** Les écarts de $x$ valent $-1{,}5$ ; $-0{,}5$ ; $0{,}5$ ; $1{,}5$ et ceux de $E$ valent $-2{,}5$ ; $-0{,}5$ ; $0{,}5$ ; $2{,}5$. La somme des produits vaut 8 et celle des carrés des écarts de $x$ vaut 5 : $a = 8 / 5 = 1{,}6$, puis $b = 5{,}5 - 1{,}6 \times 2{,}5 = 1{,}5$. La droite est $E = 1{,}6x + 1{,}5$.
-3. **Sens physique.** $a = 1{,}6$ kWh par heure de marche ; $b = 1{,}5$ kWh, l'énergie de mise en route.
+3. **Sens physique.** Chaque heure de marche consomme $a = 1{,}6$ kWh. $b = 1{,}5$ kWh est l'énergie que la droite prévoit pour 0 heure : on peut y voir la mise en route. C'est une prévision hors des mesures, qui commencent à 1 h : il faudrait la vérifier.
 
 ::: demonstration
 
@@ -480,7 +542,8 @@ slope = sxy / sxx
 intercept = mean_e - slope * mean_x
 print(f"point moyen ({fr(mean_x)} ; {fr(mean_e)})")
 print(f"E = {fr(slope)} x + {fr(intercept)}")
-print("résidus :", " ; ".join(fr(e - (slope * x + intercept)) for x, e in zip(HOURS, ENERGY)))
+residuals = [e - (slope * x + intercept) for x, e in zip(HOURS, ENERGY)]
+print("résidus :", " ; ".join(fr(r) for r in residuals))
 ```
 
 ![Exercice 1 : consommation E en kWh selon la durée de marche x en heures : points (1 ; 3), (2 ; 5), (3 ; 6), (4 ; 8) ; droite des moindres carrés E = 1,6x + 1,5 passant par le point moyen (2,5 ; 5,5) ; résidus −0,1 ; 0,3 ; −0,3 ; 0,1](img/mc-energie.svg)
@@ -489,8 +552,8 @@ print("résidus :", " ; ".join(fr(e - (slope * x + intercept)) for x, e in zip(H
 
 - **Points orange.** Les quatre relevés.
 - **Croix violette.** Le point moyen $(2{,}5 \,;\, 5{,}5)$, par lequel passe la droite.
-- **Traits rouges.** Les résidus, de $-0{,}3$ à $0{,}3$ kWh, de part et d'autre de la droite.
-- **Interprétation.** L'ordonnée à l'origine, 1,5 kWh, se lit sur l'axe : c'est ce que la machine consomme avant même de produire.
+- **Traits rouges.** Les résidus, de $-0{,}3$ à $0{,}3$ kWh ; ils sont si courts que les points les cachent presque.
+- **Interprétation.** L'ordonnée à l'origine, 1,5 kWh, se lit sur l'axe : c'est la consommation prévue à la mise en route.
 
 ## Exercice 2 — Estimer, puis calculer
 
@@ -517,7 +580,7 @@ On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
    $$a = \frac{10{,}2}{5} = 2{,}04 \qquad b = 5{,}05 - 2{,}04 \times 2{,}5 = -0{,}05$$
 
-   La droite est $y = 2{,}04x - 0{,}05$. L'estimation à vue, $6{,}2 / 3 \approx 2{,}07$, s'écarte d'environ 1,3 % de la pente calculée : estimer avant de calculer permet de repérer une erreur de saisie.
+   La droite est $y = 2{,}04x - 0{,}05$. L'estimation à vue, $6{,}2 / 3 \approx 2{,}07$, s'écarte de moins de 2 % de la pente calculée : estimer avant de calculer permet de repérer une erreur de saisie.
 
 ::: demonstration
 
@@ -547,7 +610,7 @@ $$a = \frac{10{,}2}{5} = 2{,}04$$
 
 $$b = 5{,}05 - 2{,}04 \times 2{,}5 = -0{,}05$$
 
-**Conclusion.** La droite des moindres carrés a pour équation $y = 2{,}04x - 0{,}05$.
+**Conclusion.** La droite des moindres carrés a pour équation $y = 2{,}04x - 0{,}05$ ; l'énoncé ne donne pas d'unité.
 
 :::
 
@@ -561,7 +624,9 @@ a = sxy / sxx
 b = my - a * mx
 print(f"pente à vue : {(8.2 - 2) / 3:.2f}".replace(".", ","))
 print(f"y = {a:.2f} x {b:+.2f}".replace(".", ",").replace("-", "− "))
-print("résidus :", " ; ".join(f"{yi - (a * xi + b):.2f}".replace(".", ",") for xi, yi in zip(x, y)))
+residuals = [yi - (a * xi + b) for xi, yi in zip(x, y)]
+texts = [f"{e:.2f}".replace(".", ",").replace("-", "−") for e in residuals]
+print("résidus :", " ; ".join(texts))
 ```
 
 ![Les quatre points, la droite des moindres carrés y = 2,04x − 0,05 en bleu et la droite à vue passant par le premier et le dernier point, de pente ≈ 2,07, en pointillés ; les résidus 0,01 ; 0,07 ; −0,17 ; 0,09](img/mc-graphe-ex1.svg)
@@ -598,7 +663,7 @@ On reprend le capteur de l'exemple travaillé, dont la droite est $U = 0{,}01521
 
    $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 
-3. **Tendance.** Les signes alternent sans ordre (−, −, +, −) et restent sous 10 mV : pas de courbure visible. Si les résidus dessinaient un arc (négatifs aux bouts, positifs au milieu), le capteur ne serait pas linéaire, même avec un $r^2$ très proche de 1.
+3. **Tendance.** Les signes sont mêlés (−, −, +, −) et les écarts restent sous 10 mV : pas de courbure visible. Un arc, par exemple négatif aux bouts et positif au milieu, montrerait un capteur non linéaire, même avec un $r^2$ très proche de 1. Avec quatre points seulement, on reste prudent.
 
 ::: demonstration
 
@@ -626,7 +691,7 @@ $$(1 + 4 + 49 + 16) \times 10^{-6} = 7 \times 10^{-5}$$
 
 $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 
-**Conclusion.** Les résidus valent −1, −2, +7 et −4 mV, de somme nulle, sans tendance, et $r^2 \approx 0{,}999994$ : l'ajustement affine est validé.
+**Conclusion.** Les résidus valent −1, −2, +7 et −4 mV, de somme nulle, sans tendance visible, et $r^2 \approx 0{,}999994$, sans unité. Rien ne contredit la droite entre 0 et 300 N.
 
 :::
 
@@ -634,7 +699,9 @@ $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 F = [0, 100, 200, 300]
 U = [0.000, 1.520, 3.050, 4.560]
 res = [u - (0.01521 * f + 0.001) for f, u in zip(F, U)]
-print("résidus (mV) :", " ; ".join(str(round(1000 * r)) for r in res), "  somme (mV) :", round(1000 * sum(res)))
+texts = [str(round(1000 * r)).replace("-", "−") for r in res]
+print("résidus (mV) :", " ; ".join(texts))
+print("somme (mV) :", round(1000 * sum(res)))
 mU = sum(U) / 4
 r2 = 1 - sum(r * r for r in res) / sum((u - mU) ** 2 for u in U)
 print(f"r² = {r2:.6f}".replace(".", ","))
@@ -645,8 +712,8 @@ print(f"r² = {r2:.6f}".replace(".", ","))
 **Sur le graphe.**
 
 - **Loupe.** La droite devient l'axe horizontal ; on voit les écarts en millivolts : −1, −2, +7, −4.
-- **Allure.** Ils sont petits et dispersés au hasard autour de zéro, sans tendance.
-- **Interprétation.** C'est le signe d'un bon ajustement : on juge un étalonnage sur ce graphe, et non sur $r^2$ seul.
+- **Allure.** Ils sont petits et de signes mêlés : aucun arc n'apparaît.
+- **Interprétation.** La droite convient sur cette plage. On juge un étalonnage sur ce graphe, et non sur $r^2$ seul.
 
 ## Exercice 4 — La raideur d'un ressort : une droite par l'origine
 
@@ -658,7 +725,7 @@ print(f"r² = {r2:.6f}".replace(".", ","))
 |---|---|---|---|---|
 | $F$ (N) | 41 | 79 | 122 | 158 |
 
-La loi de Hooke impose $F = kx$ : la droite doit passer par l'origine.
+L'allongement est mesuré à partir du ressort au repos. La loi de Hooke impose alors $F = kx$, où $k$ est la **raideur** du ressort : la droite doit passer par l'origine.
 
 1. Montrer que la somme $S(k) = \sum (F_i - kx_i)^2$ est minimale pour $k = \frac{\sum x_i F_i}{\sum x_i^2}$.
 2. Calculer $k$.
@@ -668,7 +735,7 @@ La loi de Hooke impose $F = kx$ : la droite doit passer par l'origine.
 
 1. **Le minimum.** $S$ est un polynôme du second degré en $k$, de coefficient dominant $\sum x_i^2 > 0$. Sa dérivée $S'(k) = -2\sum x_i(F_i - kx_i)$ s'annule pour $k = \sum x_i F_i / \sum x_i^2$, où $S$ est minimale.
 2. **La raideur.** $\sum x_i F_i = 2\,394$ et $\sum x_i^2 = 120$ : $k = 19{,}95$ N/mm.
-3. **Le choix.** On retient $F = 19{,}95x$. Le décalage de 1,5 N de la droite libre n'a pas de sens physique : sans allongement, le ressort n'exerce aucune force.
+3. **Le choix.** On retient $F = 19{,}95x$. Le décalage de 1,5 N de la droite libre n'a pas de sens physique : sans allongement, le ressort n'exerce aucune force. Si le zéro de la règle était mal placé, il faudrait au contraire garder ce décalage.
 
 ::: demonstration
 
@@ -704,7 +771,7 @@ $$\sum x_i F_i = 82 + 316 + 732 + 1\,264 = 2\,394 \qquad \sum x_i^2 = 4 + 16 + 3
 
 $$k = \frac{2\,394}{120} = 19{,}95 \text{ N/mm}$$
 
-**Conclusion.** La droite par l'origine des moindres carrés est $F = 19{,}95x$ ; c'est le modèle conforme à la loi de Hooke.
+**Conclusion.** La droite par l'origine des moindres carrés est $F = 19{,}95x$, avec $k$ en N/mm ; c'est le modèle conforme à la loi de Hooke.
 
 :::
 
@@ -720,10 +787,14 @@ k = sum(x * f for x, f in zip(STRETCH, FORCE)) / sum(x * x for x in STRETCH)
 print(f"par l'origine : F = {fr(k)} x")
 mean_x = sum(STRETCH) / len(STRETCH)
 mean_f = sum(FORCE) / len(FORCE)
-a = sum((x - mean_x) * (f - mean_f) for x, f in zip(STRETCH, FORCE)) / sum((x - mean_x) ** 2 for x in STRETCH)
+sxy = sum((x - mean_x) * (f - mean_f) for x, f in zip(STRETCH, FORCE))
+sxx = sum((x - mean_x) ** 2 for x in STRETCH)
+a = sxy / sxx
 b = mean_f - a * mean_x
 print(f"droite libre : F = {fr(a)} x + {fr(b)}")
-print("résidus par l'origine :", " ; ".join(fr(f - k * x) for x, f in zip(STRETCH, FORCE)))
+residuals = [f - k * x for x, f in zip(STRETCH, FORCE)]
+print("résidus par l'origine :", " ; ".join(fr(r) for r in residuals))
+print("leur somme :", fr(sum(residuals)))
 ```
 
 ![Exercice 4 : force F en newtons selon l'allongement x en mm : points (2 ; 41), (4 ; 79), (6 ; 122), (8 ; 158) ; droite par l'origine F = 19,95x (bleu) ; droite libre F = 19,7x + 1,5 (pointillés gris)](img/mc-ressort.svg)
@@ -733,7 +804,8 @@ print("résidus par l'origine :", " ; ".join(fr(f - k * x) for x, f in zip(STRET
 - **Points orange.** Les quatre mesures, presque alignées avec l'origine.
 - **Droite bleue.** $F = 19{,}95x$, qui passe par l'origine.
 - **Pointillés gris.** La droite libre, presque confondue : elle coupe l'axe à 1,5 N au lieu de 0.
-- **Interprétation.** Quand la physique impose un point, on l'impose aussi au modèle : on perd un coefficient libre, et la raideur garde son sens.
+- **Résidus.** Ils valent $1{,}1$ ; $-0{,}8$ ; $2{,}3$ ; $-1{,}6$ N. Leur somme vaut 1 N : elle n'est plus forcément nulle quand on impose l'origine.
+- **Interprétation.** Quand la physique impose un point, on l'impose aussi au modèle : il reste un seul coefficient à calculer, et la raideur garde son sens.
 
 ## Exercice 5 — La loi de Taylor d'un outil de coupe
 
@@ -745,7 +817,7 @@ print("résidus par l'origine :", " ; ".join(fr(f - k * x) for x, f in zip(STRET
 |---|---|---|---|---|
 | $T$ (min) | 98 | 30 | 13 | 3,6 |
 
-On cherche une loi de Taylor $T = C\,V^{-n}$.
+On cherche une **loi de Taylor** $T = C\,V^{-n}$, avec $C$ et $n$ positifs. Elle est utilisée pour les vitesses de coupe courantes. Certains cours l'écrivent $T = C\,V^k$, avec $k$ négatif ([université de Lille](https://analyse-fabrication.univ-lille.fr/res/F5_usure_outils_coupe.pdf)) : c'est la même loi, avec $k = -n$. Ici, $n$ est un exposant, pas un nombre de points.
 
 1. Montrer que $X = \ln V$ et $Y = \ln T$ sont liés par une relation affine.
 2. Ajuster une droite $Y = \alpha X + \beta$ par les moindres carrés ; en déduire $n$ et $C$.
@@ -754,16 +826,16 @@ On cherche une loi de Taylor $T = C\,V^{-n}$.
 **Solution**
 
 1. **Linéarisation.** $\ln T = \ln C - n\ln V$ : $Y = -nX + \ln C$, une droite.
-2. **Ajustement.** Sur les quatre points $(\ln V_i \,;\, \ln T_i)$, on trouve $\alpha \approx -3{,}00$ et $\beta \approx 18{,}43$ : $n \approx 3{,}00$ et $C = e^{18{,}43} \approx 1{,}006 \times 10^8$.
-3. **Prévisions.** $T(250) \approx 6{,}4$ min. Pour $T = 15$ min : $V = (C / 15)^{1/n} \approx 188$ m/min.
+2. **Ajustement.** Sur les quatre points $(\ln V_i \,;\, \ln T_i)$, on trouve $\alpha \approx -3{,}001$ et $\beta \approx 18{,}427$ : $n \approx 3{,}001$ et $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
+3. **Prévisions.** $T(250) \approx 6{,}4$ min. Pour $T = 15$ min : $V = (C / 15)^{1/n} \approx 188$ m/min. Ces deux vitesses sont dans la plage des essais, 100 à 300 m/min.
 
 ::: demonstration
 
-**Données.** Quatre couples $(V_i \,;\, T_i)$ ; modèle $T = C\,V^{-n}$ avec $C > 0$.
+**Données.** Quatre couples $(V_i \,;\, T_i)$ ; modèle $T = C\,V^{-n}$ avec $C > 0$ et $n > 0$ ; $T$ en minutes et $V$ en m/min.
 
 **On cherche.** $n$ et $C$ par les moindres carrés sur les logarithmes, puis $T(250)$ et la vitesse pour 15 min.
 
-**Raisonnement.** Démonstration directe : le logarithme transforme la puissance en relation affine ; on applique les formules de la droite des moindres carrés, puis on revient au modèle par l'exponentielle.
+**Raisonnement.** Démonstration directe : le logarithme transforme la puissance en relation affine. On applique les formules de la droite des moindres carrés, puis on revient au modèle par l'exponentielle.
 
 **Étape 1, les formules littérales.**
 
@@ -776,6 +848,10 @@ On cherche une loi de Taylor $T = C\,V^{-n}$.
 
   $$n = -\alpha \qquad C = e^{\beta}$$
 
+- [4] La droite passe par le point moyen :
+
+  $$\beta = \bar{Y} - \alpha\,\bar{X}$$
+
 - [4] Pour trouver $V$ quand $T$ est imposée, on multiplie $T = C\,V^{-n}$ par $V^n$, puis on divise par $T$ :
 
   $$V^n = \frac{C}{T}$$
@@ -786,9 +862,17 @@ On cherche une loi de Taylor $T = C\,V^{-n}$.
 
 ::::
 
-**Étape 2, les points transformés.** $X_i \approx 4{,}605$ ; $5{,}011$ ; $5{,}298$ ; $5{,}704$ et $Y_i \approx 4{,}585$ ; $3{,}401$ ; $2{,}565$ ; $1{,}281$.
+**Étape 2, les points transformés.** On garde 4 décimales : $X_i \approx 4{,}6052$ ; $5{,}0106$ ; $5{,}2983$ ; $5{,}7038$ et $Y_i \approx 4{,}5850$ ; $3{,}4012$ ; $2{,}5649$ ; $1{,}2809$. Les moyennes valent $\bar{X} \approx 5{,}1545$ et $\bar{Y} \approx 2{,}9580$.
 
-**Étape 3, application à la droite.** Les formules du cours, appliquées aux $(X_i \,;\, Y_i)$, donnent $\alpha \approx -3{,}001$ et $\beta = \bar{Y} - \alpha\bar{X} \approx 18{,}427$. Donc $n \approx 3{,}00$ et $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
+**Étape 3, application à la droite.** La somme des produits des écarts vaut environ $-1{,}9352$, et celle des carrés des écarts de $X$ environ $0{,}6448$ :
+
+$$\alpha \approx \frac{-1{,}9352}{0{,}6448} \approx -3{,}001$$
+
+On remplace dans la formule de $\beta$ :
+
+$$\beta \approx 2{,}9580 + 3{,}001 \times 5{,}1545 \approx 18{,}427$$
+
+Donc $n \approx 3{,}001$ et $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
 
 **Étape 4, application à la prévision.** À 250 m/min :
 
@@ -798,7 +882,7 @@ $$T(250) = C \times 250^{-3{,}001} \approx 6{,}4 \text{ min}$$
 
 $$V = \left(\frac{1{,}006 \times 10^8}{15}\right)^{1/3{,}001} \approx 188 \text{ m/min}$$
 
-**Conclusion.** La loi ajustée est $T \approx 1{,}006 \times 10^8\,V^{-3}$ ; elle prévoit 6,4 min à 250 m/min, et une durée de 15 min à environ 188 m/min.
+**Conclusion.** La loi ajustée est $T \approx 1{,}006 \times 10^8\,V^{-3{,}001}$, avec $T$ en minutes et $V$ en m/min. Elle prévoit 6,4 min à 250 m/min, et une durée de 15 min à environ 188 m/min.
 
 :::
 
@@ -817,35 +901,38 @@ def fr(value, digits=3):
 xs = [log(v) for v in SPEEDS]
 ys = [log(t) for t in LIVES]
 mean_x, mean_y = sum(xs) / len(xs), sum(ys) / len(ys)
-alpha = sum((x - mean_x) * (y - mean_y) for x, y in zip(xs, ys)) / sum((x - mean_x) ** 2 for x in xs)
+sxy = sum((x - mean_x) * (y - mean_y) for x, y in zip(xs, ys))
+sxx = sum((x - mean_x) ** 2 for x in xs)
+alpha = sxy / sxx
 beta = mean_y - alpha * mean_x
 n, c = -alpha, exp(beta)
-print(f"ln T = {fr(alpha)} ln V + {fr(beta)} ; n ≈ {fr(n, 2)} ; C ≈ {fr(c / 1e8)} × 10⁸")
+print(f"ln T = {fr(alpha)} ln V + {fr(beta)}")
+print(f"n ≈ {fr(n)} ; C ≈ {fr(c / 1e8)} × 10⁸")
 print(f"T({PROBE_SPEED}) ≈ {fr(c * PROBE_SPEED ** -n, 1)} min")
 print(f"V pour {TARGET_LIFE} min ≈ {fr((c / TARGET_LIFE) ** (1 / n), 0)} m/min")
 ```
 
-![Exercice 5 : loi de Taylor linéarisée ; ln T en fonction de ln V pour V = 100, 150, 200, 300 m/min et T = 98, 30, 13, 3,6 min ; droite des moindres carrés ln T = −3,00 ln V + 18,43, soit T ≈ 1,006 × 10⁸ V⁻³ ; T(250) ≈ 6,4 min ; T = 15 min pour V ≈ 188 m/min](img/mc-taylor.svg)
+![Exercice 5 : loi de Taylor linéarisée ; ln T en fonction de ln V pour V = 100, 150, 200, 300 m/min et T = 98, 30, 13, 3,6 min ; droite des moindres carrés ln T = −3,001 ln V + 18,427, soit T ≈ 1,006 × 10⁸ V puissance −3,001 ; T(250) ≈ 6,4 min ; T = 15 min pour V ≈ 188 m/min](img/mc-taylor.svg)
 
 **Sur le graphe.**
 
 - **Points orange.** Les essais, en coordonnées logarithmiques : ils sont presque alignés.
-- **Droite bleue.** Sa pente, $-3{,}00$, donne directement l'exposant $n$.
+- **Droite bleue.** Sa pente vaut $-3{,}001$ : c'est l'opposé de l'exposant $n$.
 - **Point violet.** La prévision à 250 m/min, $T \approx 6{,}4$ min.
 - **Point vert.** La vitesse qui donne 15 min de durée de vie, environ 188 m/min.
-- **Interprétation.** Une loi en puissance devient une droite en double logarithme : la méthode des moindres carrés s'y applique.
+- **Interprétation.** Une loi en puissance devient une droite quand on trace $\ln T$ selon $\ln V$. On réduit alors les écarts sur $\ln T$, c'est-à-dire les écarts relatifs sur $T$, et non les écarts en minutes.
 
 ## Exercice 6 — Étalonner une cellule de charge
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une cellule de charge (un pont de jauges) équipe un banc d'essai de traction. On l'étalonne avec des masses étalons et on relève :
+**Énoncé.** Une cellule de charge est un capteur de force : des **jauges** collées dessus mesurent sa très petite déformation. Elle équipe un banc d'essai de traction. On l'étalonne avec des masses étalons, dont le poids est connu, et on relève :
 
 | $F$ (N) | 0 | 250 | 500 | 750 |
 |---|---|---|---|---|
 | $U$ (V) | 0,02 | 2,03 | 4,01 | 6,04 |
 
-Le cahier des charges impose une **erreur de linéarité** (le plus grand résidu, converti en newtons) inférieure à 0,5 % de la pleine échelle, 750 N.
+La **pleine échelle** est la plus grande force mesurée, ici 750 N. Dans cet exercice, l'**erreur de linéarité** est le plus grand résidu en valeur absolue, converti en newtons. Le cahier des charges la veut inférieure à 0,5 % de la pleine échelle.
 
 ![1. La cellule de charge sous le banc, les masses étalons, le pont de jauges et le voltmètre. 2. La chaîne : force F, tension U = a F + b, puis force lue F = (U − b) / a](img/mc-cellule.svg)
 
@@ -878,21 +965,21 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
    $$\frac{0{,}019}{0{,}008016} \approx 2{,}4 \text{ N}$$
 
-   C'est le poids des pièces montées sur la cellule, ou une dérive de l'électronique. On le compense par une tare, mais il doit figurer sur la fiche d'étalonnage.
+   Il peut venir du poids des pièces montées sur la cellule, ou de l'électronique. On peut le compenser par une tare, c'est-à-dire une remise à zéro à vide. On le note aussi avec l'étalonnage.
 
-4. **Linéarité.** Les résidus valent +1, +7, −17 et +9 mV. Le plus grand, −17 mV, correspond à
+4. **Linéarité.** Les résidus valent +1, +7, −17 et +9 mV. Le plus grand en valeur absolue, −17 mV, correspond à
 
    $$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
 
-   On divise par l'étendue de mesure, 750 N, pour obtenir l'erreur de linéarité relative :
+   On divise par la pleine échelle, 750 N, pour obtenir l'erreur de linéarité relative :
 
    $$\frac{2{,}12}{750} \approx 0{,}28\,\%$$
 
-   de la pleine échelle. C'est sous 0,5 % : **le capteur est conforme**, avec une marge. On retient la droite $U = 0{,}008016\,F + 0{,}019$ et on note sur la fiche la sensibilité (8,016 mV/N), le décalage (≈ 2,4 N) et l'erreur de linéarité (≈ 0,28 %).
+   de la pleine échelle. C'est sous 0,5 % : **le capteur respecte l'exigence de linéarité**. On retient la droite $U = 0{,}008016\,F + 0{,}019$. On note aussi la sensibilité (8,016 mV/N), le décalage (≈ 2,4 N) et l'erreur de linéarité (≈ 0,28 %).
 
 ::: demonstration
 
-**Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04 ; étendue de mesure $E = 750$ N ; erreur de linéarité admise : 0,5 % de $E$.
+**Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04. La pleine échelle est $E = 750$ N et l'erreur de linéarité admise, 0,5 % de $E$.
 
 **On cherche.** La droite $U = aF + b$, la force lue pour 3,10 V, le décalage à vide et l'erreur de linéarité.
 
@@ -936,7 +1023,7 @@ $$\lambda = \frac{0{,}017}{0{,}008016 \times 750} \approx 0{,}0028$$
 
 c'est-à-dire ≈ 0,28 % de la pleine échelle, inférieur à 0,5 %.
 
-**Conclusion.** $U = 0{,}008016\,F + 0{,}019$ ; 3,10 V correspond à ≈ 384,4 N ; le décalage à vide vaut ≈ 2,4 N ; l'erreur de linéarité, ≈ 0,28 %, respecte le cahier des charges : le capteur est conforme.
+**Conclusion.** La droite est $U = 0{,}008016\,F + 0{,}019$. Une tension de 3,10 V correspond à ≈ 384,4 N, et le décalage à vide vaut ≈ 2,4 N. L'erreur de linéarité, ≈ 0,28 %, respecte le cahier des charges.
 
 :::
 
@@ -944,15 +1031,18 @@ c'est-à-dire ≈ 0,28 % de la pleine échelle, inférieur à 0,5 %.
 F = [0, 250, 500, 750]
 U = [0.02, 2.03, 4.01, 6.04]
 mF, mU = sum(F) / 4, sum(U) / 4
-a = sum((f - mF) * (u - mU) for f, u in zip(F, U)) / sum((f - mF) ** 2 for f in F)
+sxy = sum((f - mF) * (u - mU) for f, u in zip(F, U))
+a = sxy / sum((f - mF) ** 2 for f in F)
 b = mU - a * mF
 res = [u - (a * f + b) for f, u in zip(F, U)]
 print(f"U = {a:.6f} F + {b:.3f}".replace(".", ","))
 print(f"lecture 3,10 V : {(3.10 - b) / a:.1f} N".replace(".", ","))
 print(f"décalage à vide : {b / a:.1f} N".replace(".", ","))
-print("résidus (mV) :", " ; ".join(str(round(1000 * r)) for r in res))
+texts = [str(round(1000 * r)).replace("-", "−") for r in res]
+print("résidus (mV) :", " ; ".join(texts))
 e = max(abs(r) for r in res) / a
-print(f"erreur de linéarité : {e:.2f} N, soit {100 * e / 750:.2f} %".replace(".", ","))
+share = 100 * e / 750
+print(f"erreur de linéarité : {e:.2f} N, soit {share:.2f} %".replace(".", ","))
 ```
 
 ![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne ≈ 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
@@ -964,7 +1054,7 @@ print(f"erreur de linéarité : {e:.2f} N, soit {100 * e / 750:.2f} %".replace("
 - **Encart.** Il grossit les résidus : le point à 500 N est 17 mV sous la droite.
 - **Interprétation.** C'est ce point qui fixe l'erreur de linéarité.
 
-**Un étalonnage, ce n'est pas seulement une droite : c'est une sensibilité, un décalage et une erreur de linéarité, chacun converti dans l'unité de la grandeur mesurée.**
+**Décision : on garde ce capteur pour des forces de 0 à 750 N, avec la conversion F = (U − 0,019) / 0,008016.**
 
 ## Exercice 7 — Quand réétalonner un capteur qui dérive ? (exercice pivot : métrologie)
 
@@ -976,18 +1066,18 @@ print(f"erreur de linéarité : {e:.2f} N, soit {100 * e / 750:.2f} %".replace("
 |---|---|---|---|---|---|---|
 | décalage $y$ (mV) | 0,3 | 0,8 | 1,5 | 2,4 | 3,0 | 3,7 |
 
-La procédure qualité impose de réétalonner le capteur avant que le décalage ne dépasse 4,5 mV, avec une probabilité d'au moins 97,5 %.
+La procédure qualité fixe une limite de 4,5 mV. Au moment du réétalonnage, la probabilité que le décalage soit encore sous cette limite doit être d'au moins 97,5 %.
 
 ![Exercice 7 : décalage à vide d'un capteur en mV, mesuré chaque mois de 0 à 5 : 0,3 ; 0,8 ; 1,5 ; 2,4 ; 3,0 ; 3,7 ; limite admise 4,5 mV en rouge](img/mc-derive.svg)
 
-**Rappel.** La [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $Y \sim \mathcal{N}(\mu \,;\, \sigma^2)$, alors $P(Y > b) = P\big(Z > (b - \mu)/\sigma\big)$ avec $Z \sim \mathcal{N}(0 \,;\, 1)$ ; $P(Z \leq 1{,}96) \approx 0{,}975$ et $P(Z > 1) \approx 0{,}159$.
+**Rappel.** La [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $Y \sim \mathcal{N}(\mu \,;\, \sigma^2)$, alors $P(Y > L) = P\big(Z > (L - \mu)/\sigma\big)$ avec $Z \sim \mathcal{N}(0 \,;\, 1)$ ; $P(Z \leq 1{,}96) \approx 0{,}975$ et $P(Z > 1) \approx 0{,}159$.
 
-**Rappel.** L'[estimation](../fil-4-statistiques/estimation-tests-hypothese.md) d'un écart type : avec $n$ résidus d'un modèle à 2 coefficients, on divise la somme des carrés par $n - 2$.
+**Rappel.** L'[estimation](../fil-4-statistiques/estimation-tests-hypothese.md) d'une variance : pour une série, on divise la somme des carrés des écarts par $n - 1$, car la moyenne est calculée avec les mêmes mesures. Ici, deux coefficients, $a$ et $b$, sont calculés avec les mêmes mesures : on divise par $n - 2$ ([Wikistat, université de Toulouse](https://www.math.univ-toulouse.fr/~besse/Wikistat/pdf/st-l-inf-regsim.pdf)).
 
 1. Calculer la droite des moindres carrés $y = at + b$ et ses résidus.
 2. Estimer l'écart type $s$ des résidus.
-3. On admet que le décalage au mois $t$ suit $\mathcal{N}(at + b \,;\, s^2)$. Au mois 6, quelle est la probabilité de dépasser 4,5 mV ?
-4. Jusqu'à quel mois peut-on attendre ? Comparer avec la réponse obtenue sans tenir compte de la dispersion.
+3. On admet que la dérive continue au même rythme et que le décalage au mois $t$ suit $\mathcal{N}(at + b \,;\, s^2)$. Au mois 6, quelle est la probabilité de dépasser 4,5 mV ?
+4. Jusqu'à quel mois entier peut-on attendre ? Comparer avec la réponse obtenue sans tenir compte de la dispersion.
 
 **Solution**
 
@@ -996,13 +1086,15 @@ La procédure qualité impose de réétalonner le capteur avant que le décalage
 3. **Au mois 6.** La moyenne vaut $0{,}7 \times 6 + 0{,}2 = 4{,}4$ mV. $P(Y > 4{,}5) = P(Z > 1) \approx 0{,}159$ : 16 % de risque, trop.
 4. **Le délai.** Il faut $0{,}7t + 0{,}2 + 1{,}96 \times 0{,}1 \leq 4{,}5$, soit $t \leq 5{,}86$ : on réétalonne au mois 5. Sans la dispersion, on aurait trouvé $t \leq 6{,}14$, donc le mois 6, avec 16 % de risque de dépassement.
 
+**La limite du modèle.** Avec six mesures, $a$, $b$ et $s$ sont eux-mêmes incertains, et l'exercice n'en tient pas compte. Le calcul complet utilise la loi de Student : il donne environ 25 % de risque au mois 6 et $t \leq 5{,}62$. La décision reste la même : le mois 5.
+
 ::: demonstration
 
 **Données.** $n = 6$ couples $(t_i \,;\, y_i)$ ; limite $L = 4{,}5$ mV ; niveau 97,5 %, qui correspond à $z = 1{,}96$ ; mois étudié $t = 6$.
 
 **On cherche.** La droite de dérive, l'écart type des résidus, le risque au mois 6 et le dernier mois sûr.
 
-**Raisonnement.** Démonstration directe : moindres carrés, estimation de la dispersion, probabilité normale et résolution d'une inéquation, avec des lettres ; puis on remplace.
+**Raisonnement.** Démonstration directe : on calcule avec des lettres la droite, la dispersion, le risque et le délai, puis on remplace.
 
 **Étape 1, la droite.** Les formules du cours donnent :
 
@@ -1079,44 +1171,79 @@ def fr(value, digits=3):
 
 mean_t = sum(MONTHS) / len(MONTHS)
 mean_y = sum(OFFSETS) / len(OFFSETS)
-a = sum((t - mean_t) * (y - mean_y) for t, y in zip(MONTHS, OFFSETS)) / sum((t - mean_t) ** 2 for t in MONTHS)
+sty = sum((t - mean_t) * (y - mean_y) for t, y in zip(MONTHS, OFFSETS))
+stt = sum((t - mean_t) ** 2 for t in MONTHS)
+a = sty / stt
 b = mean_y - a * mean_t
 residuals = [y - (a * t + b) for t, y in zip(MONTHS, OFFSETS)]
 s = sqrt(sum(r * r for r in residuals) / (len(MONTHS) - COEFFICIENTS))
-print(f"y = {fr(a)} t + {fr(b)} ; résidus : {' ; '.join(fr(r) for r in residuals)} ; s = {fr(s)} mV")
+print(f"y = {fr(a)} t + {fr(b)} ; s = {fr(s)} mV")
+print("résidus :", " ; ".join(fr(r) for r in residuals))
 risk = 1 - NormalDist(a * PROBE_MONTH + b, s).cdf(LIMIT)
 print(f"risque au mois {PROBE_MONTH} : {fr(risk)}")
 z = NormalDist().inv_cdf(CONFIDENCE)
 safe = (LIMIT - b - z * s) / a
 naive = (LIMIT - b) / a
+# Loi de Student, 4 degrés de liberté : coefficient lu dans une table.
+STUDENT = 2.776
+
+
+def upper_bound(month):
+    lever = 1 / len(MONTHS) + (month - mean_t) ** 2 / stt
+    return a * month + b + STUDENT * s * sqrt(1 + lever)
+
 print(f"avec dispersion : t ≤ {fr(safe, 2)}, soit le mois {floor(safe)}")
 print(f"sans dispersion : t ≤ {fr(naive, 2)}, soit le mois {floor(naive)}")
+for month in (5, 6):
+    print(f"borne de Student au mois {month} : {fr(upper_bound(month), 2)} mV")
 ```
 
-![Exercice 7 : droite de dérive y = 0,7t + 0,2 (bleu) et bande de sécurité y + 1,96 × 0,1 (pointillés violets) ; limite 4,5 mV atteinte par la droite en t ≈ 6,14 mois et par la bande en t ≈ 5,86 mois ; au 6e mois, P(décalage > 4,5) ≈ 0,159](img/mc-derive-graphe.svg)
+![Exercice 7 : droite de dérive y = 0,7t + 0,2 (bleu) et bande de sécurité y + 1,96 × 0,1 (pointillés violets) ; limite 4,5 mV atteinte par la droite en t ≈ 6,14 mois et par la bande en t ≈ 5,86 mois ; au mois 6, P(décalage > 4,5) ≈ 0,159](img/mc-derive-graphe.svg)
 
 **Sur le graphe.**
 
 - **Droite bleue.** La dérive moyenne, 0,7 mV par mois, qui passe au milieu des six mesures.
-- **Pointillés violets.** La droite relevée de $1{,}96\,s \approx 0{,}2$ mV : en dessous, on est sûr à 97,5 %.
+- **Pointillés violets.** La droite relevée de $1{,}96\,s \approx 0{,}2$ mV : dans le modèle, le décalage reste dessous avec une probabilité de 97,5 %.
 - **Croisements avec la limite.** La droite atteint 4,5 mV vers 6,14 mois ; la bande, dès 5,86 mois.
 - **Point vert.** Au mois 6, la moyenne, 4,4 mV, est sous la limite, mais à un seul écart type : 16 % de risque.
 - **Interprétation.** Une droite des moindres carrés prévoit une moyenne ; c'est la dispersion des résidus qui fixe la marge.
 
-**Décision : on réétalonne le capteur tous les 5 mois ; attendre 6 mois, comme le suggère la droite seule, ferait dépasser la limite une fois sur six.**
+**Décision : on réétalonne le capteur au mois 5. Attendre le mois 6, comme le suggère la droite seule, ferait courir environ 16 % de risque de dépasser la limite, et même 25 % avec la loi de Student.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Calculez la droite des moindres carrés des points $(0 \,; 1)$, $(1 \,; 2)$ et $(2 \,; 6)$.
+2. Avec cette droite, quel est le résidu du point $(1 \,; 2)$ ? Le point est-il au-dessus ou en dessous de la droite ?
+3. Un capteur a pour droite d'étalonnage $\boldsymbol{U = 0{,}02\,F + 0{,}1}$, avec $U$ en volts et $F$ en newtons. Vous lisez 0,5 V. Quelle est la force ?
+4. Un ajustement donne un coefficient $r^2$ de 0,99. Ses résidus sont positifs aux deux bouts et négatifs au milieu. La droite convient-elle ?
+5. Cette question vient du cours sur la dichotomie. La solution d'une équation est dans un intervalle de largeur 8. Quelle est la largeur après 3 tours ?
+
+**Solution**
+
+1. **y = 2,5x + 0,5.** Le point moyen est $(1 \,; 3)$. La somme des produits vaut 5 et celle des carrés 2. À revoir : [La pente et l'ordonnée à l'origine](#la-pente-et-l-ordonnee-a-l-origine).
+2. **−1.** La droite donne 3 pour l'abscisse 1, et la mesure vaut 2 : le point est en dessous. À revoir : [Mesurer l'écart : le résidu](#mesurer-l-ecart-le-residu).
+3. **20 N.** On retire 0,1 à 0,5, puis on divise par 0,02. À revoir : [Exemple travaillé](#exemple-travaille).
+4. **Non.** Les résidus dessinent un arc : les points suivent une courbe, malgré ce $r^2$ élevé. À revoir : [Pièges classiques](#pieges-classiques).
+5. **1.** On divise la largeur par 2 à chaque tour : 8, puis 4, 2 et 1. À revoir : [Dichotomie](dichotomie.md).
+
+## L'essentiel
 
 - Des mesures bruitées n'ont pas de solution exacte : on ajuste la droite qui minimise la somme des carrés des résidus.
 - La pente et l'ordonnée à l'origine :
   - $\boldsymbol{a = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}}$
   - $\boldsymbol{b = \bar{y} - a\,\bar{x}}$
-- La qualité de l'ajustement :
-  - $\boldsymbol{r^2 = 1 - \dfrac{\sum \text{résidus}^2}{\sum (y_i - \bar{y})^2}}$
+- La droite passe toujours par le point moyen, et la somme des résidus est nulle.
+- La qualité de l'ajustement, à lire avec le graphe des résidus :
+  - $\boldsymbol{r^2 = 1 - \dfrac{\sum \big(y_i - (a x_i + b)\big)^2}{\sum (y_i - \bar{y})^2}}$
 - Une droite d'étalonnage s'utilise à l'envers :
   - $\boldsymbol{F = \dfrac{U - b}{a}}$
+- La droite ne vaut que sur la plage des mesures.
+- À quoi cela sert : étalonner un capteur, trouver une raideur, prévoir l'usure d'un outil ou une dérive.
 - Image mentale : les carrés dessinés entre chaque point et la droite ; la bonne droite est celle dont les carrés ont la plus petite surface totale.
-- En GMP : étalonnage de capteurs, métrologie, droites de tendance en MSP.
 
 # Récapitulatif / antisèche
 
@@ -1124,21 +1251,24 @@ print(f"sans dispersion : t ≤ {fr(naive, 2)}, soit le mois {floor(naive)}")
 |---|---|---|
 | Ajuster une droite | $a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$, $b = \bar{y} - a\bar{x}$ | Exemple travaillé, exercices 1 et 2 |
 | Lire une grandeur à partir du capteur | $F = \frac{U - b}{a}$ | Exemple travaillé, exercice 6 |
-| Juger l'ajustement | $r^2$ et graphe des résidus | Exercice 3 |
-| Imposer le passage par l'origine | $k = \frac{\sum x_i y_i}{\sum x_i^2}$ | Exercice 4 |
+| Juger l'ajustement | $r^2 = 1 - \frac{\sum e_i^2}{\sum (y_i - \bar{y})^2}$, avec $e_i$ les résidus, et graphe des résidus | Exercice 3 |
+| Imposer le passage par l'origine | $y = kx$, avec $k = \frac{\sum x_i y_i}{\sum x_i^2}$ | Exercice 4 |
 | Ajuster une loi en puissance | moindres carrés sur $\ln y$ et $\ln x$ | Exercice 5 |
 | Chiffrer un décalage à vide | $\frac{b}{a}$ dans l'unité mesurée | Exercice 6 |
 | Chiffrer l'erreur de linéarité | plus grand résidu ÷ $a$, en % de la pleine échelle | Exercice 6 |
-| Prévoir avec une marge | droite + $1{,}96\,s$, avec $s^2 = \frac{\sum e_i^2}{n - 2}$ | Exercice 7 |
+| Prévoir avec une marge de 97,5 % | droite + $1{,}96\,s$, avec $s^2 = \frac{\sum e_i^2}{n - 2}$ ; loi de Student si les mesures sont peu nombreuses | Exercice 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) : preuves « La pente et l'ordonnée à l'origine », « La forme canonique de S(a) », « Le coefficient r² est compris entre 0 et 1 ».
+- [Chantal Menini, *Séries statistiques à deux variables numériques*, préparation au Capes, université de Bordeaux, 2015](https://www.math.u-bordeaux.fr/~cmenini/ressourcesCapes/expose11.pdf) : preuves « La pente et l'ordonnée à l'origine », « La forme canonique de S(a) » et « Le coefficient r² est compris entre 0 et 1 ».
+- [*Régression linéaire simple*, Wikistat, université de Toulouse](https://www.math.univ-toulouse.fr/~besse/Wikistat/pdf/st-l-inf-regsim.pdf) : division par $n - 2$, prévision avec la loi de Student, graphe des résidus (exercice 7 et piège n°4).
+- [*L'usure des outils de coupe*, université de Lille](https://analyse-fabrication.univ-lille.fr/res/F5_usure_outils_coupe.pdf) : modèle de Taylor (exercice 5).
 
 ## Vidéos et liens
 
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer et tracer la droite d'ajustement (moindres carrés)](https://youtu.be/vdEL0MOKAIg)
 - [YouTube — méthode des moindres carrés, ajustement affine](https://www.youtube.com/results?search_query=m%C3%A9thode+des+moindres+carr%C3%A9s+ajustement+affine)
 - [YouTube — étalonnage d'un capteur, droite d'étalonnage](https://www.youtube.com/results?search_query=%C3%A9talonnage+capteur+droite+d%27%C3%A9talonnage)
 - [Revisetonbut.fr — GMP](https://revisetonbut.fr/gmp)

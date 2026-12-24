@@ -10,7 +10,7 @@
 <circle cx="273.7" cy="220.6" r="3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="289.7" y="116.6" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">poussoir</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="233.7" y="224.6" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">galet</text>
-<line x1="56.0" y1="388.0" x2="200.0" y2="388.0" stroke="#1f2937" stroke-width="1.6" marker-end="url(#mk)"/>
+<line x1="200.0" y1="388.0" x2="56.0" y2="388.0" stroke="#1f2937" stroke-width="1.6" marker-end="url(#mk)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="392.0" font-size="13" fill="#1f2937" text-anchor="start">la came avance</text>
 <circle cx="120.0" cy="300.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="280.0" cy="252.0" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>

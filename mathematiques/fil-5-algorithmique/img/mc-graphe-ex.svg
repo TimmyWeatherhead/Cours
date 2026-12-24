@@ -57,7 +57,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="774.8799999999999" y="137.1428571428572" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">lecture 2,40 V</text>
 <line x1="526.0" y1="340.0" x2="904.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="530.0" y1="344.0" x2="530.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="906" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">F (N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="930" y="331.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold" font-style="italic">F (N)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.0" y="64" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">U (V)</text>
 <line x1="602.0" y1="337.0" x2="602.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="602.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">145</text>

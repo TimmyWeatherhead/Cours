@@ -60,5 +60,5 @@
 <line x1="807.5" y1="146.7" x2="807.5" y2="300.0" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="5 4"/>
 <circle cx="807.5" cy="146.7" r="6" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="799.5" y="136.66666666666669" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">x = 5</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="362" font-size="13" fill="#374151" text-anchor="middle">Pente 3, pente 1/4, pente 5 : plus la droite est raide, plus la solution arrive tôt.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="362" font-size="13" fill="#374151" text-anchor="middle">x = hauteur à monter ÷ coefficient directeur : 21 ÷ 3 = 7 ; 7 ÷ (1/4) = 28 ; 25 ÷ 5 = 5</text>
 </svg>

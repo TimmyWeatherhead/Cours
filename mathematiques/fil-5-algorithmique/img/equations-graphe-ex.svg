@@ -43,7 +43,7 @@
 <line x1="470.0" y1="182.5" x2="470.0" y2="340.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#av)"/>
 <circle cx="470.0" cy="182.5" r="7" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="478.03524268865664" y="330.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">D ≈ 47,7 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="139.0929399611502" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Vc = π × D × 1200 / 1000</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600" y="106" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">Vc = π × D × 1200 / 1000 ≈ 3,77 D</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.0" y="174.5" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Vc imposée : 180</text>
 <circle cx="332.5" cy="241.0" r="5" fill="#6b7280"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.5" y="259.0398314119215" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">30 mm : 113 m/min</text>

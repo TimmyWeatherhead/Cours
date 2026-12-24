@@ -5,13 +5,28 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, dichotomie, théorème des valeurs intermédiaires, résolution approchée, algorithme, Python]
+metiers: [Automatisme, Réglage machine, Méthodes]
 ordre: 3
-resume: Quand une équation ne se résout pas à la main, la dichotomie encadre la solution en coupant l'intervalle en deux à chaque tour. La précision double à chaque tour, et on sait d'avance combien de tours il faut. À l'atelier : graduer la jauge d'une cuve, trouver un réglage.
+resume: Certaines équations ne se résolvent pas avec une formule. La dichotomie coupe l'intervalle de recherche en deux, garde la moitié qui contient la solution, puis recommence. On sait d'avance combien de tours il faut pour la précision voulue. À l'atelier, elle sert à graduer la jauge d'une cuve ou à trouver un réglage.
 ---
 
 > **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [algorithmique et boucles](algorithmique-boucles.md) · [suites et limites](../fil-1-linearite/suites-limites.md) (fil 1, continuité) · **Sert à** : [moindres carrés](moindres-carres.md) (BUT), calculs itératifs des logiciels de conception et de fabrication
 
 > **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · continuité, théorème des valeurs intermédiaires, algorithme de dichotomie, fonction logarithme népérien
+
+**À la fin de ce cours, vous saurez :**
+
+- prouver qu'une équation a une solution, et une seule (exercices 4 à 7) ;
+- faire des tours de dichotomie à la main (exercice 1) ;
+- prévoir le nombre de tours pour une précision donnée (exercices 2 à 7) ;
+- programmer la recherche et lire son résultat (exercices 4 à 7) ;
+- trouver le maximum d'une fonction avec le signe de sa dérivée (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -33,7 +48,7 @@ Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un
 :::
 
 ::: niveau Terminale
-Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, la solution de $x^3 = 20$, en avançant de 0,01 en 0,01 à partir de 1 :
+Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, la solution de $x^3 = 20$. On partait de 1 et on avançait de 0,01 en 0,01 :
 
 - **Coût.** Il a fallu 172 tours ; pour une précision de 0,0001, il en faudrait environ 100 fois plus.
 - **Défaut.** La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
@@ -49,15 +64,15 @@ La boucle avance sans utiliser ce qu'elle apprend.
 
 <!-- zone-niveau couper-en-deux : Seconde → Terminale -->
 ::: niveau Seconde
-La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+La dichotomie fait comme quand on cherche un mot dans un dictionnaire. On ouvre **au milieu**, on regarde si le mot est avant ou après, et on laisse de côté la moitié inutile. Puis on recommence sur la moitié qui reste.
 
 Exemple avec $f(x) = x^3 - 20$. On a $f(2) = -12$, négatif, et $f(3) = 7$, positif : la solution de $f(x) = 0$ est dans l'intervalle $[2 ; 3]$. Au milieu, $f(2{,}5) = 15{,}625 - 20 = -4{,}375$ est négatif, comme $f(2)$ : la solution est dans $[2{,}5 ; 3]$.
 
-On garde cette moitié et on recommence. À chaque tour, l'intervalle est **deux fois plus court** : sa longueur passe de 1 à 0,5, puis 0,25, 0,125… Le programme de Seconde utilise déjà cette idée pour approcher le maximum d'une fonction.
+On garde cette moitié et on recommence. À chaque tour, l'intervalle est **deux fois plus court** : sa longueur passe de 1 à 0,5, puis 0,25, 0,125…
 :::
 
 ::: niveau Première
-La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+La dichotomie fait comme quand on cherche un mot dans un dictionnaire. On ouvre **au milieu**, on regarde si le mot est avant ou après, et on laisse de côté la moitié inutile. Puis on recommence sur la moitié qui reste.
 
 Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié.
 
@@ -69,7 +84,7 @@ Après 5 tours, $\ell_5 = 0{,}5^5 = 0{,}03125$. Le seuil pour une précision de 
 :::
 
 ::: niveau Terminale
-La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+La dichotomie fait comme quand on cherche un mot dans un dictionnaire. On ouvre **au milieu**, on regarde si le mot est avant ou après, et on laisse de côté la moitié inutile. Puis on recommence sur la moitié qui reste.
 
 Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié. À chaque tour, l'intervalle est **deux fois plus court**.
 :::
@@ -90,23 +105,23 @@ Cette méthode s'appelle la **dichotomie**.
 ::: niveau Seconde
 Sur la courbe de $f(x) = x^3 - 20$, le point $(2 ; -12)$ est sous l'axe des abscisses et le point $(3 ; 7)$ au-dessus. Cette courbe se trace **sans lever le crayon** : pour passer de l'un à l'autre, elle coupe forcément l'axe entre 2 et 3. Là, $f(x) = 0$.
 
-Une courbe qui « saute », par exemple de $-2$ à $+1$, peut changer de signe sans couper l'axe. En Terminale, ce résultat sur les courbes tracées sans lever le crayon s'appellera le **théorème des valeurs intermédiaires** : il garantit que la solution reste dans la moitié que l'on garde.
+Une courbe qui « saute », par exemple de $-2$ à $+1$, peut changer de signe sans couper l'axe. En Terminale, ce résultat s'appellera le **théorème des valeurs intermédiaires**. Il garantit qu'il y a toujours une solution dans la moitié que l'on garde.
 :::
 
 ::: niveau Première
-Si $f(a)$ est négatif et $f(b)$ positif, et si la courbe de $f$ se trace **sans lever le crayon**, alors elle traverse forcément l'axe des abscisses entre $a$ et $b$. En Terminale, on dira que $f$ est **continue** : c'est le **théorème des valeurs intermédiaires**. Il garantit une solution dans la moitié que l'on garde.
+On suppose $f(a)$ négatif et $f(b)$ positif. Si la courbe de $f$ se trace **sans lever le crayon**, elle traverse forcément l'axe des abscisses entre $a$ et $b$. En Terminale, on dira que $f$ est **continue** : c'est le **théorème des valeurs intermédiaires**. Il garantit une solution dans la moitié que l'on garde.
 
 La dérivée dit en plus s'il n'y en a qu'une. Pour $f(x) = x^3 - 20$, $f'(x) = 3x^2 > 0$ sur $[2 ; 3]$ : $f$ est strictement croissante, elle ne coupe l'axe qu'une fois. Comme $f(2) = -12$ et $f(3) = 7$, la solution unique est entre 2 et 3.
 :::
 
 ::: niveau Terminale
-Si $f(a)$ est négatif et $f(b)$ positif, et si la courbe de $f$ se trace **sans lever le crayon** (la fonction est continue), alors la courbe traverse forcément l'axe horizontal quelque part entre $a$ et $b$. C'est le **théorème des valeurs intermédiaires**. Il garantit qu'il y a une solution dans l'intervalle, et donc dans la moitié que l'on garde.
+On suppose $f(a)$ négatif et $f(b)$ positif. Si la courbe de $f$ se trace **sans lever le crayon** (la fonction est continue), elle traverse forcément l'axe horizontal entre $a$ et $b$. C'est le **théorème des valeurs intermédiaires**. Il garantit qu'il y a une solution dans l'intervalle, et donc dans la moitié que l'on garde.
 :::
 
 ```mermaid
 flowchart TB
     I["[a ; b] avec<br/>f(a) et f(b)<br/>de signes opposés"] --> M["Milieu<br/>m = (a + b) / 2"]
-    M --> S{"f(a) et f(m)<br/>de signes<br/>opposés ?"}
+    M --> S{"f(a) × f(m)<br/>≤ 0 ?"}
     S -->|"oui"| L["garder [a ; m]<br/>b = m"]
     S -->|"non"| R["garder [m ; b]<br/>a = m"]
     L --> W{"b − a<br/>assez petit ?"}
@@ -133,7 +148,15 @@ Si $f$ est **continue** sur $[a ; b]$ et si $f(a)$ et $f(b)$ sont de signes oppo
 
 $$f(a) \times f(b) < 0$$
 
-alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$. Si de plus $f$ est **strictement monotone** sur $[a ; b]$, cette solution est **unique** (cas des fonctions continues et strictement monotones).
+alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$. Si de plus $f$ est **strictement monotone** sur $[a ; b]$, cette solution est **unique**.
+
+- **Continue** : pour tout $c$ de l'intervalle, $f(x)$ tend vers $f(c)$ quand $x$ tend vers $c$. Toute fonction dérivable sur un intervalle y est continue.
+- **Strictement monotone** : strictement croissante sur tout l'intervalle, ou strictement décroissante sur tout l'intervalle.
+- **Signes opposés** : le produit est négatif seulement quand un nombre est positif et l'autre négatif.
+
+Par exemple, $f(x) = x^3 - 20$ est continue et strictement croissante sur $[2 ; 3]$, avec $f(2) = -12$ et $f(3) = 7$. L'équation $x^3 = 20$ a donc une seule solution entre 2 et 3.
+
+Pour une équation $f(x) = k$, on applique le théorème à la fonction $x \mapsto f(x) - k$.
 
 **Ce que cela représente.**
 
@@ -152,7 +175,7 @@ alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$. Si de p
 
 **Raisonnement.** Démonstration directe : on construit des intervalles de plus en plus petits qui gardent le changement de signe, puis on montre que leurs bornes se rejoignent en une solution.
 
-**Outil (BAC+1).** Deux suites sont **adjacentes** si l'une est croissante, l'autre décroissante, et si leur écart tend vers 0. On admet que deux suites adjacentes ont la même limite.
+**Outil (BAC+1).** Deux suites sont **adjacentes** si l'une est croissante, l'autre décroissante, et si leur écart tend vers 0. On admet que deux suites adjacentes convergent vers une même limite.
 
 **Étape 1, construire les intervalles.** On pose $a_0 = a$ et $b_0 = b$. À chaque tour, on prend le milieu de l'intervalle $[a_n \,;\, b_n]$ :
 
@@ -181,7 +204,7 @@ Si $f(m_n) \geq 0$, on garde la moitié gauche $[a_n \,;\, m_n]$. Sinon, on gard
 
 **Étape 4, l'unicité.** Si $f$ est strictement monotone, deux nombres différents ont deux images différentes. Deux solutions différentes ne peuvent donc pas avoir toutes les deux l'image 0.
 
-**Conclusion.** L'équation $f(x) = 0$ a au moins une solution dans $[a \,;\, b]$, et une seule si $f$ est strictement monotone. La démonstration est l'algorithme du cours lui-même : c'est pour cela qu'il marche toujours.
+**Conclusion.** L'équation $f(x) = 0$ a au moins une solution dans $[a \,;\, b]$, et une seule si $f$ est strictement monotone. La démonstration est l'algorithme du cours lui-même : il réussit donc toujours quand les deux hypothèses sont vérifiées.
 
 **Source.** [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay, partie 2, « Le théorème des valeurs intermédiaires »](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf)
 
@@ -193,11 +216,16 @@ Au départ, l'intervalle a la largeur $b - a$. Chaque tour la divise par 2. Apr�
 
 $$\text{largeur} = \frac{b - a}{2^n}$$
 
-Pour atteindre une précision $\varepsilon$, il faut donc $2^n \ge \frac{b - a}{\varepsilon}$, soit
+Pour atteindre une précision $\varepsilon$, il faut donc $2^n \ge (b - a)/\varepsilon$, soit
 
 $$n \ge \log_2\left(\frac{b - a}{\varepsilon}\right)$$
 
-où $\log_2$ est le logarithme de base 2 ($\log_2 x = \frac{\ln x}{\ln 2}$).
+- $b - a$ : la largeur de l'intervalle de départ ;
+- $\varepsilon$ (« epsilon ») : la précision voulue, dans la même unité que $b - a$ ;
+- $n$ : le nombre de tours, un entier que l'on arrondit **au-dessus** ;
+- $\log_2 x = \ln x / \ln 2$ : le logarithme de base 2, à taper ainsi sur la calculatrice.
+
+Par exemple, pour passer d'une largeur de 1 à une précision de 0,01, $\ln 100 / \ln 2 \approx 6{,}64$ : il faut 7 tours.
 
 **Ce que cela représente.**
 
@@ -242,14 +270,14 @@ La formule est donc vraie après $n + 1$ tours. Par récurrence, elle est vraie 
 
   $$n \ln 2 \geq \ln\left(\frac{b - a}{\varepsilon}\right)$$
 
-- [4] On divise par $\ln 2$, qui est positif car $2 > 1$. Par définition, $\log_2 x = \frac{\ln x}{\ln 2}$.
+- [4] On divise par $\ln 2$, qui est positif car $2 > 1$. Par définition, $\log_2 x = \ln x / \ln 2$.
 - [1] Le nombre de tours :
 
   $$n \geq \log_2\left(\frac{b - a}{\varepsilon}\right)$$
 
 ::::
 
-**Conclusion.** Après $n$ tours, la largeur vaut $\frac{b - a}{2^n}$. On prend le premier entier $n$ au moins égal à $\log_2\left(\frac{b - a}{\varepsilon}\right)$. Les grandeurs $b - a$ et $\varepsilon$ sont dans la même unité : leur quotient n'a pas d'unité, comme un nombre de tours.
+**Conclusion.** Après $n$ tours, la largeur vaut $(b - a)/2^n$. On prend le premier entier $n$ au moins égal à $\log_2((b - a)/\varepsilon)$. Les grandeurs $b - a$ et $\varepsilon$ sont dans la même unité : leur quotient n'a pas d'unité, comme un nombre de tours.
 
 **Source.** [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay, partie 1, pour la largeur](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf)
 
@@ -263,7 +291,7 @@ La formule est donc vraie après $n + 1$ tours. Par récurrence, elle est vraie 
 | 10 | $\frac{1}{1024} \approx 0{,}001$ |
 | 20 | $\frac{1}{1\,048\,576} \approx 10^{-6}$ |
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $[a ; b]$ | intervalle de recherche | hauteur entre 0,5 et 1 m |
 | $m = \frac{a + b}{2}$ | milieu, valeur essayée | hauteur testée |
@@ -283,7 +311,9 @@ flowchart TB
 
 La [boucle](algorithmique-boucles.md) à pas fixe essayait des valeurs une à une. La dichotomie garde la même boucle `while`, mais choisit chaque essai **au milieu** de ce qui reste possible. Le fil 1 fournit le fondement : la continuité, vue avec les [suites et limites](../fil-1-linearite/suites-limites.md), garantit qu'une courbe sans saut ne peut pas changer de signe sans s'annuler.
 
-Au BUT, les logiciels de calcul et de fabrication résolvent sans cesse des équations qu'aucune formule ne remonte, avec la dichotomie ou des méthodes plus rapides de la même famille. Et quand il n'y a même plus d'équation exacte, mais des mesures bruitées, les [moindres carrés](moindres-carres.md) prennent le relais : on ne résout plus, on ajuste.
+Un calcul **itératif** répète la même opération pour s'approcher du résultat. La dichotomie en est un exemple simple et sûr. D'autres méthodes, comme la sécante ou la méthode de Newton, vont souvent plus vite, mais elles peuvent échouer si le point de départ est mal choisi.
+
+Quand il n'y a même plus d'équation exacte, mais des mesures bruitées, les [moindres carrés](moindres-carres.md) prennent le relais : on ne résout plus, on ajuste.
 
 # Exemple travaillé
 
@@ -301,7 +331,7 @@ $$n \ge \log_2\left(\frac{3 - 2}{0{,}01}\right) = \log_2 100 \approx 6{,}64$$
 
 Il faut donc **7 tours**.
 
-**Étape 3, dérouler les tours.** À chaque tour, on calcule le milieu, le signe de $f(m)$, et on remplace la borne qui a le même signe que $f(m)$ :
+**Étape 3, dérouler les tours.** À chaque tour, on calcule le milieu $m$, puis le signe de $f(m)$. Le milieu remplace la borne où $f$ a le même signe que $f(m)$ :
 
 | Tour | $a$ | $b$ | $m$ | $f(m)$ | On garde |
 |---|---|---|---|---|---|
@@ -315,50 +345,69 @@ Il faut donc **7 tours**.
 
 Les valeurs de $f(m)$ sont arrondies au millième (sauf $-4{,}375$, exacte).
 
-Après 7 tours, la largeur vaut $\frac{1}{128} \approx 0{,}0078 < 0{,}01$ : la solution est entre 2,7109375 et 2,71875, soit $x \approx 2{,}71$.
+Après 7 tours, la largeur vaut $1/128 \approx 0{,}0078 < 0{,}01$ : la solution est entre 2,7109375 et 2,71875. On retient le milieu, $x \approx 2{,}715$ à 0,01 près. L'arête mesure environ 2,715 dm.
 
-**Étape 4, vérifier.** $\sqrt[3]{20} \approx 2{,}7144$ est bien dans l'intervalle final ✓. Et $2{,}71^3 \approx 19{,}90$, proche de 20.
+**Étape 4, vérifier.** $\sqrt[3]{20} \approx 2{,}7144$ est bien dans l'intervalle final ✓. Et $2{,}715^3 \approx 20{,}01$, proche de 20.
 
 ```python run
 def f(x):
     return x**3 - 20
 
+
 a, b = 2.0, 3.0
-tours = 0
+rounds = 0
 while b - a > 0.01:
     m = (a + b) / 2
-    if f(a) * f(m) <= 0:   # signes opposés : la solution est dans [a ; m]
+    if f(a) * f(m) <= 0:   # signes opposés : solution dans [a ; m]
         b = m
     else:                  # sinon elle est dans [m ; b]
         a = m
-    tours = tours + 1
-print(f"{tours} tours : {a:.3f} ≤ x ≤ {b:.3f}".replace(".", ","))
+    rounds = rounds + 1
+print(f"{rounds} tours : {a} ≤ x ≤ {b}".replace(".", ","))
 ```
 
-![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de la solution ≈ 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
+![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; le cinquième est presque sur la solution ≈ 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Courbe.** Celle de $f(x) = x^3 - 20$, qui coupe l'axe en $x \approx 2{,}714$.
-- **Points numérotés.** Les milieux essayés, dans l'ordre : ils sautent d'un côté à l'autre de la solution, de plus en plus près.
+- **Points numérotés.** Les milieux essayés, dans l'ordre. Un essai n'est pas toujours plus proche que le précédent : le point 3 est plus loin de la solution que le point 2. C'est la **largeur** qui diminue à chaque tour.
 - **Bornes.** Si $f(m) < 0$, la borne $a$ remonte ; si $f(m) > 0$, la borne $b$ descend.
-- **Interprétation.** Dès le 5e tour, on ne distingue plus le point de la solution à l'œil.
+- **Interprétation.** Au 5e tour, on ne distingue presque plus le point de la solution à l'œil.
 
 **Étape 5, comparer.** La boucle à pas fixe de 0,01, partie de 2, aurait fait 72 tours pour arriver à 2,72. La dichotomie en a fait 7.
 
 # Pièges classiques
 
-> **Piège classique** : oublier la continuité. Une fonction qui saute (un seuil dans un programme, un capteur qui décroche) peut passer de −2 à +1 sans jamais valoir 0. La dichotomie encadre alors le saut et annonce une « solution » qui n'en est pas une.
+> **Piège classique** : oublier la continuité.
 >
-> Avant de lancer, vérifier que $f$ est continue ; après, vérifier que $f$ est proche de 0 à la fin.
+> - **Copie fautive.** « $f(x) = 1/x$, $f(-1) = -1$ et $f(2) = 0{,}5$, donc $f(x) = 0$ a une solution dans $[-1 ; 2]$. »
+> - **Diagnostic.** La courbe saute en 0. La dichotomie se resserre autour de 0 et annonce une fausse solution.
+> - **Correction.** On vérifie avant que $f$ est continue sur l'intervalle, et à la fin que $f$ est proche de 0.
 
-> **Piège n°2** : croire que la solution est unique. Le théorème garantit **au moins** une solution. Pour $f(x) = x^3 - x$ sur $[-2 ; 2]$, il y en a trois (−1, 0 et 1) : la dichotomie en trouve une seule, sans dire laquelle. Pour toutes les avoir, on découpe d'abord l'intervalle en morceaux où $f$ change une seule fois de signe.
+> **Piège n°2** : croire que la solution est unique.
+>
+> - **Copie fautive.** « $f(x) = x^3 - x$ est continue et change de signe sur $[-2 ; 2]$, donc $f(x) = 0$ a une seule solution. »
+> - **Diagnostic.** Le théorème dit **au moins** une. Il y en a trois : $-1$, 0 et 1.
+> - **Correction.** On étudie les variations de $f$, puis on cherche sur chaque intervalle où $f$ est strictement monotone.
 
-> **Piège n°3** : tester `f(m) == 0`. En machine, les calculs sont arrondis : $f(m)$ ne vaut presque jamais 0 exactement, et la boucle ne s'arrêterait pas. On teste le **signe** du produit `f(a) * f(m)`, et on s'arrête sur la **largeur** de l'intervalle : `while b - a > 0.01`.
+> **Piège n°3** : attendre que $f(m)$ soit exactement nul.
+>
+> - **Copie fautive.** « `while f(m) != 0:` »
+> - **Diagnostic.** En machine, les calculs sont arrondis. Souvent, $f(m)$ ne vaut jamais 0 exactement, et la boucle ne s'arrête pas.
+> - **Correction.** On teste le signe de `f(a) * f(m)`, et on s'arrête sur la **largeur** : `while b - a > 0.01`.
 
-> **Piège n°4** : lancer sans vérifier le changement de signe. Si $f(a)$ et $f(b)$ ont le même signe, l'algorithme tourne quand même et rend un intervalle sans solution. Pour $f(x) = x^2 - 2$ sur $[2 \,;\, 3]$, il se resserre vers 3, où $f$ vaut 7. On teste d'abord `f(a) * f(b) < 0`.
+> **Piège n°4** : lancer sans vérifier le changement de signe.
+>
+> - **Copie fautive.** « Je cherche la solution positive de $x^2 - 2 = 0$ sur $[2 \,;\, 3]$. Le programme donne 3. »
+> - **Diagnostic.** $f(2) = 2$ et $f(3) = 7$ ont le même signe. Le programme tourne quand même et se resserre vers 3, où $f$ vaut 7.
+> - **Correction.** On teste d'abord `f(a) * f(b) < 0`. Ici, l'intervalle $[1 \,;\, 2]$ convient.
 
-> **Piège n°5** : confondre la précision sur $x$ et la précision sur $f(x)$. Un intervalle de largeur 0,001 dit que $x$ est connu à 0,001 près, pas que $f(x)$ vaut 0 à 0,001 près. Si la courbe est très raide, $f(x)$ peut encore être grand. On choisit $\varepsilon$ d'après la cote ou la durée à régler.
+> **Piège n°5** : confondre la précision sur $x$ et la précision sur $f(x)$.
+>
+> - **Copie fautive.** « La largeur est de 0,001, donc $f(x)$ vaut 0 à 0,001 près. »
+> - **Diagnostic.** La largeur porte sur $x$. Pour $f(x) = x^3 - 20$, la pente près de la solution vaut environ 22 : un écart de 0,001 sur $x$ donne 0,022 sur $f(x)$.
+> - **Correction.** On choisit $\varepsilon$ d'après la grandeur cherchée, comme une longueur ou une durée.
 
 # Exercices corrigés
 
@@ -440,7 +489,8 @@ for round_number in range(1, ROUNDS + 1):
         b = m
     else:
         a = m
-    print(f"tour {round_number} : m = {fr(m)}, f(m) = {fr(f(m))}, on garde [{fr(a)} ; {fr(b)}]")
+    print(f"tour {round_number} : m = {fr(m)}, f(m) = {fr(f(m))}",
+          f"on garde [{fr(a)} ; {fr(b)}]", sep=", ")
 print(f"largeur : {fr(b - a)} ; √2 ≈ {fr(round(2 ** 0.5, 3))}")
 ```
 
@@ -478,9 +528,9 @@ On part d'un intervalle de largeur 1.
 
 ::: demonstration
 
-**Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $\frac{1}{2^n}$ ; deux précisions, $\varepsilon = 0{,}001$ puis $\varepsilon = 10^{-6}$.
+**Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $1/2^n$ ; deux précisions, $\varepsilon = 0{,}001$ puis $\varepsilon = 10^{-6}$.
 
-**On cherche.** Le plus petit entier $n$ tel que $\frac{1}{2^n} \leq \varepsilon$, pour chaque précision.
+**On cherche.** Le plus petit entier $n$ tel que $1/2^n \leq \varepsilon$, pour chaque précision.
 
 **Raisonnement.** Démonstration directe : la stricte croissance de $\ln$ transforme l'inégalité sur $2^n$ en inégalité sur $n$ ; on remplace $\varepsilon$ à la fin.
 
@@ -524,7 +574,9 @@ for eps in (0.001, 1e-6):
     n = 0
     while 1 / 2**n > eps:
         n = n + 1
-    print(f"précision {eps:g} : {n} tours  (ln/ln 2 = {math.log(1 / eps) / math.log(2):.2f})".replace(".", ","))
+    exact = math.log(1 / eps) / math.log(2)
+    text = f"précision {eps:g} : {n} tours (calcul : {exact:.2f})"
+    print(text.replace(".", ","))
 ```
 
 ![La largeur de l'intervalle 1/2ⁿ en fonction du nombre de tours n, de 0 à 22, sur une échelle verticale logarithmique : elle descend en ligne droite ; elle passe sous 0,001 au 10e tour et sous 10⁻⁶ au 20e](img/dicho-graphe-ex1.svg)
@@ -547,7 +599,7 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
 **Solution**
 
-1. **Au pire.** Le pas fixe peut devoir parcourir tout l'intervalle : $\frac{b - a}{\varepsilon} = \frac{1}{\varepsilon}$ tests. La dichotomie en fait $\log_2 \frac{1}{\varepsilon}$, arrondi au-dessus.
+1. **Au pire.** Le pas fixe peut devoir parcourir tout l'intervalle, de largeur 1 : cela fait $1/\varepsilon$ tests. La dichotomie en fait $\log_2(1/\varepsilon)$, arrondi au-dessus.
 
 2. **Pour 0,01.** Pas fixe : au pire
 
@@ -576,7 +628,7 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
   $$N_{\text{pas}} = \frac{1}{\varepsilon}$$
 
-- [4] La dichotomie s'arrête quand sa largeur $\frac{1}{2^n}$ est au plus $\varepsilon$, c'est-à-dire quand $2^n \geq \frac{1}{\varepsilon}$.
+- [4] La dichotomie s'arrête quand sa largeur $1/2^n$ est au plus $\varepsilon$, c'est-à-dire quand $2^n \geq 1/\varepsilon$.
 - [4] On prend le logarithme, fonction strictement croissante, puis on divise par $\ln 2 > 0$ :
 
   $$n \geq \frac{\ln(1/\varepsilon)}{\ln 2}$$
@@ -603,9 +655,10 @@ donc $n = 14$.
 ```python run
 import math
 for eps in (0.01, 0.0001):
-    pas_fixe = round(1 / eps)
-    dicho = math.ceil(math.log(1 / eps) / math.log(2))
-    print(f"ε = {eps:g} : pas fixe {pas_fixe} tests, dichotomie {dicho} tours".replace(".", ","))
+    fixed_step = round(1 / eps)
+    bisection = math.ceil(math.log(1 / eps) / math.log(2))
+    text = f"ε = {eps:g} : pas fixe {fixed_step} tests"
+    print(f"{text}, dichotomie {bisection} tours".replace(".", ","))
 # Nombre réel de tests du pas fixe pour ε = 0,01 (premier x tel que x³ ≥ 20)
 k = 1
 while (2 + k / 100) ** 3 < 20:
@@ -620,13 +673,13 @@ print("pas fixe, tests réels pour 0,01 :", k)
 - **Axes.** Les deux sont logarithmiques.
 - **Pas fixe.** Le coût monte comme $1/\varepsilon$ : multiplié par 10 à chaque décimale de plus.
 - **Dichotomie.** Le coût monte à peine : $\log_2 10 \approx 3{,}3$ tours de plus par décimale.
-- **Interprétation.** C'est pourquoi les logiciels ne cherchent jamais à pas fixe.
+- **Interprétation.** Plus on veut de décimales, plus la dichotomie est avantageuse.
 
 ## Exercice 4 — Quand sortir une pièce du four ?
 
 **Difficulté : 3/5**
 
-**Énoncé.** Une pièce sort d'un traitement thermique à 200 °C et refroidit à l'air. Sa température, en °C, au bout de $t$ minutes vaut $T(t) = 20 + 180e^{-0{,}05t}$. On peut la manipuler quand elle est descendue à 60 °C.
+**Énoncé.** Une pièce sort d'un traitement thermique à 200 °C et refroidit à l'air. Sa température, en °C, au bout de $t$ minutes vaut $T(t) = 20 + 180e^{-0{,}05t}$. On décide de la prendre, avec des gants, quand elle est descendue à 60 °C.
 
 1. Justifier que l'équation $T(t) = 60$ a une unique solution dans $[0 ; 60]$.
 2. Combien de tours de dichotomie faut-il pour la trouver à 0,1 min près ? Donner l'intervalle obtenu.
@@ -635,7 +688,7 @@ print("pas fixe, tests réels pour 0,01 :", k)
 **Solution**
 
 1. **Existence et unicité.** $T$ est continue et strictement décroissante ; $T(0) = 200 > 60$ et $T(60) = 20 + 180e^{-3} \approx 29 < 60$. D'après le théorème des valeurs intermédiaires, la solution existe et elle est unique.
-2. **Dichotomie.** Il faut $60 / 2^n \leq 0{,}1$, soit $2^n \geq 600$ : $n = 10$ tours. Ils laissent $[30{,}06 ; 30{,}12]$.
+2. **Dichotomie.** Il faut $60 / 2^n \leq 0{,}1$, soit $2^n \geq 600$ : $n = 10$ tours. Ils laissent $[30{,}05 ; 30{,}12]$, bornes arrondies vers l'extérieur.
 3. **Logarithme.** $180e^{-0{,}05t} = 40$, donc $e^{-0{,}05t} = 2/9$ et $t = 20\ln 4{,}5 \approx 30{,}08$ min, bien dans l'intervalle.
 
 ::: demonstration
@@ -672,11 +725,11 @@ La fonction $T$ est donc continue et strictement décroissante.
 
 **Étape 3, les bornes.** $T(0) = 200$ et $T(60) = 20 + 180e^{-3} \approx 28{,}96$. La valeur 60 est entre les deux, donc l'équation a une unique solution dans $[0 \,;\, 60]$.
 
-**Étape 4, application au nombre de tours.** Il faut $\frac{\ell}{2^n} \leq \varepsilon$, soit $2^n \geq 600$ :
+**Étape 4, application au nombre de tours.** Il faut $\ell/2^n \leq \varepsilon$, soit $2^n \geq 600$ :
 
 $$\frac{\ln 600}{\ln 2} \approx 9{,}23$$
 
-donc 10 tours, qui laissent $[30{,}059 \,;\, 30{,}117]$ (valeurs arrondies).
+donc 10 tours, qui laissent $[30{,}05859375 \,;\, 30{,}1171875]$. Pour écrire moins de décimales sans perdre la solution, on arrondit la borne du bas en dessous et celle du haut au-dessus : $[30{,}05 \,;\, 30{,}12]$.
 
 **Étape 5, application à la formule exacte.** On calcule d'abord les deux quotients :
 
@@ -686,12 +739,12 @@ On les place dans la formule :
 
 $$t = 20\ln 4{,}5 \approx 30{,}08 \text{ min}$$
 
-**Conclusion.** La pièce est manipulable au bout de 30,08 min environ ; la dichotomie l'encadrait entre 30,06 et 30,12 min.
+**Conclusion.** La pièce atteint 60 °C au bout de 30,08 min environ. La dichotomie plaçait cet instant entre 30,05 et 30,12 min.
 
 :::
 
 ```python run
-from math import exp, log
+from math import ceil, exp, floor, log
 
 START, AMBIENT = 200, 20     # °C
 RATE = 0.05                  # par minute
@@ -704,8 +757,14 @@ def temperature(t):
     return AMBIENT + (START - AMBIENT) * exp(-RATE * t)
 
 
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
+# Une borne arrondie doit garder la solution dans l'intervalle.
+def low(value):
+    return f"{floor(100 * value) / 100:.2f}".replace(".", ",")
+
+
+def high(value):
+    return f"{ceil(100 * value) / 100:.2f}".replace(".", ",")
+
 
 a, b, rounds = LOW, HIGH, 0
 while b - a > PRECISION:
@@ -715,19 +774,19 @@ while b - a > PRECISION:
         b = m
     else:
         a = m
-print(f"{rounds} tours : t dans [{fr(a)} ; {fr(b)}] min")
+print(f"{rounds} tours : t dans [{low(a)} ; {high(b)}] min")
 exact = log((START - AMBIENT) / (TARGET - AMBIENT)) / RATE
-print(f"valeur exacte : 20 ln 4,5 ≈ {fr(exact)} min")
+print(f"valeur exacte : 20 ln 4,5 ≈ {exact:.2f} min".replace(".", ","))
 ```
 
-![Exercice 4 : température T(t) = 20 + 180 e^(−0,05 t) d'une pièce qui refroidit, de 0 à 60 min ; la ligne 60 °C la coupe en t = 20 ln 4,5 ≈ 30,08 min ; après 10 tours de dichotomie, t est entre 30,06 et 30,12 min](img/dicho-refroidissement.svg)
+![Exercice 4 : température T(t) = 20 + 180 e^(−0,05 t) d'une pièce qui refroidit, de 0 à 60 min ; la ligne 60 °C la coupe en t = 20 ln 4,5 ≈ 30,08 min ; après 10 tours de dichotomie, t est entre 30,05 et 30,12 min](img/dicho-refroidissement.svg)
 
 **Sur le graphe.**
 
 - **Courbe bleue.** La pièce part de 200 °C et refroidit vite au début, puis de plus en plus lentement.
 - **Ligne rouge.** Le seuil de 60 °C.
 - **Point vert.** Le croisement, à $t \approx 30{,}08$ min, dans l'intervalle donné par la dichotomie.
-- **Interprétation.** Quand l'équation se résout exactement, la dichotomie sert de contrôle ; quand elle ne se résout pas, elle reste seule.
+- **Interprétation.** Quand l'équation se résout exactement, la dichotomie sert de contrôle ; quand on n'a pas de formule, c'est elle qui donne la réponse.
 
 ## Exercice 5 — La température d'une résistance chauffante
 
@@ -741,13 +800,13 @@ print(f"valeur exacte : 20 ln 4,5 ≈ {fr(exact)} min")
 
 **Solution**
 
-1. **Unicité.** $f$ est continue et strictement croissante sur $[293 ; 400]$, car somme de fonctions croissantes. $f(293) = -50 < 0$ et $f(400) \approx 13{,}8 > 0$ : une seule solution.
-2. **Pas de formule.** C'est une équation de degré 4 en $T$ : le programme de terminale ne donne pas de méthode pour la résoudre.
-3. **Dichotomie.** $107 / 2^n \leq 0{,}1$ donne $2^n \geq 1\,070$, soit 11 tours. Ils laissent $[378{,}16 ; 378{,}21]$ : $T \approx 378{,}2$ K, soit environ 105 °C.
+1. **Unicité.** $f$ est continue et strictement croissante sur $[293 ; 400]$, car c'est une somme de fonctions strictement croissantes et de constantes. $f(293) = -50 < 0$ et $f(400) \approx 13{,}8 > 0$ : une seule solution.
+2. **Pas de méthode au lycée.** C'est une équation de degré 4 en $T$ : le programme de terminale ne donne pas de méthode pour la résoudre.
+3. **Dichotomie.** $107 / 2^n \leq 0{,}1$ donne $2^n \geq 1\,070$, soit 11 tours. Ils laissent $[378{,}16 ; 378{,}22]$, bornes arrondies vers l'extérieur : $T \approx 378{,}2$ K, soit environ 105 °C.
 
 ::: demonstration
 
-**Données.** $f(T) = h(T - T_a) + \sigma(T^4 - T_a^4) - P$ avec $h = 0{,}5$ W/K, $\sigma = 5{,}67 \times 10^{-10}$ W/K⁴, $T_a = 293$ K et $P = 50$ W ; intervalle $[293 \,;\, 400]$ ; précision 0,1 K.
+**Données.** $f(T) = k_c(T - T_a) + k_r(T^4 - T_a^4) - P$ avec $k_c = 0{,}5$ W/K (convection), $k_r = 5{,}67 \times 10^{-10}$ W/K⁴ (rayonnement), $T_a = 293$ K et $P = 50$ W ; intervalle $[293 \,;\, 400]$ ; précision 0,1 K.
 
 **On cherche.** La solution de $f(T) = 0$, à 0,1 K près.
 
@@ -756,12 +815,12 @@ print(f"valeur exacte : 20 ln 4,5 ≈ {fr(exact)} min")
 **Étape 1, la monotonie.**
 
 :::: calcul La dérivée de f et son signe
-- [3] Les termes constants $-h\,T_a$, $-\sigma\,T_a^4$ et $-P$ ont une dérivée nulle.
-- [4] La dérivée de $h\,T$ est $h$, et celle de $\sigma\,T^4$ est $4\,\sigma\,T^3$ :
+- [3] Les termes constants $-k_c\,T_a$, $-k_r\,T_a^4$ et $-P$ ont une dérivée nulle.
+- [4] La dérivée de $k_c\,T$ est $k_c$, et celle de $k_r\,T^4$ est $4\,k_r\,T^3$ :
 
-  $$f'(T) = h + 4\,\sigma\,T^3$$
+  $$f'(T) = k_c + 4\,k_r\,T^3$$
 
-- [4] Les nombres $h$ et $\sigma$ sont positifs, et $T^3 > 0$ pour une température en kelvins.
+- [4] Les nombres $k_c$ et $k_r$ sont positifs, et $T^3 > 0$ pour une température en kelvins.
 - [1] La dérivée est positive, donc $f$ est strictement croissante :
 
   $$f'(T) > 0$$
@@ -774,20 +833,20 @@ $$f(400) \approx 53{,}5 + 10{,}3 - 50 = 13{,}8 > 0$$
 
 **Étape 3, l'unique solution.** $f$ est continue, strictement croissante, et change de signe : l'équation a une unique solution dans $[293 \,;\, 400]$.
 
-**Étape 4, le nombre de tours.** L'intervalle mesure 107 K. Il faut $\frac{107}{2^n} \leq 0{,}1$, soit $2^n \geq 1\,070$ :
+**Étape 4, le nombre de tours.** L'intervalle mesure 107 K. Il faut $107/2^n \leq 0{,}1$, soit $2^n \geq 1\,070$ :
 
 $$\frac{\ln 1\,070}{\ln 2} \approx 10{,}06$$
 
 donc 11 tours.
 
-**Étape 5, le résultat.** Les 11 tours laissent $[378{,}16 \,;\, 378{,}21]$. On retire 273,15 pour passer en degrés Celsius : $378{,}2 - 273{,}15 \approx 105$ °C.
+**Étape 5, le résultat.** Les 11 tours laissent $[378{,}16 \,;\, 378{,}22]$, bornes arrondies vers l'extérieur. On retire 273,15 pour passer en degrés Celsius : $378{,}2 - 273{,}15 \approx 105$ °C.
 
 **Conclusion.** La résistance se stabilise vers 378,2 K, soit environ 105 °C.
 
 :::
 
 ```python run
-from math import ceil, log
+from math import ceil, floor, log
 
 POWER = 50              # W
 CONVECTION = 0.5        # W par kelvin
@@ -799,11 +858,22 @@ KELVIN_OFFSET = 273.15
 
 
 def f(t):
-    return CONVECTION * (t - AMBIENT) + RADIATION * (t ** 4 - AMBIENT ** 4) - POWER
+    lost = CONVECTION * (t - AMBIENT) + RADIATION * (t**4 - AMBIENT**4)
+    return lost - POWER
 
 
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+# Une borne arrondie doit garder la solution dans l'intervalle.
+def low(value):
+    return f"{floor(100 * value) / 100:.2f}".replace(".", ",")
+
+
+def high(value):
+    return f"{ceil(100 * value) / 100:.2f}".replace(".", ",")
+
 
 print(f"f(293) = {fr(f(LOW), 1)} ; f(400) = {fr(f(HIGH), 1)}")
 print(f"tours prévus : {ceil(log((HIGH - LOW) / PRECISION) / log(2))}")
@@ -815,7 +885,8 @@ while b - a > PRECISION:
     else:
         a = m
 middle = (a + b) / 2
-print(f"T dans [{fr(a)} ; {fr(b)}] K, soit environ {fr(middle - KELVIN_OFFSET, 0)} °C")
+print(f"T dans [{low(a)} ; {high(b)}] K")
+print(f"soit environ {fr(middle - KELVIN_OFFSET, 0)} °C")
 ```
 
 ![Exercice 5 : puissance perdue par la résistance, P(T) = 0,5 (T − 293) + 5,67 × 10⁻¹⁰ (T⁴ − 293⁴), en watts, pour T de 293 à 400 K ; la ligne 50 W la coupe en T ≈ 378,2 K, soit environ 105 °C](img/dicho-resistance.svg)
@@ -825,7 +896,7 @@ print(f"T dans [{fr(a)} ; {fr(b)}] K, soit environ {fr(middle - KELVIN_OFFSET, 0
 - **Courbe bleue.** La puissance perdue au total : elle monte de plus en plus vite, à cause du terme en $T^4$.
 - **Pointillés gris.** La convection seule : sans rayonnement, il faudrait monter plus haut pour perdre 50 W.
 - **Point vert.** L'équilibre, à $T \approx 378{,}2$ K, où la perte égale les 50 W reçus.
-- **Interprétation.** Le rayonnement abaisse la température d'équilibre ; la dichotomie trouve ce point sans formule.
+- **Interprétation.** Le rayonnement abaisse la température d'équilibre ; la dichotomie trouve ce point sans résoudre l'équation de degré 4.
 
 ## Exercice 6 — Graduer la jauge d'une cuve
 
@@ -835,7 +906,7 @@ print(f"T dans [{fr(a)} ; {fr(b)}] K, soit environ {fr(middle - KELVIN_OFFSET, 0
 
 $$V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$$
 
-Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le cosinus vaut $u$ : la calculatrice le donne (touche Arccos). Cette formule ne se remonte pas pour trouver $h$. On admet que $V$ est continue et strictement croissante sur $[0 ; 1]$ : plus on remplit, plus le volume augmente.
+Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le cosinus vaut $u$ : la calculatrice le donne (touche Arccos). Aucune méthode du lycée ne permet d'en tirer $h$ directement. On admet que $V$ est continue et strictement croissante sur $[0 ; 1]$ : plus on remplit, plus le volume augmente.
 
 ![1. La cuve cylindrique couchée, de rayon 0,5 m et de longueur 2 m, la jauge et le repère 1000 L à placer. 2. La section : le segment de disque rempli jusqu'à la hauteur h](img/dicho-cuve.svg)
 
@@ -861,25 +932,31 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
 
    | Tour | $m$ (m) | $f(m)$ (m³) | On garde |
    |---|---|---|---|
-   | 1 | 0,75 | +0,264 | $[0{,}5 ; 0{,}75]$ |
-   | 2 | 0,625 | +0,033 | $[0{,}5 ; 0{,}625]$ |
-   | 3 | 0,5625 | −0,090 | $[0{,}5625 ; 0{,}625]$ |
-   | 4 | 0,59375 | −0,028 | $[0{,}59375 ; 0{,}625]$ |
-   | 5 | 0,609375 | +0,002 | $[0{,}59375 ; 0{,}609375]$ |
-   | 6 | 0,601563 | −0,013 | $[0{,}601563 ; 0{,}609375]$ |
-   | 7 | 0,605469 | −0,005 | $[0{,}605469 ; 0{,}609375]$ |
-   | 8 | 0,607422 | −0,001 | $[0{,}607422 ; 0{,}609375]$ |
-   | 9 | 0,608398 | +0,0005 | $[0{,}607422 ; 0{,}608398]$ |
+   | 1 | 0,75 | +0,2637 | $[0{,}5 ; 0{,}75]$ |
+   | 2 | 0,625 | +0,0328 | $[0{,}5 ; 0{,}625]$ |
+   | 3 | 0,5625 | −0,0899 | $[0{,}5625 ; 0{,}625]$ |
+   | 4 | 0,59375 | −0,0282 | $[0{,}59375 ; 0{,}625]$ |
+   | 5 | 0,609375 | +0,0024 | $[0{,}59375 ; 0{,}609375]$ |
+   | 6 | 0,6015625 | −0,0129 | $[0{,}6015625 ; 0{,}609375]$ |
+   | 7 | 0,60546875 | −0,0052 | $[0{,}60546875 ; 0{,}609375]$ |
+   | 8 | 0,607421875 | −0,0014 | $[0{,}607421875 ; 0{,}609375]$ |
+   | 9 | 0,6083984375 | +0,0005 | $[0{,}607421875 ; 0{,}6083984375]$ |
 
-   Dans ce tableau, les milieux et les bornes sont arrondis au millionième, et les valeurs de $f(m)$ arrondies.
+   Les milieux et les bornes sont exacts ; les valeurs de $f(m)$ sont arrondies.
 
-   La hauteur est entre ≈ 607,4 et ≈ 608,4 mm (valeurs exactes : 607,421875 et 608,3984375 mm). **Décision** : le repère 1000 L se place à **608 mm** du fond.
+   La hauteur est entre 607,4 et 608,4 mm. **Décision** : le repère 1000 L se place à **608 mm** du fond.
 
    ```python run
    import math
    R, L = 0.5, 2.0
+
+
    def V(h):
-       return L * (R**2 * math.acos((R - h) / R) - (R - h) * math.sqrt(2*R*h - h*h))
+       sector = R**2 * math.acos((R - h) / R)
+       triangle = (R - h) * math.sqrt(2*R*h - h*h)
+       return L * (sector - triangle)
+
+
    a, b = 0.5, 1.0
    while b - a > 0.001:
        m = (a + b) / 2
@@ -902,7 +979,7 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
 
 :::: calcul V à mi-hauteur et V cuve pleine
 - [3] À mi-hauteur, $h = R$, donc $R - h = 0$ : le second terme est nul.
-- [4] Il reste $\arccos 0 = \frac{\pi}{2}$ :
+- [4] Il reste $\arccos 0 = \pi/2$ :
 
   $$V(R) = \frac{\pi R^2 L}{2}$$
 
@@ -924,13 +1001,13 @@ $$V(1) = \pi \times 0{,}25 \times 2 \approx 1{,}571$$
 
 Donc $f(0{,}5) < 0$ et $f(1) > 0$. La fonction $f$ est continue et strictement croissante : l'équation $f(h) = 0$ a une unique solution dans $[0{,}5 \,;\, 1]$.
 
-**Étape 3, le nombre de tours.** Il faut $\frac{0{,}5}{2^n} \leq 0{,}001$, soit $2^n \geq 500$ :
+**Étape 3, le nombre de tours.** Il faut $0{,}5/2^n \leq 0{,}001$, soit $2^n \geq 500$ :
 
 $$\frac{\ln 500}{\ln 2} \approx 8{,}97$$
 
 soit $n = 9$ tours.
 
-**Étape 4, le résultat.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607421875 \,;\, 0{,}6083984375]$, soit environ $[0{,}607422 \,;\, 0{,}608398]$, de largeur inférieure à 0,001.
+**Étape 4, le résultat.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607421875 \,;\, 0{,}6083984375]$, de largeur inférieure à 0,001. Tous ses nombres sont à moins de 0,001 de 0,608.
 
 **Conclusion.** La hauteur cherchée vaut environ 0,608 m : le repère 1000 L se place à 608 mm du fond.
 
@@ -939,18 +1016,25 @@ soit $n = 9$ tours.
 ```python run
 import math
 R, L = 0.5, 2.0
+
+
 def V(h):
-    return L * (R**2 * math.acos((R - h) / R) - (R - h) * math.sqrt(2*R*h - h*h))
+    sector = R**2 * math.acos((R - h) / R)
+    triangle = (R - h) * math.sqrt(2*R*h - h*h)
+    return L * (sector - triangle)
+
+
 print(f"V(0,5) = {V(0.5):.3f}   V(1) = {V(1):.3f}".replace(".", ","))
 a, b = 0.5, 1.0
-for tour in range(1, 10):
+for round_number in range(1, 10):
     m = (a + b) / 2
-    print(f"{tour} {m:.6f} {V(m) - 1:.4f}".replace(".", ",").replace("-", "−"))
+    line = f"{round_number} {m} {V(m) - 1:+.4f}"
+    print(line.replace(".", ",").replace("-", "−"))
     if (V(a) - 1) * (V(m) - 1) <= 0:
         b = m
     else:
         a = m
-print(f"h entre {a:.6f} et {b:.6f} m".replace(".", ","))
+print(f"h entre {a} et {b} m".replace(".", ","))
 ```
 
 ![La courbe exacte du volume V(h) pour h de 0 à 1 m, en S ; la ligne 1 m³ la coupe en h ≈ 0,608 m ; V(0,5) ≈ 0,785 et V(1) ≈ 1,571](img/dicho-graphe-ex3.svg)
@@ -962,7 +1046,7 @@ print(f"h entre {a:.6f} et {b:.6f} m".replace(".", ","))
 - **Parts.** $1/1{,}571 \approx 0{,}64$ du volume, mais $0{,}608/1 \approx 0{,}61$ de la hauteur.
 - **Interprétation.** On ne peut pas graduer la jauge en parts égales.
 
-**Quand une formule ne se remonte pas, on ne la remonte pas : on encadre la réponse, et on sait d'avance combien de tours il faut pour la précision voulue.**
+**Quand on ne sait pas isoler l'inconnue, on encadre la réponse. On sait d'avance combien de tours il faut pour la précision voulue.**
 
 ## Exercice 7 — Trouver la cadence la plus rentable (exercice pivot : réglage de production)
 
@@ -985,20 +1069,20 @@ print(f"h entre {a:.6f} et {b:.6f} m".replace(".", ","))
 
 1. **La marge.** Par minute : $v$ pièces, dont $v(1 - r)$ bonnes. Marge : $1{,}2v(1 - r) - v = 0{,}2v - 1{,}2\,v\,r = 0{,}2v - 0{,}012\,v\,e^{0{,}1v}$. À 24 pièces par minute : $B(24) \approx 1{,}63$ € par minute.
 2. **La dérivée.** $B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$. Le produit $e^{0{,}1v}(1 + 0{,}1v)$ est strictement croissant pour $v \geq 0$, donc $B'$ est strictement décroissante. $B'(10) \approx 0{,}135 > 0$ et $B'(30) \approx -0{,}764 < 0$ : une unique solution $v^*$.
-3. **Dichotomie.** L'équation $e^{0{,}1v}(1 + 0{,}1v) = 50/3$ ne se résout pas avec les fonctions du programme. Il faut $20 / 2^n \leq 0{,}1$, soit 8 tours, qui laissent $[17{,}81 ; 17{,}89]$.
+3. **Dichotomie.** L'équation $e^{0{,}1v}(1 + 0{,}1v) = 50/3$ ne se résout pas avec les fonctions du programme. Il faut $20 / 2^n \leq 0{,}1$, soit 8 tours. Ils laissent $[17{,}81 ; 17{,}90]$, bornes arrondies vers l'extérieur : $v^* \approx 17{,}9$.
 4. **Décision.** $B$ croît avant $v^*$ et décroît après : le maximum vaut $B(v^*) \approx 2{,}29$ € par minute. À 18 pièces par minute, la marge vaut encore 2,29 €, contre 1,63 € aujourd'hui.
 
 ::: demonstration
 
-**Données.** Cadence $v$ ; rebut $r(v) = r_0\,e^{kv}$ avec $r_0 = 0{,}01$ et $k = 0{,}1$ ; matière $m = 1$ € par pièce ; prix $p = 1{,}20$ € par bonne pièce.
+**Données.** Cadence $v$ ; rebut $r(v) = r_0\,e^{kv}$ avec $r_0 = 0{,}01$ et $k = 0{,}1$ ; matière $c = 1$ € par pièce ; prix $p = 1{,}20$ € par bonne pièce.
 
 **On cherche.** La cadence $v^*$ qui rend la marge maximale, à 0,1 près, et la marge correspondante.
 
 **Raisonnement.** Démonstration directe : on dérive la marge, on étudie le signe de la dérivée avec le théorème des valeurs intermédiaires, puis on localise son zéro par dichotomie.
 
-**Étape 1, la marge.** Les recettes valent $p\,v\,(1 - r(v))$ et la matière coûte $m\,v$ :
+**Étape 1, la marge.** Les recettes valent $p\,v\,(1 - r(v))$ et la matière coûte $c\,v$ :
 
-$$B(v) = (p - m)\,v - p\,r_0\,v\,e^{kv}$$
+$$B(v) = (p - c)\,v - p\,r_0\,v\,e^{kv}$$
 
 **Étape 2, la dérivée.**
 
@@ -1014,7 +1098,7 @@ $$B(v) = (p - m)\,v - p\,r_0\,v\,e^{kv}$$
 
 - [1] La dérivée de la marge :
 
-  $$B'(v) = (p - m) - p\,r_0\,e^{kv}(1 + kv)$$
+  $$B'(v) = (p - c) - p\,r_0\,e^{kv}(1 + kv)$$
 
 ::::
 
@@ -1022,22 +1106,27 @@ $$B(v) = (p - m)\,v - p\,r_0\,v\,e^{kv}$$
 
 **Étape 4, l'unique zéro.** Application numérique : $B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$. Alors $B'(10) \approx 0{,}135 > 0$ et $B'(30) \approx -0{,}764 < 0$. D'après le théorème des valeurs intermédiaires, $B'$ s'annule en un unique $v^*$ de $[10 \,;\, 30]$ : $B$ croît avant $v^*$ et décroît après.
 
-**Étape 5, le nombre de tours.** Il faut $\frac{20}{2^n} \leq 0{,}1$, soit $2^n \geq 200$ :
+**Étape 5, le nombre de tours.** Il faut $20/2^n \leq 0{,}1$, soit $2^n \geq 200$ :
 
 $$\frac{\ln 200}{\ln 2} \approx 7{,}64$$
 
 donc 8 tours.
 
-**Étape 6, les tours.** Les milieux successifs sont 20 ($B' < 0$), 15 ($B' > 0$), 17,5 ($B' > 0$), 18,75 ($B' < 0$), 18,125 ($B' < 0$), 17,8125 ($B' > 0$), 17,96875 ($B' < 0$) et 17,890625 ($B' < 0$). Il reste $[17{,}8125 \,;\, 17{,}890625]$.
+**Étape 6, les tours.** On note les milieux successifs, avec le signe de $B'$ :
 
-**Étape 7, les marges.** À la cadence actuelle, $B(24) = 4{,}8 - 0{,}288\,e^{2{,}4} \approx 1{,}63$ € par minute. Au milieu de l'intervalle, $v \approx 17{,}85$ : $B(17{,}85) \approx 2{,}29$ € par minute, avec un rebut de $0{,}01e^{1{,}785} \approx 6{,}0$ %.
+- $B' > 0$ pour 15 (tour 2), 17,5 (tour 3) et 17,8125 (tour 6) ;
+- $B' < 0$ pour 20 (tour 1), 18,75 (tour 4), 18,125 (tour 5), 17,96875 (tour 7) et 17,890625 (tour 8).
 
-**Conclusion.** La marge est maximale pour $v^* \approx 17{,}85$ pièces par minute, où elle vaut environ 2,29 € par minute, contre 1,63 € à 24 pièces par minute.
+Il reste $[17{,}8125 \,;\, 17{,}890625]$, donc $v^* \approx 17{,}9$ à 0,1 près.
+
+**Étape 7, les marges.** À la cadence actuelle, $B(24) = 4{,}8 - 0{,}288\,e^{2{,}4} \approx 1{,}63$ € par minute. À la meilleure cadence, $B(17{,}9) \approx 2{,}29$ € par minute, avec un rebut $r(17{,}9) = 0{,}01e^{1{,}79} \approx 0{,}060$, soit 6,0 %.
+
+**Conclusion.** La marge est maximale pour $v^* \approx 17{,}9$ pièces par minute, où elle vaut environ 2,29 € par minute, contre 1,63 € à 24 pièces par minute.
 
 :::
 
 ```python run
-from math import ceil, exp, log
+from math import ceil, exp, floor, log
 
 MATERIAL = 1.00        # € par pièce
 PRICE = 1.20           # € par bonne pièce
@@ -1059,13 +1148,25 @@ def margin(v):
 
 
 def slope(v):
-    return (PRICE - MATERIAL) - PRICE * SCRAP_BASE * exp(SCRAP_RATE * v) * (1 + SCRAP_RATE * v)
+    growth = exp(SCRAP_RATE * v) * (1 + SCRAP_RATE * v)
+    return (PRICE - MATERIAL) - PRICE * SCRAP_BASE * growth
 
 
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
 
-print(f"B({CURRENT}) ≈ {fr(margin(CURRENT))} €/min ; B'(10) ≈ {fr(slope(LOW), 3)} ; B'(30) ≈ {fr(slope(HIGH), 3)}")
+
+# Une borne arrondie doit garder la solution dans l'intervalle.
+def low(value):
+    return f"{floor(100 * value) / 100:.2f}".replace(".", ",")
+
+
+def high(value):
+    return f"{ceil(100 * value) / 100:.2f}".replace(".", ",")
+
+
+print(f"B({CURRENT}) ≈ {fr(margin(CURRENT))} €/min")
+print(f"B'(10) ≈ {fr(slope(LOW), 3)} ; B'(30) ≈ {fr(slope(HIGH), 3)}")
 print(f"tours prévus : {ceil(log((HIGH - LOW) / PRECISION) / log(2))}")
 a, b = LOW, HIGH
 while b - a > PRECISION:
@@ -1074,57 +1175,90 @@ while b - a > PRECISION:
         b = m
     else:
         a = m
-best = (a + b) / 2
-print(f"v* dans [{fr(a)} ; {fr(b)}] ; B ≈ {fr(margin(best))} €/min ; rebut ≈ {fr(100 * scrap(best), 1)} %")
+best = round((a + b) / 2, 1)
+print(f"v* dans [{low(a)} ; {high(b)}], v* ≈ {fr(best, 1)}")
+rate = fr(100 * scrap(best), 1)
+print(f"B ≈ {fr(margin(best))} €/min ; rebut ≈ {rate} %")
 gain = (margin(SET_SPEED) - margin(CURRENT)) * MINUTES_PER_HOUR
-print(f"réglage à {SET_SPEED} pièces/min : {fr(margin(SET_SPEED))} €/min, soit {fr(gain, 0)} € de plus par heure")
+print(f"réglage à {SET_SPEED} pièces/min : {fr(margin(SET_SPEED))} €/min")
+print(f"gain : {fr(gain, 0)} € par heure")
+for speed in (SET_SPEED, CURRENT):
+    good = fr(speed * (1 - scrap(speed)), 1)
+    print(f"{speed} pièces/min : {good} bonnes pièces par minute")
 ```
 
-![Exercice 7 : marge par minute B(v) = 0,2 v − 0,012 v e^(0,1 v), en euros, pour v de 0 à 30 ; maximum ≈ 2,29 €/min en v ≈ 17,85, trouvé par dichotomie sur B' dans [17,81 ; 17,89] ; à la cadence actuelle 24, B ≈ 1,63 €/min](img/dicho-marge.svg)
+![Exercice 7 : marge par minute B(v) = 0,2 v − 0,012 v e^(0,1 v), en euros, pour v de 0 à 30 ; maximum ≈ 2,29 €/min en v ≈ 17,9, trouvé par dichotomie sur B' dans [17,81 ; 17,90] ; à la cadence actuelle 24, B ≈ 1,63 €/min](img/dicho-marge.svg)
 
 **Sur le graphe.**
 
 - **Courbe bleue.** La marge monte avec la cadence, tant que le rebut reste faible, puis s'effondre quand il explose.
-- **Point vert.** Le sommet, en $v \approx 17{,}85$, à 2,29 € par minute : c'est là que $B'$ s'annule.
+- **Point vert.** Le sommet, en $v \approx 17{,}9$, à 2,29 € par minute : c'est là que $B'$ s'annule.
 - **Trait violet.** L'intervalle laissé par les 8 tours de dichotomie sur $B'$.
 - **Point rouge.** La cadence actuelle, 24 pièces par minute, déjà sur la pente descendante : 1,63 € par minute.
 - **Interprétation.** Aller plus vite fait perdre de l'argent : les pièces rebutées coûtent plus que ce que rapportent les pièces en plus.
 
-**Décision : on règle la ligne à 18 pièces par minute ; la marge passe d'environ 1,63 € à 2,29 € par minute, soit environ 40 € de plus par heure, avec un rebut ramené de 11 % à 6 %.**
+**Décision : on règle la ligne à 18 pièces par minute. La marge passe d'environ 1,63 € à 2,29 € par minute, soit environ 40 € de plus par heure. Le rebut descend de 11 % à 6 %.**
+
+Il faut encore vérifier la commande du client : la ligne sort alors 16,9 bonnes pièces par minute, contre 21,4 aujourd'hui.
 
 # Ce qu'il faut retenir
 
-- Théorème des valeurs intermédiaires : continuité et signes opposés garantissent une solution :
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Une fonction $f$ est continue sur $[1 ; 4]$, avec $\boldsymbol{f(1) = 3}$ et $\boldsymbol{f(4) = -2}$. L'équation $\boldsymbol{f(x) = 0}$ a-t-elle une solution dans cet intervalle ? Est-on sûr qu'il n'y en a qu'une ?
+2. On pose $\boldsymbol{f(x) = x^3 + x - 5}$, avec $\boldsymbol{f(1) = -3}$ et $\boldsymbol{f(2) = 5}$. Faites un tour de dichotomie : quel intervalle reste-t-il ?
+3. L'intervalle de départ mesure 8 cm. Combien de tours faut-il pour une largeur de 0,01 cm au plus ?
+4. Yanis lance son programme de dichotomie pour $\boldsymbol{x^2 - 9 = 0}$ sur $[4 ; 6]$. Il annonce : « La solution est 6. » Quelle vérification a-t-il oubliée ?
+5. Cette question vient du cours sur l'exponentielle et le logarithme. Résolvez $\boldsymbol{e^{2x} = 10}$. Faut-il une dichotomie ?
+
+**Solution**
+
+1. **Oui, au moins une ; non, on n'est pas sûr qu'elle soit unique.** La fonction est continue et change de signe. Pour l'unicité, il faudrait savoir qu'elle est strictement monotone. À revoir : [Le théorème des valeurs intermédiaires](#le-theoreme-des-valeurs-intermediaires).
+2. **Il reste $[1{,}5 ; 2]$.** Au milieu, $\boldsymbol{f(1{,}5) = -0{,}125}$ est négatif, comme $f(1)$ : la solution est à droite. À revoir : [Couper en deux, garder la bonne moitié](#couper-en-deux-garder-la-bonne-moitie).
+3. **10 tours.** La largeur doit être divisée par 800 au moins. Or $\boldsymbol{2^9 = 512}$ ne suffit pas et $\boldsymbol{2^{10} = 1024}$ convient. À revoir : [La largeur de l'intervalle après n tours](#la-largeur-de-l-intervalle-apres-n-tours).
+4. **Le changement de signe.** Ici, $\boldsymbol{f(4) = 7}$ et $\boldsymbol{f(6) = 27}$ sont positifs : l'intervalle ne contient pas la solution, qui est 3. À revoir : [Pièges classiques](#pieges-classiques), piège n°4.
+5. **Non : le logarithme donne la valeur exacte.** On obtient $\boldsymbol{2x = \ln 10}$, donc $\boldsymbol{x = (\ln 10)/2 \approx 1{,}151}$. À revoir : [exponentielle et logarithme](../fil-1-linearite/exponentielle-logarithme.md).
+
+## L'essentiel
+
+- Fonction **continue** et signes opposés aux bornes : il y a au moins une solution dans l'intervalle.
   - $\boldsymbol{f(a) \times f(b) < 0}$
-- Dichotomie : couper en deux, tester le signe, garder la bonne moitié.
-- Précision garantie et nombre de tours connu d'avance :
+- Fonction **strictement monotone** en plus : la solution est unique.
+- Un tour de dichotomie : couper en deux, tester le signe au milieu, garder la bonne moitié.
+- La largeur de l'intervalle après $\boldsymbol{n}$ tours :
   - $\boldsymbol{\text{largeur} = \dfrac{b - a}{2^n}}$
+- Le nombre de tours pour une précision $\boldsymbol{\varepsilon}$, arrondi au-dessus :
   - $\boldsymbol{n \ge \log_2\left(\dfrac{b - a}{\varepsilon}\right)}$
-- Ne jamais tester `f(m) == 0` : tester les signes et la largeur.
-- Image mentale : chercher un mot dans le dictionnaire, en ouvrant au milieu.
-- En GMP : jauges de cuves, réglages par essais, calculs itératifs des logiciels.
+- Dans un programme, on s'arrête sur la largeur, jamais sur `f(m) == 0`.
+- Image mentale : chercher un mot dans un dictionnaire, en ouvrant au milieu.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Prouver qu'une solution existe | continuité + $f(a)f(b) < 0$ | Les formules, exemple travaillé |
+| Prouver qu'une solution existe | continuité + $f(a) \times f(b) < 0$ | Les formules, exemple travaillé |
 | Dérouler la dichotomie à la main | tester le signe au milieu, garder la bonne moitié | Exercice 1 |
-| Prévoir le nombre de tours | $n \ge \log_2\frac{b - a}{\varepsilon}$ | Exercice 2 |
+| Prévoir le nombre de tours | $n \ge \ln((b - a)/\varepsilon) / \ln 2$, arrondi au-dessus ; $b - a$ : largeur de départ, $\varepsilon$ : précision | Exercice 2 |
 | Programmer la recherche | `while b - a > eps`, test `f(a) * f(m) <= 0` | Exemple travaillé |
-| Comparer deux stratégies de recherche | $\frac{1}{\varepsilon}$ contre $\log_2\frac{1}{\varepsilon}$ | Exercice 3 |
+| Comparer pas fixe et dichotomie | $(b - a)/\varepsilon$ tests contre $\log_2((b - a)/\varepsilon)$ tours | Exercice 3 |
+| Écrire l'intervalle avec moins de décimales | borne du bas arrondie en dessous, borne du haut au-dessus | Exercice 4 |
 | Prouver l'unicité de la solution | continuité + stricte monotonie | Exercices 4 et 5 |
-| Résoudre une formule non inversible | encadrer, puis dichotomie | Exercices 5 et 6 |
+| Résoudre une équation sans formule | encadrer, puis dichotomie | Exercices 5 et 6 |
 | Trouver un maximum | dichotomie sur le signe de la dérivée | Exercice 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf) : preuves « Le théorème des valeurs intermédiaires, par dichotomie », « La largeur après n tours et le nombre de tours ».
+- [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf) : preuves « Le théorème des valeurs intermédiaires, par dichotomie », « La largeur après n tours et le nombre de tours » (pour la largeur).
 
 ## Vidéos et liens
 
+- [Vidéo — Yvan Monka : Comprendre l'algorithme de dichotomie](https://youtu.be/V7mlMCSrq1U)
+- [Vidéo — Yvan Monka : Appliquer le théorème des valeurs intermédiaires (1), terminale](https://youtu.be/fkd7c3IAc3Y)
+- [Vidéo — Exo7 (Université de Lille) : Zéros des fonctions, partie 1 : dichotomie](https://youtu.be/Ji7EmmTjDU4)
 - [Vidéo — Exo7 (Université de Lille) : Zéros des fonctions, partie 2 : méthode de la sécante](https://pod.univ-lille.fr/exo7/video/1667-zeros-des-fonctions-partie-2-methode-de-la-secante/)
 - [YouTube — théorème des valeurs intermédiaires, terminale](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires+terminale)
 - [YouTube — algorithme de dichotomie en Python](https://www.youtube.com/results?search_query=algorithme+dichotomie+python+terminale)

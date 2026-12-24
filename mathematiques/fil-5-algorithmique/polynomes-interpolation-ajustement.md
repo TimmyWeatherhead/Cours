@@ -5,19 +5,34 @@ niveau: avance
 classe: BAC+1
 filiere: [BUT, prépa, licence]
 tags: [but-gmp, F115, F212, interpolation, polynômes de Lagrange, matrice de Vandermonde, phénomène de Runge, moindres carrés, ajustement polynomial, came, usure d'outil]
+metiers: [Méthodes, Conception mécanique et calcul, Maintenance]
 ordre: 5
-resume: Par n + 1 points d'abscisses distinctes passe un seul polynôme de degré au plus n, celui de Lagrange, que l'on retrouve par un système de Vandermonde. Quand les mesures sont bruitées, on ajuste plutôt une parabole par les moindres carrés. À l'atelier, un profil de came imposé par trois points et la courbe d'usure d'un outil de tournage.
+resume: Vous connaissez quelques points d'une courbe et vous cherchez une formule. Si les points sont exacts, un seul polynôme assez simple passe par tous : c'est l'interpolation. Si ce sont des mesures, on cherche la parabole qui passe au plus près : c'est l'ajustement. On s'en sert pour dessiner une came, suivre l'usure d'un outil ou choisir une pompe.
 ---
 
 > **Fil rouge 5 (logique & algorithmique)** · **Fiche PPN : F115, F212** · **Vient de** : [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · [Moindres carrés](moindres-carres.md) · **Sert à** : [Algèbre linéaire](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2, systèmes linéaires) · [Formule de Taylor](../fil-1-linearite/formule-taylor.md) (fil 1, une autre approximation polynomiale) · [Formes quadratiques et éléments finis](../fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md) (fil 1, fonctions de forme)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.03 puis R2.04 « Mathématiques appliquées et outils scientifiques » (fonctions, statistiques, calcul matriciel et systèmes linéaires) ; repère : fiches F115 (ajustement par la méthode des moindres carrés) et F212 (systèmes linéaires) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitre « Polynômes et fractions rationnelles », sous-partie g) « Formule d'interpolation de Lagrange » (existence et unicité, expression de P) ; l'ajustement par les moindres carrés y est un approfondissement ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC07 « Modéliser et résoudre des problèmes avec des outils théoriques »
 
+**À la fin de ce cours, vous saurez :**
+
+- trouver le polynôme qui passe par des points donnés (exercices 1, 2 et 4) ;
+- choisir entre interpoler et ajuster (exercice 3) ;
+- imposer aussi des pentes (exercice 5) ;
+- ajuster une parabole et lire ses résidus (exercices 3, 6 et 7) ;
+- tirer d'une courbe ajustée une décision d'atelier (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une table de mesures ne se calcule pas
 
-À l'atelier, beaucoup de grandeurs ne sont connues que par quelques valeurs. Le plan impose trois points d'une came. On relève l'usure d'un outil de tournage toutes les cinq minutes, au microscope, pendant toute une série d'essais. Une machine de mesure tridimensionnelle (MMT) palpe cinq points.
+À l'atelier, beaucoup de grandeurs ne sont connues que par quelques valeurs. Le plan impose trois points d'une came. On relève l'usure d'un outil de tournage toutes les cinq minutes, au microscope. Une machine de mesure tridimensionnelle (MMT) palpe cinq points.
 
 Entre deux valeurs, on ne sait rien. Pour calculer une valeur intermédiaire, une pente ou une aire, il faut une **formule** qui passe par ces valeurs, ou tout près.
 
@@ -43,7 +58,7 @@ On choisit presque toujours un **polynôme** $P(x) = a_0 + a_1 x + a_2 x^2 + \do
 
 - **Évaluer.** $P(x)$ ne demande que des additions et des multiplications : un tableur ou une commande numérique le calcule directement.
 - **Dériver.** La règle $(x^k)' = k\,x^{k-1}$ donne tout de suite une pente ou une vitesse.
-- **Intégrer.** Une primitive de $x^k$ est $\dfrac{x^{k+1}}{k+1}$ : une aire ou une valeur moyenne se calcule exactement.
+- **Intégrer.** Une primitive de $x^k$ est $x^{k+1} / (k+1)$ : une aire ou une valeur moyenne se calcule exactement.
 :::
 
 ::: facile
@@ -107,7 +122,7 @@ $$a_0 = 1 \qquad a_0 + a_1 + a_2 = 3 \qquad a_0 + 2a_1 + 4a_2 = 2$$
 
 Avec $a_0 = 1$, il reste $a_1 + a_2 = 2$ et $2a_1 + 4a_2 = 1$, d'où $2a_2 = 1 - 4$ : $a_2 = -1{,}5$ et $a_1 = 3{,}5$.
 
-Cette parabole est la seule. La différence de deux solutions serait de degré au plus 2 et s'annulerait en 0, 1 et 2 ; or une équation polynomiale a au plus autant de solutions que son degré (maths expertes). Avec plus de points que de coefficients, on ajuste.
+Cette parabole est la seule. La différence de deux solutions serait de degré au plus 2 et s'annulerait en 0, 1 et 2. Or un polynôme non nul a au plus autant de racines que son degré (mathématiques expertes). Cette différence est donc nulle. Avec plus de points que de coefficients, on ajuste.
 :::
 
 ::: niveau BAC+1
@@ -127,7 +142,10 @@ flowchart TB
     P --> U["Évaluer, dériver,<br/>intégrer"]
 ```
 
-> **À retenir** : par $n + 1$ points d'abscisses distinctes passe **un seul** polynôme de degré au plus $n$ : c'est l'interpolation de Lagrange. Quand les points sont des mesures bruitées, on ne les interpole pas : on **ajuste** un polynôme de petit degré par les moindres carrés.
+> **À retenir** :
+>
+> - **Points exacts.** Par $n + 1$ points d'abscisses distinctes passe **un seul** polynôme de degré au plus $n$ : on interpole.
+> - **Mesures bruitées.** On ne passe pas par chaque point : on **ajuste** un polynôme de petit degré par les moindres carrés.
 
 ::: facile
 Avec 2 points, on trace une droite.
@@ -232,7 +250,7 @@ $$L_i(x) = C \prod_{j \neq i} (x - x_j)$$
 
 La preuve utilise une propriété des polynômes vue en début de prépa. Un polynôme non nul de degré au plus $n$ a **au plus $n$ racines**.
 
-Le programme de MPSI et MP2I l'énonce ainsi : « Le nombre de racines d'un polynôme non nul est majoré par son degré » ([BO spécial n° 1 du 11 février 2021, chapitre « Polynômes et fractions rationnelles », sous-partie c)](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm) ; en complément, [Bibm@th](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mathsup%2Fcours%2Fpolynome.html)).
+Le programme de MPSI et MP2I l'énonce ainsi : « Le nombre de racines d'un polynôme non nul est majoré par son degré » ([chapitre « Polynômes et fractions rationnelles », sous-partie c)](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm)). En complément, vous pouvez lire le résumé de cours de [Bibm@th](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mathsup%2Fcours%2Fpolynome.html).
 
 ::: demonstration Existence et unicité du polynôme d'interpolation de Lagrange
 
@@ -404,7 +422,7 @@ sur $[-1 \,;\, 1]$, interpolée en des points équidistants. Plus le degré mont
   $$f(0{,}94) = \frac{1}{1 + 25 \times 0{,}8836} \approx 0{,}043$$
 
 - **Résultat.** $P_{10}(0{,}94) \approx 1{,}96$, alors que $f(0{,}94) \approx 0{,}04$. Avec 5 points, l'écart maximal n'était que de $\approx 0{,}44$.
-- **Interprétation.** Monter le degré a multiplié l'erreur par plus de quatre. On interpole donc avec un **petit degré**, ou on choisit d'autres abscisses ([interpolation de Tchebychev](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fi%2Finterpolationtchebychev.html)).
+- **Interprétation.** Ici, passer du degré 4 au degré 10 a multiplié l'erreur maximale par plus de quatre. On interpole donc avec un **petit degré**, ou on choisit d'autres abscisses ([interpolation de Tchebychev](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fi%2Finterpolationtchebychev.html)).
 
 ![Phénomène de Runge pour f(x) = 1/(1 + 25x²) sur [−1 ; 1]. 1. Avec 5 points équidistants, P₄ s'écarte de f d'au plus ≈ 0,44. 2. Avec 11 points équidistants, P₁₀ monte à ≈ 1,96 près de x = ±0,94, où f vaut ≈ 0,04](img/polyi-runge.svg)
 
@@ -463,7 +481,7 @@ La fonction $g$ s'annule en $x$ et en chaque $x_i$ : cela fait $n + 2$ points di
 
 ## L'ajustement par un polynôme de degré 2
 
-Le cours [Moindres carrés](moindres-carres.md) ajustait une **droite**. Quand les points dessinent une courbure, on ajuste une **parabole** $y = a + bx + cx^2$. Pour $N$ points $(x_i \,;\, y_i)$, avec $N > 3$, le résidu du point $i$ est
+Le cours [Moindres carrés](moindres-carres.md) ajustait une **droite**. Quand les points dessinent une courbure, on ajuste une **parabole** $y = a + bx + cx^2$. Pour $N$ points $(x_i \,;\, y_i)$, avec $N > 3$ et au moins trois abscisses distinctes, le résidu du point $i$ est
 
 $$e_i = y_i - (a + b\,x_i + c\,x_i^2)$$
 
@@ -481,13 +499,13 @@ $$\Big(\sum x_i^2\Big)\,a + \Big(\sum x_i^3\Big)\,b + \Big(\sum x_i^4\Big)\,c = 
 
 L'idée de la preuve vient du second degré. Au minimum, on ne peut pas faire mieux en changeant **un seul** coefficient. Or, les deux autres étant fixés, $S$ est un polynôme du second degré en ce coefficient : il doit être à son **sommet**.
 
-::: demonstration
+::: demonstration Les équations normales de la parabole
 
 **Données.** $N$ points $(x_i \,;\, y_i)$ et la somme $S(a, b, c)$ des carrés des résidus.
 
 **On cherche.** Les conditions que vérifient $a$, $b$, $c$ quand $S$ est minimale.
 
-**Raisonnement.** Démonstration directe : on fixe deux coefficients, $S$ devient une fonction polynôme du second degré du troisième, et son minimum est au sommet de la parabole, en $-\dfrac{B}{2A}$.
+**Raisonnement.** Démonstration directe : on fixe deux des coefficients. $S$ devient un polynôme du second degré en la troisième inconnue. Son minimum est au sommet de la parabole, en $-B / (2A)$.
 
 **Étape 1, la condition sur $a$.**
 
@@ -497,7 +515,7 @@ L'idée de la preuve vient du second degré. Au minimum, on ne peut pas faire mi
 
   $$S(a) = N\,a^2 - 2\Big(\sum r_i\Big)\,a + \sum r_i^2$$
 
-- [3] C'est un polynôme du second degré en $a$, avec $A = N > 0$ : son minimum est au sommet $a = -\dfrac{B}{2A}$.
+- [3] C'est un polynôme du second degré en $a$, avec $A = N > 0$ : son minimum est au sommet $a = -B / (2A)$.
 - [4] Ici $B = -2\sum r_i$, donc le sommet vérifie :
 
   $$N\,a = \sum r_i = \sum y_i - b\sum x_i - c\sum x_i^2$$
@@ -514,9 +532,9 @@ $$\Big(\sum x_i^2\Big)\,b = \sum x_i\,s_i$$
 
 On remplace $s_i$ et on regroupe : c'est la deuxième équation normale. Le même calcul en $c$, avec le coefficient $\sum x_i^4$, donne la troisième.
 
-**Conclusion.** Si $S$ atteint son minimum en $(a \,;\, b \,;\, c)$, ces trois nombres vérifient les trois équations normales. On admet que, dès qu'il y a au moins trois abscisses distinctes, ce système a une solution unique, qui donne bien le minimum.
+**Conclusion.** Si $S$ atteint son minimum en $(a \,;\, b \,;\, c)$, ces trois nombres vérifient les trois équations normales. On admet la réciproque : dès qu'il y a au moins trois abscisses distinctes, ce système a une solution unique, et elle donne bien le minimum.
 
-**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 6 « Régression linéaire multiple »](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) (l'auteur emploie une projection orthogonale ; on emploie ici le sommet d'une parabole)
+**Source.** [Université de Strasbourg, *Problème des moindres carrés et régression polynomiale*, licence 3 de mathématiques, techniques d'analyse numérique, 2019-2020, exercice 1](https://irma.math.unistra.fr/~franck/cours/TAN2020/TD_TP_6.pdf). Cet énoncé fait trouver les mêmes équations avec des matrices ; on emploie ici le sommet d'une parabole.
 
 :::
 
@@ -617,7 +635,7 @@ Le programme affiche $y = 1 + 0{,}1x + 0{,}5x^2$, les résidus $-0{,}1$ ; $0{,}2
 
 ![1. Les cinq mesures (0 ; 0,9), (1 ; 1,8), (2 ; 3,2), (3 ; 5,6), (4 ; 9,5), la parabole des moindres carrés y = 1 + 0,1x + 0,5x² et les résidus −0,1 ; 0,2 ; 0 ; −0,2 ; 0,1, somme des carrés 0,1. 2. La somme des carrés S(c) = 0,1 + 354(c − 0,5)² quand a = 1 et b = 0,1 sont fixés : une parabole de sommet (0,5 ; 0,1), avec S(0,4) = 3,64](img/polyi-ajustement.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $x_0, \dots, x_n$ | abscisses distinctes des points | positions imposées sur une came |
 | $L_i(x)$ | polynôme de base de Lagrange : 1 en $x_i$, 0 ailleurs | poids d'une mesure dans une valeur interpolée |
@@ -644,13 +662,17 @@ Les équations de Vandermonde et les équations normales sont des systèmes lin�
 
 # Exemple travaillé
 
-**Le profil d'une came plate imposé par trois points.** Une came plate à translation soulève le galet d'un poussoir. Le bureau d'études impose trois points de la rampe, en millimètres : $A(0 \,;\, 0)$, $B(20 \,;\, 6)$ et $C(40 \,;\, 8)$. Après $C$, un palier horizontal maintient la levée à 8 mm.
+**Le profil d'une came plate imposé par trois points.** Une came plate à translation soulève le galet d'un poussoir. Le bureau d'études impose trois points de la rampe, en millimètres : $A(0 \,;\, 0)$, $B(20 \,;\, 6)$ et $C(40 \,;\, 8)$.
+
+Avant $A$, la came est plate ; après $C$, un palier horizontal maintient la levée à 8 mm. La came avance vers la gauche, et le galet monte de $A$ à $C$.
 
 On cherche le profil polynomial de degré 2, puis deux cotes de contrôle, la pente aux deux extrémités et l'aire de la partie en relief.
 
+L'**angle de pression** est l'angle entre la poussée de la came sur le galet, sans frottement, et la direction du poussoir. Le bureau d'études accepte ici 30° au plus.
+
 ![1. Came plate à translation dessinée à l'échelle : la rampe va de A(0 ; 0) à C(40 ; 8) en passant par B(20 ; 6), puis un palier à 8 mm ; le galet du poussoir roule sur la rampe. 2. Les trois points imposés, la pente à l'entrée P′(0) = 0,4 et l'angle de pression ≈ 21,8°, inférieur à 30°](img/polyi-came.svg)
 
-**Étape 1, poser le problème.** Trois abscisses distinctes 0, 20 et 40 : d'après le théorème, un seul polynôme $P$ de degré au plus 2 passe par $A$, $B$ et $C$.
+**Étape 1, poser le problème.** Les trois abscisses 0, 20 et 40 sont distinctes. D'après le théorème, un seul polynôme $P$ de degré au plus 2 passe par $A$, $B$ et $C$.
 
 **Étape 2, la formule de Lagrange.** Le terme de $A$ disparaît, car $y_A = 0$. Il reste deux termes.
 
@@ -678,9 +700,11 @@ $$P(10) = 4 - 0{,}5 = 3{,}5 \text{ mm} \qquad P(30) = 12 - 4{,}5 = 7{,}5 \text{ 
 
 $$\arctan 0{,}4 \approx 21{,}8°$$
 
-C'est l'angle de pression du galet : il reste sous 30°, la limite habituelle pour un poussoir à galet. En $C$, $P'(40) = 0{,}4 - 0{,}4 = 0$ : la rampe arrive **horizontale** sur le palier, sans cassure.
+C'est l'angle de pression du galet, car la poussée est perpendiculaire à la rampe et le poussoir est vertical. La pente diminue ensuite : cet angle est le plus grand, et il reste sous 30°.
 
-**Étape 6, intégrer : l'aire de la partie en relief.** Une primitive de $P$ est $0{,}2x^2 - \dfrac{0{,}005}{3}x^3$, donc
+En $C$, $P'(40) = 0{,}4 - 0{,}4 = 0$ : la rampe arrive **horizontale** sur le palier, sans cassure.
+
+**Étape 6, intégrer : l'aire de la partie en relief.** Une primitive de $P$ est $0{,}2x^2 - 0{,}005x^3 / 3$, donc
 
 $$\int_0^{40} P(x)\,\mathrm{d}x = 0{,}2 \times 1600 - \frac{0{,}005 \times 64\,000}{3} = 320 - \frac{320}{3} \approx 213{,}3 \text{ mm}^2$$
 
@@ -719,19 +743,43 @@ print(f"aire sous la rampe : ≈ {fr(area)} mm²")
 - **Aire verte.** $\int_0^{40} P(x)\,\mathrm{d}x = 640/3 \approx 213{,}3$ mm².
 - **Interprétation.** Un seul polynôme a servi à évaluer, à dériver et à intégrer.
 
-**Étape 7, interpréter.** Le profil $y = 0{,}4x - 0{,}005x^2$ tient les trois cotes du plan. Son raccord horizontal en $C$ vient du choix des points : le sommet de la parabole tombe en $x = 40$. Pour une came de 12 mm d'épaisseur, le relief a un volume de $(640/3) \times 12 = 2560$ mm³.
+**Étape 7, interpréter.** Le profil $y = 0{,}4x - 0{,}005x^2$ tient les trois cotes du plan. Son raccord horizontal en $C$ vient du choix des points : le sommet de la parabole tombe en $x = 40$. En $A$, au contraire, la pente passe d'un coup de 0 à 0,4 : le poussoir reçoit un choc. L'[exercice 5](#exercice-5-raccorder-deux-paliers-de-came) supprime ce défaut en imposant aussi les pentes.
+
+Le polynôme décrit le profil de la came, pas le trajet du centre du galet. Sur une pente, le galet touche la came un peu à côté de sa verticale.
+
+Pour une came de 12 mm d'épaisseur, le relief a un volume de $(640/3) \times 12 = 2560$ mm³.
 
 # Pièges classiques
 
-> **Piège classique** : monter le degré pour « coller mieux ». Avec 11 points équidistants, le polynôme d'interpolation de $f(x) = \frac{1}{1 + 25x^2}$ vaut environ 1,96 en $x = 0{,}94$, où $f$ vaut $\approx 0{,}04$ : c'est le phénomène de Runge. On interpole avec peu de points, ou par morceaux de petit degré.
+> **Piège classique** : monter le degré pour « coller mieux ».
+>
+> - **Copie fautive.** « Avec 11 points, ma courbe de degré 10 est plus juste qu'avec 5 points. »
+> - **Diagnostic.** Pour $f(x) = 1 / (1 + 25x^2)$ et des points équidistants, le polynôme vaut environ 1,96 en $x = 0{,}94$, où $f$ vaut environ 0,04. C'est le phénomène de Runge.
+> - **Correction.** On interpole avec peu de points, ou par morceaux de petit degré.
 
-> **Piège n°2** : interpoler des mesures bruitées. Les mesures $(0 \,;\, 0)$, $(1 \,;\, 1{,}1)$, $(2 \,;\, 1{,}9)$, $(3 \,;\, 3)$ suivent $y = x$ à 0,1 près. Leur polynôme d'interpolation $1{,}45x - 0{,}45x^2 + 0{,}1x^3$ recopie le bruit et donne $P(5) = 8{,}5$ au lieu d'environ 5. Des mesures s'ajustent, elles ne s'interpolent pas.
+> **Piège n°2** : interpoler des mesures bruitées.
+>
+> - **Copie fautive.** « Ma courbe passe par les quatre mesures, donc je peux la prolonger. »
+> - **Diagnostic.** Les mesures $(0 \,;\, 0)$, $(1 \,;\, 1{,}1)$, $(2 \,;\, 1{,}9)$, $(3 \,;\, 3)$ suivent $y = x$ à 0,1 près. Leur polynôme $1{,}45x - 0{,}45x^2 + 0{,}1x^3$ recopie le bruit et donne $P(5) = 8{,}5$ au lieu d'environ 5.
+> - **Correction.** Des mesures s'ajustent, elles ne s'interpolent pas.
 
-> **Piège n°3** : écrire les équations normales avec des abscisses grandes et non centrées. Pour sept temps de 0 à 30 min, $\sum t_i^4 = 1\,421\,875$ côtoie $N = 7$ dans le même système, et les arrondis faussent la solution. On pose d'abord $u = (t - 15)/5$, de 0 en 15 min : $\sum u_i = \sum u_i^3 = 0$ et $\sum u_i^4 = 196$.
+> **Piège n°3** : arrondir trop tôt dans les équations normales.
+>
+> - **Copie fautive.** « Pour sept temps de 0 à 30 min, j'écris $\sum t_i^4 \approx 1{,}4 \times 10^6$ et je résous. »
+> - **Diagnostic.** Cette somme vaut $1\,421\,875$ et côtoie $N = 7$ dans le même système : un petit arrondi change beaucoup la solution.
+> - **Correction.** On pose d'abord $u = (t - 15)/5$. Alors $\sum u_i = \sum u_i^3 = 0$ et $\sum u_i^4 = 196$.
 
-> **Piège n°4** : garder deux points de même abscisse. Le dénominateur $x_i - x_j$ devient nul, la formule de Lagrange divise par zéro et le déterminant de Vandermonde vaut 0. Deux mesures faites au même endroit se remplacent par leur moyenne, ou bien on passe à un ajustement.
+> **Piège n°4** : garder deux points de même abscisse.
+>
+> - **Copie fautive.** « J'ai mesuré deux fois en $x = 2$ : j'interpole avec les deux valeurs. »
+> - **Diagnostic.** L'écart $x_i - x_j$ est nul : la formule de Lagrange divise par zéro et le déterminant de Vandermonde vaut 0.
+> - **Correction.** On remplace les deux mesures par leur moyenne, ou on ajuste.
 
-> **Piège n°5** : se servir du polynôme en dehors des points. Le profil de came $P(x) = 0{,}4x - 0{,}005x^2$ est bon entre 0 et 40 mm. En $x = 60$ mm, il donne $24 - 18 = 6$ mm, alors que le palier reste à 8 mm. On note toujours l'intervalle de validité à côté de la formule.
+> **Piège n°5** : se servir du polynôme en dehors des points.
+>
+> - **Copie fautive.** « En $x = 60$ mm, le profil de came donne $24 - 18 = 6$ mm. »
+> - **Diagnostic.** La formule $P(x) = 0{,}4x - 0{,}005x^2$ est faite pour l'intervalle de 0 à 40 mm. Après, le palier reste à 8 mm.
+> - **Correction.** On note l'intervalle de validité à côté de la formule.
 
 # Exercices corrigés
 
@@ -949,13 +997,13 @@ print("contrôle des points :", [x**3 - 2 * x**2 + 1 for x in xs])
 
 **Difficulté : 3/5**
 
-Une MMT palpe cinq points d'une gorge dont le profil nominal est $y = 1 + x^2$, en millimètres :
+Une MMT palpe cinq points d'une gorge brute de fonderie. Son profil nominal est $y = 1 + x^2$, en millimètres, et la surface s'en écarte de quelques dixièmes :
 
 | $x$ (mm) | −2 | −1 | 0 | 1 | 2 |
 |---|---|---|---|---|---|
 | $y$ (mm) | 4,99 | 1,91 | 1,18 | 1,85 | 5,07 |
 
-On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 3^2 = 10$ mm.
+On veut prolonger le profil jusqu'à $x = 3$ mm, où l'on ne peut pas palper et où la cote nominale vaut $1 + 3^2 = 10$ mm.
 
 1. Le polynôme d'interpolation $P_4$ passe par les cinq points. Calculer les poids $L_i(3)$, puis $P_4(3)$.
 2. Ajuster une parabole $y = a + bx + cx^2$ par les moindres carrés, puis calculer sa valeur en 3.
@@ -971,9 +1019,9 @@ On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 
 
    $$1 + 0{,}01 \times 3 + 3^2 = 10{,}03$$
 
-3. **Choix.** L'ajustement donne 10,03 mm, à 0,03 mm de la cote nominale ; l'interpolation donne 14,09 mm, à ≈ 4 mm. On retient l'**ajustement**.
+3. **Choix.** L'ajustement donne 10,03 mm, à 0,03 mm de la cote nominale ; l'interpolation donne 14,09 mm, à ≈ 4 mm. On retient l'**ajustement**. Prolonger est permis ici parce que l'on sait que le profil est une parabole ; sans cela, on resterait entre $-2$ et 2.
 
-   Les poids de Lagrange en 3 vont jusqu'à 10 en valeur absolue. L'erreur de 0,18 mm au point central devient à elle seule $10 \times 0{,}18 = 1{,}8$ mm.
+   Les poids de Lagrange en 3 vont jusqu'à 10 en valeur absolue. L'écart de 0,18 mm au point central devient à elle seule $10 \times 0{,}18 = 1{,}8$ mm.
 
 ::: demonstration
 
@@ -987,24 +1035,24 @@ On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 
 
 $$P_4(x) = \sum_i y_i\,L_i(x) \qquad L_i(x) = \prod_{j \neq i} \frac{x - x_j}{x_i - x_j}$$
 
-**Étape 2, la parabole ajustée.** On note $S_2 = \sum x_i^2$, $S_4 = \sum x_i^4$, $T_0 = \sum y_i$, $T_1 = \sum x_i\,y_i$ et $T_2 = \sum x_i^2\,y_i$.
+**Étape 2, la parabole ajustée.** On note $S_2 = \sum x_i^2$, $S_4 = \sum x_i^4$, $Z_0 = \sum y_i$, $Z_1 = \sum x_i\,y_i$ et $Z_2 = \sum x_i^2\,y_i$.
 
 :::: calcul Équations normales symétriques
 - [3] Les abscisses sont symétriques, donc $\sum x_i = \sum x_i^3 = 0$. Les équations normales se réduisent à :
 
-  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
+  $$N\,a + S_2\,c = Z_0 \qquad S_2\,b = Z_1 \qquad S_2\,a + S_4\,c = Z_2$$
 
 - [4] On multiplie la troisième équation par $N$, la première par $S_2$, et on les retranche : $a$ disparaît.
 
-  $$(N\,S_4 - S_2^2)\,c = N\,T_2 - S_2\,T_0$$
+  $$(N\,S_4 - S_2^2)\,c = N\,Z_2 - S_2\,Z_0$$
 
 - [4] On divise par $N\,S_4 - S_2^2$, qui n'est pas nul :
 
-  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
+  $$c = \frac{N\,Z_2 - S_2\,Z_0}{N\,S_4 - S_2^2}$$
 
 - [1] Les deux autres coefficients :
 
-  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
+  $$a = \frac{Z_0 - S_2\,c}{N} \qquad b = \frac{Z_1}{S_2}$$
 
 ::::
 
@@ -1018,7 +1066,7 @@ Les trois derniers se calculent de même : $L_0(3) = 10$, $L_1(3) = -10$ et $L_2
 
 $$P_4(3) = 4{,}99 - 9{,}55 + 11{,}8 - 18{,}5 + 25{,}35 = 14{,}09$$
 
-**Étape 5, application à la parabole.** On a $S_2 = 10$, $S_4 = 34$, $T_0 = 15$, $T_1 = 0{,}1$ et $T_2 = 44$ :
+**Étape 5, application à la parabole.** On a $S_2 = 10$, $S_4 = 34$, $Z_0 = 15$, $Z_1 = 0{,}1$ et $Z_2 = 44$ :
 
 $$c = \frac{5 \times 44 - 10 \times 15}{5 \times 34 - 10^2} = \frac{70}{70} = 1$$
 
@@ -1068,14 +1116,14 @@ print(f"ajustement : y = {fr(a)} + {fr(b)} x + {fr(c)} x², valeur en 3 : {fr(a 
 
 - **Entre −2 et 2.** Les deux courbes restent proches et passent près des cinq points noirs.
 - **En x = 3.** La courbe orange s'envole à $P_4(3) = 14{,}09$ ; la bleue donne $1 + 0{,}03 + 9 = 10{,}03$, près du point vert nominal 10.
-- **Barres.** Les poids $1$, $-5$, $10$, $-10$, $5$ ont une somme de valeurs absolues de 31 : ils amplifient le bruit.
+- **Barres.** Les poids $1$, $-5$, $10$, $-10$, $5$ ont une somme de valeurs absolues de 31 : ils amplifient les défauts de surface.
 - **Interprétation.** Hors des points, l'interpolation de mesures bruitées n'est pas fiable ; l'ajustement lisse le bruit.
 
 ## Exercice 4 — Le couple maximal d'un moteur
 
 **Difficulté : 3/5**
 
-**Énoncé.** Le banc d'essai d'un moteur donne son couple $C$ (en N·m) à trois régimes $x$ (en milliers de tr/min) : 80 N·m à 1, 100 N·m à 2 et 90 N·m à 4.
+**Énoncé.** Un banc d'essai mesure le couple d'un moteur, en N·m. Le régime $x$ s'exprime en milliers de tours par minute (tr/min). On relève 80 N·m en $x = 1$, 100 N·m en $x = 2$ et 90 N·m en $x = 4$.
 
 1. Calculer les poids de Lagrange $L_0(3)$, $L_1(3)$ et $L_2(3)$, puis le couple interpolé $P(3)$.
 2. Déterminer les coefficients de $P(x) = a + bx + cx^2$.
@@ -1084,8 +1132,8 @@ print(f"ajustement : y = {fr(a)} + {fr(b)} x + {fr(c)} x², valeur en 3 : {fr(a 
 **Solution**
 
 1. **Les poids en 3.** $L_0(3) = -1/3$, $L_1(3) = 1$ et $L_2(3) = 1/3$, de somme 1. Donc $P(3) = -80/3 + 100 + 90/3 = 310/3 \approx 103{,}33$ N·m.
-2. **Les coefficients.** Le système de Vandermonde donne $c = -25/3$, $b = 45$ et $a = 130/3$ : $P(x) = \frac{130}{3} + 45x - \frac{25}{3}x^2$.
-3. **Le maximum.** $P'(x) = 45 - \frac{50}{3}x$ s'annule en $x = 2{,}7$. Le couple maximal vaut $P(2{,}7) \approx 104{,}08$ N·m, vers 2 700 tr/min.
+2. **Les coefficients.** Le système de Vandermonde donne $c = -25/3$, $b = 45$ et $a = 130/3$ : $P(x) = 130/3 + 45x - (25/3)\,x^2$.
+3. **Le maximum.** $P'(x) = 45 - (50/3)\,x$ s'annule en $x = 2{,}7$. Le couple maximal vaut $P(2{,}7) \approx 104{,}08$ N·m, vers 2 700 tr/min.
 
 ::: demonstration
 
@@ -1202,7 +1250,7 @@ print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une came doit faire monter son poussoir de 8 mm pendant que l'arbre tourne de 40°, entre deux paliers. Pour éviter les chocs, la levée doit partir et arriver avec une pente nulle. On pose $s = \theta / 40$ et l'on cherche une levée $P(\theta) = 8\,Q(s)$, avec $Q(s) = a + bs + cs^2 + ds^3$.
+**Énoncé.** Une came doit faire monter son poussoir de 8 mm pendant que l'arbre tourne de 40°, entre deux paliers. L'arbre tourne à vitesse constante. Pour que la vitesse du poussoir ne saute pas, la levée doit partir et arriver avec une pente nulle. On pose $s = \theta / 40$ et l'on cherche une levée $P(\theta) = 8\,Q(s)$, avec $Q(s) = a + bs + cs^2 + ds^3$.
 
 1. Traduire les conditions $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$ et $Q'(1) = 0$ en un système de quatre équations.
 2. Le résoudre.
@@ -1212,11 +1260,11 @@ print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in
 
 1. **Le système.** $a = 0$ ; $b = 0$ ; $a + b + c + d = 1$ ; $b + 2c + 3d = 0$.
 2. **La résolution.** Il reste $c + d = 1$ et $2c + 3d = 0$, d'où $d = -2$ et $c = 3$ : $Q(s) = 3s^2 - 2s^3$.
-3. **Levée et pente.** En 10°, $s = 0{,}25$ et $P = 8 \times 0{,}15625 = 1{,}25$ mm. La pente vaut $\frac{8}{40}Q'(s) = 0{,}2 \times 6s(1 - s)$, maximale en $s = 0{,}5$ : 0,3 mm par degré, en 20°.
+3. **Levée et pente.** En 10°, $s = 0{,}25$ et $P = 8 \times 0{,}15625 = 1{,}25$ mm. La pente vaut $(8/40)\,Q'(s) = 0{,}2 \times 6s(1 - s)$, maximale en $s = 0{,}5$ : 0,3 mm par degré, en 20°.
 
 ::: demonstration
 
-**Données.** Levée totale $H = 8$ mm sur un angle $\alpha = 40$° ; $P(\theta) = H\,Q(s)$ avec $s = \frac{\theta}{\alpha}$ et $Q(s) = a + bs + cs^2 + ds^3$ ; conditions $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$, $Q'(1) = 0$.
+**Données.** Levée totale $H = 8$ mm sur un angle $\alpha = 40$° ; $P(\theta) = H\,Q(s)$ avec $s = \theta / \alpha$ et $Q(s) = a + bs + cs^2 + ds^3$ ; conditions $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$, $Q'(1) = 0$.
 
 **On cherche.** Les coefficients de $Q$, la levée en 10° et la pente maximale.
 
@@ -1243,7 +1291,7 @@ print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in
 **Étape 2, la pente maximale.**
 
 :::: calcul La pente de la levée
-- [3] On dérive la fonction composée $P(\theta) = H\,Q\left(\frac{\theta}{\alpha}\right)$ :
+- [3] On dérive la fonction composée $P(\theta) = H\,Q(\theta / \alpha)$ :
 
   $$\frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{H}{\alpha}\,Q'(s) = \frac{6H}{\alpha}\,s(1 - s)$$
 
@@ -1251,7 +1299,7 @@ print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in
 
   $$s(1 - s) = \frac{1}{4} - \left(s - \frac{1}{2}\right)^2$$
 
-- [4] Un carré est positif ou nul : $s(1 - s)$ vaut au plus $\frac{1}{4}$, valeur atteinte en $s = \frac{1}{2}$.
+- [4] Un carré est positif ou nul : $s(1 - s)$ vaut au plus $1/4$, valeur atteinte en $s = 1/2$.
 - [1] La pente maximale, à mi-course :
 
   $$\max \frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{3H}{2\alpha}$$
@@ -1303,16 +1351,19 @@ print(f"pente maximale : {fr(slope(steepest))} mm/° en {fr(steepest)}°")
 
 **Sur le graphe.**
 
-- **Courbe bleue.** La levée part à plat, monte, puis arrive à plat à 8 mm : pas de choc aux paliers.
+- **Courbe bleue.** La levée part à plat, monte, puis arrive à plat à 8 mm : la vitesse du poussoir ne saute pas aux paliers.
 - **Courbe orange.** La pente, nulle aux deux bouts et maximale au milieu, 0,3 mm par degré en 20°.
 - **Point violet.** La levée à 10°, 1,25 mm.
+- **Limite.** $Q''(s) = 6 - 12s$ vaut 6 en $s = 0$ : l'accélération, elle, saute encore. Pour l'éviter, on impose aussi $Q'' = 0$ aux deux bouts : six conditions, donc un polynôme de degré 5.
 - **Interprétation.** Imposer des pentes en plus des points ajoute des équations, donc des coefficients : quatre conditions, un polynôme de degré 3.
 
 ## Exercice 6 — La courbe d'usure d'un outil de tournage
 
 **Difficulté : 4/5**
 
-**Énoncé.** On tourne un acier C45 avec une plaquette carbure, à vitesse de coupe constante. Toutes les 5 minutes, on arrête la coupe et on mesure au microscope d'atelier l'**usure en dépouille** $VB$, la largeur de la bande usée sur la face de dépouille. La norme ISO 3685 prend comme critère de fin de vie $VB = 0{,}3$ mm.
+**Énoncé.** On tourne un acier C45 avec une plaquette carbure, à vitesse de coupe constante. Toutes les 5 minutes, on arrête la coupe et on mesure au microscope, à 0,01 mm près, l'**usure en dépouille**. On la note $VB$ : c'est la largeur moyenne de la bande usée sur la face de dépouille.
+
+Quand l'usure est régulière le long de l'arête, la norme fixe la fin de vie de l'outil à $VB = 0{,}3$ mm ([*L'usure des outils de coupe*, université de Lille](https://analyse-fabrication.univ-lille.fr/res/F5_usure_outils_coupe.pdf)). C'est le cas ici.
 
 | $t$ (min) | 0 | 5 | 10 | 15 | 20 | 25 | 30 |
 |---|---|---|---|---|---|---|---|
@@ -1320,7 +1371,7 @@ print(f"pente maximale : {fr(slope(steepest))} mm/° en {fr(steepest)}°")
 
 ![1. Un outil de tournage en coupe, vu de côté : la plaquette carbure, sa face de coupe sur laquelle glisse le copeau et sa face de dépouille au-dessus de la pièce ; l'usure est entourée près de l'arête. 2. Zoom sur la face de dépouille vue de face : la bande d'usure de largeur VB le long de l'arête de coupe ; critère de fin de vie VB = 0,3 mm](img/polyi-usure.svg)
 
-On pose $u = \dfrac{t - 15}{5}$, qui vaut $-3, -2, \dots, 3$.
+On pose $u = (t - 15)/5$, qui vaut $-3, -2, \dots, 3$.
 
 1. La droite des moindres carrés de ces mesures est $VB = 0{,}17 + 0{,}055u$. Calculer ses résidus. Que montrent-ils ?
 2. Écrire et résoudre les équations normales de l'ajustement $VB = a + bu + cu^2$.
@@ -1335,56 +1386,58 @@ On pose $u = \dfrac{t - 15}{5}$, qui vaut $-3, -2, \dots, 3$.
 
    $$7a + 28c = 1{,}19 \qquad 28b = 1{,}54 \qquad 28a + 196c = 5{,}18$$
 
-   On trouve $c = 0{,}005$, $a = 0{,}15$ et $b = 0{,}055$, soit $VB = 0{,}15 + 0{,}055u + 0{,}005u^2$. Les résidus valent tous $\pm 0{,}01$ ou 0, sans tendance.
+   On trouve $c = 0{,}005$, $a = 0{,}15$ et $b = 0{,}055$, soit $VB = 0{,}15 + 0{,}055u + 0{,}005u^2$. Les résidus valent $-0{,}01$ ; $0{,}01$ ; $0{,}01$ ; $0$ ; $-0{,}01$ ; $-0{,}01$ ; $0{,}01$.
 
-3. **Durée de vie.** En remplaçant $u$ par $\dfrac{t - 15}{5}$ :
+   Aucun ne dépasse la précision de lecture : la parabole suffit. Leurs signes dessinent encore une petite vague. Un terme de degré 3 l'effacerait, mais il recopierait sans doute les erreurs de lecture.
+
+3. **Durée de vie.** En remplaçant $u$ par $(t - 15)/5$ :
 
    $$VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$$
 
    L'équation $VB(T) = 0{,}3$ devient $T^2 + 25T - 1350 = 0$, de racine positive $T \approx 26{,}3$ min.
 
-4. **Vitesse d'usure et décision.** $VB'(t) = 0{,}005 + 0{,}0004t$ vaut 0,005 mm/min au début et environ 0,0155 mm/min à ≈ 26,3 min : l'usure va environ trois fois plus vite en fin de vie. On change la plaquette toutes les **25 minutes** : $VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28$ mm, sous le critère.
+4. **Vitesse d'usure et décision.** $VB'(t) = 0{,}005 + 0{,}0004t$ vaut 0,005 mm/min au début et environ 0,0155 mm/min vers 26,3 min. L'usure va environ trois fois plus vite en fin de vie. On change la plaquette toutes les **25 minutes** : $VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28$ mm, sous le critère.
 
 ::: demonstration
 
-**Données.** $N = 7$ couples $(t_i \,;\, VB_i)$ ; changement de variable $u = \frac{t - m}{h}$ avec $m = 15$ min et $h = 5$ min ; critère $VB = S$ avec $S = 0{,}3$ mm.
+**Données.** $N = 7$ couples $(t_i \,;\, VB_i)$ ; changement de variable $u = (t - m)/h$ avec $m = 15$ min et $h = 5$ min ; critère $VB = w$ avec $w = 0{,}3$ mm.
 
 **On cherche.** Les résidus de la droite, la parabole $VB = a + bu + cu^2$ des moindres carrés, son expression en $t$, la durée de vie $T$ et la vitesse d'usure.
 
 **Raisonnement.** Démonstration directe : on résout les équations normales en $u$, on revient à $t$ par substitution, puis on résout une équation du second degré. Tout se fait avec des lettres avant de remplacer.
 
-**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $T_0 = \sum VB_i$, $T_1 = \sum u_i\,VB_i$ et $T_2 = \sum u_i^2\,VB_i$.
+**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $Z_0 = \sum VB_i$, $Z_1 = \sum u_i\,VB_i$ et $Z_2 = \sum u_i^2\,VB_i$.
 
 :::: calcul La parabole en u
 - [3] Les $u_i$ sont symétriques, donc $\sum u_i = \sum u_i^3 = 0$. Les équations normales se réduisent à :
 
-  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
+  $$N\,a + S_2\,c = Z_0 \qquad S_2\,b = Z_1 \qquad S_2\,a + S_4\,c = Z_2$$
 
 - [4] On multiplie la troisième par $N$, la première par $S_2$, on les retranche, puis on divise par $N\,S_4 - S_2^2$ :
 
-  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
+  $$c = \frac{N\,Z_2 - S_2\,Z_0}{N\,S_4 - S_2^2}$$
 
 - [1] Les deux autres coefficients :
 
-  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
+  $$a = \frac{Z_0 - S_2\,c}{N} \qquad b = \frac{Z_1}{S_2}$$
 
 ::::
 
 **Étape 2, retour à $t$ et durée de vie.**
 
-:::: calcul La fonction VB(t) et l'équation VB(T) = S
-- [3] On remplace $u$ par $\frac{t - m}{h}$ et on développe. On obtient $VB(t) = \alpha + \beta t + \gamma t^2$ avec :
+:::: calcul La fonction VB(t) et l'équation VB(T) = w
+- [3] On remplace $u$ par $(t - m)/h$ et on développe. On obtient $VB(t) = \alpha + \beta t + \gamma t^2$ avec :
 
   $$\gamma = \frac{c}{h^2} \qquad \beta = \frac{b}{h} - \frac{2cm}{h^2} \qquad \alpha = a - \frac{bm}{h} + \frac{cm^2}{h^2}$$
 
-- [4] On écrit $VB(T) = S$ et on retranche $S$ aux deux membres :
+- [4] On écrit $VB(T) = w$ et on retranche $w$ aux deux membres :
 
-  $$\gamma T^2 + \beta T + (\alpha - S) = 0$$
+  $$\gamma T^2 + \beta T + (\alpha - w) = 0$$
 
-- [4] Avec $\gamma > 0$ et $\alpha < S$, le discriminant $\beta^2 - 4\gamma(\alpha - S)$ est positif, et une seule racine est positive.
+- [4] Avec $\gamma > 0$ et $\alpha < w$, le discriminant $\beta^2 - 4\gamma(\alpha - w)$ est positif. Le produit des racines, $(\alpha - w)/\gamma$, est négatif : une seule racine est positive.
 - [1] Durée de vie :
 
-  $$T = \frac{-\beta + \sqrt{\beta^2 + 4\gamma(S - \alpha)}}{2\gamma}$$
+  $$T = \frac{-\beta + \sqrt{\beta^2 + 4\gamma(w - \alpha)}}{2\gamma}$$
 
 ::::
 
@@ -1396,15 +1449,15 @@ $$VB'(t) = \beta + 2\gamma t$$
 
 **Étape 5, application aux sommes.** On a $S_2 = 2 \times (9 + 4 + 1) = 28$ et $S_4 = 2 \times (81 + 16 + 1) = 196$. On additionne les mesures :
 
-$$T_0 = 0{,}02 + 0{,}07 + 0{,}11 + 0{,}15 + 0{,}20 + 0{,}27 + 0{,}37 = 1{,}19$$
+$$Z_0 = 0{,}02 + 0{,}07 + 0{,}11 + 0{,}15 + 0{,}20 + 0{,}27 + 0{,}37 = 1{,}19$$
 
 On pondère chaque mesure par $u_i$ :
 
-$$T_1 = -0{,}06 - 0{,}14 - 0{,}11 + 0 + 0{,}20 + 0{,}54 + 1{,}11 = 1{,}54$$
+$$Z_1 = -0{,}06 - 0{,}14 - 0{,}11 + 0 + 0{,}20 + 0{,}54 + 1{,}11 = 1{,}54$$
 
 Puis par $u_i^2$ :
 
-$$T_2 = 0{,}18 + 0{,}28 + 0{,}11 + 0 + 0{,}20 + 1{,}08 + 3{,}33 = 5{,}18$$
+$$Z_2 = 0{,}18 + 0{,}28 + 0{,}11 + 0 + 0{,}20 + 1{,}08 + 3{,}33 = 5{,}18$$
 
 **Étape 6, application à la parabole.**
 
@@ -1471,16 +1524,16 @@ print(f"vitesse d'usure : {fr(0.005)} puis ≈ {fr(0.005 + 0.0004 * life)} mm/mi
 print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 ```
 
-![1. Usure VB en fonction du temps de coupe : les sept mesures, la parabole VB = 0,03 + 0,005t + 0,0002t² en bleu et la droite des moindres carrés en gris ; la parabole atteint VB = 0,3 mm en T ≈ 26,3 min. 2. Les résidus : en arc pour la droite, de +0,015 à −0,025 puis +0,035 ; ±0,01 sans tendance pour la parabole](img/polyi-graphe-ex3.svg)
+![1. Usure VB en fonction du temps de coupe : les sept mesures, la parabole VB = 0,03 + 0,005t + 0,0002t² en bleu et la droite des moindres carrés en gris ; la parabole atteint VB = 0,3 mm en T ≈ 26,3 min. 2. Les résidus : en arc pour la droite, de +0,015 à −0,025 puis +0,035 ; entre −0,01 et +0,01 pour la parabole](img/polyi-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** La parabole bleue suit les points qui montent de plus en plus vite ; la droite grise passe au-dessus au milieu et en dessous aux bouts.
+- **Panneau 1.** La parabole bleue suit les points, qui montent de plus en plus vite. La droite grise passe au-dessus au milieu et en dessous aux bouts.
 - **Durée de vie.** La parabole coupe la ligne rouge $VB = 0{,}3$ en $T = (-25 + \sqrt{6025})/2 \approx 26{,}3$ min.
-- **Panneau 2.** Les résidus de la droite forment un arc, de $+0{,}015$ à $-0{,}025$ puis $+0{,}035$. Ceux de la parabole restent à $\pm 0{,}01$, la résolution du microscope.
+- **Panneau 2.** Les résidus de la droite forment un arc, de $+0{,}015$ à $-0{,}025$ puis $+0{,}035$. Ceux de la parabole restent entre $-0{,}01$ et $0{,}01$, la précision de lecture.
 - **Interprétation.** Un arc dans les résidus signale qu'il manque un terme en $t^2$ au modèle.
 
-**Décision : on change la plaquette toutes les 25 minutes de coupe, avec $VB(25) = 0{,}28$ mm. La parabole sert aussi à suivre la dérive : une mesure qui s'écarte de plus de 0,02 mm de la courbe signale un problème de coupe.**
+**Décision : on change la plaquette toutes les 25 minutes de coupe, avec $VB(25) = 0{,}28$ mm. La parabole sert aussi à suivre la coupe : une mesure à plus de 0,02 mm de la courbe, deux fois le plus grand résidu, demande une vérification.**
 
 ## Exercice 7 — La pompe suffira-t-elle ? (exercice pivot : maintenance)
 
@@ -1492,7 +1545,7 @@ print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 |---|---|---|---|---|---|
 | $H$ (m) | 39,9 | 39,2 | 36,0 | 30,8 | 24,1 |
 
-Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et des pertes de charge en $Q^2$. Avec l'encrassement des filtres, les 10 m peuvent augmenter.
+Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et des pertes de charge en $Q^2$. Quand les filtres s'encrassent, le dénivelé ne change pas, mais le coefficient $0{,}01$ augmente.
 
 ![Exercice 7 : les cinq mesures du banc d'essai de la pompe, hauteur H en mètres selon le débit Q en m³/h : (0 ; 39,9), (10 ; 39,2), (20 ; 36,0), (30 ; 30,8), (40 ; 24,1) ; courbe du réseau Hr = 10 + 0,01 Q² en gris ; débit exigé 35 m³/h](img/polyi-pompe.svg)
 
@@ -1502,36 +1555,38 @@ Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et 
 
 1. On pose $u = (Q - 20)/10$. Ajuster par les moindres carrés une parabole $H = a + bu + cu^2$, puis l'écrire en fonction de $Q$.
 2. Trouver le point de fonctionnement : le débit pour lequel la pompe fournit la hauteur que demande le réseau.
-3. Jusqu'à quel dénivelé équivalent $s$, au lieu de 10 m, le débit reste-t-il d'au moins 35 m³/h ?
+3. On note $R$ le coefficient des pertes de charge, qui vaut $0{,}01$ avec des filtres propres. Jusqu'à quelle valeur de $R$ le débit reste-t-il d'au moins 35 m³/h ? À quelles pertes de charge, en mètres, cela correspond-il à ce débit ?
 
 **Solution**
 
 1. **Ajustement.** Avec $u = -2, -1, 0, 1, 2$ : $\sum u_i^2 = 10$, $\sum u_i^4 = 34$, $\sum H_i = 170$, $\sum u_i H_i = -40$, $\sum u_i^2 H_i = 326$. Les équations normales donnent $a = 36$, $b = -4$, $c = -1$. En remplaçant $u$ : $H = 40 - 0{,}01\,Q^2$. Les résidus valent $-0{,}1$ ; $0{,}2$ ; $0$ ; $-0{,}2$ ; $0{,}1$.
 2. **Point de fonctionnement.** $40 - 0{,}01Q^2 = 10 + 0{,}01Q^2$ donne $Q^2 = 1\,500$, soit $Q \approx 38{,}73$ m³/h, pour $H = 25$ m. C'est plus que 35 m³/h.
-3. **Marge d'encrassement.** Il faut $40 - 0{,}01 \times 35^2 \geq s + 0{,}01 \times 35^2$, soit $s \leq 40 - 24{,}5 = 15{,}5$ m.
+3. **Marge d'encrassement.** À 35 m³/h, la pompe fournit $40 - 0{,}01 \times 35^2 = 27{,}75$ m. Il reste $27{,}75 - 10 = 17{,}75$ m pour les pertes de charge, au lieu de $12{,}25$ m avec des filtres propres.
+
+   Il faut donc $R \leq 17{,}75 / 1\,225$. On retient $R \leq 0{,}0144$, arrondi vers le bas pour rester du bon côté.
 
 ::: demonstration
 
-**Données.** $N = 5$ mesures $(Q_i \,;\, H_i)$ ; $u = \frac{Q - m}{h}$ avec $m = 20$ et $h = 10$ m³/h ; réseau $H_r = s + RQ^2$ avec $s = 10$ m et $R = 0{,}01$ ; débit exigé $Q_0 = 35$ m³/h.
+**Données.** $N = 5$ mesures $(Q_i \,;\, H_i)$ ; $u = (Q - m)/h$ avec $m = 20$ et $h = 10$ m³/h ; réseau $H_r = s + RQ^2$ avec $s = 10$ m et $R = 0{,}01$ m par (m³/h)² ; débit exigé $Q_0 = 35$ m³/h.
 
-**On cherche.** La parabole des moindres carrés, le point de fonctionnement et la valeur maximale de $s$.
+**On cherche.** La parabole des moindres carrés, le point de fonctionnement et la valeur maximale de $R$.
 
 **Raisonnement.** Démonstration directe : équations normales en variable centrée, retour à $Q$, puis résolution d'une équation du second degré sans terme du premier degré. On remplace à la fin.
 
-**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $T_0 = \sum H_i$, $T_1 = \sum u_i H_i$ et $T_2 = \sum u_i^2 H_i$.
+**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $Z_0 = \sum H_i$, $Z_1 = \sum u_i H_i$ et $Z_2 = \sum u_i^2 H_i$.
 
 :::: calcul La parabole en u
 - [3] Les $u_i$ sont symétriques, donc $\sum u_i = \sum u_i^3 = 0$. Les équations normales se réduisent à :
 
-  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
+  $$N\,a + S_2\,c = Z_0 \qquad S_2\,b = Z_1 \qquad S_2\,a + S_4\,c = Z_2$$
 
 - [4] On multiplie la troisième par $N$, la première par $S_2$, on les retranche, puis on divise par $N\,S_4 - S_2^2$ :
 
-  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
+  $$c = \frac{N\,Z_2 - S_2\,Z_0}{N\,S_4 - S_2^2}$$
 
 - [1] Les deux autres coefficients :
 
-  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
+  $$a = \frac{Z_0 - S_2\,c}{N} \qquad b = \frac{Z_1}{S_2}$$
 
 ::::
 
@@ -1551,19 +1606,19 @@ Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et 
   $$Q = \sqrt{\frac{A - s}{B + R}}$$
 
 - [4] Le débit atteint au moins $Q_0$ si la pompe fournit, à ce débit, au moins ce que demande le réseau : $A - BQ_0^2 \geq s + RQ_0^2$.
-- [1] On isole $s$ :
+- [1] On isole $R$ :
 
-  $$s \leq A - (B + R)\,Q_0^2$$
+  $$R \leq \frac{A - s}{Q_0^2} - B$$
 
 ::::
 
-**Étape 3, application aux coefficients.** On a $S_2 = 10$, $S_4 = 34$ et $T_0 = 170$. Les deux autres sommes :
+**Étape 3, application aux coefficients.** On a $S_2 = 10$, $S_4 = 34$ et $Z_0 = 170$. Les deux autres sommes :
 
-$$T_1 = -2 \times 39{,}9 - 39{,}2 + 30{,}8 + 2 \times 24{,}1 = -40$$
+$$Z_1 = -2 \times 39{,}9 - 39{,}2 + 30{,}8 + 2 \times 24{,}1 = -40$$
 
 En pondérant par $u_i^2$ :
 
-$$T_2 = 4 \times 39{,}9 + 39{,}2 + 30{,}8 + 4 \times 24{,}1 = 326$$
+$$Z_2 = 4 \times 39{,}9 + 39{,}2 + 30{,}8 + 4 \times 24{,}1 = 326$$
 
 Le premier coefficient :
 
@@ -1587,9 +1642,13 @@ Alors $H = 40 - 15 = 25$ m.
 
 **Étape 6, application à la marge.**
 
-$$s \leq 40 - 0{,}02 \times 35^2 = 15{,}5 \text{ m}$$
+$$R \leq \frac{40 - 10}{35^2} - 0{,}01 \approx 0{,}01449$$
 
-**Conclusion.** La pompe suit $H = 40 - 0{,}01Q^2$ ; elle débite environ 38,73 m³/h sur le réseau propre, et reste suffisante tant que le dénivelé équivalent ne dépasse pas 15,5 m.
+À 35 m³/h, les pertes de charge ne doivent pas dépasser :
+
+$$40 - 0{,}01 \times 35^2 - 10 = 17{,}75 \text{ m}$$
+
+**Conclusion.** La pompe suit $H = 40 - 0{,}01Q^2$ et débite environ 38,73 m³/h sur le réseau propre. Elle suffit tant que les pertes de charge à 35 m³/h ne dépassent pas 17,75 m.
 
 :::
 
@@ -1623,22 +1682,45 @@ curvature = c / SCALE ** 2
 print(f"en Q : H = {fr(shutoff)} − {fr(-curvature, 4)} Q²")
 flow = sqrt((shutoff - STATIC) / (LOSS - curvature))
 print(f"point de fonctionnement : Q ≈ {fr(flow)} m³/h, H ≈ {fr(STATIC + LOSS * flow ** 2)} m")
-limit = shutoff + curvature * REQUIRED ** 2 - LOSS * REQUIRED ** 2
-print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
+loss_limit = shutoff + curvature * REQUIRED ** 2 - STATIC
+factor = loss_limit / REQUIRED ** 2
+print(f"pertes de charge à {REQUIRED} m³/h : {fr(loss_limit)} m au plus")
+print(f"filtres propres : {fr(LOSS * REQUIRED ** 2)} m")
+print(f"coefficient R maximal : ≈ {fr(factor, 5)}")
 ```
 
-![Exercice 7 : parabole ajustée H = 40 − 0,01 Q² (bleu) sur les cinq mesures ; réseau Hr = 10 + 0,01 Q² (gris) : point de fonctionnement Q ≈ 38,73 m³/h, H = 25 m ; réseau encrassé Hr = 15,5 + 0,01 Q² (orange) : Q = 35 m³/h, la limite](img/polyi-pompe-graphe.svg)
+![Exercice 7 : parabole ajustée H = 40 − 0,01 Q² (bleu) sur les cinq mesures ; réseau Hr = 10 + 0,01 Q² (gris) : point de fonctionnement Q ≈ 38,73 m³/h, H = 25 m ; réseau encrassé Hr ≈ 10 + 0,01449 Q² (orange) : Q = 35 m³/h, la limite](img/polyi-pompe-graphe.svg)
 
 **Sur le graphe.**
 
 - **Courbe bleue.** La parabole ajustée passe au milieu des cinq points noirs, à 0,2 m au plus de chacun.
 - **Courbe grise.** Le réseau propre : elle coupe la courbe de la pompe en $Q \approx 38{,}73$ m³/h.
-- **Courbe orange.** Le réseau encrassé jusqu'à $s = 15{,}5$ m : le croisement recule à 35 m³/h, la limite.
-- **Interprétation.** L'encrassement relève la courbe du réseau et fait reculer le point de fonctionnement vers les petits débits.
+- **Courbe orange.** Le réseau encrassé, avec $R \approx 0{,}01449$ : le croisement recule à 35 m³/h, la limite.
+- **Interprétation.** Les deux courbes du réseau partent de 10 m. L'encrassement rend la seconde plus raide et fait reculer le point de fonctionnement vers les petits débits.
 
-**Décision : la pompe convient ; on surveille la perte de charge des filtres et on les nettoie avant que le dénivelé équivalent n'atteigne 15,5 m, soit 5,5 m de marge.**
+**Décision : la pompe convient. On surveille les pertes de charge à 35 m³/h : 12,25 m avec des filtres propres. On nettoie les filtres avant d'atteindre 17,75 m, soit 5,5 m de marge.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Combien de points d'abscisses distinctes faut-il pour fixer un seul polynôme de degré au plus 3 ?
+2. Pour les abscisses 0, 1 et 2, que vaut le poids de Lagrange $L_1(1{,}5)$ ?
+3. Trouvez la parabole qui passe par $(0 \,;\, 3)$, $(1 \,;\, 2)$ et $(2 \,;\, 3)$.
+4. Douze mesures un peu imprécises dessinent une courbe arrondie. Faut-il un polynôme de degré 11 ?
+5. Cette question vient du cours sur les moindres carrés. Pour la droite $\boldsymbol{y = 2x + 1}$, quel est le résidu de la mesure $(3 \,;\, 7{,}5)$ ?
+
+**Solution**
+
+1. **4 points.** Il y a quatre coefficients à trouver, donc quatre conditions. À revoir : [Autant de conditions que de coefficients](#autant-de-conditions-que-de-coefficients).
+2. **0,75.** On calcule $-1{,}5 \times (1{,}5 - 2)$. À revoir : [La base de Lagrange](#la-base-de-lagrange).
+3. **x² − 2x + 3.** Le premier point donne 3 ; les deux autres donnent $c$, qui vaut 1, puis $b$, qui vaut $-2$. À revoir : [Le même polynôme par un système](#le-meme-polynome-par-un-systeme-la-matrice-de-vandermonde).
+4. **Non.** Il recopierait les erreurs de mesure et pourrait osciller. On ajuste une parabole. À revoir : [La limite de l'interpolation](#la-limite-de-l-interpolation-le-phenomene-de-runge).
+5. **0,5.** Pour l'abscisse 3, la droite donne 7 et la mesure vaut 7,5. À revoir : [Moindres carrés](moindres-carres.md).
+
+## L'essentiel
 
 - La base de Lagrange vaut 1 en une abscisse et 0 aux autres :
   - $\boldsymbol{L_i(x) = \displaystyle\prod_{j \neq i} \frac{x - x_j}{x_i - x_j}}$
@@ -1654,8 +1736,9 @@ print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
   - $\boldsymbol{(\sum x_i)\,a + (\sum x_i^2)\,b + (\sum x_i^3)\,c = \sum x_i y_i}$
   - $\boldsymbol{(\sum x_i^2)\,a + (\sum x_i^3)\,b + (\sum x_i^4)\,c = \sum x_i^2 y_i}$
 - On interpole des points exacts, avec peu de points ; on ajuste des mesures bruitées, avec un petit degré.
+- Un arc dans les résidus d'une droite dit qu'il manque un terme en $x^2$.
+- À quoi cela sert : dessiner une came, suivre l'usure d'un outil, lire entre deux mesures, choisir une pompe.
 - Image mentale : la courbe qui passe par chaque point, et la parabole qui passe au milieu du nuage, entourée de petits résidus.
-- En GMP : profil de came, cotes de contrôle, courbe d'usure, palpage sur MMT.
 
 # Récapitulatif / antisèche
 
@@ -1668,7 +1751,7 @@ print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
 | Imposer des pentes en plus des points | une équation par condition sur $P$ ou $P'$ | Exercice 5 |
 | Évaluer, dériver, intégrer un profil | $P(x)$, $P'(x)$, $\int P(x)\,\mathrm{d}x$ | Exemple travaillé |
 | Ajuster une parabole à des mesures | équations normales $3 \times 3$ | Les formules, exercices 3, 6 et 7 |
-| Simplifier les équations normales | centrer la variable : $u = (t - 15)/5$ | Exercices 6 et 7 |
+| Simplifier les équations normales | variable centrée : $u = (x - \text{milieu}) / \text{pas}$, pour des abscisses régulières | Exercices 6 et 7 |
 | Savoir si une droite suffit | résidus en arc : ajouter un terme en $x^2$ | Exercice 6 |
 | Croiser deux courbes ajustées | égaler les deux expressions | Exercice 7 |
 | Éviter les oscillations | petit degré, ou ajustement | Phénomène de Runge, exercice 3 |
@@ -1679,12 +1762,15 @@ print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
 
 - [Jean-Paul Calvi, *Analyse numérique*, université de Toulouse](https://www.math.univ-toulouse.fr/~calvi/NumericalAnalysis/JPC_LAnaNum_0_7_0.pdf) : preuves « La formule des polynômes de base », « Le déterminant de Vandermonde », « L'erreur d'interpolation ».
 - [Programme de mathématiques MPSI et MP2I, BO spécial n° 1 du 11 février 2021](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm) : preuve « Existence et unicité du polynôme d'interpolation de Lagrange ».
-- [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) : preuve « L'ajustement par un polynôme de degré 2 ».
+- [Université de Strasbourg, *Problème des moindres carrés et régression polynomiale*, licence 3, 2019-2020](https://irma.math.unistra.fr/~franck/cours/TAN2020/TD_TP_6.pdf) : preuve « Les équations normales de la parabole ».
+- [*L'usure des outils de coupe*, université de Lille](https://analyse-fabrication.univ-lille.fr/res/F5_usure_outils_coupe.pdf) : usure en dépouille et critère de fin de vie de l'exercice 6.
 
 ## Vidéos et liens
 
 - [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 1 : définitions](https://pod.univ-lille.fr/exo7/polynomes/video/1517-polynomes-partie-1-definitions/)
 - [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 3 : racine d'un polynôme, factorisation](https://pod.univ-lille.fr/exo7/polynomes/video/1519-polynomes-partie-3-racine-dun-polynome-factorisation/)
+- [Vidéo — Øljen : construction des polynômes interpolateurs de Lagrange](https://youtu.be/0L-Q_8wARFg)
+- [Vidéo — Øljen : autour du phénomène de Runge](https://youtu.be/ba_ixwaZYYc)
 - [YouTube — polynôme d'interpolation de Lagrange, cours et exemple](https://www.youtube.com/results?search_query=polyn%C3%B4me+interpolation+Lagrange+cours)
 - [YouTube — matrice de Vandermonde et interpolation](https://www.youtube.com/results?search_query=matrice+de+Vandermonde+interpolation)
 - [YouTube — phénomène de Runge](https://www.youtube.com/results?search_query=ph%C3%A9nom%C3%A8ne+de+Runge+interpolation)
