@@ -15,13 +15,18 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="216" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">combien ?</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434" y="96" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">référence</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434" y="76" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">par rapport à quoi ?</text>
-<line x1="300.0" y1="135.0" x2="220.0" y2="135.0" stroke="#1f2937" stroke-width="1.5"/>
-<line x1="220.0" y1="135.0" x2="220.0" y2="250.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="300" y1="135" x2="118" y2="135" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118" y1="135" x2="118" y2="294" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="150" y1="295" x2="108" y2="295" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="150" y1="335" x2="108" y2="335" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118" y1="295" x2="118" y2="335" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="118" y1="350" x2="118" y2="336" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106" y="320" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">Ø 50 H7</text>
 <rect x="150" y="255" width="140" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
 <rect x="150" y="335" width="140" height="40" fill="url(#hatch)" stroke="#6b7280" stroke-width="2"/>
 <line x1="150.0" y1="295.0" x2="290.0" y2="295.0" stroke="#ea580c" stroke-width="3"/>
 <line x1="150.0" y1="335.0" x2="290.0" y2="335.0" stroke="#ea580c" stroke-width="3"/>
-<line x1="120.0" y1="315.0" x2="320.0" y2="315.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+<line x1="126.0" y1="315.0" x2="320.0" y2="315.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
 <path d="M150,356 L150,374 L136,365 z" fill="#1f2937"/>
 <line x1="136.0" y1="365.0" x2="110.0" y2="365.0" stroke="#1f2937" stroke-width="2"/>
 <rect x="82" y="351" width="28" height="28" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>

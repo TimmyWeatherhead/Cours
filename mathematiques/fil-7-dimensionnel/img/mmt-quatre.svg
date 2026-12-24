@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 4 : section palpée en 4 points à 0°, 90°, 180° et 270° ; distances 25,004 ; 24,995 ; 24,996 ; 25,003 mm ; cercle des moindres carrés de diamètre 49,999 mm, centre décalé de (0,004 ; −0,004) mm ; écarts au cercle + 0,5 ; − 0,5 ; + 0,5 ; − 0,5 µm : léger ovale</title>
+<title id="t">Exercice 4 : section palpée en 4 points à 0°, 90°, 180° et 270° ; distances 25,004 ; 24,995 ; 24,996 ; 25,003 mm ; cercle des moindres carrés de diamètre 49,999 mm, centre décalé de (0,004 ; −0,004) mm ; écarts au cercle + 0,5 ; − 0,5 ; + 0,5 ; − 0,5 µm : ovale possible, non prouvé</title>
 <rect x="1" y="1" width="878" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : cercle de quatre points à 90°</text>
@@ -7,7 +7,7 @@
 <circle cx="300.0" cy="250.0" r="4" fill="#6b7280"/>
 <circle cx="348.0" cy="298.0" r="144.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
 <circle cx="348.0" cy="298.0" r="4" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.0" y="290.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">centre (0,004 ; −0,004) mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="356.0" y="302.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">centre</text>
 <line x1="300.0" y1="250.0" x2="498.0" y2="250.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="498.0" cy="250.0" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="512.0" y="240.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">25,004 (+0,5)</text>
@@ -23,9 +23,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="120.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">cercle théorique</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="146.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">cercle des moindres carrés</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="172.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Ø 49,999 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="196.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">centre (0,004 ; −0,004) mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="220.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">écarts au cercle :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="244.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">+0,5 ; −0,5 ; +0,5 ; −0,5 µm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="268.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">→ léger ovale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="268.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">→ ovale possible, non prouvé</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="320.0" font-size="12" fill="#6b7280" text-anchor="start">(écarts radiaux agrandis :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="338.0" font-size="12" fill="#6b7280" text-anchor="start">1 µm = 12 px)</text>
 </svg>

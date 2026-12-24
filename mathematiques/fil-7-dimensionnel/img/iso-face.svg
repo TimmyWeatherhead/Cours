@@ -7,7 +7,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">face A</text>
 <polyline points="120.0,256.0 245.0,123.0 370.0,214.0 495.0,158.0 620.0,277.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
 <circle cx="120.0" cy="256.0" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="244.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,012</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="244.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,012</text>
 <line x1="120.0" y1="264.0" x2="120.0" y2="320.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="245.0" cy="123.0" r="5" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="111.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,031</text>
@@ -16,14 +16,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="202.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,018</text>
 <line x1="370.0" y1="222.0" x2="370.0" y2="320.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="495.0" cy="158.0" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="146.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,026</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="505.0" y="155.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">20,026</text>
 <line x1="495.0" y1="166.0" x2="495.0" y2="320.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="620.0" cy="277.0" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="265.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20,009</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.0" y="270.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">20,009</text>
 <line x1="620.0" y1="285.0" x2="620.0" y2="320.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <line x1="100.0" y1="277.0" x2="640.0" y2="277.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="7 5"/>
 <line x1="100.0" y1="137.0" x2="640.0" y2="137.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="7 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="212.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">bande ∥ A de 0,02</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="232.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">20,031 en sort</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="192.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">bande parallèle à A : 0,02</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="212.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">20,031 en sort</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">écart total : 20,031 − 20,009 = 0,022 mm</text>
 </svg>

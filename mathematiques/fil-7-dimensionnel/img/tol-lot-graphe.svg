@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : avant, moyenne 20,02 mm et 7 arbres sur 20 au-dessus de 20,02, soit 35 % ; après une correction de −0,02 mm sur le diamètre, valeurs de 19,98 à 20,02, moyenne 20,00, tous dans la zone ; 140 reprises et 560 € par jour évités</title>
+<title id="t">Exercice 7 : avant, moyenne 20,02 mm et 7 arbres sur 20 au-dessus de 20,02, soit 35 % ; après une correction de −0,02 mm sur le diamètre, valeurs de 19,98 à 20,02, moyenne 20,00, tous dans la zone ; avant la correction, 140 reprises et 560 € par jour</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : avant et après la correction de −0,02 mm</text>
@@ -55,5 +55,5 @@
 <rect x="505.0" y="110.0" width="250.0" height="190.0" fill="#059669" fill-opacity="0.08"/>
 <line x1="505.0" y1="110.0" x2="505.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
 <line x1="755.0" y1="110.0" x2="755.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">reprises : 35 % de 400 = 140 arbres, soit 560 € par jour, avant ; 0 € après</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">avant : 35 % de 400 = 140 reprises, soit 560 € par jour ; après : aucune reprise dans l'échantillon</text>
 </svg>

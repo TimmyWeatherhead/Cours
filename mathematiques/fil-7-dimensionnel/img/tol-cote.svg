@@ -6,10 +6,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Ce que cela autorise (agrandi)</text>
 <rect x="60" y="150" width="300" height="110" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <line x1="40.0" y1="205.0" x2="380.0" y2="205.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
-<line x1="300.0" y1="150.0" x2="300.0" y2="260.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<line x1="130.0" y1="150.0" x2="130.0" y2="260.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="197.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316" y="200" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Ø 50 g6</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316" y="222" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">−0,009 / −0,025</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="146" y="198" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Ø 50 g6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="146" y="225" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">−0,009 / −0,025</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="300" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre de transmission</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="340" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">diamètre accepté :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210" y="362" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">de 49,975 à 49,991 mm</text>

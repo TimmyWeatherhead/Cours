@@ -20,15 +20,17 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="224.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">plan : 0,007 en bas, 0,005 en haut</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="380.0" font-size="12" fill="#6b7280" text-anchor="middle">y = 0</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="80.0" font-size="12" fill="#6b7280" text-anchor="middle">y = 60</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">les deux diagonales vues de côté</text>
-<line x1="540.0" y1="250.0" x2="770.0" y2="250.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="776.0" y="254.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">plan</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">les bords y = 0 et y = 60 vus de côté</text>
+<line x1="540.0" y1="250.0" x2="756.0" y2="250.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="762.0" y="254.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">plan</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.0" y="188.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">y = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.0" y="320.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">y = 60</text>
 <line x1="540.0" y1="304.0" x2="770.0" y2="196.0" stroke="#ea580c" stroke-width="2.5"/>
 <line x1="540.0" y1="196.0" x2="770.0" y2="304.0" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="200.0" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">+0,003</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="308.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">−0,003</text>
 <line x1="800.0" y1="196.0" x2="800.0" y2="304.0" stroke="#1f2937" stroke-width="1.6" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808.0" y="254.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,006</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="344.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">face vrillée : planéité 0,006 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="440.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,006 + 0,002 = 0,008 ≤ 0,01 : conformité prouvée sur ces 4 points</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="350.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">face vrillée : planéité 0,006 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="440.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,006 + 0,002 = 0,008 ≤ 0,01 : règle respectée sur ces 4 points</text>
 </svg>

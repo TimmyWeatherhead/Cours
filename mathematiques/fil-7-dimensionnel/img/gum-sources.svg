@@ -26,6 +26,6 @@
 <line x1="250.0" y1="316.0" x2="360.0" y2="185.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
 <rect x="670" y="286" width="220" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="310" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">répétabilité : s = 1,2 µm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="332" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">5 mesures, 5 valeurs</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="332" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">5 mesures un peu différentes</text>
 <line x1="670.0" y1="316.0" x2="470.0" y2="300.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
 </svg>

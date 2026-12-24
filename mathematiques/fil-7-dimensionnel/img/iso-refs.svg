@@ -10,10 +10,10 @@
 <path d="M142,298 L158,298 L150,282 z" fill="#dc2626"/>
 <path d="M217,298 L233,298 L225,282 z" fill="#dc2626"/>
 <path d="M292,298 L308,298 L300,282 z" fill="#dc2626"/>
-<path d="M92,162 L92,178 L108,170 z" fill="#dc2626"/>
-<path d="M92,232 L92,248 L108,240 z" fill="#dc2626"/>
+<path d="M92,197 L92,213 L108,205 z" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="322" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">A : 3 points (appui)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84" y="210" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66" y="352" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">de face, les 2 points de B sont l’un derrière l’autre</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="210" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">pièce</text>
 <rect x="570" y="140" width="230" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <line x1="560.0" y1="340.0" x2="560.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>

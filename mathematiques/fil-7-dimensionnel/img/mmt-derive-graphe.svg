@@ -88,7 +88,7 @@
 <line x1="701.8" y1="225.0" x2="701.8" y2="360.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="695.8" y="350.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">6,06</text>
 <circle cx="700.0" cy="226.7" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="248.7" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">6 h : 3,49</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="714.0" y="248.7" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">6 h : 3,49</text>
 <circle cx="760.0" cy="165.1" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="155.1" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">8 h : 3,72</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : vitesse de dérive, puis intervalle de requalification</text>

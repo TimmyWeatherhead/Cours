@@ -12,8 +12,9 @@
 <circle cx="242.4" cy="153.2" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="358.0" y="274.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">bas (0,010 ; −0,005)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.4" y="141.2" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">haut (−0,012 ; 0,016)</text>
+<line x1="318.0" y1="297.0" x2="302.0" y2="236.0" stroke="#6b7280" stroke-width="1"/>
 <circle cx="300.0" cy="230.0" r="3" fill="#1f2937"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.0" y="248.0" font-size="12" fill="#6b7280" text-anchor="end">axe théorique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="310.0" font-size="12" fill="#6b7280" text-anchor="start">axe théorique</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="110.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">écart haut − bas : 0,0304 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="140.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">≤ 0,05 : perpendicularité bonne</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="190.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">rayons depuis l&#x27;axe théorique :</text>
