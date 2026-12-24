@@ -445,8 +445,8 @@ $$\frac{6}{0{,}1} = 60$$
 reel = 240
 for e in (2.5, 5):
     k = 1 / e
-    texte = f"échelle 1:{e} : k = {k:.1f}, plan = {reel * k:.0f} mm"
-    print(texte.replace(".", ","))
+    text = f"échelle 1:{e} : k = {k:.1f}, plan = {reel * k:.0f} mm"
+    print(text.replace(".", ","))
 k10 = 1 / 10
 print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm")
 ```
@@ -513,8 +513,8 @@ for t in (8, 8, -10):
     prix *= 1 + t / 100
     print(f"évolution {t:+d} % : {prix:.4f} €/kg".replace(".", ","))
 c = 1.08 * 1.08 * 0.9
-texte = f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %"
-print(texte.replace(".", ","))
+text = f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %"
+print(text.replace(".", ","))
 ```
 
 ![Le prix de l'acier année par année : 1,20 ; 1,296 ; 1,400 ; 1,260 €/kg, comparé au calcul fautif par addition des pourcentages qui donnerait 1,272 €/kg](img/prop-graphe-ex2.svg)
@@ -686,8 +686,8 @@ b = c1 - a * n1
 print(f"a = {a:.0f} € par bride, b = {b:.0f} € de frais fixes")
 print(f"vérification : C(120) = {a * 120 + b:.0f} €")
 c200 = a * 200 + b
-texte = f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride"
-print(texte.replace(".", ","))
+text = f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride"
+print(text.replace(".", ","))
 ```
 
 ![La droite C(n) = 8 n + 250 passe par (50 ; 650) et (120 ; 1 210), coupe l'axe vertical en 250 € et passe par (200 ; 1 850)](img/prop-graphe-ex4.svg)
@@ -762,8 +762,8 @@ ttc = apres_remise * 1.2
 print(f"prix catalogue : {catalogue:.2f} €".replace(".", ","))
 print(f"prix avec la taxe : {ttc:.2f} €".replace(".", ","))
 c = 0.85 * 1.2
-texte = f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %"
-print(texte.replace(".", ","))
+text = f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %"
+print(text.replace(".", ","))
 ```
 
 ![Les droites y = 0,85 x (après remise) et y = 1,02 x (prix TTC) comparées à y = x ; pour un prix catalogue de 60 €, on lit 51 € après remise et 61,20 € TTC](img/prop-graphe-ex5.svg)
@@ -861,7 +861,11 @@ $$C_A(20\,000) = 60\,000 \qquad C_B(20\,000) = 66\,000$$
 
 ```python run
 def CA(n): return 2.4 * n + 12_000
+
+
 def CB(n): return 3.1 * n + 4_000
+
+
 print(f"5000 pièces : {CA(5000):.0f} € (A) contre {CB(5000):.0f} € (B)")
 print(f"une pièce chez B : {CB(5000) / 5000:.2f} €".replace(".", ","))
 n0 = 8_000 / 0.7
@@ -981,11 +985,14 @@ contour = (ab + ac + bc) / 1000
 print(f"AB = {ab:.0f} mm, AC = {ac:.0f} mm, BC = {bc:.0f} mm")
 print(f"contour = {contour:.1f} m".replace(".", ","))
 
+
 def laser(n):
     return 0.90 * contour * n + 15
 
+
 def sous_traitant(n):
     return 1.5 * n
+
 
 premier = next(n for n in range(1, 200) if laser(n) < sous_traitant(n))
 n0 = 15 / (1.5 - 0.90 * contour)
@@ -1025,7 +1032,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 1. **Faux : 4 séances coûtent 24 € et 8 séances coûtent 36 €.** Le double de 24 serait 48. Les 12 € fixes ne doublent pas. À revoir : [Une fonction, c'est une machine plus générale](#une-fonction-c-est-une-machine-plus-generale).
 2. **1,5 km.** On multiplie 6 cm par 25 000 : cela fait 150 000 cm, soit 1 500 m. À revoir : le piège n°2 dans [Pièges classiques](#pieges-classiques).
 3. **90 €.** Le coefficient de la remise est 0,7, et 63 divisé par 0,7 donne 90. À revoir : [Pourcentages et coefficients multiplicateurs](#pourcentages-et-coefficients-multiplicateurs).
-4. **La fonction est $f(x) = 3x + 5$.** À revoir : [La fonction affine](#la-fonction-affine).
+4. **La fonction est $\boldsymbol{f(x) = 3x + 5}$.** À revoir : [La fonction affine](#la-fonction-affine).
    - **Réponse a.** On monte de 12 quand on avance de 4 : le coefficient directeur est 3.
    - **Réponse b.** 11 moins 3 fois 2 donne 5.
 5. **13 €.** La somme vaut 65, et 65 divisé par 5 donne 13. À revoir : [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md).

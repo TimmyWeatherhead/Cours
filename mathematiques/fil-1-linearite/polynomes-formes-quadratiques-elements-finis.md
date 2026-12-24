@@ -5,6 +5,7 @@ niveau: expert
 classe: BAC+4
 filiere: [master, ingénieur]
 tags: [master, BC05, MEC101, polynômes de plusieurs variables, formes quadratiques, hessienne, critère de Sylvester, théorème spectral, fonctions de forme, polynômes de Lagrange, polynômes d'Hermite, matrice de rigidité, potence]
+metiers: [Conception mécanique et calcul, Méthodes]
 ordre: 13
 resume: Un polynôme de plusieurs variables se range par degré total ; à l'ordre 2, la formule de Taylor en donne un, piloté par la hessienne. Une forme quadratique s'écrit xᵀAx avec A symétrique ; le critère de Sylvester et le théorème spectral disent si c'est un bol ou une selle. Les fonctions de forme de Lagrange et d'Hermite décrivent le déplacement dans un élément fini ; l'énergie de déformation devient ½ uᵀKu. Application : la rigidité du bras de potence est définie positive, et la flèche de ≈ 4,73 mm se retrouve.
 ---
@@ -13,9 +14,25 @@ resume: Un polynôme de plusieurs variables se range par degré total ; à l'ord
 
 > **Programme officiel** · Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences) · bloc RNCP39416BC05 « Modéliser, formaliser et résoudre mathématiquement un problème » (« Comprendre un problème et le modéliser mathématiquement à l'aide d'outils théoriques » ; « Vérifier théoriquement la validité des modèles adoptés ») ; Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534) · unité MEC101 « Introduction aux éléments finis » (2e année : « Élément fini de barre dans le plan », « Élément fini de poutre », « notions de fonctions de forme, convergence »)
 
+**À la fin de ce cours, vous saurez :**
+
+- écrire la matrice d'une forme quadratique et dire si c'est un bol (exercices 1, 3 et 5) ;
+- trouver la nature d'un point critique avec la hessienne (exercice 2) ;
+- utiliser les fonctions de forme de Lagrange et d'Hermite (exercices 4 et 6) ;
+- vérifier qu'un calcul par éléments finis a une solution unique (exemple travaillé, exercice 6) ;
+- calculer une charge critique de flambement (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une énergie qui dépend de plusieurs déplacements
+
+Posez une bille au fond d'un bol : poussez-la, elle revient. Posez-la sur une selle de cheval : elle tombe sur le côté. Une structure se comporte comme cette bille, et ce cours apprend à reconnaître le bol.
 
 Le cours de RDM sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md) calcule la potence d'atelier avec quelques inconnues : les déplacements et les rotations des nœuds. L'énergie stockée dans le bras dépend de **toutes** ces inconnues à la fois.
 
@@ -29,7 +46,9 @@ Trois outils servent dans ce cours. Les **polynômes de plusieurs variables** d�
 ::: niveau BAC+3
 L'énergie de déformation est une fonction des inconnues nodales $u_1, \dots, u_n$, et même un **polynôme de degré 2** en ces inconnues. Ses termes de degré 2 forment une forme quadratique, de matrice symétrique.
 
-Le calcul par éléments finis, vu au niveau de ce cours, s'appuie sur trois objets : les **polynômes de plusieurs variables** (le déplacement dans un élément), les **formes quadratiques** (l'énergie, toujours positive) et la **hessienne** (un équilibre est stable s'il minimise l'énergie).
+Le calcul par éléments finis, vu au niveau de ce cours, s'appuie sur trois objets.
+
+Les **polynômes de plusieurs variables** décrivent le déplacement dans un élément. Les **formes quadratiques** mesurent l'énergie, toujours positive. La **hessienne** dit si l'équilibre est stable, c'est-à-dire s'il minimise l'énergie.
 :::
 
 ::: niveau BAC+4
@@ -136,35 +155,48 @@ Avec ces fonctions, on calcule le déplacement partout.
 
 ## Degré total et dimension de l'espace des polynômes
 
-On note $\mathbb{R}_k[x, y]$ l'ensemble des polynômes de deux variables de degré total au plus $k$. C'est un espace vectoriel ; les monômes $x^i y^j$ avec $i + j \leq k$ en forment une base.
+Un triangle à 6 nœuds donne 6 valeurs. Il faut donc un polynôme à 6 coefficients. La formule suivante les compte.
 
 $$\dim \mathbb{R}_k[x, y] = \frac{(k + 1)(k + 2)}{2}$$
 
-:::: calcul Nombre de monômes de degré total au plus k
-- [3] On range les monômes par degré total $d$. Pour un degré $d$ fixé, l'exposant $i$ de $x$ va de 0 à $d$, et $j = d - i$.
-- [4] Il y a donc $d + 1$ monômes de degré exactement $d$ : par exemple $x^2$, $xy$, $y^2$ pour $d = 2$.
-- [3] On additionne pour $d$ allant de 0 à $k$ :
+- $k$ : le degré total maximal ;
+- $\mathbb{R}_k[x, y]$ : l'ensemble des polynômes de deux variables de degré total au plus $k$ ;
+- $\dim$ : sa dimension, c'est-à-dire le nombre de coefficients à fixer.
+
+Par exemple, pour $k = 3$, il y a $4 \times 5/2 = 10$ coefficients.
+
+::: demonstration Le nombre de coefficients
+
+**Données.** Les monômes $x^i y^j$ avec $i + j \leq k$. Ils forment une base de $\mathbb{R}_k[x, y]$.
+
+**On cherche.** Le nombre de ces monômes.
+
+**Raisonnement.** Démonstration directe : on compte les monômes degré par degré.
+
+:::: calcul Compter les monômes
+- [3] Pour un degré total $d$, l'exposant $i$ va de 0 à $d$, et $j = d - i$. Il y a donc $d + 1$ monômes.
+- [4] On additionne pour $d$ allant de 0 à $k$ :
 
   $$\dim \mathbb{R}_k[x, y] = 1 + 2 + \dots + (k + 1)$$
 
-- [4] C'est la somme des $k + 1$ premiers entiers, égale à $(k + 1)(k + 2)/2$.
-- [1] Résultat :
+- [1] C'est la somme des $k + 1$ premiers entiers :
 
   $$\dim \mathbb{R}_k[x, y] = \frac{(k + 1)(k + 2)}{2}$$
 
 ::::
 
+**Conclusion.** Le résultat est un nombre entier, sans unité.
+
+**Source.** [*Méthodes numériques*, Christophe Besse, M1 Mécanique, Université de Toulouse, chapitre « Mise en œuvre de la M.E.F », page 44](https://www.math.univ-toulouse.fr/~cbesse/mesassets/teaching/M1Meca/ef_m1meca.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Les polynômes de degré au plus 1, puis au plus 2, en $x$ et $y$.
-- **Méthode.** On applique la formule avec $k = 1$, puis $k = 2$ :
-
-  $$\dim \mathbb{R}_1[x, y] = \frac{2 \times 3}{2} = 3 \qquad \dim \mathbb{R}_2[x, y] = \frac{3 \times 4}{2} = 6$$
-
+- **Méthode.** On applique la formule avec $k = 1$, puis $k = 2$.
 - **Résultat.** $\dim \mathbb{R}_1[x, y] = 3$, de base $(1, x, y)$ ; $\dim \mathbb{R}_2[x, y] = 6$, de base $(1, x, y, x^2, xy, y^2)$.
 - **Interprétation.** Un triangle à 3 nœuds porte un polynôme de degré 1, un triangle à 6 nœuds un polynôme de degré 2 : autant de nœuds que de coefficients.
-
-En $n$ variables, le même dénombrement donne $\binom{n + k}{k}$ monômes de degré au plus $k$ ; pour $n = 3$ et $k = 1$, on trouve 4, les quatre nœuds d'un tétraèdre.
 
 ## La formule de Taylor à l'ordre 2 : un polynôme de degré 2
 
@@ -178,7 +210,40 @@ $$f(a + h, b + k) = f(a, b) + f_x\,h + f_y\,k + \frac{1}{2}\left(f_{xx}\,h^2 + 2
 
 Le terme d'ordre 1 est le produit scalaire du [gradient](fonctions-plusieurs-variables.md) par $\mathbf{h}$. Le terme d'ordre 2 est la forme quadratique $\frac{1}{2}\,\mathbf{h}^{T} H_f\,\mathbf{h}$.
 
-Exemple avec $f(x, y) = e^{x} \cos y$ au point $(0, 0)$.
+::: demonstration La formule de Taylor à l'ordre 2
+
+**Données.** $f$ est de classe $C^2$ près de $(a, b)$. $h$ et $k$ sont petits.
+
+**On cherche.** Le polynôme de degré 2 en $h$ et $k$ qui approche $f(a + h, b + k)$.
+
+**Raisonnement.** Démonstration directe : on suit le segment qui part de $(a, b)$, ce qui ramène à une seule variable $t$.
+
+:::: calcul Revenir à une variable
+- [3] On pose $g(t) = f(a + th, b + tk)$, pour $t$ entre 0 et 1. On dérive une première fois :
+
+  $$g'(t) = h\,f_x + k\,f_y$$
+
+- [4] On dérive encore, avec $f_{xy} = f_{yx}$ (théorème de Schwarz) :
+
+  $$g''(t) = h^2 f_{xx} + 2hk\,f_{xy} + k^2 f_{yy}$$
+
+- [4] La [formule de Taylor](formule-taylor.md) à une variable donne un nombre $c$ entre 0 et 1 tel que :
+
+  $$g(1) = g(0) + g'(0) + \frac{1}{2}\,g''(c)$$
+
+- [1] Les dérivées secondes sont continues, donc $g''(c) = g''(0) + o(h^2 + k^2)$. On remplace :
+
+  $$f(a + h, b + k) = f(a, b) + h\,f_x + k\,f_y + \frac{1}{2}\,\mathbf{h}^{T} H_f\,\mathbf{h} + o(h^2 + k^2)$$
+
+::::
+
+**Conclusion.** Chaque terme a la même unité que $f$.
+
+**Source.** [*Extremums*, Exo7, Arnaud Bodin, théorème 1](https://exo7.emath.fr/cours/ch_extrem.pdf)
+
+:::
+
+Par exemple, prenons $f(x, y) = e^{x} \cos y$ au point $(0, 0)$.
 
 :::: calcul Polynôme de Taylor d'ordre 2 de f(x, y) = eˣ cos y en (0, 0)
 - [3] Dérivées premières, en traitant l'autre variable comme une constante : $f_x = e^{x} \cos y$ et $f_y = -e^{x} \sin y$.
@@ -215,6 +280,37 @@ En deux variables, le terme croisé se partage en deux moitiés égales, placée
 
 $$q(x, y) = a\,x^2 + 2b\,xy + c\,y^2 \qquad A = \begin{pmatrix} a & b \\ b & c \end{pmatrix}$$
 
+- $\mathbf{x}$ : la colonne des variables, et $\mathbf{x}^{T}$ la même en ligne ;
+- $a_{ij}$ : le coefficient de $A$ à la ligne $i$ et à la colonne $j$, avec $a_{ij} = a_{ji}$.
+
+::: demonstration Une seule matrice symétrique
+
+**Données.** $q$ est une somme de termes $\alpha_i\,x_i^2$ et $\beta_{ij}\,x_i x_j$, avec $i < j$.
+
+**On cherche.** Les matrices symétriques $A$ telles que $q(\mathbf{x}) = \mathbf{x}^{T} A\,\mathbf{x}$.
+
+**Raisonnement.** Démonstration directe : on développe le produit, puis on compare les coefficients.
+
+:::: calcul Identifier les coefficients
+- [3] On développe, et on regroupe les termes en $x_i x_j$ et en $x_j x_i$ :
+
+  $$\mathbf{x}^{T} A\,\mathbf{x} = \sum_i a_{ii}\,x_i^2 + \sum_{i < j} (a_{ij} + a_{ji})\,x_i x_j$$
+
+- [4] $A$ est symétrique, donc $a_{ij} + a_{ji} = 2\,a_{ij}$.
+- [1] Deux polynômes égaux ont les mêmes coefficients :
+
+  $$a_{ii} = \alpha_i \qquad a_{ij} = a_{ji} = \frac{\beta_{ij}}{2}$$
+
+::::
+
+**Conclusion.** Il existe une seule matrice symétrique. Si $q$ est une énergie en N·mm et les $x_i$ des mm, ses coefficients sont en N/mm.
+
+**Source.** [*Cours d'algèbre bilinéaire*, Joan Millès, Université de Toulouse, partie sur la forme quadratique associée à une forme bilinéaire](https://www.math.univ-toulouse.fr/~jmilles/download/cours_alg_bilin.pdf)
+
+:::
+
+Par exemple, voici la matrice de $q(x, y) = 5x^2 + 4xy + 2y^2$.
+
 :::: calcul La matrice de q(x, y) = 5x² + 4xy + 2y²
 - [3] Les coefficients de $x^2$ et $y^2$ vont sur la diagonale : $a = 5$, $c = 2$.
 - [4] Le coefficient de $xy$ vaut $4 = 2b$, donc $b = 2$ : on le partage entre les deux cases hors diagonale.
@@ -235,6 +331,13 @@ On dit que $q$ est :
 - **positive** si $q(\mathbf{x}) \geq 0$ pour tout $\mathbf{x}$, avec peut-être des directions où elle s'annule ;
 - **définie négative** si $-q$ est définie positive ;
 - **non définie** si elle prend des valeurs strictement positives et strictement négatives (la selle).
+
+**Ce que cela représente.**
+
+- **Données.** $q(x, y) = 5x^2 + 4xy + 2y^2$ et le point $(1 \,;\, -1)$.
+- **Méthode.** On calcule $q$ avec le polynôme, puis avec la matrice : $A\,\mathbf{x} = (3 \,;\, 0)$.
+- **Résultat.** $q(1, -1) = 5 - 4 + 2 = 3$, et $\mathbf{x}^{T} A\,\mathbf{x} = 1 \times 3 - 1 \times 0 = 3$.
+- **Interprétation.** Le polynôme et la matrice décrivent la même surface.
 
 ## Le critère de Sylvester
 
@@ -283,6 +386,8 @@ Les deux coefficients $a$ et $(ac - b^2)/a$ sont strictement positifs. Donc $q(x
 
 **Conclusion.** En dimension 2, $q$ est définie positive si et seulement si $\Delta_1 = a > 0$ et $\Delta_2 = ac - b^2 > 0$.
 
+**Source.** [*Extremums*, Exo7, Arnaud Bodin, théorème 6 (critère de Monge) : les mêmes conditions, écrites pour une hessienne](https://exo7.emath.fr/cours/ch_extrem.pdf)
+
 :::
 
 **Ce que cela représente.**
@@ -307,7 +412,43 @@ Les nouvelles coordonnées $\mathbf{X} = P^{T} \mathbf{x}$ font disparaître les
 
 $$q(\mathbf{x}) = \lambda_1\,X_1^2 + \lambda_2\,X_2^2 + \dots + \lambda_n\,X_n^2$$
 
+- $\lambda_i$ : les valeurs propres de $A$, rangées sur la diagonale de $D$ ;
+- $X_i$ : les coordonnées de $\mathbf{x}$ dans la base des vecteurs propres.
+
 La forme est définie positive si et seulement si toutes les valeurs propres $\lambda_i$ sont strictement positives. En dimension 2, $\Delta_2 = \det A = \lambda_1\,\lambda_2$.
+
+::: demonstration Le théorème spectral en dimension 2
+
+**Données.** $A = \begin{pmatrix} a & b \\ b & c \end{pmatrix}$, avec $a$, $b$, $c$ réels.
+
+**On cherche.** Une base orthonormée de vecteurs propres, puis la forme réduite. On admet le cas général, démontré dans la source.
+
+**Raisonnement.** Démonstration directe : on montre que les valeurs propres sont réelles, puis que les vecteurs propres sont orthogonaux.
+
+:::: calcul Valeurs propres et vecteurs propres
+- [3] Le polynôme caractéristique est $\lambda^2 - (a + c)\lambda + ac - b^2$, de discriminant :
+
+  $$(a + c)^2 - 4(ac - b^2) = (a - c)^2 + 4b^2$$
+
+- [4] Il n'est jamais négatif : les valeurs propres sont réelles. S'il est nul, $a = c$ et $b = 0$ : $A$ est déjà diagonale.
+- [4] Sinon, $\lambda_1 \neq \lambda_2$. On calcule $\mathbf{u}_1^{T} A\,\mathbf{u}_2$ de deux façons, car $A$ est symétrique :
+
+  $$\lambda_2\,\mathbf{u}_1^{T}\mathbf{u}_2 = \lambda_1\,\mathbf{u}_1^{T}\mathbf{u}_2$$
+
+- [4] Donc $\mathbf{u}_1^{T}\mathbf{u}_2 = 0$ : les vecteurs propres sont orthogonaux. On les prend de norme 1, et on les range dans $P$.
+- [1] Alors $A\,P = P\,D$ et $P^{T} P = I$, d'où $A = P\,D\,P^{T}$ et :
+
+  $$q(\mathbf{x}) = (P^{T}\mathbf{x})^{T} D\,(P^{T}\mathbf{x}) = \lambda_1 X_1^2 + \lambda_2 X_2^2$$
+
+::::
+
+**Conclusion.** Les valeurs propres ont la même unité que les coefficients de $A$, par exemple le N/mm.
+
+**Source.** [*Cours d'algèbre bilinéaire*, Joan Millès, Université de Toulouse, théorèmes 62 et 64](https://www.math.univ-toulouse.fr/~jmilles/download/cours_alg_bilin.pdf)
+
+:::
+
+Par exemple, réduisons $q(x, y) = 5x^2 + 4xy + 2y^2$.
 
 :::: calcul Réduction de q(x, y) = 5x² + 4xy + 2y²
 - [3] Les valeurs propres annulent le polynôme caractéristique $\det(A - \lambda I)$ :
@@ -348,6 +489,35 @@ Le signe de la forme quadratique décide de la nature du point ([Bibm@th, matric
 - **Une valeur propre nulle.** On ne peut pas conclure avec l'ordre 2 : $x^4 + y^2$ a un minimum en $(0, 0)$, $x^3 + y^2$ n'en a pas.
 
 En dimension 2, on lit tout sur $\det H_f = \lambda_1\,\lambda_2$ et sur $f_{xx}$ : déterminant négatif, col ; déterminant positif, minimum si $f_{xx} > 0$, maximum si $f_{xx} < 0$.
+
+::: demonstration La hessienne décide de la nature du point
+
+**Données.** Un point critique $\mathbf{a}$ d'une fonction $f$ de classe $C^2$. $\lambda$ est la plus petite valeur propre de $H_f(\mathbf{a})$.
+
+**On cherche.** Le signe de $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ quand $\mathbf{h}$ est petit.
+
+**Raisonnement.** Raisonnement par disjonction de cas, selon le signe des valeurs propres.
+
+:::: calcul Encadrer le terme de degré 2
+- [3] Dans la base propre, chaque valeur propre est au moins égale à $\lambda$ :
+
+  $$\mathbf{h}^{T} H_f\,\mathbf{h} \geq \lambda\,\lVert \mathbf{h} \rVert^2$$
+
+- [4] On remplace dans la formule de Taylor, où $\varepsilon(\mathbf{h})$ tend vers 0 :
+
+  $$f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a}) \geq \left(\frac{\lambda}{2} + \varepsilon(\mathbf{h})\right) \lVert \mathbf{h} \rVert^2$$
+
+- [1] Si $\lambda > 0$, la parenthèse est positive pour $\mathbf{h}$ assez petit et non nul : $\mathbf{a}$ est un minimum local strict.
+
+::::
+
+**Les autres cas.** Si toutes les valeurs propres sont négatives, on applique ce résultat à $-f$ : c'est un maximum. Si deux valeurs propres sont de signes opposés, $f$ monte selon un vecteur propre et descend selon l'autre : c'est un col.
+
+**Conclusion.** Seuls les signes des valeurs propres comptent, quelle que soit leur unité.
+
+**Source.** [*Extremums*, Exo7, Arnaud Bodin, théorème 7](https://exo7.emath.fr/cours/ch_extrem.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -409,6 +579,8 @@ Chaque fonction vaut 1 à son nœud et 0 aux autres : $N_i(\xi_j) = \delta_{ij}$
 
 **Conclusion.** Pour tout $\xi$ de $[0 \,;\, 1]$, $\sum_{i} N_i(\xi) = 1$ : si tous les nœuds se déplacent de la même quantité $c$, alors $u(\xi) = c$ partout dans l'élément.
 
+**Source.** [*Éléments finis de Lagrange*, Raphaèle Herbin, Aix-Marseille Université, chapitre 4, première définition : un polynôme fixé par ses valeurs aux nœuds](https://www.i2m.univ-amu.fr/perso/raphaele.herbin/TELE/M1/chap4.pdf)
+
 :::
 
 **Ce que cela représente.**
@@ -430,6 +602,36 @@ $$v(\xi) = H_1(\xi)\,v_1 + H_2(\xi)\,\theta_1 + H_3(\xi)\,v_2 + H_4(\xi)\,\theta
 Les quatre **polynômes d'Hermite** cubiques valent :
 
 $$H_1 = 1 - 3\xi^2 + 2\xi^3 \qquad H_2 = \ell\,(\xi - 2\xi^2 + \xi^3) \qquad H_3 = 3\xi^2 - 2\xi^3 \qquad H_4 = \ell\,(-\xi^2 + \xi^3)$$
+
+::: demonstration D'où viennent les quatre polynômes
+
+**Données.** Un polynôme $v(\xi) = a + b\,\xi + c\,\xi^2 + d\,\xi^3$ et les quatre valeurs nodales $v_1$, $\theta_1$, $v_2$, $\theta_2$. Comme $x = \ell\,\xi$, on a $\dfrac{dv}{d\xi} = \ell\,\theta$.
+
+**On cherche.** Les coefficients $a$, $b$, $c$, $d$.
+
+**Raisonnement.** Démonstration directe : on écrit les quatre conditions, puis on résout le système.
+
+:::: calcul Résoudre les quatre conditions
+- [3] Au nœud 1, en $\xi = 0$ : $a = v_1$ et $b = \ell\,\theta_1$.
+- [3] Au nœud 2, en $\xi = 1$ :
+
+  $$c + d = v_2 - v_1 - \ell\,\theta_1 \qquad 2c + 3d = \ell\,\theta_2 - \ell\,\theta_1$$
+
+- [4] On retire deux fois la première équation à la seconde, puis on en déduit $c$ :
+
+  $$d = 2v_1 - 2v_2 + \ell\,\theta_1 + \ell\,\theta_2 \qquad c = 3v_2 - 3v_1 - 2\ell\,\theta_1 - \ell\,\theta_2$$
+
+- [1] On regroupe selon $v_1$, $\theta_1$, $v_2$ et $\theta_2$. Le facteur de $v_1$, par exemple, est :
+
+  $$H_1 = 1 - 3\xi^2 + 2\xi^3$$
+
+::::
+
+**Conclusion.** Les trois autres facteurs donnent $H_2$, $H_3$ et $H_4$. $H_1$ et $H_3$ sont sans unité ; $H_2$ et $H_4$ sont des longueurs.
+
+**Source.** [*Projet EDP, TP2 : modèle de poutre*, Philippe Helluy, Université de Strasbourg, partie 1 (interpolation d'Hermite)](https://irma.math.unistra.fr/~helluy/edpp/edp-tp2.pdf)
+
+:::
 
 Le cours sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md) les note $N_1, \dots, N_4$ et les construit à partir de la RDM. Chacun tient une seule des quatre conditions nodales, comme le montre ce tableau, où $H' = \frac{dH}{dx} = \frac{1}{\ell}\,\frac{dH}{d\xi}$ :
 
@@ -488,7 +690,9 @@ Avec l'interpolation de Lagrange linéaire, $U$ devient une forme quadratique de
 
 ::::
 
-**Conclusion.** L'énergie de déformation de la barre est la forme quadratique $U = \frac{1}{2}\,\mathbf{u}^{T} K\,\mathbf{u} = \frac{E\,S}{2\,\ell}\,(u_2 - u_1)^2$, de matrice $K$ symétrique.
+**Conclusion.** L'énergie de déformation de la barre est la forme quadratique $U = \frac{1}{2}\,\mathbf{u}^{T} K\,\mathbf{u} = \frac{E\,S}{2\,\ell}\,(u_2 - u_1)^2$, de matrice $K$ symétrique. $K$ est en N/mm.
+
+**Source.** [*Méthodes numériques*, Christophe Besse, M1 Mécanique, Université de Toulouse, partie « Éléments finis P1 en dimension 1 » : la même matrice, pour une rigidité égale à 1](https://www.math.univ-toulouse.fr/~cbesse/mesassets/teaching/M1Meca/ef_m1meca.pdf)
 
 :::
 
@@ -506,7 +710,9 @@ Les ouvrages notent souvent cette matrice $\frac{E\,A}{L}$, avec $A$ l'aire de l
 
 Sous des charges nodales $\mathbf{F}$, l'équilibre rend minimale l'**énergie potentielle totale** $\Pi(\mathbf{u}) = \frac{1}{2}\,\mathbf{u}^{T} K\,\mathbf{u} - \mathbf{F}^{T} \mathbf{u}$. Pour $K$ symétrique, son gradient vaut $K\,\mathbf{u} - \mathbf{F}$, et sa hessienne est $K$. Le point critique vérifie donc $K\,\mathbf{u} = \mathbf{F}$ ; c'est un minimum unique quand $K$ réduite est définie positive.
 
-| Symbole | Signification | Exemple GMP |
+## Tableau des symboles
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\mathbb{R}_k[x, y]$ | polynômes de deux variables de degré total au plus $k$ | 6 coefficients pour un triangle à 6 nœuds |
 | $H_f$ | matrice hessienne des dérivées secondes | nature d'un équilibre |
@@ -595,15 +801,12 @@ LENGTH = 400.0        # mm, each segment
 RADIUS_1 = 10.0       # mm, upper segment, diameter 20 mm
 RADIUS_2 = 8.0        # mm, lower segment, diameter 16 mm
 
-
 def fr(value, digits=4):
     return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
 
 def sci(value):
     mantissa, exponent = f"{value:.3e}".split("e")
     return f"{mantissa.replace('.', ',')} × 10^{int(exponent)}"
-
 
 k1 = E_MOD * math.pi * RADIUS_1 ** 2 / LENGTH
 k2 = E_MOD * math.pi * RADIUS_2 ** 2 / LENGTH
@@ -623,8 +826,11 @@ energy = 0.5 * k1 * u2 ** 2 + 0.5 * k2 * (u3 - u2) ** 2 - LOAD * u3
 print(f"k1 = {fr(k1, 0)} N/mm, k2 = {fr(k2, 0)} N/mm")
 print(f"u2 = {fr(u2)} mm, u3 = {fr(u3)} mm")
 print(f"Δ1 = {fr(minor_1, 0)} N/mm, Δ2 = {sci(minor_2)} N²/mm²")
-print(f"valeurs propres : {fr(trace / 2 - root, 0)} et {fr(trace / 2 + root, 0)} N/mm")
-print(f"énergie au minimum : {fr(energy, 1)} N·mm ; -F u3 / 2 = {fr(-0.5 * LOAD * u3, 1)} N·mm")
+low, high = trace / 2 - root, trace / 2 + root
+print(f"valeurs propres : {fr(low, 0)} et {fr(high, 0)} N/mm")
+half_work = -0.5 * LOAD * u3
+print(f"énergie au minimum : {fr(energy, 1)} N·mm")
+print(f"contrôle, -F u3 / 2 : {fr(half_work, 1)} N·mm")
 ```
 
 ![Exemple travaillé : la tige de suspension étagée vue comme deux ressorts. 1. Tige fixée au plafond (nœud 1), tronçon Ø 20 mm de 400 mm (ressort k₁ ≈ 164 934 N/mm), nœud 2, tronçon Ø 16 mm de 400 mm (ressort k₂ ≈ 105 558 N/mm), nœud 3, charge F = 4 905 N vers le bas ; déplacements u₂ et u₃ comptés vers le bas. 2. Lignes de niveau de l'énergie potentielle Π(u₂, u₃) = −150, −100, −50 et 0 N·mm : ellipses centrées au minimum M ≈ (0,0297 ; 0,0762), où Π ≈ −186,9 N·mm ; le niveau 0 passe par l'origine O ; axes propres de la hessienne en pointillés](img/pfq-ressorts.svg)
@@ -639,11 +845,35 @@ print(f"énergie au minimum : {fr(energy, 1)} N·mm ; -F u3 / 2 = {fr(-0.5 * LOA
 
 # Pièges classiques
 
-> **Piège classique** : recopier le coefficient du terme croisé dans la matrice. Pour $q = 5x^2 + 4xy + 2y^2$, la matrice est $\begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix}$, pas $\begin{pmatrix} 5 & 4 \\ 4 & 2 \end{pmatrix}$. La seconde a un déterminant $10 - 16 = -6 < 0$ et ferait conclure, à tort, à une selle.
+> **Piège classique** : recopier le coefficient du terme croisé dans la matrice.
+>
+> - **Copie fautive.** « $q = 5x^2 + 4xy + 2y^2$, donc $A = \begin{pmatrix} 5 & 4 \\ 4 & 2 \end{pmatrix}$. »
+> - **Diagnostic.** Cette matrice donne $8xy$ au lieu de $4xy$. Son déterminant $-6$ ferait croire à une selle.
+> - **Correction.** On partage 4 en deux moitiés : $A = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix}$, de déterminant 6.
 
-> **Piège n°2** : croire que « définie négative » demande tous les mineurs négatifs. Pour $-x^2 - y^2$, $\Delta_1 = -1$ mais $\Delta_2 = (-1) \times (-1) = 1 > 0$. Une matrice est définie négative quand les mineurs alternent de signe, en commençant par $\Delta_1 < 0$.
+> **Piège n°2** : croire que « définie négative » demande tous les mineurs négatifs.
+>
+> - **Copie fautive.** « Pour $-x^2 - y^2$, $\Delta_2 = 1 > 0$, donc la forme n'est pas définie négative. »
+> - **Diagnostic.** $-x^2 - y^2$ est négative partout, sauf en $(0, 0)$.
+> - **Correction.** Les mineurs doivent alterner de signe, en commençant par $\Delta_1 < 0$. Ici, $-1$ puis $1$ : c'est bien le cas.
 
-> **Piège n°3** : résoudre $K\,\mathbf{u} = \mathbf{F}$ avant d'imposer les appuis. La matrice d'une barre libre a un déterminant nul, car la translation $u_1 = u_2$ ne coûte rien : le système n'a pas de solution unique. On bloque d'abord les nœuds tenus, puis on vérifie que $K$ réduite est définie positive.
+> **Piège n°3** : résoudre $K\,\mathbf{u} = \mathbf{F}$ avant d'imposer les appuis.
+>
+> - **Copie fautive.** « J'inverse la matrice de la barre libre pour trouver $u_1$ et $u_2$. »
+> - **Diagnostic.** Son déterminant est nul : la translation $u_1 = u_2$ ne coûte aucune énergie.
+> - **Correction.** On bloque d'abord les nœuds tenus. On vérifie ensuite que $K$ réduite est définie positive.
+
+> **Piège n°4** : s'arrêter au premier mineur.
+>
+> - **Copie fautive.** « $q = x^2 + 4xy + y^2$ a $\Delta_1 = 1 > 0$ : c'est un bol. »
+> - **Diagnostic.** $q(1, -1) = 1 - 4 + 1 = -2$ est négatif.
+> - **Correction.** On calcule aussi $\Delta_2 = 1 - 4 = -3 < 0$ : c'est une selle.
+
+> **Piège n°5** : oublier la longueur dans les pentes d'Hermite.
+>
+> - **Copie fautive.** « $H_2 = \xi - 2\xi^2 + \xi^3$. »
+> - **Diagnostic.** $H_2\,\theta_1$ serait alors un angle, alors que $v$ est une longueur.
+> - **Correction.** $H_2 = \ell\,(\xi - 2\xi^2 + \xi^3)$. On contrôle toujours les unités.
 
 # Exercices corrigés
 
@@ -667,34 +897,27 @@ Soit la forme quadratique $q(x, y) = 3x^2 + 2xy + 2y^2$.
 
 ::: demonstration
 
-**Données.** $q(x, y) = 3x^2 + 2xy + 2y^2$, forme quadratique de $\mathbb{R}^2$.
+**Données.** $q(x, y) = a\,x^2 + \beta\,xy + c\,y^2$, avec $a = 3$, $\beta = 2$ et $c = 2$.
 
-**On cherche.** Sa matrice symétrique, ses deux mineurs principaux dominants et le signe de $q$.
+**On cherche.** Sa matrice symétrique, ses deux mineurs et le signe de $q$.
 
-**Raisonnement.** Démonstration directe : on identifie les coefficients de $a\,x^2 + 2b\,xy + c\,y^2$, puis on applique le critère de Sylvester.
+**Raisonnement.** Démonstration directe : on identifie les coefficients, puis on applique le critère de Sylvester.
 
-**Étape 1, identifier les coefficients.**
+:::: calcul La matrice et ses mineurs
+- [3] Le terme croisé se partage en deux moitiés égales :
 
-:::: calcul Matrice de la forme
-- [3] On compare $3x^2 + 2xy + 2y^2$ à $a\,x^2 + 2b\,xy + c\,y^2$, terme à terme.
-- [4] Les carrés donnent $a = 3$ et $c = 2$ ; le terme croisé donne $2b = 2$, donc $b = 1$.
-- [1] La matrice symétrique porte $a$ et $c$ sur la diagonale, $b$ hors diagonale :
+  $$A = \begin{pmatrix} a & \beta/2 \\ \beta/2 & c \end{pmatrix}$$
 
-  $$A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$$
+- [4] Le premier mineur est le coin en haut à gauche : $\Delta_1 = a$.
+- [1] Le second est le déterminant :
+
+  $$\Delta_2 = a\,c - \frac{\beta^2}{4}$$
 
 ::::
 
-**Étape 2, les mineurs.** Le premier mineur est le coin en haut à gauche, le second le déterminant :
+**Application numérique.** $\Delta_1 = 3$ et $\Delta_2 = 3 \times 2 - 4/4 = 5$. De plus, $q(1, -1) = 3$ et $q(-1, 2) = 7$.
 
-$$\Delta_1 = 3 \qquad \Delta_2 = 3 \times 2 - 1 \times 1 = 5$$
-
-**Étape 3, conclure.** Les deux mineurs sont strictement positifs : d'après le critère de Sylvester, $A$ est définie positive, donc $q(\mathbf{x}) > 0$ pour tout $\mathbf{x} \neq \mathbf{0}$.
-
-**Étape 4, vérifier sur deux points.** On remplace dans $q$ :
-
-$$q(1, -1) = 3 - 2 + 2 = 3 \qquad q(-1, 2) = 3 - 4 + 8 = 7$$
-
-**Conclusion.** $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$, $\Delta_1 = 3$ et $\Delta_2 = 5$ : la forme $q$ est définie positive, et les valeurs $q(1, -1) = 3$ et $q(-1, 2) = 7$ le confirment.
+**Conclusion.** Les deux mineurs sont strictement positifs : $q$ est définie positive. Les deux valeurs calculées, positives, vont dans le même sens. Ces nombres sont sans unité.
 
 :::
 
@@ -703,10 +926,8 @@ COEF_X2 = 3      # coefficient of x²
 COEF_XY = 2      # coefficient of xy
 COEF_Y2 = 2      # coefficient of y²
 
-
 def q(x, y):
     return COEF_X2 * x ** 2 + COEF_XY * x * y + COEF_Y2 * y ** 2
-
 
 half_cross = COEF_XY / 2
 matrix = [[COEF_X2, half_cross], [half_cross, COEF_Y2]]
@@ -715,7 +936,8 @@ minor_2 = matrix[0][0] * matrix[1][1] - matrix[0][1] * matrix[1][0]
 for row in matrix:
     print("A :", "  ".join(f"{value:g}" for value in row))
 print(f"Δ1 = {minor_1:g} ; Δ2 = {minor_2:g}")
-print("définie positive" if minor_1 > 0 and minor_2 > 0 else "pas définie positive")
+positive = minor_1 > 0 and minor_2 > 0
+print("définie positive" if positive else "pas définie positive")
 for point in [(1, -1), (-1, 2)]:
     print(f"q{point} = {q(*point):g}")
 ```
@@ -797,16 +1019,13 @@ Or $-18 < -2$ : le minimum local n'est pas global.
 def f(x, y):
     return x ** 3 - 3 * x + y ** 2
 
-
 def hessian(x, y):
     return [[6 * x, 0.0], [0.0, 2.0]]
-
 
 def leading_minors(h):
     minor_1 = h[0][0]
     minor_2 = h[0][0] * h[1][1] - h[0][1] * h[1][0]
     return minor_1, minor_2
-
 
 def nature(h):
     minor_1, minor_2 = leading_minors(h)
@@ -818,11 +1037,11 @@ def nature(h):
         return "maximum local"
     return "on ne peut pas conclure"
 
-
 for point in [(1, 0), (-1, 0)]:
     h = hessian(*point)
     minor_1, minor_2 = leading_minors(h)
-    print(f"{point} : Δ1 = {minor_1:g}, Δ2 = {minor_2:g}, {nature(h)}, f = {f(*point):g}")
+    print(f"{point} : Δ1 = {minor_1:g}, Δ2 = {minor_2:g}")
+    print(f"  {nature(h)}, f = {f(*point):g}")
 print(f"f(-3, 0) = {f(-3, 0):g}")
 ```
 
@@ -853,42 +1072,33 @@ Soit $q(x, y) = x^2 + 4xy + y^2$.
 
 ::: demonstration
 
-**Données.** $q(x, y) = x^2 + 4xy + y^2$, de matrice $A = \begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$.
+**Données.** $q(x, y) = a\,x^2 + 2b\,xy + a\,y^2$, avec $a = 1$ et $b = 2$.
 
 **On cherche.** Les mineurs, les éléments propres, la forme réduite et la signature de $q$.
 
-**Raisonnement.** Démonstration directe : critère de Sylvester, puis théorème spectral, puis vérification de la forme réduite par développement.
+**Raisonnement.** Démonstration directe : critère de Sylvester, puis théorème spectral.
 
-**Étape 1, Sylvester.** On calcule les deux mineurs principaux dominants :
+:::: calcul Valeurs et vecteurs propres
+- [3] Les deux mineurs sont $\Delta_1 = a$ et $\Delta_2 = a^2 - b^2$. Le polynôme caractéristique est :
 
-$$\Delta_1 = 1 \qquad \Delta_2 = 1 \times 1 - 2 \times 2 = -3$$
+  $$\det(A - \lambda I) = (a - \lambda)^2 - b^2$$
 
-Le second est strictement négatif, donc $A$ n'est pas définie positive. Comme $\Delta_2 = \lambda_1\,\lambda_2 < 0$, les valeurs propres sont de signes opposés.
-
-**Étape 2, éléments propres.**
-
-:::: calcul Valeurs et vecteurs propres de A
-- [3] Polynôme caractéristique : $\det(A - \lambda I) = (1 - \lambda)^2 - 4$.
-- [4] On développe : $\lambda^2 - 2\lambda + 1 - 4 = \lambda^2 - 2\lambda - 3$, de discriminant $4 + 12 = 16$.
-- [3] Racines : $\lambda = \frac{2 \pm 4}{2}$, soit $\lambda_1 = 3$ et $\lambda_2 = -1$.
-- [4] Pour $\lambda_1 = 3$, la ligne $-2x + 2y = 0$ donne $(1, 1)$ ; pour $\lambda_2 = -1$, la ligne $2x + 2y = 0$ donne $(1, -1)$. Chacun a pour norme $\sqrt{2}$.
-- [1] Vecteurs propres unitaires :
+- [4] Il est nul pour $a - \lambda = \pm b$, donc $\lambda_1 = a + b$ et $\lambda_2 = a - b$.
+- [4] La première ligne de $A - \lambda I$ donne $y = x$ pour $\lambda_1$, et $y = -x$ pour $\lambda_2$. On divise par la norme $\sqrt{2}$ :
 
   $$\mathbf{u}_1 = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 1 \end{pmatrix} \qquad \mathbf{u}_2 = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ -1 \end{pmatrix}$$
 
+- [1] Avec $X = \dfrac{x + y}{\sqrt{2}}$ et $Y = \dfrac{x - y}{\sqrt{2}}$, la forme réduite est :
+
+  $$q(x, y) = (a + b)\,X^2 + (a - b)\,Y^2$$
+
 ::::
 
-**Étape 3, la forme réduite.** On pose $X = (x + y)/\sqrt{2}$ et $Y = (x - y)/\sqrt{2}$, puis on développe $3X^2 - Y^2$ :
+**Application numérique.** $\Delta_1 = 1$, $\Delta_2 = 1 - 4 = -3$, $\lambda_1 = 3$ et $\lambda_2 = -1$. Donc $q = 3X^2 - Y^2$.
 
-$$3X^2 - Y^2 = \frac{3\,(x^2 + 2xy + y^2) - (x^2 - 2xy + y^2)}{2}$$
+**Les lignes de niveau.** Le niveau 0 donne $Y = \pm\sqrt{3}\,X$ : deux droites. Pour $c \neq 0$, $3X^2 - Y^2 = c$ est l'équation d'une hyperbole.
 
-On regroupe les termes du numérateur :
-
-$$3X^2 - Y^2 = \frac{2x^2 + 8xy + 2y^2}{2} = x^2 + 4xy + y^2$$
-
-**Étape 4, les lignes de niveau.** Le niveau 0 donne $3X^2 = Y^2$, soit $Y = \pm\sqrt{3}\,X$ : deux droites. Pour $c \neq 0$, l'équation $3X^2 - Y^2 = c$ est celle d'une hyperbole.
-
-**Conclusion.** $q(x, y) = 3X^2 - Y^2$, de signature $(1, 1)$ : la forme est non définie, et ses lignes de niveau sont des hyperboles d'axes $\mathbf{u}_1$ et $\mathbf{u}_2$.
+**Conclusion.** La signature est $(1, 1)$ : la forme est non définie. Ses lignes de niveau sont des hyperboles d'axes $\mathbf{u}_1$ et $\mathbf{u}_2$. L'énoncé ne donne pas d'unité.
 
 :::
 
@@ -910,7 +1120,8 @@ for x, y in [(1, 0), (1, -1), (0.3, 1.7)]:
     big_x = (x + y) / math.sqrt(2)
     big_y = (x - y) / math.sqrt(2)
     reduced = lambda_1 * big_x ** 2 + lambda_2 * big_y ** 2
-    print(f"q({x:g} ; {y:g}) = {round(q, 6):g}, forme réduite : {round(reduced, 6):g}".replace(".", ","))
+    text = f"q({x:g} ; {y:g}) = {q:.2f}, forme réduite : {reduced:.2f}"
+    print(text.replace(".", ","))
 ```
 
 ![Exercice 3 : q(x, y) = x² + 4xy + y², matrice de valeurs propres 3 et −1. 1. Lignes de niveau q = 1 et 4 (orange) et q = −1 et −4 (bleu) : des hyperboles d'axes portés par u₁ = (1 ; 1)/√2 (valeur propre 3) et u₂ = (1 ; −1)/√2 (valeur propre −1) ; tirets gris : le niveau 0, droites y = (−2 ± √3)x. 2. Dans la base propre, q = 3X² − Y² : sommets en X = ±1/√3 ≈ ±0,58 pour q = 1 et Y = ±1 pour q = −1](img/pfq-ex2.svg)
@@ -991,18 +1202,15 @@ $$\frac{H_2}{\ell}\left(\frac{1}{3}\right) = \frac{1}{3} - \frac{2}{9} + \frac{1
 ```python run
 from fractions import Fraction
 
-
 def hermite(xi):
     """Shape functions divided by ℓ for H2 and H4 (ℓ = 1)."""
     return [1 - 3 * xi ** 2 + 2 * xi ** 3, xi - 2 * xi ** 2 + xi ** 3,
             3 * xi ** 2 - 2 * xi ** 3, -xi ** 2 + xi ** 3]
 
-
 def slopes(xi):
     """Derivatives with respect to ξ; with ℓ = 1, H' = dH/dξ."""
     return [-6 * xi + 6 * xi ** 2, 1 - 4 * xi + 3 * xi ** 2,
             6 * xi - 6 * xi ** 2, -2 * xi + 3 * xi ** 2]
-
 
 for xi in (Fraction(0), Fraction(1)):
     values = [str(v) for v in hermite(xi)]
@@ -1046,56 +1254,44 @@ $$q_a(x, y, z) = x^2 + y^2 + z^2 + 2a\,xy + 2a\,yz$$
 
 ::: demonstration
 
-**Données.** $q_a(x, y, z) = x^2 + y^2 + z^2 + 2a\,xy + 2a\,yz$, avec $a$ réel.
+**Données.** $q_a(x, y, z) = x^2 + y^2 + z^2 + 2a\,xy + 2a\,yz$, avec $a$ réel sans dimension.
 
-**On cherche.** La matrice $A_a$, ses mineurs, la condition sur $a$ pour que $q_a$ soit définie positive, ses valeurs propres, et un vecteur isotrope pour $a = \sqrt{2}/2$.
+**On cherche.** Les mineurs de $A_a$, la condition pour que $q_a$ soit définie positive, les valeurs propres, et un vecteur où $q_a$ s'annule.
 
-**Raisonnement.** Démonstration directe : critère de Sylvester sur les trois mineurs, puis factorisation du polynôme caractéristique ; un produit matriciel donne le vecteur cherché.
+**Raisonnement.** Démonstration directe : critère de Sylvester, puis polynôme caractéristique.
 
-**Étape 1, la matrice.** Les carrés $x^2$, $y^2$, $z^2$ donnent la diagonale de 1. Le terme $2a\,xy$ place $a$ en positions $(1, 2)$ et $(2, 1)$, le terme $2a\,yz$ en $(2, 3)$ et $(3, 2)$. Il n'y a pas de terme en $xz$ : les coins valent 0.
+:::: calcul Les trois mineurs
+- [3] Les deux premiers se lisent sur la matrice :
 
-**Étape 2, les mineurs.**
+  $$\Delta_1 = 1 \qquad \Delta_2 = 1 - a^2$$
 
-:::: calcul Mineurs principaux dominants
-- [3] Le premier mineur est le coefficient en haut à gauche : $\Delta_1 = 1$.
-- [3] Le deuxième est le déterminant du bloc $2 \times 2$ : $\Delta_2 = 1 \times 1 - a \times a = 1 - a^2$.
-- [4] On développe $\det A_a$ selon la première ligne ; le troisième terme est nul car le coin vaut 0 :
+- [4] On développe le troisième selon la première ligne. Le dernier terme est nul, car le coin vaut 0 :
 
-  $$\Delta_3 = 1 \times (1 - a^2) - a \times (a - 0) + 0 = 1 - 2a^2$$
+  $$\Delta_3 = 1 \times (1 - a^2) - a \times a = 1 - 2a^2$$
 
-- [1] Les trois mineurs :
+- [1] Si $2a^2 < 1$, alors $a^2 < 1$ aussi. La forme est donc définie positive si et seulement si :
 
-  $$\Delta_1 = 1 \qquad \Delta_2 = 1 - a^2 \qquad \Delta_3 = 1 - 2a^2$$
+  $$|a| < \frac{\sqrt{2}}{2}$$
 
 ::::
 
-**Étape 3, la condition sur $a$.** D'après le critère de Sylvester, $q_a$ est définie positive si et seulement si $\Delta_1$, $\Delta_2$ et $\Delta_3$ sont strictement positifs. $\Delta_1 = 1$ l'est toujours. Si $2a^2 < 1$, alors $a^2 < 1$ : la condition sur $\Delta_3$ suffit, et elle s'écrit $2a^2 < 1$, soit :
+:::: calcul Les valeurs propres
+- [3] On pose $\mu = 1 - \lambda$ et on développe selon la première ligne :
 
-$$|a| < \frac{\sqrt{2}}{2} \approx 0{,}707$$
+  $$\det(A_a - \lambda I) = \mu\,(\mu^2 - a^2) - a^2\,\mu = \mu\,(\mu^2 - 2a^2)$$
 
-**Étape 4, les valeurs propres.**
-
-:::: calcul Polynôme caractéristique
-- [3] On développe $\det(A_a - \lambda I)$ selon la première ligne, en posant $\mu = 1 - \lambda$ :
-
-  $$\det(A_a - \lambda I) = \mu\,(\mu^2 - a^2) - a \times a\,\mu = \mu\,(\mu^2 - 2a^2)$$
-
-- [4] Ce produit est nul pour $\mu = 0$ ou $\mu^2 = 2a^2$, c'est-à-dire $\mu = \pm a\sqrt{2}$.
-- [1] Les trois valeurs propres :
+- [4] Ce produit est nul pour $\mu = 0$ ou $\mu = \pm a\sqrt{2}$.
+- [1] On revient à $\lambda = 1 - \mu$ :
 
   $$\lambda = 1 \qquad \lambda = 1 - a\sqrt{2} \qquad \lambda = 1 + a\sqrt{2}$$
 
 ::::
 
-Pour $a \geq 0$, la plus petite est $1 - a\sqrt{2}$ : elle est positive exactement quand $a < \sqrt{2}/2$, ce qui confirme l'étape 3.
+**À la limite.** Pour $a = \sqrt{2}/2$, on a $a\sqrt{2} = 1$ et $2a = \sqrt{2}$. Avec $\mathbf{v} = (1 \,;\, -\sqrt{2} \,;\, 1)$ :
 
-**Étape 5, le vecteur isotrope.** Pour $a = \sqrt{2}/2$, on calcule $A_a\,\mathbf{v}$ avec $\mathbf{v} = (1 \,;\, -\sqrt{2} \,;\, 1)$. Chaque ligne donne zéro, car $a\sqrt{2} = 1$ :
+$$A_a\,\mathbf{v} = \begin{pmatrix} 1 - a\sqrt{2} \\ 2a - \sqrt{2} \\ 1 - a\sqrt{2} \end{pmatrix} = \mathbf{0}$$
 
-$$A_a\,\mathbf{v} = \begin{pmatrix} 1 - a\sqrt{2} \\ a - \sqrt{2} + a \\ -a\sqrt{2} + 1 \end{pmatrix} = \mathbf{0}$$
-
-On en déduit $q_a(\mathbf{v}) = \mathbf{v}^{T} A_a\,\mathbf{v} = 0$ avec $\mathbf{v} \neq \mathbf{0}$ : à cette valeur de $a$, la forme n'est plus définie positive.
-
-**Conclusion.** $\Delta_1 = 1$, $\Delta_2 = 1 - a^2$, $\Delta_3 = 1 - 2a^2$ : $q_a$ est définie positive si et seulement si $|a| < \sqrt{2}/2 \approx 0{,}707$. Les valeurs propres valent $1$ et $1 \pm a\sqrt{2}$, et pour $a = \sqrt{2}/2$, $q_a(1, -\sqrt{2}, 1) = 0$.
+**Conclusion.** $q_a$ est définie positive si et seulement si $|a| < \sqrt{2}/2 \approx 0{,}707$. À la limite, $q_a(\mathbf{v}) = 0$ pour un vecteur non nul : la forme n'est plus définie positive.
 
 :::
 
@@ -1105,25 +1301,20 @@ import math
 COUPLINGS = [0.0, 0.5, math.sqrt(2) / 2, 0.8]
 TOLERANCE = 1e-12        # a minor below this counts as zero
 
-
 def fr(value):
     rounded = round(value, 3) + 0.0      # + 0.0 turns -0.0 into 0.0
     return f"{rounded:.3f}".replace(".", ",")
 
-
 def matrix(a):
     return [[1.0, a, 0.0], [a, 1.0, a], [0.0, a, 1.0]]
 
-
 def det2(m):
     return m[0][0] * m[1][1] - m[0][1] * m[1][0]
-
 
 def det3(m):
     return (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
             - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
             + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
-
 
 for a in COUPLINGS:
     m = matrix(a)
@@ -1131,13 +1322,16 @@ for a in COUPLINGS:
     smallest = 1 - abs(a) * math.sqrt(2)
     positive = all(value > TOLERANCE for value in minors)
     verdict = "définie positive" if positive else "pas définie positive"
-    print(f"a = {fr(a)} : Δ1 = {fr(minors[0])} ; Δ2 = {fr(minors[1])} ; Δ3 = {fr(minors[2])} ; λ min = {fr(smallest)} ; {verdict}")
+    print(f"a = {fr(a)} : {verdict}")
+    print("  mineurs :", " ; ".join(fr(minor) for minor in minors))
+    print(f"  λ min = {fr(smallest)}")
 
 a = math.sqrt(2) / 2
 v = [1.0, -math.sqrt(2), 1.0]
 image = [sum(row[j] * v[j] for j in range(3)) for row in matrix(a)]
 value = sum(v[i] * image[i] for i in range(3))
-print("A v =", " ; ".join(fr(component) for component in image), "; q(v) =", fr(value))
+print("A v =", " ; ".join(fr(component) for component in image))
+print("q(v) =", fr(value))
 ```
 
 ![Exercice 5 : pour la matrice de q_a, mineurs Δ₂ = 1 − a² (bleu) et Δ₃ = 1 − 2a² (orange), et plus petite valeur propre 1 − √2 |a| (violet, tirets), pour a de −1 à 1 ; Δ₃ et la valeur propre s'annulent en a = ±√2/2 ≈ ±0,707 : q_a est définie positive pour |a| < 0,707 (bande verte)](img/pfq-couplage.svg)
@@ -1153,7 +1347,9 @@ print("A v =", " ; ".join(fr(component) for component in image), "; q(v) =", fr(
 
 **Difficulté : 4/5**
 
-**Énoncé.** On reprend l'exemple travaillé du cours sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md). Le bras de la potence d'atelier est une console IPE 180 de $L = 2$ m, encastrée en A en haut du poteau, supposé rigide. Le palan exerce $F = 4\,905$ N vers le bas au bout B.
+Quand vous vous suspendez au bout d'une branche, elle plie. Le bras d'une potence plie aussi, beaucoup moins, et le calcul doit dire de combien.
+
+On reprend l'exemple travaillé du cours sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md). Le bras de la potence d'atelier est une console IPE 180 de $L = 2$ m, encastrée en A en haut du poteau, supposé rigide. Le palan exerce $F = 4\,905$ N vers le bas au bout B.
 
 On donne $I_{Gz} = 1\,317$ cm⁴ et $E = 210\,000$ MPa, donc $E\,I_{Gz} = 2{,}7657 \times 10^{12}$ N·mm². On modélise le bras par un seul élément de poutre, de matrice :
 
@@ -1182,67 +1378,46 @@ $$K_e = \frac{E\,I_{Gz}}{L^3} \begin{pmatrix} 12 & 6L & -12 & 6L \\ 6L & 4L^2 & 
 
    $$U = \frac{F^2}{6k} \approx 11\,599 \text{ N·mm} \qquad v\left(\frac{L}{2}\right) = \frac{v_2}{2} - \frac{L}{8}\,\theta_2 \approx -1{,}48 \text{ mm}$$
 
-
 ::: demonstration
 
-**Données.** $k = E\,I_{Gz}/L^3 = 2{,}7657 \times 10^{12}/2\,000^3 \approx 345{,}71$ N/mm ; $L = 2\,000$ mm ; $F = 4\,905$ N ; $v_1 = \theta_1 = 0$.
+**Données.** $k = \dfrac{E\,I_{Gz}}{L^3}$, avec $E\,I_{Gz} = 2{,}7657 \times 10^{12}$ N·mm², $L = 2\,000$ mm, $F = 4\,905$ N et $v_1 = \theta_1 = 0$.
 
-**On cherche.** La singularité de $K_e$, le caractère défini positif de $K_r$, puis $v_2$, $\theta_2$, $U$ et la flèche à mi-longueur.
+**On cherche.** Pourquoi $K_e$ n'est pas inversible, le signe de $K_r$, puis $v_2$, $\theta_2$, $U$ et la flèche à mi-longueur.
 
-**Raisonnement.** Démonstration directe : produit matriciel, critère de Sylvester, résolution par substitution, puis évaluation de la forme quadratique et des polynômes d'Hermite.
+**Raisonnement.** Démonstration directe : produit matriciel, critère de Sylvester, puis résolution par substitution.
 
-**Étape 1, la translation d'ensemble.** Le produit $K_e\,\mathbf{t}$ est la somme des colonnes 1 et 3 de $K_e$ :
+**La translation d'ensemble.** $K_e\,\mathbf{t}$ est la somme des colonnes 1 et 3 de $K_e$, qui sont opposées. Donc $K_e\,\mathbf{t} = \mathbf{0}$ avec $\mathbf{t}$ non nul : $K_e$ n'est pas inversible.
 
-$$K_e\,\mathbf{t} = k \begin{pmatrix} 12 - 12 \\ 6L - 6L \\ -12 + 12 \\ 6L - 6L \end{pmatrix} = \mathbf{0}$$
+:::: calcul Mineurs, flèche et rotation
+- [3] Les mineurs de la matrice réduite sont strictement positifs :
 
-Un vecteur non nul a une image nulle, donc $\det K_e = 0$.
+  $$\Delta_1 = 12k \qquad \Delta_2 = k^2\,(48L^2 - 36L^2) = 12\,k^2 L^2$$
 
-**Étape 2, Sylvester sur $K_r$.**
+- [3] La seconde équation, $-6kL\,v_2 + 4kL^2\,\theta_2 = 0$, donne :
 
-:::: calcul Mineurs de la matrice réduite
-- [3] On supprime les lignes et colonnes de $v_1$ et $\theta_1$ ; il reste le bloc du nœud 2, de mineurs $\Delta_1 = 12k$ et $\Delta_2 = \det K_r$.
-- [4] Le déterminant se calcule terme à terme, $k$ étant en facteur dans chaque ligne :
+  $$\theta_2 = \frac{3\,v_2}{2L}$$
 
-  $$\Delta_2 = k^2\,(12 \times 4L^2 - 36L^2) = 12\,k^2 L^2$$
+- [4] On reporte dans la première, $12k\,v_2 - 6kL\,\theta_2 = -F$. Il reste $3k\,v_2 = -F$.
+- [1] On divise par $3k$ :
 
-- [4] Application numérique : $12 \times 345{,}71 \approx 4\,149$ et $12 \times 345{,}71^2 \times 2\,000^2 \approx 5{,}737 \times 10^{12}$.
-- [1] Les deux mineurs sont strictement positifs :
-
-  $$\Delta_1 \approx 4\,149 \text{ N/mm} > 0 \qquad \Delta_2 \approx 5{,}737 \times 10^{12} \text{ N}^2 > 0$$
+  $$v_2 = -\frac{F}{3k} = -\frac{F\,L^3}{3\,E\,I_{Gz}} \qquad \theta_2 = -\frac{F}{2kL} = -\frac{F\,L^2}{2\,E\,I_{Gz}}$$
 
 ::::
 
-**Étape 3, la résolution.**
+**L'énergie.** À l'équilibre, $K_r\,\mathbf{u} = (-F \,;\, 0)$. Donc :
 
-:::: calcul Flèche et rotation du bout
-- [3] La seconde équation, $-6kL\,v_2 + 4kL^2\,\theta_2 = 0$, se divise par $4kL^2$, non nul : $\theta_2 = \frac{3\,v_2}{2L}$.
-- [4] On reporte dans la première, $12k\,v_2 - 6kL\,\theta_2 = -F$ : $12k\,v_2 - 9k\,v_2 = 3k\,v_2 = -F$.
-- [3] On divise par $3k$, puis on remplace $k$ par $E\,I_{Gz}/L^3$ :
+$$U = \frac{1}{2}\,\mathbf{u}^{T} K_r\,\mathbf{u} = -\frac{1}{2}\,F\,v_2 = \frac{F^2}{6k}$$
 
-  $$v_2 = -\frac{F}{3k} = -\frac{F\,L^3}{3\,E\,I_{Gz}}$$
+**La flèche à mi-longueur.** En $\xi = \dfrac{1}{2}$, $H_3 = \dfrac{1}{2}$ et $H_4 = -\dfrac{L}{8}$. Donc $v = \dfrac{v_2}{2} - \dfrac{L\,\theta_2}{8}$.
 
-- [4] Application numérique : $v_2 \approx -4\,905/(3 \times 345{,}71)$ ; puis $\theta_2 = 3\,v_2/(2 \times 2\,000)$.
-- [1] Résultat :
+**Application numérique.** On remplace :
 
-  $$v_2 \approx -4{,}73 \text{ mm} \qquad \theta_2 \approx -3{,}55 \times 10^{-3} \text{ rad}$$
+- **Rigidité.** $k \approx 345{,}71$ N/mm, $\Delta_1 \approx 4\,149$ N/mm et $\Delta_2 \approx 5{,}737 \times 10^{12}$ N².
+- **Bout du bras.** $v_2 \approx -4\,905/(3 \times 345{,}71) \approx -4{,}73$ mm et $\theta_2 \approx -3{,}55 \times 10^{-3}$ rad.
+- **Énergie.** $U \approx 4\,905^2/(6 \times 345{,}71) \approx 11\,599$ N·mm.
+- **Milieu.** $v \approx -2{,}365 + 0{,}887 \approx -1{,}48$ mm.
 
-::::
-
-**Étape 4, l'énergie de déformation.** On pose $w = L\,\theta_2 = -\frac{F}{2k}$, et $v_2 = -\frac{F}{3k}$. La forme quadratique s'écrit :
-
-$$U = \frac{k}{2}\left(12\,v_2^2 - 12\,v_2\,w + 4\,w^2\right)$$
-
-On remplace $v_2$ et $w$ ; la parenthèse vaut $\left(\frac{4}{3} - 2 + 1\right) \frac{F^2}{k^2} = \frac{F^2}{3\,k^2}$, donc :
-
-$$U = \frac{F^2}{6k} \approx \frac{4\,905^2}{6 \times 345{,}71} \approx 11\,599 \text{ N·mm}$$
-
-C'est bien $\frac{1}{2}\,F\,|v_2| \approx \frac{1}{2} \times 4\,905 \times 4{,}729$ : le théorème de Clapeyron.
-
-**Étape 5, la flèche à mi-longueur.** En $\xi = 1/2$, $H_3 = \frac{3}{4} - \frac{2}{8} = \frac{1}{2}$ et $H_4 = L\left(-\frac{1}{4} + \frac{1}{8}\right) = -\frac{L}{8}$. On remplace :
-
-$$v\left(\frac{L}{2}\right) \approx \frac{1}{2} \times (-4{,}729) - \frac{2\,000}{8} \times (-3{,}547 \times 10^{-3}) \approx -1{,}48 \text{ mm}$$
-
-**Conclusion.** $K_e$ est singulière, mais $K_r$ est définie positive ($\Delta_1 \approx 4\,149$ N/mm, $\Delta_2 \approx 5{,}737 \times 10^{12}$ N²). La flèche du bout vaut $v_2 \approx -4{,}73$ mm, l'énergie $U \approx 11\,599$ N·mm et la flèche à mi-longueur $\approx -1{,}48$ mm.
+**Conclusion.** $K_r$ est définie positive : l'équilibre est unique et stable. Le bout descend de 4,73 mm et le milieu de 1,48 mm.
 
 :::
 
@@ -1252,15 +1427,12 @@ INERTIA = 1317e4         # mm⁴, IPE 180
 LENGTH = 2000.0          # mm, arm
 LOAD = 4905.0            # N, hoist at the tip
 
-
 def fr(value, digits=2):
     return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
 
 def sci(value):
     mantissa, exponent = f"{value:.3e}".split("e")
     return f"{mantissa.replace('.', ',')} × 10^{int(exponent)}"
-
 
 stiffness = E_MOD * INERTIA / LENGTH ** 3
 element = [[12, 6 * LENGTH, -12, 6 * LENGTH],
@@ -1268,7 +1440,8 @@ element = [[12, 6 * LENGTH, -12, 6 * LENGTH],
            [-12, -6 * LENGTH, 12, -6 * LENGTH],
            [6 * LENGTH, 2 * LENGTH ** 2, -6 * LENGTH, 4 * LENGTH ** 2]]
 rigid_shift = [1, 0, 1, 0]
-image = [stiffness * sum(row[j] * rigid_shift[j] for j in range(4)) for row in element]
+image = [stiffness * sum(a * t for a, t in zip(row, rigid_shift))
+         for row in element]
 print("K_e t =", " ; ".join(fr(value, 0) for value in image))
 # reduced matrix: node 2 block (v2, theta2)
 k11 = 12 * stiffness
@@ -1276,13 +1449,15 @@ k12 = -6 * stiffness * LENGTH
 k22 = 4 * stiffness * LENGTH ** 2
 minor_1 = k11
 minor_2 = k11 * k22 - k12 ** 2
-print(f"k = {fr(stiffness)} N/mm ; Δ1 = {fr(minor_1, 0)} N/mm ; Δ2 = {sci(minor_2)} N²")
+print(f"k = {fr(stiffness)} N/mm")
+print(f"Δ1 = {fr(minor_1, 0)} N/mm ; Δ2 = {sci(minor_2)} N²")
 # Cramer's rule, right-hand side (-F ; 0)
 v2 = -LOAD * k22 / minor_2
 theta2 = LOAD * k12 / minor_2
 print(f"v2 = {fr(v2)} mm ; θ2 = {fr(theta2 * 1000)} × 10^-3 rad")
 energy = 0.5 * (k11 * v2 ** 2 + 2 * k12 * v2 * theta2 + k22 * theta2 ** 2)
-print(f"U = ½ uᵀ K u = {fr(energy, 0)} N·mm ; ½ F |v2| = {fr(0.5 * LOAD * abs(v2), 0)} N·mm")
+print(f"U = ½ uᵀ K u = {fr(energy, 0)} N·mm")
+print(f"contrôle, ½ F |v2| = {fr(0.5 * LOAD * abs(v2), 0)} N·mm")
 mid = 0.5 * v2 - LENGTH / 8 * theta2
 print(f"flèche à mi-longueur : {fr(mid)} mm")
 ```
@@ -1297,13 +1472,15 @@ print(f"flèche à mi-longueur : {fr(mid)} mm")
 - **Panneau 2.** La déformée cubique d'Hermite passe par $\approx -1{,}48$ mm au milieu et $\approx -4{,}73$ mm au bout, les valeurs de la RDM.
 - **Interprétation.** Le critère de Sylvester garantit l'unicité avant tout calcul ; la flèche de ≈ 4,73 mm est ensuite le minimum d'un polynôme de degré 2.
 
-**Décision : le modèle à un élément est exact pour cette console chargée au bout, car la déformée de RDM est un polynôme de degré 3, que les polynômes d'Hermite contiennent. On peut s'y fier pour vérifier la flèche admissible du bras.**
+**Décision : on garde le modèle à un seul élément pour vérifier la flèche du bras. Il est exact ici, car la déformée d'une console chargée au bout est un polynôme de degré 3.**
 
 ## Exercice 7 — Le mât de levage flambe-t-il ? (exercice pivot : stabilité par la hessienne)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un mât de levage vertical est modélisé par deux tronçons rigides OB et BC de longueur $L = 500$ mm. Il est articulé au sol en O et au milieu en B. Chaque articulation est tenue par un ressort de torsion de raideur $k = 2 \times 10^{7}$ N·mm/rad. Une charge verticale $P = 10\,000$ N appuie en haut, en C.
+Appuyez sur le haut d'une règle en plastique posée debout. Elle reste droite, puis plie d'un coup sur le côté : elle flambe. Un mât trop chargé fait de même.
+
+Un mât de levage vertical est modélisé par deux tronçons rigides OB et BC de longueur $L = 500$ mm. Il est articulé au sol en O et au milieu en B. Chaque articulation est tenue par un ressort de torsion de raideur $k = 2 \times 10^{7}$ N·mm/rad. Une charge verticale $P = 10\,000$ N appuie en haut, en C.
 
 On repère une position voisine de la position droite par les angles $\theta_1$ et $\theta_2$ des tronçons avec la verticale. L'énergie potentielle vaut :
 
@@ -1327,72 +1504,47 @@ $$\Pi(\theta_1, \theta_2) = \frac{1}{2}\,k\,\theta_1^2 + \frac{1}{2}\,k\,(\theta
 
 ::: demonstration
 
-**Données.** $L = 500$ mm ; $k = 2 \times 10^{7}$ N·mm/rad ; $P = 10\,000$ N ; énergie $\Pi(\theta_1, \theta_2)$ de l'énoncé.
+**Données.** L'énergie $\Pi(\theta_1, \theta_2)$ de l'énoncé, avec $L = 500$ mm, $k = 2 \times 10^{7}$ N·mm/rad, $P = 10\,000$ N et un coefficient de sécurité demandé $s = 2$.
 
-**On cherche.** La hessienne $H$ de $\Pi$ en $(0, 0)$, son signe pour $P = 10\,000$ N, la charge critique, le mode, et la raideur qui donne un coefficient de sécurité de 2.
+**On cherche.** La hessienne $H$ en $(0, 0)$, son signe, la charge critique, le mode et la raideur minimale.
 
-**Raisonnement.** Démonstration directe : développement de Taylor à l'ordre 2, critère de Sylvester sur la hessienne, puis résolution d'une équation du second degré et d'un système linéaire.
+**Raisonnement.** Démonstration directe : Taylor à l'ordre 2, critère de Sylvester, puis équation du second degré.
 
-**Étape 1, l'approximation quadratique.**
+:::: calcul La hessienne de l'énergie
+- [3] Pour chaque angle, $1 - \cos\theta = \dfrac{\theta^2}{2} + o(\theta^2)$. Le terme de la charge devient :
 
-:::: calcul Taylor à l'ordre 2
-- [3] Le [développement de Taylor](formule-taylor.md) en 0 donne, pour chaque angle :
+  $$-\frac{P\,L}{2}\left(\theta_1^2 + \theta_2^2\right)$$
 
-  $$2 - \cos\theta_1 - \cos\theta_2 = \frac{\theta_1^2 + \theta_2^2}{2} + o(\lVert \boldsymbol{\theta} \rVert^2)$$
+- [4] On développe les ressorts : $\theta_1^2 + (\theta_2 - \theta_1)^2 = 2\theta_1^2 - 2\theta_1\theta_2 + \theta_2^2$.
+- [1] On regroupe en une seule forme quadratique $\Pi \approx \frac{1}{2}\,\boldsymbol{\theta}^{T} H\,\boldsymbol{\theta}$ :
 
-- [4] On développe les ressorts : $\theta_1^2 + (\theta_2 - \theta_1)^2 = 2\theta_1^2 - 2\theta_1\theta_2 + \theta_2^2$, de matrice $\begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}$.
-- [1] On regroupe les deux parties en une seule forme quadratique :
-
-  $$\Pi \approx \frac{1}{2}\,\boldsymbol{\theta}^{T} \begin{pmatrix} 2k - P\,L & -k \\ -k & k - P\,L \end{pmatrix} \boldsymbol{\theta}$$
+  $$H = \begin{pmatrix} 2k - P\,L & -k \\ -k & k - P\,L \end{pmatrix}$$
 
 ::::
 
-Le gradient de $\Pi$ est nul en $(0, 0)$ : la position droite est un point critique, et la matrice ci-dessus est sa hessienne $H$.
-
-**Étape 2, Sylvester pour $P = 10\,000$ N.**
-
-:::: calcul Mineurs de H
-- [4] Application numérique : $P\,L = 10\,000 \times 500 = 5 \times 10^{6}$ N·mm, et $2k = 4 \times 10^{7}$ N·mm.
-- [3] Premier mineur : $\Delta_1 = 4 \times 10^{7} - 5 \times 10^{6} = 3{,}5 \times 10^{7}$.
-- [3] Second mineur, en développant le déterminant :
-
-  $$\Delta_2 = (3{,}5 \times 10^{7}) \times (1{,}5 \times 10^{7}) - (2 \times 10^{7})^2 = 1{,}25 \times 10^{14}$$
-
-- [1] Les deux mineurs sont strictement positifs : $H$ est définie positive.
-
-::::
-
-La position droite est un minimum local strict de $\Pi$ : l'équilibre est stable.
-
-**Étape 3, la charge critique.**
-
-:::: calcul Annulation du déterminant
-- [3] On pose $p = P\,L/k$, sans dimension. On développe $\det H$ et on divise par $k^2$ :
+:::: calcul La charge critique
+- [3] On pose $p = \dfrac{P\,L}{k}$, sans dimension, et on divise le déterminant par $k^2$ :
 
   $$\frac{\det H}{k^2} = (2 - p)(1 - p) - 1 = p^2 - 3p + 1$$
 
-- [4] Le discriminant vaut $9 - 4 = 5$ ; la plus petite racine est :
+- [4] Le discriminant vaut $9 - 4 = 5$. La plus petite racine est $p_{cr} = (3 - \sqrt{5})/2 \approx 0{,}382$.
+- [1] On revient à la charge :
 
-  $$p_{cr} = \frac{3 - \sqrt{5}}{2} \approx 0{,}382$$
-
-- [4] On revient à $P$ : $P_{cr} = p_{cr}\,k/L$.
-- [1] Application numérique :
-
-  $$P_{cr} \approx \frac{0{,}381\,966 \times 2 \times 10^{7}}{500} \approx 15\,279 \text{ N}$$
+  $$P_{cr} = p_{cr}\,\frac{k}{L}$$
 
 ::::
 
-Le nombre $p_{cr}\,k$ est la plus petite [valeur propre](../fil-2-geometrie-vecteurs/algebre-lineaire.md) de $K$ : la plus petite valeur propre de $H$ vaut $p_{cr}\,k - P\,L$, et elle s'annule en $P_{cr}$.
+**Le mode.** Pour $p = p_{cr}$, la première ligne de $H\,\boldsymbol{\theta} = \mathbf{0}$ donne $\theta_2 = (2 - p_{cr})\,\theta_1 = \dfrac{1 + \sqrt{5}}{2}\,\theta_1$.
 
-**Étape 4, le mode de flambement.** Pour $p = p_{cr}$, la première ligne de $H\,\boldsymbol{\theta} = \mathbf{0}$ s'écrit $(2 - p_{cr})\,\theta_1 - \theta_2 = 0$. Le mode vérifie donc :
+**La raideur minimale.** On veut $P_{cr} \geq s\,P$, donc $k \geq \dfrac{s\,P\,L}{p_{cr}}$.
 
-$$\theta_2 = (2 - p_{cr})\,\theta_1 = \frac{1 + \sqrt{5}}{2}\,\theta_1 \approx 1{,}618\,\theta_1$$
+**Application numérique.** On remplace :
 
-**Étape 5, le coefficient de sécurité.** Le rapport vaut $P_{cr}/P \approx 1{,}528$, inférieur à 2. Pour obtenir $P_{cr} \geq 2P$, il faut $p_{cr}\,k \geq 2\,P\,L$, d'où la raideur minimale :
+- **Stabilité.** $P\,L = 5 \times 10^{6}$ N·mm, $\Delta_1 = 3{,}5 \times 10^{7}$ et $\Delta_2 = 3{,}5 \times 10^{7} \times 1{,}5 \times 10^{7} - 4 \times 10^{14} = 1{,}25 \times 10^{14}$.
+- **Charge critique.** $P_{cr} \approx 0{,}381\,966 \times 2 \times 10^{7}/500 \approx 15\,279$ N, et $\theta_2 \approx 1{,}618\,\theta_1$.
+- **Sécurité.** $\dfrac{P_{cr}}{P} \approx 1{,}53$, et il faut $k \geq \dfrac{2 \times 5 \times 10^{6}}{0{,}381\,966} \approx 2{,}62 \times 10^{7}$ N·mm/rad.
 
-$$k_{\min} = \frac{2\,P\,L}{p_{cr}} \approx \frac{2 \times 5 \times 10^{6}}{0{,}381\,966} \approx 2{,}62 \times 10^{7} \text{ N·mm/rad}$$
-
-**Conclusion.** Pour $P = 10\,000$ N, $H$ est définie positive ($\Delta_1 = 3{,}5 \times 10^{7}$, $\Delta_2 = 1{,}25 \times 10^{14}$) : le mât est stable. La charge critique vaut $P_{cr} \approx 15\,279$ N, avec le mode $\theta_2 \approx 1{,}618\,\theta_1$. Le coefficient de sécurité n'est que de 1,53 ; il faut $k \geq 2{,}62 \times 10^{7}$ N·mm/rad.
+**Conclusion.** Sous 10 000 N, les deux mineurs sont positifs : le mât est stable. Il flambe vers 15 279 N. Le coefficient de sécurité 1,53 est inférieur à 2.
 
 :::
 
@@ -1404,20 +1556,17 @@ STIFFNESS = 2e7          # N·mm/rad, torsion spring at O and at B
 LOAD = 10000.0           # N, vertical load at the top
 SAFETY_TARGET = 2.0      # required buckling safety factor
 
-
 def fr(value, digits=0):
     return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
 
 def sci(value):
     mantissa, exponent = f"{value:.3e}".split("e")
     return f"{mantissa.replace('.', ',')} × 10^{int(exponent)}"
 
-
 def hessian(load, stiffness):
     lever = load * LENGTH
-    return [[2 * stiffness - lever, -stiffness], [-stiffness, stiffness - lever]]
-
+    return [[2 * stiffness - lever, -stiffness],
+            [-stiffness, stiffness - lever]]
 
 h = hessian(LOAD, STIFFNESS)
 minor_1 = h[0][0]
@@ -1428,7 +1577,8 @@ print(f"Δ1 = {sci(minor_1)} ; Δ2 = {sci(minor_2)} : {verdict}")
 critical_ratio = (3 - math.sqrt(5)) / 2          # smallest root of p² − 3p + 1
 critical_load = critical_ratio * STIFFNESS / LENGTH
 mode_ratio = 2 - critical_ratio
-print(f"p_cr = {fr(critical_ratio, 6)} ; P_cr = {fr(critical_load)} N ; θ2/θ1 = {fr(mode_ratio, 3)}")
+print(f"p_cr = {fr(critical_ratio, 6)} ; P_cr = {fr(critical_load)} N")
+print(f"mode : θ2/θ1 = {fr(mode_ratio, 3)}")
 
 h_cr = hessian(critical_load, STIFFNESS)
 determinant = h_cr[0][0] * h_cr[1][1] - h_cr[0][1] * h_cr[1][0]
@@ -1437,7 +1587,7 @@ print(f"det H(P_cr) / k² = {fr(abs(determinant) / STIFFNESS ** 2, 6)}")
 safety = critical_load / LOAD
 needed_stiffness = SAFETY_TARGET * LOAD * LENGTH / critical_ratio
 print(f"coefficient de sécurité = {fr(safety, 3)}")
-print(f"raideur minimale pour {SAFETY_TARGET:g} : {sci(needed_stiffness)} N·mm/rad")
+print(f"raideur minimale : {sci(needed_stiffness)} N·mm/rad")
 print(f"charge maximale avec k actuel : {fr(critical_load / SAFETY_TARGET)} N")
 ```
 
@@ -1450,14 +1600,34 @@ print(f"charge maximale avec k actuel : {fr(critical_load / SAFETY_TARGET)} N")
 - **Point rouge.** Les deux courbes s'annulent ensemble à la charge critique, $P_{cr} \approx 15{,}28$ kN.
 - **Interprétation.** Dans la bande verte, la hessienne est définie positive et le mât reste droit. Au-delà, une direction d'énergie décroissante existe : le mât flambe.
 
-**Décision : le mât est stable sous 10 000 N, mais son coefficient de sécurité au flambement n'est que de 1,53. Il faut des articulations d'au moins 2,62 × 10⁷ N·mm/rad (26,2 kN·m/rad), ou limiter la charge à 7 639 N avec les ressorts actuels.**
+**Décision : on refuse la charge de 10 000 N avec ces ressorts. On monte des articulations d'au moins 2,62 × 10⁷ N·mm/rad, soit 26,2 kN·m/rad, ou on limite la charge à 7 639 N.**
 
 # Ce qu'il faut retenir
 
-- La dimension des polynômes de deux variables de degré total au plus $k$ :
-  - $\boldsymbol{\dim \mathbb{R}_k[x, y] = \dfrac{(k + 1)(k + 2)}{2}}$
-- La formule de Taylor à l'ordre 2 fait apparaître la hessienne :
-  - $\boldsymbol{f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h} + \tfrac{1}{2}\,\mathbf{h}^{T} H_f(\mathbf{a})\,\mathbf{h} + o(\lVert \mathbf{h} \rVert^2)}$
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Rachid affirme : « Le gradient est nul en ce point, donc c'est un minimum. » Vrai ou faux ? Dites pourquoi.
+2. Écrivez la matrice symétrique de $\boldsymbol{q(x, y) = a\,x^2 + 2b\,xy + c\,y^2}$.
+3. On étudie $\boldsymbol{q(x, y) = 2x^2 + 6xy + 5y^2}$.
+   - **Question a.** Combien valent les deux mineurs ?
+   - **Question b.** Est-ce un bol ou une selle ?
+4. Une barre a pour raideur $\boldsymbol{k = 1\,000}$ N/mm. Ses extrémités bougent de $\boldsymbol{u_1 = 0}$ et $\boldsymbol{u_2 = 0{,}2}$ mm. Calculez son énergie.
+5. Cette question vient du cours sur les équations différentielles. Pour $\boldsymbol{y' + 2y = 6}$, donnez l'équilibre et la constante de temps ($t$ en secondes).
+
+**Solution**
+
+1. **Faux.** Le point peut être un maximum ou un col : il faut étudier la hessienne. À revoir : [Hessienne et nature d'un point critique](#hessienne-et-nature-d-un-point-critique).
+2. **$\boldsymbol{A = \begin{pmatrix} a & b \\ b & c \end{pmatrix}}$.** À revoir : [Formes quadratiques](#formes-quadratiques-et-matrices-symetriques).
+3. **La matrice porte 2 et 5 sur la diagonale, et 3 ailleurs.** À revoir : [Le critère de Sylvester](#le-critere-de-sylvester).
+   - **Réponse a.** $\boldsymbol{\Delta_1 = 2}$ et $\boldsymbol{\Delta_2 = 10 - 9 = 1}$.
+   - **Réponse b.** Un bol : les deux mineurs sont positifs.
+4. **20 N·mm.** On calcule $\frac{1}{2} \times 1\,000 \times 0{,}2^2$. À revoir : [L'énergie de déformation](#l-energie-de-deformation-est-une-forme-quadratique).
+5. **Équilibre 3, constante de temps 0,5 s.** On calcule $\frac{6}{2}$ et $\frac{1}{2}$. À revoir : [équations différentielles](equations-differentielles.md).
+
+## L'essentiel
+
 - Une forme quadratique et sa matrice symétrique :
   - $\boldsymbol{a\,x^2 + 2b\,xy + c\,y^2 = \mathbf{x}^{T} \begin{pmatrix} a & b \\ b & c \end{pmatrix} \mathbf{x}}$
 - Critère de Sylvester : définie positive si et seulement si tous les mineurs principaux dominants sont strictement positifs.
@@ -1465,15 +1635,13 @@ print(f"charge maximale avec k actuel : {fr(critical_load / SAFETY_TARGET)} N")
 - Théorème spectral : une matrice symétrique réelle se diagonalise en base orthonormée.
   - $\boldsymbol{A = P\,D\,P^{T}}$
   - $\boldsymbol{q = \lambda_1\,X_1^2 + \dots + \lambda_n\,X_n^2}$
-- En un point critique, la hessienne définie positive donne un minimum, définie négative un maximum, non définie un col.
-- Les fonctions de forme valent 1 à leur nœud et 0 aux autres, et leur somme vaut 1.
+- En un point critique, la hessienne donne un minimum si elle est définie positive, un col si ses valeurs propres sont de signes opposés.
+- Les fonctions de forme valent 1 à leur nœud et 0 aux autres :
   - $\boldsymbol{N_1 = 1 - \xi, \quad N_2 = \xi}$
   - $\boldsymbol{H_1 = 1 - 3\xi^2 + 2\xi^3, \quad H_3 = 3\xi^2 - 2\xi^3}$
-- L'énergie de déformation est une forme quadratique des déplacements nodaux :
+- L'énergie de déformation est une forme quadratique :
   - $\boldsymbol{U = \tfrac{1}{2}\,\mathbf{u}^{T} K\,\mathbf{u}}$
-  - $\boldsymbol{K_{\text{barre}} = \dfrac{E\,S}{\ell} \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}}$
-- Image mentale : le bol aux lignes de niveau elliptiques, et la selle aux lignes de niveau qui se croisent.
-- En GMP : stabilité d'un équilibre, unicité d'un calcul par éléments finis, flèche d'une potence.
+- Image mentale : la bille revient au fond du bol, et tombe de la selle.
 
 # Récapitulatif / antisèche
 
@@ -1492,11 +1660,19 @@ print(f"charge maximale avec k actuel : {fr(critical_load / SAFETY_TARGET)} N")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [*Extremums*, Exo7, Arnaud Bodin](https://exo7.emath.fr/cours/ch_extrem.pdf) : Taylor à l'ordre 2, hessienne, critère de Monge.
+- [*Cours d'algèbre bilinéaire*, Joan Millès, Université de Toulouse](https://www.math.univ-toulouse.fr/~jmilles/download/cours_alg_bilin.pdf) : formes quadratiques, théorème spectral.
+- [*Méthodes numériques*, Christophe Besse, Université de Toulouse](https://www.math.univ-toulouse.fr/~cbesse/mesassets/teaching/M1Meca/ef_m1meca.pdf) : éléments finis en une et deux dimensions.
+- [*Éléments finis de Lagrange*, Raphaèle Herbin, Aix-Marseille Université](https://www.i2m.univ-amu.fr/perso/raphaele.herbin/TELE/M1/chap4.pdf) : fonctions de forme et nœuds.
+- [*Modèle de poutre*, Philippe Helluy, Université de Strasbourg](https://irma.math.unistra.fr/~helluy/edpp/edp-tp2.pdf) : interpolation d'Hermite.
+
+## Vidéos et liens
+
 - [YouTube — formes quadratiques, réduction et signature](https://www.youtube.com/results?search_query=forme+quadratique+r%C3%A9duction+signature+cours)
-- [YouTube — critère de Sylvester, matrice définie positive](https://www.youtube.com/results?search_query=crit%C3%A8re+de+Sylvester+matrice+d%C3%A9finie+positive)
 - [YouTube — matrice hessienne, extremum et point col](https://www.youtube.com/results?search_query=matrice+hessienne+extremum+point+col)
 - [YouTube — fonctions de forme d'Hermite, élément fini de poutre](https://www.youtube.com/results?search_query=fonctions+de+forme+Hermite+%C3%A9l%C3%A9ment+fini+poutre)
-- [Bibm@th — forme quadratique](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Ff%2Ffq.html)
 - [Bibm@th — exercices corrigés sur les formes quadratiques](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=bde%2Falgebrebilineairegeo%2Ffq&type=fexo)
 - [Bibm@th — exercices corrigés sur les extrema des fonctions de plusieurs variables](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=bde%2Fanalyse%2Fcalculdiff%2Fextrema&type=fexo)
 - [Cnam — unité MEC101 « Introduction aux éléments finis »](https://www.cnam.fr/formation/sciences/introduction-aux-elements-finis)

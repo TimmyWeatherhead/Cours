@@ -527,6 +527,7 @@ $$\frac{x(3) - x(2)}{3 - 2} = \frac{14}{1} = 14 \text{ m/s}$$
 def x(t):
     return 3 * t**2 - t
 
+
 for h in [1, 0.5, 0.1, 0.01, 0.001]:
     slope = (x(2 + h) - x(2)) / h
     print(f"h = {h:<6} vitesse moyenne = {slope:.4f} m/s".replace(".", ","))
@@ -660,14 +661,18 @@ $$t_0 = \frac{4}{14} = \frac{2}{7} \qquad g(t_0) = \frac{16}{28} = \frac{4}{7}$$
 ```python run
 from fractions import Fraction
 
+
 def f(x):
     return 5 * x**3
+
 
 def g(t):
     return 4 * t - 7 * t**2
 
+
 def h(x):
     return 3 - x**4 / 2
+
 
 STEP = 1e-6   # pas du taux de variation
 POINT = 1.5
@@ -679,8 +684,8 @@ print(f"g(t) = {g_max} ≈ {float(g_max):.3f}".replace(".", ","))
 checks = [("f", f, 15 * POINT**2), ("h", h, -2 * POINT**3)]
 for name, function, formula in checks:
     rate = (function(POINT + STEP) - function(POINT)) / STEP
-    texte = f"{name}'(1,5) : taux de variation {rate:.3f}, formule {formula}"
-    print(texte.replace(".", ","))
+    text = f"{name}'(1,5) : taux de variation {rate:.3f}, formule {formula}"
+    print(text.replace(".", ","))
 ```
 
 ![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
@@ -761,17 +766,21 @@ De même, $x_0 = 2$ et $f(2) = 4 - 8 + 3 = -1$.
 def f(x):
     return x**2 - 4 * x + 3
 
+
 STEP = 1e-6   # pas du taux de variation
 POINT = 1     # abscisse du point de tangence
+
 
 def derivative(x):
     """Taux de variation de f entre x et x + STEP, arrondi à l'entier."""
     return round((f(x + STEP) - f(x)) / STEP)
 
+
 def affine(a, b):
     """Écrit ax + b avec le bon signe : « -2x + 2 »."""
     sign = "+" if b >= 0 else "-"
     return f"{a}x {sign} {abs(b)}"
+
 
 constant = derivative(0)
 coefficient = derivative(1) - derivative(0)
@@ -846,7 +855,7 @@ La broche est l'axe tournant d'une machine : elle entraîne l'outil. Sa vitesse 
 
 ::::
 
-**Étape 2, les nombres.** $\dfrac{c}{D_0} = 600$, donc le taux vaut $-\dfrac{600}{50 + h}$ et :
+**Étape 2, les nombres.** $c/D_0 = 600$, donc le taux vaut $-\dfrac{600}{50 + h}$ et :
 
 $$N'(50) = -\frac{30\,000}{2\,500} = -12$$
 
@@ -857,16 +866,17 @@ $$N'(50) = -\frac{30\,000}{2\,500} = -12$$
 :::
 
 ```python run
-def vitesse(d):
+def speed(d):
     return 30_000 / d
 
+
 for h in (1, 0.1, 0.01, 0.001):
-    taux = (vitesse(50 + h) - vitesse(50)) / h
-    print(f"h = {h} : taux de variation {taux:.4f}".replace(".", ","))
+    rate = (speed(50 + h) - speed(50)) / h
+    print(f"h = {h} : taux de variation {rate:.4f}".replace(".", ","))
 for d in (51, 48):
-    texte = (f"D = {d} : tangente {-12 * (d - 50) + 600}, valeur "
-             f"exacte {vitesse(d):.1f}")
-    print(texte.replace(".", ","))
+    text = (f"D = {d} : tangente {-12 * (d - 50) + 600}, valeur "
+            f"exacte {speed(d):.1f}")
+    print(text.replace(".", ","))
 ```
 
 ![La courbe N(D) = 30 000 / D pour D de 30 à 70 mm et sa tangente en (50 ; 600), de pente −12 ; le point (48 ; 625) de la courbe est presque sur la tangente](img/deriv-broche.svg)
@@ -929,24 +939,25 @@ Un générateur de chantier fournit une tension $U(I) = 12 - 0{,}5\,I$ (en V) qu
 
 Avant $I_0$, $P'$ est positive ; après, elle est négative. Donc $P(I_0)$ est un maximum.
 
-**Étape 2, les nombres.** $P'(I) = 12 - I$, $I_0 = 12$ A et $P(12) = \dfrac{144}{2} = 72$ W.
+**Étape 2, les nombres.** $P'(I) = 12 - I$, $I_0 = 12$ A et $P(12) = 144/2 = 72$ W.
 
 **Conclusion.** $P$ croît sur $[0 \,; 12]$ et décroît sur $[12 \,; 24]$. La puissance maximale est 72 W, pour 12 A sous 6 V.
 
 :::
 
 ```python run
-def puissance(i):
+def power(i):
     return (12 - 0.5 * i) * i
 
-courants = [k / 10 for k in range(0, 241)]
-meilleur = max(courants, key=puissance)
-texte = (f"maximum : P({meilleur:.1f}) = {puissance(meilleur):.1f} "
-         f"W, sous {12 - 0.5 * meilleur:.1f} V")
-print(texte.replace(".", ","))
-texte = (f"dérivée approchée en 12 : "
-         f"{(puissance(12.001) - puissance(11.999)) / 0.002:.3f}")
-print(texte.replace(".", ","))
+
+currents = [k / 10 for k in range(0, 241)]
+best = max(currents, key=power)
+text = (f"maximum : P({best:.1f}) = {power(best):.1f} "
+        f"W, sous {12 - 0.5 * best:.1f} V")
+print(text.replace(".", ","))
+text = (f"dérivée approchée en 12 : "
+        f"{(power(12.001) - power(11.999)) / 0.002:.3f}")
+print(text.replace(".", ","))
 ```
 
 ![La parabole P(I) = 12 I − 0,5 I² pour I de 0 à 24 A, de sommet (12 ; 72) où la tangente est horizontale](img/deriv-generateur.svg)
@@ -1018,15 +1029,16 @@ $$B(q) = -q^3 + 12\,q^2 + 60\,q - 200$$
 :::
 
 ```python run
-def benefice(q):
+def profit(q):
     return -q ** 3 + 12 * q ** 2 + 60 * q - 200
 
-quantites = [k / 100 for k in range(0, 1501)]
-meilleure = max(quantites, key=benefice)
-texte = (f"maximum en q = {meilleure:.2f} : B = "
-         f"{benefice(meilleure):.0f} centaines d'euros")
-print(texte.replace(".", ","))
-print(f"B(0) = {benefice(0)}, B(15) = {benefice(15)}")
+
+quantities = [k / 100 for k in range(0, 1501)]
+best = max(quantities, key=profit)
+text = (f"maximum en q = {best:.2f} : B = "
+        f"{profit(best):.0f} centaines d'euros")
+print(text.replace(".", ","))
+print(f"B(0) = {profit(0)}, B(15) = {profit(15)}")
 ```
 
 ![La courbe B(q) = −q³ + 12 q² + 60 q − 200 pour q de 0 à 15 : départ (0 ; −200), maximum (10 ; 600), arrivée (15 ; 25)](img/deriv-benefice.svg)
@@ -1089,7 +1101,7 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
 
    La vitesse dépasse la limite : **refusé** (l'accélération aussi : $\frac{600}{1{,}5^2} \approx 266{,}7 > 200$ mm/s²). **Durée la plus courte** : il faut les deux conditions.
 
-   - **Vitesse.** $\dfrac{150}{T} \le \dfrac{250}{3}$ donne $T \ge \dfrac{3 \times 150}{250} = 1{,}8$ s.
+   - **Vitesse.** $\dfrac{150}{T} \le \dfrac{250}{3}$ donne $T \ge 3 \times 150/250 = 1{,}8$ s.
    - **Accélération.** $\dfrac{600}{T^2} \le 200$ donne $T^2 \ge 3$, donc $T \ge \sqrt{3} \approx 1{,}73$ s.
 
    La plus exigeante est la vitesse : $T_{\min} = 1{,}8$ s. À cette durée, $v_{\max} = 83{,}3$ mm/s (pile la limite) et
@@ -1147,7 +1159,7 @@ $$v_{\max} = v\left(\frac{T}{2}\right) = \frac{3L}{2T} \qquad a_{\max} = a(0) = 
 
 $$T \ge \frac{3L}{2\,v_{\lim}} \qquad T \ge \sqrt{\frac{6L}{a_{\lim}}}$$
 
-**Étape 4, les nombres.** $v_{\lim} = \dfrac{5\,000}{60} \approx 83{,}3$ mm/s et $a_{\lim} = 200$ mm/s². Pour $T = 2$ s :
+**Étape 4, les nombres.** $v_{\lim} = 5\,000/60 \approx 83{,}3$ mm/s et $a_{\lim} = 200$ mm/s². Pour $T = 2$ s :
 
 $$x(t) = 75\,t^2 - 25\,t^3 \qquad v_{\max} = \frac{300}{4} = 75 \text{ mm/s} \qquad a_{\max} = \frac{600}{4} = 150 \text{ mm/s²}$$
 
@@ -1160,14 +1172,18 @@ Les deux conditions donnent $T \ge 1{,}8$ s et $T \ge \sqrt{3}$ s, environ 1,73 
 ```python run
 import math
 
+
 def position(t):
     return 75 * t**2 - 25 * t**3
+
 
 def speed(t):
     return 150 * t - 75 * t**2
 
+
 def acceleration(t):
     return 150 - 150 * t
+
 
 DURATION = 2                 # s
 SPEED_LIMIT = 5000 / 60      # mm/s (5 m/min)
@@ -1278,11 +1294,12 @@ $$V(x_0) = \frac{c}{6}\left(\frac{2c}{3}\right)^2 = \frac{2c^3}{27}$$
 def volume(x):
     return x * (30 - 2 * x) ** 2
 
-cotes = [k / 100 for k in range(1, 1500)]
-meilleure = max(cotes, key=volume)
-texte = (f"découpe optimale : x = {meilleure:.2f} cm, volume "
-         f"{volume(meilleure):.0f} cm³")
-print(texte.replace(".", ","))
+
+sizes = [k / 100 for k in range(1, 1500)]
+best = max(sizes, key=volume)
+text = (f"découpe optimale : x = {best:.2f} cm, volume "
+        f"{volume(best):.0f} cm³")
+print(text.replace(".", ","))
 for x in (4, 6):
     loss = volume(5) - volume(x)
     print(f"x = {x} cm : {volume(x):.0f} cm³, perte {loss:.0f} cm³")
@@ -1305,22 +1322,22 @@ for x in (4, 6):
 
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
 
-1. Karim affirme : « Si $f'(2) = 0$, alors $f$ a forcément un maximum ou un minimum en 2. » Vrai ou faux ? Justifiez.
-2. Dérivez $f(x) = 4x^3 - 5x + 7$, puis calculez $f'(1)$.
-3. Une fonction vérifie $f(3) = 2$ et $f'(3) = 4$. Donnez l'équation de la tangente au point d'abscisse 3, puis une estimation de $f(3{,}1)$.
-4. La position d'un drone est $x(t) = 2t^2 + 3t$, en mètres.
-   - **Question a.** Quelle est sa vitesse à $t = 5$ s ?
+1. Karim affirme : « Si $\boldsymbol{f'(2) = 0}$, alors $f$ a forcément un maximum ou un minimum en 2. » Vrai ou faux ? Justifiez.
+2. Dérivez $\boldsymbol{f(x) = 4x^3 - 5x + 7}$, puis calculez $f'(1)$.
+3. Une fonction vérifie $\boldsymbol{f(3) = 2}$ et $\boldsymbol{f'(3) = 4}$. Donnez l'équation de la tangente au point d'abscisse 3, puis une estimation de $f(3{,}1)$.
+4. La position d'un drone est $\boldsymbol{x(t) = 2t^2 + 3t}$, en mètres.
+   - **Question a.** Quelle est sa vitesse à $\boldsymbol{t = 5}$ s ?
    - **Question b.** Quelle est son accélération ?
 5. Cette question vient du cours sur le second degré. Quel est le signe de $x^2 - 4x + 3$ entre ses racines 1 et 3 ?
 
 **Solution**
 
-1. **Faux.** La dérivée doit aussi changer de signe. Par exemple, $f(x) = (x - 2)^3$ a une dérivée nulle en 2, mais elle monte avant et après. À revoir : [Signe de la dérivée et variations](#signe-de-la-derivee-et-variations).
-2. **$f'(x) = 12x^2 - 5$ et $f'(1) = 7$.** La constante 7 disparaît. À revoir : [Les dérivées à connaître](#les-derivees-a-connaitre).
-3. **$y = 4(x - 3) + 2$, et $f(3{,}1) \approx 2{,}4$.** On avance de 0,1 sur une pente de 4. À revoir : [L'équation de la tangente](#l-equation-de-la-tangente).
+1. **Faux.** La dérivée doit aussi changer de signe. Par exemple, $\boldsymbol{f(x) = (x - 2)^3}$ a une dérivée nulle en 2, mais elle monte avant et après. À revoir : [Signe de la dérivée et variations](#signe-de-la-derivee-et-variations).
+2. **$\boldsymbol{f'(x) = 12x^2 - 5}$ et $\boldsymbol{f'(1) = 7}$.** La constante 7 disparaît. À revoir : [Les dérivées à connaître](#les-derivees-a-connaitre).
+3. **$\boldsymbol{y = 4(x - 3) + 2}$, et $\boldsymbol{f(3{,}1) \approx 2{,}4}$.** On avance de 0,1 sur une pente de 4. À revoir : [L'équation de la tangente](#l-equation-de-la-tangente).
 4. **On dérive une fois, puis deux.** À revoir : [Position, vitesse, accélération](#position-vitesse-acceleration).
-   - **Réponse a.** $v(t) = 4t + 3$, donc $v(5) = 23$ m/s.
-   - **Réponse b.** $a(t) = 4$ m/s², la même à chaque instant.
+   - **Réponse a.** $\boldsymbol{v(t) = 4t + 3}$, donc $\boldsymbol{v(5) = 23}$ m/s.
+   - **Réponse b.** $\boldsymbol{a(t) = 4}$ m/s², la même à chaque instant.
 5. **Négatif.** Le coefficient de $x^2$ vaut 1, positif : le signe est contraire entre les racines. À revoir : [polynômes du second degré](polynomes-second-degre.md).
 
 ## L'essentiel

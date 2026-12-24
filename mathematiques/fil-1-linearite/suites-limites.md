@@ -276,7 +276,7 @@ $$u_0 + u_1 + \dots + u_{n-1} = u_0 \times \frac{1 - q^n}{1 - q}$$
 - $n$ : le nombre de termes additionnés ;
 - $u_0$ et $u_{n-1}$ : le premier et le dernier terme de la somme.
 
-Par exemple, $1 + 2 + 4 + 8 = 1 \times \dfrac{1 - 2^4}{1 - 2} = 15$.
+Par exemple, $1 + 2 + 4 + 8 = 1 \times (1 - 2^4)/(1 - 2) = 15$.
 
 ::: demonstration Les deux sommes
 
@@ -744,9 +744,11 @@ INITIAL_VALUE = 100_000  # euros
 KEPT_FRACTION = 0.88     # -12 % per year
 THRESHOLD_RATIO = 0.01   # 1 % of the purchase value
 
+
 def value(years):
     """Resale value in euros after the given number of years."""
     return INITIAL_VALUE * KEPT_FRACTION**years
+
 
 bound = log(THRESHOLD_RATIO) / log(KEPT_FRACTION)
 first_year = floor(bound) + 1
@@ -826,8 +828,9 @@ puis on multiplie par $n > 0$ et on divise par $0{,}5$ : $n \ge 240$.
 def temps_moyen(n):
     return 2 + 120 / n
 
-texte = f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min"
-print(texte.replace(".", ","))
+
+text = f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min"
+print(text.replace(".", ","))
 baisses = [temps_moyen(n + 1) < temps_moyen(n) for n in range(1, 1000)]
 print("décroissante de 1 à 1000 :", all(baisses))
 n = 1
@@ -1012,7 +1015,7 @@ print(f"semaine {week} : u = {volume:.1f} L".replace(".", ","))
 
 **Étape 2, l'apport minimal.** Si $\ell \le u_0$, la suite descend vers $\ell$ et reste au-dessus. Si $\ell > u_0$, elle monte à partir de $u_0$. Le volume reste donc au moins égal à $s$ quand $\ell \ge s$, c'est-à-dire $b \ge s\,(1 - q)$.
 
-**Étape 3, les nombres.** $\ell = \dfrac{15}{0{,}04} = 375$ L, donc $u_n = 375 + 125 \times 0{,}96^n$ et :
+**Étape 3, les nombres.** $\ell = 15/0{,}04 = 375$ L, donc $u_n = 375 + 125 \times 0{,}96^n$ et :
 
 $$n > \frac{\ln(25 / 125)}{\ln(0{,}96)} \approx 39{,}4 \qquad b \ge 400 \times 0{,}04 = 16$$
 
@@ -1029,14 +1032,17 @@ LOSS_RATE = 0.04       # 1 - KEPT_FRACTION
 PUMP_MINIMUM = 400     # litres
 WEEKS_SIMULATED = 500
 
+
 def equilibrium(top_up):
     """Level where the weekly loss equals the top-up, in litres."""
     return top_up / LOSS_RATE
+
 
 def volume(week, top_up=15):
     """Volume in litres after the given number of weeks."""
     level = equilibrium(top_up)
     return level + (INITIAL_VOLUME - level) * KEPT_FRACTION**week
+
 
 ratio = (PUMP_MINIMUM - equilibrium(15)) / (INITIAL_VOLUME - equilibrium(15))
 for week in (1, 2, 39, 40):
@@ -1128,7 +1134,7 @@ Avant la peinture, on retire la graisse des pièces avec un produit, le dégrais
 
 **Étape 2, la limite.** Comme $0 < q < 1$, $q^n$ tend vers 0, donc $c_n$ tend vers $e$. Et $(c_0 - e)\,q^n$ est positif : $c_n$ reste au-dessus de $e$.
 
-**Étape 3, les nombres.** $q = 1 - \dfrac{40}{200} = 0{,}8$, donc $c_{n+1} = 0{,}8\,c_n + 0{,}02$ et :
+**Étape 3, les nombres.** $q = 1 - 40/200 = 0{,}8$, donc $c_{n+1} = 0{,}8\,c_n + 0{,}02$ et :
 
 $$c_n = 0{,}1 + 4{,}9 \times 0{,}8^n \qquad n > \frac{\ln(0{,}4 / 4{,}9)}{\ln(0{,}8)} \approx 11{,}23$$
 
@@ -1143,12 +1149,12 @@ n = 0
 while c >= 0.5:
     c = 0.8 * c + 0.02
     n += 1
-texte = f"propre après {n} cycles : c = {c:.3f} g/L, eau utilisée {40 * n} L"
-print(texte.replace(".", ","))
-texte = f"seuil par le logarithme : n > {log(0.4 / 4.9) / log(0.8):.2f}"
-print(texte.replace(".", ","))
-texte = f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L"
-print(texte.replace(".", ","))
+text = f"propre après {n} cycles : c = {c:.3f} g/L, eau utilisée {40 * n} L"
+print(text.replace(".", ","))
+text = f"seuil par le logarithme : n > {log(0.4 / 4.9) / log(0.8):.2f}"
+print(text.replace(".", ","))
+text = f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L"
+print(text.replace(".", ","))
 ```
 
 ![Les concentrations c(n) de 0 à 14 cycles : 5 g/L au départ, puis une baisse rapide ; c(12) ≈ 0,44 g/L est le premier point sous la ligne du seuil de 0,5 g/L ; les points s'approchent de la limite de 0,1 g/L](img/suites-rincage-graphe.svg)
@@ -1169,34 +1175,34 @@ print(texte.replace(".", ","))
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
 
 1. Inès affirme : « Une baisse de 10 % par an, répétée dix ans, fait tomber la valeur à zéro. » Vrai ou faux ? Calculez ce qu'il reste.
-2. Une suite arithmétique vérifie $u_0 = 7$ et $r = 4$. Calculez $u_{10}$, puis la somme $u_0 + \dots + u_{10}$.
+2. Une suite arithmétique vérifie $\boldsymbol{u_0 = 7}$ et $\boldsymbol{r = 4}$. Calculez $u_{10}$, puis la somme $u_0 + \dots + u_{10}$.
 3. Donnez la limite de $5 \times 0{,}3^n$ et celle de $2 \times 1{,}5^n$.
 4. Une réserve perd 20 % par jour et reçoit 30 L par jour.
-   - **Question a.** Écrivez la relation entre $u_{n+1}$ et $u_n$.
+   - **Question a.** Écrivez la relation entre $\boldsymbol{u_{n+1}}$ et $\boldsymbol{u_n}$.
    - **Question b.** Vers quel niveau tend-elle ?
-5. Cette question vient du cours sur la dérivation. Quelle est la dérivée de $f(x) = 3x^2 + 5$ ?
+5. Cette question vient du cours sur la dérivation. Quelle est la dérivée de $\boldsymbol{f(x) = 3x^2 + 5}$ ?
 
 **Solution**
 
-1. **Faux : il reste environ 35 %.** On multiplie dix fois par 0,9, et $0{,}9^{10} \approx 0{,}349$. À revoir : [Multiplier toujours par le même nombre](#multiplier-toujours-par-le-meme-nombre-la-suite-geometrique).
-2. **$u_{10} = 47$ et la somme vaut 297.** Il y a 11 termes : $\frac{11 \times (7 + 47)}{2} = 297$. À revoir : [Sommes de termes](#sommes-de-termes).
+1. **Faux : il reste environ 35 %.** On multiplie dix fois par 0,9, et $\boldsymbol{0{,}9^{10} \approx 0{,}349}$. À revoir : [Multiplier toujours par le même nombre](#multiplier-toujours-par-le-meme-nombre-la-suite-geometrique).
+2. **$\boldsymbol{u_{10} = 47}$ et la somme vaut 297.** Il y a 11 termes : $\boldsymbol{(11 \times (7 + 47))/2 = 297}$. À revoir : [Sommes de termes](#sommes-de-termes).
 3. **0 et $+\infty$.** On compare la raison à 1. À revoir : [Limites](#limites).
 4. **La réserve se stabilise.** À revoir : [Limites](#limites).
-   - **Réponse a.** $u_{n+1} = 0{,}8\,u_n + 30$.
-   - **Réponse b.** $\ell = \frac{30}{1 - 0{,}8} = 150$ L.
-5. **$f'(x) = 6x$.** La constante 5 disparaît. À revoir : [dérivation](derivation-vitesse.md).
+   - **Réponse a.** $\boldsymbol{u_{n+1} = 0{,}8\,u_n + 30}$.
+   - **Réponse b.** $\boldsymbol{\ell = 30/(1 - 0{,}8) = 150}$ L.
+5. **$\boldsymbol{f'(x) = 6x}$.** La constante 5 disparaît. À revoir : [dérivation](derivation-vitesse.md).
 
 ## L'essentiel
 
 - Suite arithmétique, on ajoute $r$ à chaque étape :
   - $\boldsymbol{u_n = u_0 + n\,r}$
-  - $\boldsymbol{S = \dfrac{n\,(u_0 + u_{n-1})}{2}}$ pour $n$ termes
+  - $\boldsymbol{S = \dfrac{n\,(u_0 + u_{n-1})}{2}}$ pour $\boldsymbol{n}$ termes
 - Suite géométrique, on multiplie par $q$ à chaque étape :
   - $\boldsymbol{u_n = u_0 \times q^n}$
-  - $\boldsymbol{S = u_0 \times \dfrac{1 - q^n}{1 - q}}$ pour $n$ termes
+  - $\boldsymbol{S = u_0 \times \dfrac{1 - q^n}{1 - q}}$ pour $\boldsymbol{n}$ termes
 - La limite de $q^n$ dépend de $q$ :
   - 0 si $\boldsymbol{-1 < q < 1}$
-  - $+\infty$ si $\boldsymbol{q > 1}$
+  - $\boldsymbol{+\infty}$ si $\boldsymbol{q > 1}$
 - Perte en pourcentage et apport fixe, le niveau d'équilibre :
   - $\boldsymbol{\ell = \dfrac{b}{1 - q}}$
 - Image mentale : l'escalier. Marches égales, on ajoute ; marches qui grandissent ou rapetissent avec la hauteur, on multiplie.

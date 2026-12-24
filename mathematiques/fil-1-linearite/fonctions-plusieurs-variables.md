@@ -5,6 +5,7 @@ niveau: avance
 classe: BAC+2
 filiere: [BUT, prépa, licence]
 tags: [but-gmp, F311, dérivées partielles, gradient, différentielle totale, incertitudes, intégrale double, moment quadratique]
+metiers: [Qualité, Conception mécanique et calcul, Méthodes]
 ordre: 11
 resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gradient, différentielle totale pour propager les incertitudes de mesure, et intégrales doubles pour les sections, les centres de gravité et les moments quadratiques.
 ---
@@ -13,11 +14,27 @@ resume: Une grandeur qui dépend de plusieurs autres : dérivées partielles, gr
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques R3.04 et métrologie (budget d'incertitude) ; repère : fiche F311 (fonctions de plusieurs variables : dérivées partielles, gradient, différentielle totale, calcul d'incertitudes, intégrales doubles, centres de gravité et moments quadratiques) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programme de mathématiques des classes préparatoires MP et MPI (BO n° 31 du 26 août 2021) · chapitre « Calcul différentiel et optimisation » (dérivées partielles, gradient) ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer des dérivées partielles et un gradient (exercices 1, 2 et 4) ;
+- estimer une petite variation avec la différentielle totale (exercices 1 et 2) ;
+- établir un budget d'incertitude et choisir l'instrument à améliorer (exercice 6) ;
+- calculer une masse, un centre de gravité et un moment quadratique (exemple travaillé, exercices 3 et 5) ;
+- trouver le meilleur réglage quand une contrainte est imposée (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une grandeur qui dépend de plusieurs autres
 
-Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait de la vitesse, la température de la pièce dépendait du temps. En mécanique, c'est rarement si simple :
+Vous achetez une nappe sur mesure. Son prix dépend de la longueur **et** de la largeur de la table. Si vous ajoutez 10 cm à la longueur, le prix monte. De combien ? La réponse change avec la largeur.
+
+Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait de la vitesse, par exemple. En mécanique, c'est rarement si simple :
 
 - le volume d'un arbre dépend de son diamètre **et** de sa longueur ;
 - la masse volumique mesurée dépend de la masse, du diamètre **et** de la longueur ;
@@ -161,7 +178,7 @@ La valeur exacte est 6,01 mm².
 ::: niveau BAC+2
 Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**.
 
-C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
+C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine. Or une fonction affine de plusieurs variables additionne les contributions.
 :::
 
 C'est l'outil de base de la **métrologie** : chaque mesure a son incertitude, et la différentielle totale dit combien chacune pèse dans le résultat final.
@@ -200,11 +217,48 @@ Elle donne l'aire ou le **centre de gravité** d'une pièce.
 
 ## Dérivées partielles
 
-Pour calculer $\partial f / \partial x$, on traite $y$ comme une **constante** et on dérive par rapport à $x$ avec les règles habituelles. Par exemple, avec $f(x, y) = x^2 y + 3y^2$ :
+La dérivée partielle selon $x$, au point $(x_0 \,; y_0)$, est la dérivée d'une fonction d'une seule variable, $x \mapsto f(x, y_0)$ :
+
+$$\frac{\partial f}{\partial x}(x_0, y_0) = \lim_{h \to 0} \frac{f(x_0 + h,\, y_0) - f(x_0, y_0)}{h}$$
+
+- $\dfrac{\partial f}{\partial x}$ : on dérive selon $x$, et $y$ est traité comme une **constante** ;
+- $\dfrac{\partial f}{\partial y}$ : on dérive selon $y$, et $x$ est traité comme une constante.
+
+Par exemple, avec $f(x, y) = x^2 y + 3y^2$ :
 
 $$\frac{\partial f}{\partial x} = 2xy \qquad \frac{\partial f}{\partial y} = x^2 + 6y$$
 
-Dans la première, $3y^2$ ne dépend pas de $x$ : c'est une constante, sa dérivée est nulle. Dans la seconde, $x^2$ est une constante qui multiplie $y$.
+Dans la première, $3y^2$ ne dépend pas de $x$ : c'est une constante, sa dérivée est nulle. Dans la seconde, $x^2$ est une constante qui s'ajoute, une fois $x^2 y$ dérivé.
+
+::: demonstration Pourquoi on peut geler l'autre variable
+
+**Données.** $f(x, y) = x^2 y + 3y^2$ et un point $(x_0 \,; y_0)$.
+
+**On cherche.** La dérivée partielle selon $x$, à partir de la définition.
+
+**Raisonnement.** Démonstration directe : on calcule le quotient de la définition, puis sa limite.
+
+:::: calcul Du quotient à la limite
+- [3] On écrit la différence ; les deux termes $3y_0^2$ se compensent :
+
+  $$f(x_0 + h,\, y_0) - f(x_0, y_0) = (x_0 + h)^2\,y_0 - x_0^2\,y_0$$
+
+- [4] On développe et on met $h\,y_0$ en facteur :
+
+  $$f(x_0 + h,\, y_0) - f(x_0, y_0) = h\,y_0\,(2x_0 + h)$$
+
+- [4] On divise par $h$ : le quotient vaut $y_0\,(2x_0 + h)$.
+- [1] Quand $h$ tend vers 0 :
+
+  $$\frac{\partial f}{\partial x}(x_0, y_0) = 2\,x_0\,y_0$$
+
+::::
+
+**Conclusion.** On retrouve la règle : $y$ se comporte comme une constante. L'unité est celle de $f$ divisée par celle de $x$.
+
+**Source.** [Arnaud Bodin, *Calcul différentiel*, Exo7, partie « Dérivées partielles »](https://exo7.emath.fr/cours/ch_calculdiff.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -221,63 +275,221 @@ Quand $x$ varie de $\mathrm{d}x$ et $y$ de $\mathrm{d}y$, la variation de $f$ es
 
 $$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y$$
 
-Avec trois variables, on ajoute le terme $\dfrac{\partial f}{\partial z}\,\mathrm{d}z$, et ainsi de suite. Chaque terme est la contribution d'une seule entrée.
+- $\mathrm{d}x$, $\mathrm{d}y$ : les petites variations des entrées, avec leur signe ;
+- chaque terme : la contribution d'une seule entrée ;
+- $\mathrm{d}f$ : la variation estimée de la sortie.
+
+Avec trois variables, on ajoute le terme $\dfrac{\partial f}{\partial z}\,\mathrm{d}z$, et ainsi de suite.
+
+Par exemple, pour l'aire $A = xy$ d'une plaque de 50 mm sur 30 mm, avec $\mathrm{d}x = 0{,}1$ mm et $\mathrm{d}y = 0{,}2$ mm :
+
+$$\mathrm{d}A = 30 \times 0{,}1 + 50 \times 0{,}2 = 13 \text{ mm}^2$$
+
+::: demonstration La différentielle totale
+
+**Données.** $f$ a des dérivées partielles continues près de $(x_0 \,; y_0)$. Les entrées varient de $h$ et de $k$.
+
+**On cherche.** La variation $\Delta f = f(x_0 + h,\, y_0 + k) - f(x_0, y_0)$, au premier ordre.
+
+**Raisonnement.** Démonstration directe : on se déplace d'abord selon $x$, puis selon $y$. Sur chaque trajet, une seule variable bouge.
+
+:::: calcul Deux trajets, une variable à la fois
+- [3] On ajoute et on retire $f(x_0 + h,\, y_0)$ :
+
+  $$\Delta f = \big[f(x_0 + h,\, y_0) - f(x_0, y_0)\big] + \big[f(x_0 + h,\, y_0 + k) - f(x_0 + h,\, y_0)\big]$$
+
+- [4] Dans le premier crochet, seul $x$ change. L'approximation par la tangente donne $\dfrac{\partial f}{\partial x}(x_0, y_0) \times h$.
+- [4] Dans le second, seul $y$ change : on trouve $\dfrac{\partial f}{\partial y}(x_0 + h,\, y_0) \times k$. Cette dérivée est continue, donc proche de sa valeur en $(x_0 \,; y_0)$.
+- [1] On additionne ; l'erreur est négligeable devant $h$ et $k$ :
+
+  $$\Delta f \approx \frac{\partial f}{\partial x}(x_0, y_0)\,h + \frac{\partial f}{\partial y}(x_0, y_0)\,k$$
+
+::::
+
+**Conclusion.** Les contributions s'additionnent. Chaque terme est dans l'unité de $f$.
+
+**Source.** [Arnaud Bodin, *Calcul différentiel*, Exo7, proposition 2 et théorème 1](https://exo7.emath.fr/cours/ch_calculdiff.pdf)
+
+:::
 
 ## Propager des incertitudes
 
-Une mesure s'écrit $x \pm u_x$, où $u_x$ est son **incertitude**. Deux façons de combiner les contributions :
+Une mesure s'écrit $x \pm u_x$, où $u_x$ est son **incertitude**. Deux façons de combiner les contributions.
 
-- **au pire des cas** : toutes les erreurs vont dans le même sens, on additionne les valeurs absolues. C'est sûr, mais pessimiste.
+**Au pire des cas**, toutes les erreurs vont dans le même sens. On additionne les valeurs absolues : c'est sûr, mais pessimiste.
 
-  $$\Delta f = \left|\frac{\partial f}{\partial x}\right| u_x + \left|\frac{\partial f}{\partial y}\right| u_y$$
+$$\Delta f = \left|\frac{\partial f}{\partial x}\right| u_x + \left|\frac{\partial f}{\partial y}\right| u_y$$
 
-- **quadratique** : les erreurs sont indépendantes et se compensent en partie, on additionne les **carrés**, comme deux côtés d'un triangle rectangle. C'est la méthode des normes de métrologie (le GUM), et celle des certificats d'étalonnage.
+**En quadratique**, les erreurs sont indépendantes et se compensent en partie. On additionne les **carrés**, comme deux côtés d'un triangle rectangle. C'est la méthode du Guide pour l'expression de l'incertitude de mesure (GUM) et des certificats d'étalonnage.
 
-  $$u_f = \sqrt{\left(\frac{\partial f}{\partial x}\,u_x\right)^2 + \left(\frac{\partial f}{\partial y}\,u_y\right)^2}$$
+$$u_f = \sqrt{\left(\frac{\partial f}{\partial x}\,u_x\right)^2 + \left(\frac{\partial f}{\partial y}\,u_y\right)^2}$$
 
 Pour un **produit de puissances**, $f = k\,x^a\,y^b$, le calcul se simplifie en incertitudes **relatives** : chaque variable compte avec son exposant.
 
 $$\frac{u_f}{f} = \sqrt{\left(a\,\frac{u_x}{x}\right)^2 + \left(b\,\frac{u_y}{y}\right)^2}$$
 
-C'est pour cela qu'une cote au carré, comme un diamètre dans une section $\pi D^2 / 4$, **compte double**.
+Par exemple, pour la section $\dfrac{\pi D^2}{4}$ d'un arbre, l'exposant de $D$ est 2. Un diamètre connu à 0,1 % près donne une aire connue à 0,2 % près.
+
+::: demonstration L'addition des carrés
+
+**Données.** Deux mesures indépendantes, d'erreurs $\varepsilon_x$ et $\varepsilon_y$, nulles en moyenne. Leurs écarts types sont $u_x$ et $u_y$.
+
+**On cherche.** L'écart type $u_f$ de l'erreur sur $f$, puis sa forme relative pour $f = k\,x^a\,y^b$.
+
+**Raisonnement.** Démonstration directe : la différentielle totale donne l'erreur sur $f$, puis on calcule la moyenne de son carré.
+
+:::: calcul La moyenne du carré de l'erreur
+- [3] On note $p = \dfrac{\partial f}{\partial x}$ et $q = \dfrac{\partial f}{\partial y}$. L'erreur sur $f$ est $\varepsilon_f \approx p\,\varepsilon_x + q\,\varepsilon_y$, et son carré :
+
+  $$\varepsilon_f^2 \approx p^2\,\varepsilon_x^2 + q^2\,\varepsilon_y^2 + 2\,p\,q\,\varepsilon_x\,\varepsilon_y$$
+
+- [4] On prend la moyenne sur un grand nombre de mesures. Celle de $\varepsilon_x^2$ est $u_x^2$, celle de $\varepsilon_y^2$ est $u_y^2$.
+- [4] Les erreurs sont indépendantes et nulles en moyenne, donc le produit $\varepsilon_x\,\varepsilon_y$ est nul en moyenne.
+- [1] Il reste :
+
+  $$u_f^2 = (p\,u_x)^2 + (q\,u_y)^2$$
+
+::::
+
+**Le produit de puissances.** On remplace les dérivées partielles :
+
+:::: calcul La forme relative
+- [3] On dérive $f = k\,x^a\,y^b$ selon $x$ :
+
+  $$\frac{\partial f}{\partial x} = k\,a\,x^{a-1}\,y^b = a\,\frac{f}{x}$$
+
+- [4] De même, $\dfrac{\partial f}{\partial y} = b\,\dfrac{f}{y}$.
+- [1] On remplace dans $u_f^2$ et on divise par $f^2$ :
+
+  $$\left(\frac{u_f}{f}\right)^2 = \left(a\,\frac{u_x}{x}\right)^2 + \left(b\,\frac{u_y}{y}\right)^2$$
+
+::::
+
+**Conclusion.** L'incertitude $u_f$ est dans l'unité de $f$. L'incertitude relative $\dfrac{u_f}{f}$ est sans unité.
+
+**Source.** [Bureau international des poids et mesures, *Guide pour l'expression de l'incertitude de mesure*, JCGM 100:2008, paragraphe 5.1.2 et annexe E.3](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_F.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Deux contributions, des segments de longueurs $a = |\partial f / \partial x|\,u_x$ et $b = |\partial f / \partial y|\,u_y$.
 - **Méthode.** Au pire des cas, on met les segments **bout à bout** ; si les erreurs sont indépendantes, on les place comme deux côtés **perpendiculaires**, et Pythagore donne $u_f^2 = a^2 + b^2$.
 - **Résultat.** $\Delta f = a + b$, et l'incertitude type est l'hypoténuse : $u_f = \sqrt{a^2 + b^2}$, avec $\max(a, b) \le u_f \le a + b$.
-- **Interprétation.** L'incertitude type est toujours plus courte que la somme, mais jamais plus courte que la plus grande contribution.
+- **Interprétation.** L'incertitude type ne dépasse jamais la somme, et elle n'est jamais plus courte que la plus grande contribution.
 
 ![1. Au pire des cas, les contributions a et b sont mises bout à bout : Δf = a + b. 2. En quadratique, a et b sont les côtés d'un triangle rectangle et l'incertitude type u_f est l'hypoténuse, √(a² + b²), plus courte que a + b](img/plusieurs-variables-incertitudes.svg)
 
 ## Intégrale double sur un rectangle
+
+Sur un rectangle $a \le x \le b$, $c \le y \le d$, on intègre d'abord selon une variable, l'autre restant fixée, puis selon la seconde :
+
+$$\iint_R f(x, y)\,\mathrm{d}A = \int_c^d \left( \int_a^b f(x, y)\,\mathrm{d}x \right) \mathrm{d}y$$
+
+- $\mathrm{d}A = \mathrm{d}x\,\mathrm{d}y$ : l'aire d'un petit morceau ;
+- l'intégrale intérieure : le total d'une bande, à $y$ fixé ;
+- l'intégrale extérieure : la somme des bandes.
+
+Pour une fonction continue, l'ordre ne change pas le résultat : c'est le **théorème de Fubini**.
+
+Par exemple, sur le rectangle $0 \le x \le 3$, $0 \le y \le 2$, avec $f(x, y) = x\,y^2$ :
+
+$$\int_0^2 \left( \int_0^3 x\,y^2\,\mathrm{d}x \right) \mathrm{d}y = \int_0^2 \frac{9}{2}\,y^2\,\mathrm{d}y = 12$$
+
+Si la forme n'est pas un rectangle, les bornes de l'intégrale intérieure dépendent de l'autre variable : la largeur de la bande change avec sa hauteur.
+
+::: demonstration L'ordre d'intégration ne compte pas
+
+**Données.** $f$ est continue sur le rectangle $a \le x \le b$, $c \le y \le d$.
+
+**On cherche.** À montrer que les deux ordres d'intégration donnent le même nombre.
+
+**Raisonnement.** Démonstration directe : on remplace la borne $b$ par une borne mobile $t$, puis on compare deux fonctions de $t$.
+
+:::: calcul Deux fonctions de même dérivée
+- [3] On pose :
+
+  $$G(t) = \int_c^d \left( \int_a^t f(x, y)\,\mathrm{d}x \right) \mathrm{d}y \qquad H(t) = \int_a^t \left( \int_c^d f(x, y)\,\mathrm{d}y \right) \mathrm{d}x$$
+
+- [4] On dérive $H$ : c'est une intégrale de borne $t$, donc sa dérivée est la fonction intégrée, prise en $t$ :
+
+  $$H'(t) = \int_c^d f(t, y)\,\mathrm{d}y$$
+
+- [4] On dérive $G$ sous le signe intégrale, ce qu'on admet pour $f$ continue. On trouve la même expression : $G'(t) = H'(t)$.
+- [1] $G(a) = H(a) = 0$. Même dérivée et même départ, donc $G(b) = H(b)$.
+
+::::
+
+**Conclusion.** Les deux ordres donnent le même total. Son unité est celle de $f$ multipliée par une aire.
+
+**Source.** [*Intégrales dépendant d'un paramètre*, Exo7, d'après des cours de Luc Rozoy, Bernard Ycart et Raymond Mortini, révisé par Arnaud Bodin, théorème 3](https://exo7.emath.fr/cours/ch_intpar.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Une courbe $f(x)$ sur $[a \,; b]$, et une surface $f(x, y)$ au-dessus d'une zone $R$ (dessins 1 et 2).
 - **Méthode.** On somme des rectangles $f(x)\,\mathrm{d}x$, puis des **colonnes** $f(x, y)\,\mathrm{d}A$ posées sur des petits carrés $\mathrm{d}A = \mathrm{d}x\,\mathrm{d}y$.
 - **Résultat.** $\int_a^b f(x)\,\mathrm{d}x$ est une **aire** ; $\iint_R f(x, y)\,\mathrm{d}A$ est un **volume**.
-- **Interprétation.** Pour calculer ce volume, on le coupe en **tranches** comme un pain : à $y$ fixé, l'aire de la tranche est une intégrale simple en $x$, puis on empile les tranches d'épaisseur $\mathrm{d}y$ (dessin 3).
+- **Interprétation.** Pour calculer ce volume, on le coupe en **tranches** comme un pain. À $y$ fixé, l'aire de la tranche est une intégrale simple en $x$. On empile ensuite les tranches d'épaisseur $\mathrm{d}y$ (dessin 3).
 
 ![1. L'intégrale simple est l'aire sous la courbe f(x), faite de rectangles f(x)·dx entre a et b. 2. L'intégrale double est le volume sous la surface f(x, y) au-dessus de la zone R, fait de colonnes f(x, y)·dA. 3. Le calcul par tranches : à y fixé, l'intégrale intérieure ∫ f(x, y) dx donne l'aire de la coupe ; on empile les tranches d'épaisseur dy](img/plusieurs-variables-integrales.svg)
 
-Sur un rectangle $a \le x \le b$, $c \le y \le d$, on intègre d'abord selon une variable (l'autre fixée), puis selon la seconde. On découpe la surface en bandes, on calcule chaque bande, puis on additionne les bandes :
-
-$$\iint_R f(x, y)\,\mathrm{d}A = \int_c^d \left( \int_a^b f(x, y)\,\mathrm{d}x \right) \mathrm{d}y$$
-
-Si la forme n'est pas un rectangle, les bornes de l'intégrale intérieure dépendent de l'autre variable : la largeur de la bande change avec sa hauteur.
-
 ## Les trois intégrales du mécanicien
 
-Pour une section plane $S$ d'aire $A$, avec $y$ la distance à un axe horizontal :
+Pour une section plane $S$, avec $y$ la distance à un axe horizontal, l'aire est :
 
 $$A = \iint_S \mathrm{d}A$$
 
+La hauteur du centre de gravité est la moyenne des hauteurs, chaque morceau comptant pour son aire :
+
 $$y_G = \frac{1}{A} \iint_S y\,\mathrm{d}A$$
+
+Le **moment quadratique** par rapport à l'axe compte chaque morceau avec le **carré** de sa distance :
 
 $$I = \iint_S y^2\,\mathrm{d}A$$
 
-$y_G$ est la hauteur du centre de gravité : la moyenne des hauteurs, chaque morceau comptant pour son aire. $I$ est le **moment quadratique** par rapport à l'axe : chaque morceau compte avec le **carré** de sa distance, donc la matière loin de l'axe pèse beaucoup plus.
+La matière loin de l'axe pèse donc beaucoup plus. Par exemple, pour un rectangle de largeur $b$ posé sur l'axe, de hauteur $h$, on trouve $A = b\,h$ et $y_G = \dfrac{h}{2}$.
+
+::: demonstration D'où viennent le centre de gravité et le moment quadratique
+
+**Données.** Une plaque homogène $S$, d'aire $A$. Une section de poutre où la contrainte est proportionnelle à la distance à l'axe : $\sigma = k\,y$.
+
+**On cherche.** La hauteur $y_G$ où la plaque s'équilibre, puis le moment fléchissant $M$ de la section.
+
+**Raisonnement.** Démonstration directe : on additionne l'effet de chaque petit morceau.
+
+:::: calcul L'équilibre de la plaque
+- [3] Autour de la hauteur $y_G$, chaque morceau fait tourner la plaque en proportion de $(y - y_G)\,\mathrm{d}A$. À l'équilibre, la somme est nulle :
+
+  $$\iint_S (y - y_G)\,\mathrm{d}A = 0$$
+
+- [4] L'intégrale est linéaire, et $y_G$ est une constante :
+
+  $$\iint_S y\,\mathrm{d}A - y_G\,A = 0$$
+
+- [1] On isole $y_G$ :
+
+  $$y_G = \frac{1}{A}\iint_S y\,\mathrm{d}A$$
+
+::::
+
+**La flexion.** On additionne les moments des petites forces :
+
+:::: calcul Le moment de la section
+- [3] Un morceau porte la force $\sigma\,\mathrm{d}A = k\,y\,\mathrm{d}A$, à la distance $y$ de l'axe. Son moment est $k\,y^2\,\mathrm{d}A$.
+- [4] $k$ est une constante, elle sort de l'intégrale.
+- [1] Le moment total est :
+
+  $$M = k\iint_S y^2\,\mathrm{d}A = k\,I$$
+
+::::
+
+**Conclusion.** $y_G$ est en mm. $I$, en mm⁴, mesure ce que la forme de la section apporte à la résistance en flexion.
+
+**Source.** [Michel Rumin, *Cours d'intégration*, Université Paris-Saclay, partie « Une illustration physique : intégrale et centre de gravité »](https://www.imo.universite-paris-saclay.fr/~rumin/enseignement/1_integration_S2PeiP.pdf) pour le centre de gravité. Le calcul en flexion est repris dans le cours [Contraintes normales en flexion](../../resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md).
+
+:::
 
 **Ce que cela représente.**
 
@@ -288,13 +500,15 @@ $y_G$ est la hauteur du centre de gravité : la moyenne des hauteurs, chaque mor
 
 ![1. L'aire : on compte les petits morceaux dA d'un triangle. 2. Le centre de gravité : le triangle est découpé en bandes, chacune compte pour son aire et sa hauteur y ; G est au tiers de la hauteur. 3. Le moment quadratique : un rectangle découpé en bandes, plus foncées loin de l'axe, avec à côté le poids y² de chaque bande, nul au centre et maximal aux bords](img/plusieurs-variables-trois-integrales.svg)
 
-| Symbole | Signification | Exemple GMP |
+## Tableau des symboles
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\partial f / \partial x$ | effet de $x$ seul | sensibilité d'un résultat à une cote |
-| $\overrightarrow{\mathrm{grad}}\,f$ | montée la plus raide | flux de chaleur, optimisation d'un réglage |
+| $\overrightarrow{\mathrm{grad}}\,f$ | montée la plus raide | flux de chaleur, réglage d'une machine |
 | $\mathrm{d}f$ | variation totale | dérive d'une cote calculée |
-| $u_f$ | incertitude composée | budget d'incertitude d'un contrôle |
-| $y_G$ | centre de gravité | équilibrage, position de l'axe neutre |
+| $u_f$ | incertitude type composée | budget d'incertitude d'un contrôle |
+| $y_G$ | hauteur du centre de gravité | position d'un point de levage |
 | $I$ | moment quadratique | raideur d'une poutre en flexion |
 
 # Le lien dans le fil rouge
@@ -308,9 +522,9 @@ flowchart TB
     N --> Q["MSP (fil 4)<br/>tolérancement"]
 ```
 
-Le cours [dérivées et différentielles](derivees-differentielles.md) propageait déjà une incertitude dans le volume d'un arbre, en dérivant par rapport à chaque cote, l'autre étant fixée : c'étaient des dérivées partielles sans le nom. Ici, on généralise à n'importe quel nombre de mesures, et on apprend à combiner les incertitudes de la bonne façon.
+Le cours [dérivées et différentielles](derivees-differentielles.md) propageait déjà une incertitude dans le volume d'un arbre. On dérivait par rapport à chaque cote, l'autre étant fixée : c'étaient des dérivées partielles sans le nom. Ici, on généralise à n'importe quel nombre de mesures.
 
-Le [calcul intégral](calcul-integral.md) passe d'une dimension à deux : l'aire sous une courbe devient l'aire, le centre de gravité et le moment quadratique d'une section, qui sont au cœur de la RDM. Enfin, l'addition quadratique des incertitudes est la même que celle des écarts-types de variables indépendantes en statistiques ([fil 4](../fil-4-statistiques/msp-capabilite.md)) : c'est la base du tolérancement statistique.
+Le [calcul intégral](calcul-integral.md) passe d'une dimension à deux : l'aire sous une courbe devient l'aire, le centre de gravité et le moment quadratique d'une section. La résistance des matériaux (RDM) s'en sert partout. L'addition des carrés revient aussi en statistiques, pour les écarts types de variables indépendantes ([fil 4](../fil-4-statistiques/msp-capabilite.md)).
 
 # Exemple travaillé
 
@@ -361,11 +575,35 @@ La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la 
 
 # Pièges classiques
 
-> **Piège classique** : oublier de « geler » les autres variables. Pour $f(x, y) = x^2 y$, écrire $\partial f / \partial x = 2x$ en oubliant le $y$ : il multiplie $x^2$, il reste en facteur. La bonne réponse est $2xy$.
+> **Piège classique** : oublier de « geler » les autres variables.
+>
+> - **Copie fautive.** « Pour $f(x, y) = x^2 y$, $\partial f / \partial x = 2x$. »
+> - **Diagnostic.** Le facteur $y$ a disparu. Il est constant, mais il multiplie $x^2$ : il reste.
+> - **Correction.** $\partial f / \partial x = 2xy$.
 
-> **Piège n°2** : additionner des incertitudes sans les peser. Une incertitude de 0,01 mm sur un diamètre et de 0,5 g sur une masse ne se comparent pas : il faut d'abord les multiplier par la dérivée partielle, ou passer en incertitudes **relatives**, pour qu'elles parlent du même résultat.
+> **Piège n°2** : additionner des incertitudes sans les peser.
+>
+> - **Copie fautive.** « 0,01 mm sur le diamètre et 0,5 g sur la masse : la masse est la moins bonne mesure. »
+> - **Diagnostic.** On compare des millimètres et des grammes.
+> - **Correction.** On multiplie chaque incertitude par sa dérivée partielle, ou on passe en incertitudes **relatives**. Toutes parlent alors du même résultat.
 
-> **Piège n°3** : utiliser la somme au pire des cas et la présenter comme l'incertitude type. Les deux méthodes ne donnent pas le même nombre : la somme des valeurs absolues est une **borne** pessimiste, la somme quadratique est l'**incertitude type** demandée sur un certificat. Dire laquelle on donne.
+> **Piège n°3** : confondre les deux façons de combiner.
+>
+> - **Copie fautive.** « Contributions 3 et 4, donc incertitude type 7. »
+> - **Diagnostic.** 7 est la somme au pire des cas, une borne pessimiste.
+> - **Correction.** L'incertitude type est $\sqrt{3^2 + 4^2} = 5$. On précise toujours laquelle on donne.
+
+> **Piège n°4** : oublier l'exposant dans une incertitude relative.
+>
+> - **Copie fautive.** « $D$ est connu à 1 % près, donc $D^2$ aussi. »
+> - **Diagnostic.** La dérivée de $D^2$ est $2D$ : l'effet est doublé.
+> - **Correction.** $D^2$ est connu à 2 % près. Une cote au cube compterait triple.
+
+> **Piège n°5** : garder des bornes fixes sur une forme qui n'est pas un rectangle.
+>
+> - **Copie fautive.** « Aire du triangle de base 60 et de hauteur 90 : $\displaystyle\int_0^{90}\!\int_0^{60} \mathrm{d}x\,\mathrm{d}y = 5\,400$. »
+> - **Diagnostic.** C'est l'aire du rectangle entier. La largeur du triangle diminue avec la hauteur.
+> - **Correction.** À la hauteur $y$, la largeur est $60\left(1 - \dfrac{y}{90}\right)$, et l'aire vaut 2 700.
 
 # Exercices corrigés
 
@@ -392,21 +630,30 @@ Une plaque rectangulaire mesure $x = 40$ mm sur $y = 25$ mm. Après découpe, on
 
 ::: demonstration
 
-**Données.** $A(x, y) = x\,y$ ; point $(40 \,; 25)$ ; $\mathrm{d}x = 0{,}2$ ; $\mathrm{d}y = -0{,}1$.
+**Données.** $A(x, y) = x\,y$, avec $x = 40$ mm, $y = 25$ mm, $\mathrm{d}x = 0{,}2$ mm et $\mathrm{d}y = -0{,}1$ mm.
 
-**On cherche.** Les dérivées partielles en $(40 \,; 25)$, la différentielle $\mathrm{d}A$ et la variation exacte.
+**On cherche.** Les dérivées partielles, la variation estimée et la variation exacte.
 
-**Raisonnement.** Démonstration directe : dérivées partielles, puis formule de la différentielle totale.
+**Raisonnement.** Démonstration directe : on dérive selon chaque variable, puis on compare avec le développement exact.
 
-**Étape 1.** Si $y$ est fixé, $A$ est une fonction linéaire de $x$, de coefficient $y$ : $\partial A / \partial x = y$. De même, $\partial A / \partial y = x$. Au point $(40 \,; 25)$, elles valent 25 et 40.
+:::: calcul La variation de l'aire
+- [3] Si $y$ est fixé, $A$ est proportionnelle à $x$, et inversement :
 
-**Étape 2.** La différentielle totale s'écrit $\mathrm{d}A = (\partial A / \partial x)\,\mathrm{d}x + (\partial A / \partial y)\,\mathrm{d}y$ :
+  $$\frac{\partial A}{\partial x} = y \qquad \frac{\partial A}{\partial y} = x$$
 
-$$\mathrm{d}A = 25 \times 0{,}2 + 40 \times (-0{,}1) = 1$$
+- [4] La différentielle totale est :
 
-**Étape 3.** On développe le produit exact : $(x + \mathrm{d}x)(y + \mathrm{d}y) - x\,y = y\,\mathrm{d}x + x\,\mathrm{d}y + \mathrm{d}x\,\mathrm{d}y$. Le dernier terme vaut $0{,}2 \times (-0{,}1) = -0{,}02$, d'où la variation exacte $1 - 0{,}02 = 0{,}98$.
+  $$\mathrm{d}A = y\,\mathrm{d}x + x\,\mathrm{d}y$$
 
-**Conclusion.** $\partial A / \partial x = 25$ et $\partial A / \partial y = 40$ ; la différentielle annonce $+1$ mm², la variation exacte vaut $+0{,}98$ mm².
+- [1] On développe la variation exacte pour comparer :
+
+  $$(x + \mathrm{d}x)(y + \mathrm{d}y) - x\,y = \mathrm{d}A + \mathrm{d}x\,\mathrm{d}y$$
+
+::::
+
+**Application numérique.** $\mathrm{d}A = 25 \times 0{,}2 - 40 \times 0{,}1 = 1$ mm², et $\mathrm{d}x\,\mathrm{d}y = -0{,}02$ mm².
+
+**Conclusion.** La différentielle annonce 1 mm² de plus ; la variation exacte est de 0,98 mm².
 
 :::
 
@@ -415,8 +662,11 @@ WIDTH, HEIGHT = 40.0, 25.0  # mm
 WIDTH_CHANGE, HEIGHT_CHANGE = 0.2, -0.1  # mm
 
 differential = HEIGHT * WIDTH_CHANGE + WIDTH * HEIGHT_CHANGE
-exact = (WIDTH + WIDTH_CHANGE) * (HEIGHT + HEIGHT_CHANGE) - WIDTH * HEIGHT
-print(f"différentielle : {differential:.2f} mm² ; exact : {exact:.2f} mm² ; écart {differential - exact:.2f}")
+new_area = (WIDTH + WIDTH_CHANGE) * (HEIGHT + HEIGHT_CHANGE)
+exact = new_area - WIDTH * HEIGHT
+text = f"différentielle : {differential:.2f} mm² ; exact : {exact:.2f} mm²"
+print(text.replace(".", ","))
+print(f"écart : {differential - exact:.2f} mm²".replace(".", ","))
 ```
 
 ![Les lignes de niveau de A(x, y) = x y, A = 1 000 et A = 1 001 mm², pour x autour de 40 mm ; le point (40 ; 25) est sur la ligne 1 000, le point (40,2 ; 24,9) donne A = 1 000,98](img/plusieurs-variables-rectangle.svg)
@@ -472,25 +722,34 @@ Soit $f(x, y) = x^2 y + 3y^2$.
 
 ::: demonstration
 
-**Données.** $f(x, y) = x^2y + 3y^2$, point $(1 \,; 2)$, déplacement $\mathrm{d}x = 0{,}1$, $\mathrm{d}y = -0{,}05$.
+**Données.** $f(x, y) = x^2 y + 3y^2$, au point $(1 \,; 2)$, avec $\mathrm{d}x = 0{,}1$ et $\mathrm{d}y = -0{,}05$.
 
-**On cherche.** Les dérivées partielles, le gradient, la variation estimée et la variation exacte.
+**On cherche.** Le gradient, la variation estimée et la variation exacte.
 
-**Raisonnement.** Démonstration directe : les dérivées partielles donnent le gradient et la différentielle, puis on compare au calcul exact.
+**Raisonnement.** Démonstration directe : les dérivées partielles donnent le gradient, puis la différentielle.
 
-**Étape 1.** En dérivant par rapport à une variable, l'autre étant fixée :
+:::: calcul Le gradient et la différentielle
+- [3] On dérive selon $x$, avec $y$ constant : $3y^2$ disparaît.
 
-$$\frac{\partial f}{\partial x}(x, y) = 2xy \qquad \frac{\partial f}{\partial y}(x, y) = x^2 + 6y$$
+  $$\frac{\partial f}{\partial x} = 2xy$$
 
-d'où $\overrightarrow{\mathrm{grad}}\,f(1, 2) = (4 \,; 13)$.
+- [4] On dérive selon $y$, avec $x$ constant :
 
-**Étape 2.** La différentielle totale donne :
+  $$\frac{\partial f}{\partial y} = x^2 + 6y$$
 
-$$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y = 4 \times 0{,}1 + 13 \times (-0{,}05) = -0{,}25$$
+- [1] La différentielle totale est :
 
-**Étape 3.** Exactement : $f(1, 2) = 14$ et $f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 3{,}8025 = 13{,}767$, soit une variation de $-0{,}233$.
+  $$\mathrm{d}f = 2xy\,\mathrm{d}x + (x^2 + 6y)\,\mathrm{d}y$$
 
-**Conclusion.** Le gradient en $(1 \,; 2)$ est $(4 \,; 13)$ ; la différentielle estime la variation à $-0{,}25$, pour une variation exacte de $-0{,}233$, l'écart venant des termes du second ordre.
+::::
+
+**Application numérique.** Au point $(1 \,; 2)$ :
+
+- **Gradient.** $2 \times 1 \times 2 = 4$ et $1 + 12 = 13$.
+- **Estimation.** $4 \times 0{,}1 - 13 \times 0{,}05 = -0{,}25$.
+- **Valeur exacte.** $f(1{,}1 \,; 1{,}95) - f(1, 2) = 13{,}767 - 14 = -0{,}233$.
+
+**Conclusion.** Le gradient est $(4 \,; 13)$. La variation estimée, $-0{,}25$, est proche de la variation exacte, $-0{,}233$. Ces nombres sont sans unité.
 
 :::
 
@@ -498,14 +757,11 @@ $$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\
 def f(x, y):
     return x**2 * y + 3 * y**2
 
-
 def partial_x(x, y):
     return 2 * x * y
 
-
 def partial_y(x, y):
     return x**2 + 6 * y
-
 
 X0, Y0 = 1, 2
 DX, DY = 0.1, -0.05
@@ -514,11 +770,10 @@ gradient = (partial_x(X0, Y0), partial_y(X0, Y0))
 estimated_change = gradient[0] * DX + gradient[1] * DY
 exact_change = f(X0 + DX, Y0 + DY) - f(X0, Y0)
 
-print("grad f(1, 2) =", gradient)
-print("df estimée =", round(estimated_change, 2))
-print("variation exacte =", round(exact_change, 3))
+print(f"gradient en (1 ; 2) : ({gradient[0]} ; {gradient[1]})")
+print(f"variation estimée : {estimated_change:.2f}".replace(".", ","))
+print(f"variation exacte : {exact_change:.3f}".replace(".", ","))
 ```
-
 
 ## Exercice 3 — Centre de gravité d'une plaque triangulaire
 
@@ -550,7 +805,7 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
 
    $$y_G = \frac{81\,000}{2\,700} = 30 \text{ mm}$$
 
-   C'est le tiers de la hauteur, le résultat connu pour tout triangle : le centre de gravité est plus près de la base, là où il y a le plus de matière.
+   C'est le tiers de la hauteur, comme dans tout triangle.
 
    **Sur les graphes.**
 
@@ -562,25 +817,30 @@ Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) e
 
 ::: demonstration
 
-**Données.** Triangle isocèle de base 60 mm sur l'axe $y = 0$ et de hauteur 90 mm.
+**Données.** Un triangle isocèle de base $b = 60$ mm, posée sur l'axe $y = 0$, et de hauteur $H = 90$ mm.
 
-**On cherche.** L'ordonnée $y_G = \dfrac{1}{A}\displaystyle\iint_D y\,\mathrm{d}A$ du centre de gravité.
+**On cherche.** La hauteur $y_G$ du centre de gravité.
 
-**Raisonnement.** Démonstration directe : le théorème de Thalès donne la largeur, puis le théorème de Fubini ramène l'intégrale double à deux intégrales simples.
+**Raisonnement.** Démonstration directe : Thalès donne la largeur d'une bande, puis Fubini ramène l'intégrale double à une intégrale simple.
 
-**Étape 1.** Par le théorème de Thalès, la largeur à la hauteur $y$ est $\ell(y) = 60\left(1 - \dfrac{y}{90}\right)$ ; par le théorème de Fubini, on intègre d'abord en $x$ (ce qui donne $\ell(y)$), puis en $y$.
+:::: calcul L'aire et le moment statique
+- [3] À la hauteur $y$, la largeur est $\ell(y) = b\left(1 - \dfrac{y}{H}\right)$. On intègre les bandes :
 
-**Étape 2.** L'aire vaut :
+  $$A = \int_0^H b\left(1 - \frac{y}{H}\right)\mathrm{d}y = b\left[y - \frac{y^2}{2H}\right]_0^H = \frac{b\,H}{2}$$
 
-$$A = \int_0^{90} 60\left(1 - \frac{y}{90}\right)\mathrm{d}y = 60\left[y - \frac{y^2}{180}\right]_0^{90} = 60 \times 45 = 2\,700$$
+- [4] Chaque bande compte ensuite avec sa hauteur :
 
-**Étape 3.** Le moment statique vaut :
+  $$\iint y\,\mathrm{d}A = b\left[\frac{y^2}{2} - \frac{y^3}{3H}\right]_0^H = \frac{b\,H^2}{6}$$
 
-$$\iint_D y\,\mathrm{d}A = \int_0^{90} 60\left(y - \frac{y^2}{90}\right)\mathrm{d}y = 60\left[\frac{y^2}{2} - \frac{y^3}{270}\right]_0^{90} = 60 \times 1\,350 = 81\,000$$
+- [1] On divise par l'aire :
 
-**Étape 4.** Le quotient donne $y_G = 81\,000 \div 2\,700 = 30$.
+  $$y_G = \frac{b\,H^2}{6} \times \frac{2}{b\,H} = \frac{H}{3}$$
 
-**Conclusion.** Le centre de gravité est à $y_G = 30$ mm de la base, au tiers de la hauteur.
+::::
+
+**Application numérique.** $A = 2\,700$ mm², le moment statique vaut 81 000 mm³ et $y_G = 90/3 = 30$ mm.
+
+**Conclusion.** Le centre de gravité est à 30 mm de la base, au tiers de la hauteur.
 
 :::
 
@@ -589,10 +849,8 @@ BASE = 60  # mm
 HEIGHT = 90  # mm
 STRIP_COUNT = 200_000
 
-
 def width(y):
     return BASE * (1 - y / HEIGHT)
-
 
 dy = HEIGHT / STRIP_COUNT
 middles = [(i + 0.5) * dy for i in range(STRIP_COUNT)]
@@ -605,7 +863,6 @@ print(f"A ≈ {area:.0f} mm²")
 print(f"moment statique ≈ {static_moment:.0f} mm³")
 print(f"yG ≈ {y_g:.0f} mm")
 ```
-
 
 ## Exercice 4 — Gradient d'une carte de température
 
@@ -627,19 +884,32 @@ Sur une plaque chauffée par son centre, la température vaut $T(x, y) = 80 - x^
 
 ::: demonstration
 
-**Données.** $T(x, y) = 80 - x^2 - 2y^2$ ; point $(3 \,; 2)$ ; $\vec{u} = (0{,}6 \,; 0{,}8)$, de norme 1.
+**Données.** $T(x, y) = T_0 - x^2 - 2y^2$, avec $T_0 = 80$ °C, $x$ et $y$ en cm. Le capteur est en $(3 \,; 2)$ et $\vec{u} = (0{,}6 \,; 0{,}8)$ est de norme 1.
 
-**On cherche.** $T(3, 2)$, le gradient, la direction et le rythme de plus forte montée, puis la dérivée dans la direction $\vec{u}$.
+**On cherche.** Le gradient, la direction de plus forte montée, puis le rythme dans la direction $\vec{u}$.
 
-**Raisonnement.** Démonstration directe : dérivées partielles, puis la dérivée dans la direction $\vec{u}$ est le produit scalaire du gradient par $\vec{u}$.
+**Raisonnement.** Démonstration directe : dérivées partielles, puis produit scalaire du gradient par une direction.
 
-**Étape 1.** $T(3, 2) = 80 - 9 - 2 \times 4 = 63$. En gelant $y$, $\partial T / \partial x = -2x$ ; en gelant $x$, $\partial T / \partial y = -4y$. Au point $(3 \,; 2)$ : $-6$ et $-8$.
+:::: calcul Le gradient et la plus forte montée
+- [3] On dérive selon chaque variable :
 
-**Étape 2.** Pour un vecteur unitaire $\vec{v}$, la dérivée dans la direction $\vec{v}$ vaut $\overrightarrow{\mathrm{grad}}\,T \cdot \vec{v} = \lVert\overrightarrow{\mathrm{grad}}\,T\rVert \cos\varphi$, où $\varphi$ est l'angle entre les deux vecteurs. Elle est maximale pour $\varphi = 0$ : dans la direction du gradient, avec la valeur $\sqrt{(-6)^2 + (-8)^2} = 10$.
+  $$\overrightarrow{\mathrm{grad}}\,T = (-2x \,; -4y)$$
 
-**Étape 3.** Pour $\vec{u}$ : $-6 \times 0{,}6 + (-8) \times 0{,}8 = -3{,}6 - 6{,}4 = -10$. Comme $\vec{u} = -\frac{1}{10}\,\overrightarrow{\mathrm{grad}}\,T$, on a $\varphi = \pi$ et $\cos\varphi = -1$ : c'est la plus forte baisse.
+- [4] Pour une direction $\vec{v}$ de norme 1, qui fait un angle $\varphi$ avec le gradient, le rythme est :
 
-**Conclusion.** $T(3, 2) = 63$ °C et $\overrightarrow{\mathrm{grad}}\,T = (-6 \,; -8)$ ; la température monte le plus vite vers le centre, à 10 °C/cm ; dans la direction $\vec{u}$, elle baisse de 10 °C/cm.
+  $$\overrightarrow{\mathrm{grad}}\,T \cdot \vec{v} = \lVert\overrightarrow{\mathrm{grad}}\,T\rVert \cos\varphi$$
+
+- [1] Ce rythme est maximal pour $\cos\varphi = 1$, dans la direction du gradient. Il vaut alors $\lVert\overrightarrow{\mathrm{grad}}\,T\rVert$.
+
+::::
+
+**Application numérique.** Au point $(3 \,; 2)$ :
+
+- **Température.** $80 - 9 - 8 = 63$ °C.
+- **Gradient.** $(-6 \,; -8)$, de norme $\sqrt{36 + 64} = 10$ °C/cm.
+- **Direction $\vec{u}$.** $-6 \times 0{,}6 - 8 \times 0{,}8 = -10$ °C/cm.
+
+**Conclusion.** La température monte le plus vite vers le centre, de 10 °C/cm. Dans la direction $\vec{u}$, opposée au gradient, elle baisse de 10 °C/cm.
 
 :::
 
@@ -650,17 +920,18 @@ POINT = (3.0, 2.0)  # cm
 DIRECTION = (0.6, 0.8)  # vecteur unitaire
 STEP = 1e-5  # cm
 
-
 def temperature(x, y):
     return 80 - x**2 - 2 * y**2
-
 
 x, y = POINT
 grad_x = (temperature(x + STEP, y) - temperature(x - STEP, y)) / (2 * STEP)
 grad_y = (temperature(x, y + STEP) - temperature(x, y - STEP)) / (2 * STEP)
 directional = grad_x * DIRECTION[0] + grad_y * DIRECTION[1]
-print(f"T = {temperature(x, y):.0f} °C ; gradient ≈ ({grad_x:.3f} ; {grad_y:.3f}) ; norme {hypot(grad_x, grad_y):.3f}")
-print(f"dérivée dans la direction u : {directional:.3f} °C/cm")
+print(f"T = {temperature(x, y):.0f} °C")
+print(f"gradient ≈ ({grad_x:.3f} ; {grad_y:.3f})".replace(".", ","))
+print(f"norme ≈ {hypot(grad_x, grad_y):.3f} °C/cm".replace(".", ","))
+text = f"dérivée dans la direction u : {directional:.3f} °C/cm"
+print(text.replace(".", ","))
 ```
 
 ![Les lignes de niveau de T(x, y) = 80 − x² − 2y² : 60, 70 et 77 °C, ellipses centrées sur l'origine ; au point (3 ; 2), T = 63 °C et le gradient (−6 ; −8) pointe vers le centre chaud](img/plusieurs-variables-gradient.svg)
@@ -700,29 +971,48 @@ Une plaque composite rectangulaire de 2 m sur 1 m est renforcée vers un coin. S
 
 ::: demonstration
 
-**Données.** $R = [0 \,; 2] \times [0 \,; 1]$ ; $\rho(x, y) = 2 + x\,y$.
+**Données.** Une plaque $0 \le x \le a$, $0 \le y \le c$, avec $a = 2$ m et $c = 1$ m. $\rho(x, y) = \rho_0 + k\,x\,y$, avec $\rho_0 = 2$ kg/m² et $k = 1$ kg/m⁴.
 
-**On cherche.** $M$, $x_G$ et $y_G$.
+**On cherche.** La masse $M$, puis $x_G$ et $y_G$.
 
-**Raisonnement.** Démonstration directe : sur un rectangle, l'intégrale double se calcule par deux intégrales simples successives (théorème de Fubini).
+**Raisonnement.** Démonstration directe : sur un rectangle, le théorème de Fubini donne deux intégrales simples successives.
 
-**Étape 1.** À $x$ fixé, $\displaystyle\int_0^1 (2 + x\,y)\,\mathrm{d}y = \left[2y + \frac{x\,y^2}{2}\right]_0^1 = 2 + \frac{x}{2}$. On intègre en $x$ :
+:::: calcul La masse
+- [3] À $x$ fixé, on intègre selon $y$ :
 
-$$M = \left[2x + \frac{x^2}{4}\right]_0^2 = 4 + 1 = 5$$
+  $$\int_0^c (\rho_0 + k\,x\,y)\,\mathrm{d}y = \rho_0\,c + \frac{k\,c^2}{2}\,x$$
 
-**Étape 2.** À $x$ fixé, $\displaystyle\int_0^1 x\,(2 + x\,y)\,\mathrm{d}y = 2x + \frac{x^2}{2}$. On intègre en $x$ :
+- [4] On intègre selon $x$, de 0 à $a$.
+- [1] On obtient :
 
-$$\iint_R x\,\rho\,\mathrm{d}A = \left[x^2 + \frac{x^3}{6}\right]_0^2 = 4 + \frac{8}{6} = \frac{16}{3}$$
+  $$M = \rho_0\,a\,c + \frac{k\,a^2\,c^2}{4}$$
 
-**Étape 3.** À $x$ fixé, $\displaystyle\int_0^1 y\,(2 + x\,y)\,\mathrm{d}y = \left[y^2 + \frac{x\,y^3}{3}\right]_0^1 = 1 + \frac{x}{3}$. On intègre en $x$ :
+::::
 
-$$\iint_R y\,\rho\,\mathrm{d}A = \left[x + \frac{x^2}{6}\right]_0^2 = 2 + \frac{4}{6} = \frac{8}{3}$$
+**Les moments.** On multiplie $\rho$ par $x$, puis par $y$ :
 
-**Étape 4.** On divise par $M = 5$ :
+:::: calcul Les moments
+- [3] Le facteur $x$ reste constant dans l'intégrale selon $y$ :
 
-$$x_G = \frac{16}{15} \approx 1{,}067 \qquad y_G = \frac{8}{15} \approx 0{,}533$$
+  $$\iint_R x\,\rho\,\mathrm{d}A = \int_0^a \left(\rho_0\,c\,x + \frac{k\,c^2}{2}\,x^2\right)\mathrm{d}x$$
 
-**Conclusion.** La plaque pèse 5 kg et son centre de gravité est en $\left(\frac{16}{15} \,; \frac{8}{15}\right) \approx (1{,}07 \,; 0{,}53)$, décalé vers le coin le plus dense.
+- [4] On intègre les puissances de $x$ :
+
+  $$\iint_R x\,\rho\,\mathrm{d}A = \frac{\rho_0\,a^2\,c}{2} + \frac{k\,a^3\,c^2}{6}$$
+
+- [1] $x$ et $y$ jouent le même rôle : on échange $a$ et $c$ pour l'autre moment.
+
+  $$\iint_R y\,\rho\,\mathrm{d}A = \frac{\rho_0\,a\,c^2}{2} + \frac{k\,a^2\,c^3}{6}$$
+
+::::
+
+**Application numérique.** On remplace $a$, $c$, $\rho_0$ et $k$ :
+
+- **Masse.** $M = 4 + 1 = 5$ kg.
+- **Moments.** $4 + \dfrac{4}{3} = \dfrac{16}{3}$ kg·m et $2 + \dfrac{2}{3} = \dfrac{8}{3}$ kg·m.
+- **Centre de gravité.** $x_G = 16/15 \approx 1{,}067$ m et $y_G = 8/15 \approx 0{,}533$ m.
+
+**Conclusion.** La plaque pèse 5 kg. Son centre de gravité est en (1,07 m ; 0,53 m), décalé vers le coin le plus dense.
 
 :::
 
@@ -730,10 +1020,8 @@ $$x_G = \frac{16}{15} \approx 1{,}067 \qquad y_G = \frac{8}{15} \approx 0{,}533$
 LENGTH, WIDTH = 2.0, 1.0  # m
 CELLS = 400  # par côté
 
-
 def density(x, y):
     return 2 + x * y
-
 
 dx, dy = LENGTH / CELLS, WIDTH / CELLS
 mass = moment_x = moment_y = 0.0
@@ -745,8 +1033,10 @@ for i in range(CELLS):
         mass += piece
         moment_x += x * piece
         moment_y += y * piece
-print(f"M ≈ {mass:.4f} kg ; xG ≈ {moment_x / mass:.4f} m (16/15 = {16 / 15:.4f}) ;"
-      f" yG ≈ {moment_y / mass:.4f} m (8/15 = {8 / 15:.4f})")
+print(f"M ≈ {mass:.4f} kg".replace(".", ","))
+text = f"xG ≈ {moment_x / mass:.4f} m ; 16/15 = {16 / 15:.4f}"
+print(text.replace(".", ","))
+print(f"yG ≈ {moment_y / mass:.4f} m ; 8/15 = {8 / 15:.4f}".replace(".", ","))
 ```
 
 ![La plaque de 2 m × 1 m de densité ρ(x, y) = 2 + x y, avec les lignes ρ = 2,5, 3 et 3,5 ; le centre géométrique (1 ; 0,5) et le centre de gravité G ≈ (1,07 ; 0,53) ; masse 5 kg](img/plusieurs-variables-plaque.svg)
@@ -762,7 +1052,7 @@ print(f"M ≈ {mass:.4f} kg ; xG ≈ {moment_x / mass:.4f} m (16/15 = {16 / 15:.
 
 **Difficulté : 4/5**
 
-**Énoncé.** Pour vérifier la nuance d'un acier, on mesure la masse volumique d'une éprouvette cylindrique : $\rho = \dfrac{m}{V}$ avec $V = \dfrac{\pi D^2 L}{4}$. Les mesures et leurs incertitudes types sont :
+Un lot de barres arrive sans étiquette. Pour vérifier que c'est bien de l'acier, on mesure la masse volumique d'une éprouvette cylindrique : $\rho = \dfrac{m}{V}$ avec $V = \dfrac{\pi D^2 L}{4}$. Les mesures et leurs incertitudes types sont :
 
 - masse à la balance : $m = 1\,185{,}0 \pm 0{,}5$ g ;
 - diamètre au micromètre : $D = 40{,}00 \pm 0{,}01$ mm ;
@@ -807,7 +1097,7 @@ print(f"M ≈ {mass:.4f} kg ; xG ≈ {moment_x / mass:.4f} m (16/15 = {16 / 15:.
 
    Résultat : $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). Les parts de chaque mesure dans $u_\rho^2$ sont d'environ 62 % pour la longueur, 22 % pour le diamètre et 16 % pour la masse (dessin 2).
 
-   La surprise est là : le diamètre compte **double** à cause du carré, mais c'est la **longueur** qui domine, parce qu'elle est mesurée au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
+   Le diamètre compte **double** à cause du carré. Pourtant, la **longueur** domine : on la mesure au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
 
    **Sur les graphes.**
 
@@ -826,35 +1116,35 @@ print(f"M ≈ {mass:.4f} kg ; xG ≈ {moment_x / mass:.4f} m (16/15 = {16 / 15:.
 
 ::: demonstration
 
-**Données.** $\rho = \dfrac{4m}{\pi D^2 L}$ ; $m = 1\,185{,}0 \pm 0{,}5$ g, $D = 4{,}000 \pm 0{,}001$ cm, $L = 12{,}00 \pm 0{,}01$ cm.
+**Données.** $\rho = \dfrac{4m}{\pi D^2 L}$, avec $m = 1\,185{,}0 \pm 0{,}5$ g, $D = 4{,}000 \pm 0{,}001$ cm et $L = 12{,}00 \pm 0{,}01$ cm.
 
-**On cherche.** $\rho$, les contributions des trois mesures, les incertitudes au pire des cas et quadratique, l'effet d'une meilleure mesure de $L$.
+**On cherche.** $\rho$, la contribution de chaque mesure, l'incertitude composée et l'effet d'une meilleure mesure de $L$.
 
-**Raisonnement.** Démonstration directe : la dérivée logarithmique donne les contributions, puis on les combine au pire des cas et de façon quadratique.
+**Raisonnement.** Démonstration directe : $\rho$ est un produit de puissances, donc on raisonne en incertitudes relatives.
 
-**Étape 1.** Le volume et la masse volumique valent :
+:::: calcul Les contributions
+- [3] On écrit les exposants : 1 pour $m$, $-2$ pour $D$ et $-1$ pour $L$.
 
-$$V = \frac{\pi \times 16 \times 12}{4} \approx 150{,}80 \qquad \rho = \frac{1\,185}{150{,}80} \approx 7{,}858$$
+  $$\rho = \frac{4}{\pi}\,m^{1}\,D^{-2}\,L^{-1}$$
 
-**Étape 2.** En dérivant $\ln\rho = \ln 4 + \ln m - \ln\pi - 2\ln D - \ln L$ :
+- [4] La dérivée d'une puissance donne chaque dérivée partielle :
 
-$$\frac{\partial \rho}{\partial m} = \frac{\rho}{m} \qquad \frac{\partial \rho}{\partial D} = -\frac{2\rho}{D} \qquad \frac{\partial \rho}{\partial L} = -\frac{\rho}{L}$$
+  $$\frac{\partial \rho}{\partial m} = \frac{\rho}{m} \qquad \frac{\partial \rho}{\partial D} = -\frac{2\rho}{D} \qquad \frac{\partial \rho}{\partial L} = -\frac{\rho}{L}$$
 
-d'où les contributions, en g/cm³ :
+- [1] On additionne les carrés des contributions :
 
-$$\frac{\rho}{m}\,u_m \approx 0{,}0033 \qquad \frac{2\rho}{D}\,u_D \approx 0{,}0039 \qquad \frac{\rho}{L}\,u_L \approx 0{,}0065$$
+  $$u_\rho = \rho\,\sqrt{\left(\frac{u_m}{m}\right)^2 + \left(\frac{2\,u_D}{D}\right)^2 + \left(\frac{u_L}{L}\right)^2}$$
 
-**Étape 3.** Au pire des cas, $\Delta\rho = 0{,}0033 + 0{,}0039 + 0{,}0065 \approx 0{,}014$. Les mesures étant indépendantes, l'incertitude type composée est :
+::::
 
-$$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0065^2} \approx 0{,}008$$
+**Application numérique.** $V \approx 150{,}80$ cm³ et $\rho \approx 7{,}858$ g/cm³ :
 
-et la longueur en pèse la plus grande part :
+- **Contributions.** 0,0033 pour $m$, 0,0039 pour $D$ et 0,0065 pour $L$, en g/cm³.
+- **Pire des cas.** $0{,}0033 + 0{,}0039 + 0{,}0065 \approx 0{,}014$ g/cm³.
+- **Incertitude type.** $u_\rho \approx 0{,}008$ g/cm³, dont $0{,}0065^2/u_\rho^2 \approx 62$ % pour la longueur.
+- **Avec $u_L = 0{,}002$ cm.** La contribution de $L$ tombe à 0,0013, et $u_\rho$ à environ 0,005 g/cm³.
 
-$$\frac{0{,}0065^2}{u_\rho^2} \approx 62\,\%$$
-
-**Étape 4.** Avec $u_L = 0{,}002$ cm, la contribution de $L$ tombe à $\approx 0{,}0013$ et $u_\rho \approx 0{,}005$.
-
-**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type) ; la longueur domine le budget (≈ 62 %), et la mesurer à ±0,02 mm abaisse l'incertitude à ≈ 0,005 g/cm³.
+**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). La longueur domine : c'est elle qu'il faut mieux mesurer.
 
 :::
 
@@ -884,13 +1174,14 @@ shares = [round(100 * part**2 / standard_u**2) for part in contributions]
 better_length_part = density / LENGTH * U_LENGTH_BETTER
 better_u = sqrt(mass_part**2 + diameter_part**2 + better_length_part**2)
 
-print(f"V ≈ {volume:.2f} cm³ ; ρ ≈ {density:.3f} g/cm³")
-print("contributions (m, D, L) :", [round(part, 4) for part in contributions])
-print(f"pire des cas ≈ {worst_case:.3f} ; quadratique ≈ {standard_u:.3f}")
+print(f"V ≈ {volume:.2f} cm³ ; ρ ≈ {density:.3f} g/cm³".replace(".", ","))
+for name, part in zip(("m", "D", "L"), contributions):
+    print(f"contribution de {name} : {part:.4f} g/cm³".replace(".", ","))
+text = f"pire des cas ≈ {worst_case:.3f} ; quadratique ≈ {standard_u:.3f}"
+print(text.replace(".", ","))
 print("parts (m, D, L) en % :", shares)
-print(f"avec uL = 0,02 mm : uρ ≈ {better_u:.3f}")
+print(f"avec uL = 0,02 mm : uρ ≈ {better_u:.3f}".replace(".", ","))
 ```
-
 
 ## Exercice 7 — Tailler la poutre la plus résistante dans un tronc (exercice pivot : optimisation sous contrainte)
 
@@ -905,7 +1196,7 @@ Pour l'appentis de l'atelier, on taille une poutre de section rectangulaire $b \
 3. Vérifier qu'en ce point les gradients de $W$ et de $g(b, h) = b^2 + h^2$ sont colinéaires.
 4. Le bois admet une contrainte de 10 MPa. Quel moment fléchissant la poutre supporte-t-elle ? Comparer avec une section carrée.
 
-**Rappel.** Dans une poutre fléchie, la contrainte maximale vaut $\sigma_{\max} = \dfrac{\lvert M\rvert}{W}$, où $W$ est le module de flexion de la section ; pour un rectangle de hauteur $h$ placée dans le plan de flexion, $W = \dfrac{b\,h^2}{6}$ (voir le cours [Contraintes normales en flexion : choisir un profilé](../../resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)).
+**Rappel.** Dans une poutre fléchie, la contrainte maximale vaut $\sigma_{\max} = \dfrac{\lvert M\rvert}{W}$, où $W$ est le module de flexion de la section. Pour un rectangle dont la hauteur $h$ est dans le plan de flexion, $W = \dfrac{b\,h^2}{6}$ (voir le cours [Contraintes normales en flexion : choisir un profilé](../../resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)).
 
 **Solution**
 
@@ -923,35 +1214,52 @@ Pour l'appentis de l'atelier, on taille une poutre de section rectangulaire $b \
 
 ::: demonstration
 
-**Données.** $D = 300$ mm ; $W(b, h) = \dfrac{b\,h^2}{6}$ ; contrainte admissible 10 MPa.
+**Données.** Un tronc de diamètre $D = 300$ mm, une section $b \times h$, $W(b, h) = \dfrac{b\,h^2}{6}$ et une contrainte admissible $\sigma_a = 10$ MPa.
 
-**On cherche.** La contrainte entre $b$ et $h$, la section qui maximise $W$, la colinéarité des gradients, puis le moment admissible comparé à celui d'un carré.
+**On cherche.** La section qui rend $W$ maximal, la position des gradients, puis le moment admissible comparé à celui d'un carré.
 
-**Raisonnement.** Démonstration directe : la contrainte permet de n'avoir qu'une variable ; on étudie le signe de la dérivée, puis on interprète avec les gradients.
+**Raisonnement.** Démonstration directe : la contrainte laisse une seule variable, et on étudie le signe de la dérivée.
 
-**Étape 1.** Deux coins opposés du rectangle sont sur le cercle et symétriques par rapport au centre : la diagonale est un diamètre, de longueur 300. Le triangle formé par $b$, $h$ et cette diagonale est rectangle ; par le théorème de Pythagore, $b^2 + h^2 = 90\,000$.
+:::: calcul La meilleure section
+- [3] La diagonale du rectangle est un diamètre. Par Pythagore, $b^2 + h^2 = D^2$, donc $h^2 = D^2 - b^2$ :
 
-**Étape 2.** On remplace $h^2$ par $90\,000 - b^2$ : $W(b) = \dfrac{90\,000\,b - b^3}{6}$ sur $]0 \,; 300[$. On dérive :
+  $$W(b) = \frac{D^2\,b - b^3}{6}$$
 
-$$W'(b) = \frac{90\,000 - 3b^2}{6}$$
+- [4] On dérive sur $]0 \,; D[$ :
 
-$W'(b) > 0$ si $b^2 < 30\,000$ et $W'(b) < 0$ si $b^2 > 30\,000$ : $W$ croît puis décroît, avec un maximum en $b = \sqrt{30\,000} = 100\sqrt{3}$.
+  $$W'(b) = \frac{D^2 - 3b^2}{6}$$
 
-**Étape 3.** Alors $h^2 = 60\,000$, $h = 100\sqrt{6}$ et $h/b = \sqrt{2}$. On calcule :
+- [4] $W'$ est positive tant que $b^2 < \dfrac{D^2}{3}$, puis négative : $W$ monte, puis descend.
+- [1] Le maximum est atteint pour :
 
-$$W = \frac{100\sqrt{3} \times 60\,000}{6} = 10^6\sqrt{3} \approx 1{,}732 \times 10^6$$
+  $$b = \frac{D}{\sqrt{3}} \qquad h = \sqrt{D^2 - \frac{D^2}{3}} = b\sqrt{2} \qquad W = \frac{D^3}{9\sqrt{3}}$$
 
-**Étape 4.** $\partial W / \partial b = h^2 / 6 = 10\,000$ et $\partial W / \partial h = b\,h / 3 = 10^4\sqrt{2}$ ; $\overrightarrow{\mathrm{grad}}\,g = (200\sqrt{3} \,; 200\sqrt{6})$. Le second vecteur vaut $\frac{\sqrt{3}}{50}$ fois le premier.
+::::
 
-En effet, $\frac{\sqrt{3}}{50} \times 10\,000 = 200\sqrt{3}$ et $\frac{\sqrt{3}}{50} \times 10^4\sqrt{2} = 200\sqrt{6}$. Les gradients sont colinéaires : la ligne de niveau de $W$ est tangente au cercle.
+**Les gradients.** On les écrit au point trouvé, avec $h = b\sqrt{2}$ et $g(b, h) = b^2 + h^2$ :
 
-**Étape 5.** De $\sigma_{\max} = \lvert M\rvert / W \le 10$, on tire $\lvert M\rvert \le 10\,W \approx 1{,}732 \times 10^7$ N·mm, soit 17,3 kN·m. Pour le carré, $b = h = 150\sqrt{2}$ :
+:::: calcul Deux gradients parallèles
+- [3] Les dérivées partielles de $W$ sont $\dfrac{h^2}{6}$ et $\dfrac{b\,h}{3}$ :
 
-$$W_{\text{carré}} = \frac{(150\sqrt{2})^3}{6} \approx 1{,}591 \times 10^6$$
+  $$\overrightarrow{\mathrm{grad}}\,W = \frac{b^2}{3}\left(1 \,; \sqrt{2}\right)$$
 
-Le rapport vaut $1{,}732 / 1{,}591 \approx 1{,}089$.
+- [4] Celles de $g$ sont $2b$ et $2h$ :
 
-**Conclusion.** La section la plus résistante mesure $100\sqrt{3} \times 100\sqrt{6} \approx 173 \times 245$ mm, avec $h = \sqrt{2}\,b$ ; elle porte 17,3 kN·m, soit 8,9 % de plus que la section carrée tirée du même tronc.
+  $$\overrightarrow{\mathrm{grad}}\,g = 2b\left(1 \,; \sqrt{2}\right)$$
+
+- [1] Les deux vecteurs suivent $\left(1 \,; \sqrt{2}\right)$ : ils sont colinéaires.
+
+::::
+
+**Le carré.** Avec $b = h = \dfrac{D}{\sqrt{2}}$, on trouve $W_c = \dfrac{D^3}{12\sqrt{2}}$.
+
+**Application numérique.** On remplace $D$ par 300 mm :
+
+- **Meilleure section.** $b \approx 173{,}2$ mm, $h \approx 244{,}9$ mm et $W \approx 1{,}732 \times 10^6$ mm³.
+- **Moment admissible.** $\sigma_a W \approx 17{,}3$ kN·m.
+- **Carré.** $W_c \approx 1{,}591 \times 10^6$ mm³, soit 15,9 kN·m, et $\dfrac{W}{W_c} \approx 1{,}089$.
+
+**Conclusion.** La meilleure section mesure environ 173 mm sur 245 mm. Elle porte 17,3 kN·m, soit 8,9 % de plus que le carré.
 
 :::
 
@@ -963,19 +1271,24 @@ ALLOWED_STRESS = 10  # MPa
 SAMPLES = 30000
 NMM_PER_KNM = 1e6
 
-
 def modulus(width):
     return width * (DIAMETER**2 - width**2) / 6
 
-
-best_width = max((DIAMETER * i / SAMPLES for i in range(1, SAMPLES)), key=modulus)
+widths = [DIAMETER * i / SAMPLES for i in range(1, SAMPLES)]
+best_width = max(widths, key=modulus)
 best_height = sqrt(DIAMETER**2 - best_width**2)
 square_side = DIAMETER / sqrt(2)
 square_modulus = square_side**3 / 6
-print(f"b ≈ {best_width:.1f} mm ; h ≈ {best_height:.1f} mm ; h/b ≈ {best_height / best_width:.3f}")
-print(f"W ≈ {modulus(best_width):.4e} mm³ ; carré {square_modulus:.4e} mm³ ; gain {100 * (modulus(best_width) / square_modulus - 1):.1f} %")
-print(f"moment admissible : {ALLOWED_STRESS * modulus(best_width) / NMM_PER_KNM:.2f} kN·m ;"
-      f" carré : {ALLOWED_STRESS * square_modulus / NMM_PER_KNM:.2f} kN·m")
+best_modulus = modulus(best_width)
+gain = 100 * (best_modulus / square_modulus - 1)
+best_moment = ALLOWED_STRESS * best_modulus / NMM_PER_KNM
+square_moment = ALLOWED_STRESS * square_modulus / NMM_PER_KNM
+print(f"b ≈ {best_width:.1f} mm ; h ≈ {best_height:.1f} mm".replace(".", ","))
+print(f"h/b ≈ {best_height / best_width:.3f}".replace(".", ","))
+print(f"W ≈ {best_modulus:.0f} mm³ ; carré : {square_modulus:.0f} mm³")
+print(f"gain : {gain:.1f} %".replace(".", ","))
+print(f"moment admissible : {best_moment:.2f} kN·m".replace(".", ","))
+print(f"moment du carré : {square_moment:.2f} kN·m".replace(".", ","))
 ```
 
 ![Dans le plan (b ; h) en mm, le quart de cercle b² + h² = 300² des sections possibles et les lignes de niveau W = b h²/6 = 1,5, 1,732 et 2 millions de mm³ ; la ligne 1,732 million touche le cercle en (173,2 ; 244,9) ; le carré (212,1 ; 212,1) donne 1,591 million](img/plusieurs-variables-tronc-graphe.svg)
@@ -987,9 +1300,33 @@ print(f"moment admissible : {ALLOWED_STRESS * modulus(best_width) / NMM_PER_KNM:
 - **Tirets gris.** $W = 2 \times 10^6$ ne rencontre pas l'arc : impossible ; $W = 1{,}5 \times 10^6$ le coupe deux fois : pas optimal.
 - **Interprétation.** Au point de contact, les gradients de $W$ et de $b^2 + h^2$ sont parallèles : c'est la règle de l'optimum sous contrainte.
 
-**Décision : tailler la poutre à 173 × 245 mm (rapport $h/b = \sqrt{2}$), posée sur chant ; elle supporte 17,3 kN·m, contre 15,9 kN·m pour une section carrée.**
+**Décision : on taille la poutre à 173 × 245 mm et on la pose sur chant. Elle supporte 17,3 kN·m, contre 15,9 kN·m pour une section carrée.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Manon affirme : « Le gradient suit la ligne de niveau. » Vrai ou faux ? Dites pourquoi.
+2. Écrivez l'incertitude type de $f(x, y)$ quand les deux mesures sont indépendantes.
+3. On prend $\boldsymbol{f(x, y) = x\,y^2}$ au point $(3 \,; 2)$.
+   - **Question a.** Combien valent les deux dérivées partielles ?
+   - **Question b.** Estimez la variation de $\boldsymbol{f}$ pour $\boldsymbol{\mathrm{d}x = 0{,}1}$ et $\boldsymbol{\mathrm{d}y = 0{,}05}$.
+4. Calculez $\boldsymbol{\displaystyle\int_0^1 \left( \int_0^2 x\,y\,\mathrm{d}x \right) \mathrm{d}y}$.
+5. Cette question vient du cours sur le calcul intégral. L'intégrale de $\dfrac{1}{t^2}$ de 1 à l'infini a-t-elle une valeur finie ? Laquelle ?
+
+**Solution**
+
+1. **Faux.** Il est perpendiculaire à la ligne de niveau. Le long de cette ligne, $f$ ne change pas ; le gradient montre où $f$ monte le plus vite. À revoir : [Le gradient](#le-gradient-la-montee-la-plus-raide).
+2. **$\boldsymbol{u_f = \sqrt{\left(\frac{\partial f}{\partial x}\,u_x\right)^2 + \left(\frac{\partial f}{\partial y}\,u_y\right)^2}}$.** À revoir : [Propager des incertitudes](#propager-des-incertitudes).
+3. **On gèle une variable à la fois.** À revoir : [Dérivées partielles](#derivees-partielles) et [Différentielle totale](#differentielle-totale).
+   - **Réponse a.** $\boldsymbol{y^2 = 4}$ selon $\boldsymbol{x}$, et $\boldsymbol{2xy = 12}$ selon $\boldsymbol{y}$.
+   - **Réponse b.** $\boldsymbol{4 \times 0{,}1 + 12 \times 0{,}05 = 1}$.
+4. **1.** L'intégrale intérieure vaut $2y$, puis $\boldsymbol{\int_0^1 2y\,\mathrm{d}y = 1}$. À revoir : [Intégrale double sur un rectangle](#integrale-double-sur-un-rectangle).
+5. **Oui, elle vaut 1.** L'exposant 2 est supérieur à 1. À revoir : [calcul intégral](calcul-integral.md).
+
+## L'essentiel
 
 - Dérivée partielle : dériver selon une variable, les autres **gelées**.
   - $\boldsymbol{\dfrac{\partial f}{\partial x}}$, $\boldsymbol{\dfrac{\partial f}{\partial y}}$
@@ -1003,7 +1340,6 @@ print(f"moment admissible : {ALLOWED_STRESS * modulus(best_width) / NMM_PER_KNM:
   - $\boldsymbol{y_G = \dfrac{1}{A}\displaystyle\iint y\,\mathrm{d}A}$
   - $\boldsymbol{I = \displaystyle\iint y^2\,\mathrm{d}A}$, et $\boldsymbol{I = \dfrac{b\,h^3}{12}}$ pour un rectangle.
 - Image mentale : la carte avec ses lignes de niveau, et le banc d'essai où l'on tourne un seul bouton à la fois.
-- En GMP : budget d'incertitude en métrologie, raideur des poutres, centres de gravité, thermique.
 
 # Récapitulatif / antisèche
 
@@ -1020,6 +1356,16 @@ print(f"moment admissible : {ALLOWED_STRESS * modulus(best_width) / NMM_PER_KNM:
 | Raideur d'une poutre | $I = \iint y^2\,\mathrm{d}A$ | Exemple travaillé |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Arnaud Bodin, *Calcul différentiel*, Exo7](https://exo7.emath.fr/cours/ch_calculdiff.pdf) : dérivées partielles, différentielle, dérivée dans une direction.
+- [Arnaud Bodin, *Gradient – Théorème des accroissements finis*, Exo7](https://exo7.emath.fr/cours/ch_gradient.pdf) : gradient et lignes de niveau, calcul d'incertitudes au pire des cas.
+- [Bureau international des poids et mesures, *Guide pour l'expression de l'incertitude de mesure*, JCGM 100:2008](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_F.pdf) : incertitude type composée.
+- [*Intégrales dépendant d'un paramètre*, Exo7](https://exo7.emath.fr/cours/ch_intpar.pdf) : théorème de Fubini.
+- [Michel Rumin, *Cours d'intégration*, Université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~rumin/enseignement/1_integration_S2PeiP.pdf) : intégrales doubles, centre de gravité.
+
+## Vidéos et liens
 
 - [YouTube — dérivées partielles, cours et exemples](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9es+partielles+cours)
 - [YouTube — propagation des incertitudes, méthode quadratique](https://www.youtube.com/results?search_query=propagation+des+incertitudes+m%C3%A9thode+quadratique)

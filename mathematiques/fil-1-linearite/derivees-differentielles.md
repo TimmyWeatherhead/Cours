@@ -5,6 +5,7 @@ niveau: avance
 classe: BAC+1
 filiere: [BUT, prépa, licence]
 tags: [but-gmp, F111, différentielle, développement limité, fonctions réciproques, hyperboliques, incertitude]
+metiers: [Qualité, Méthodes, Conception mécanique et calcul]
 ordre: 8
 resume: Près d'un point, toute courbe ressemble à sa tangente. La différentielle dy = f′(x) dx en tire la propagation des incertitudes ; le développement limité ajoute la courbure. Avec la dérivée des composées, arcsin, arctan, cosh et sinh, c'est la fiche F111.
 ---
@@ -13,10 +14,24 @@ resume: Près d'un point, toute courbe ressemble à sa tangente. La différentie
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) ; repère : fiche F111 (dérivées et différentielles : dérivée d'une composée, fonctions réciproques arcsin, arccos, arctan, fonctions hyperboliques, différentielle, développements limités, calcul d'incertitudes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitre « Fonctions d'une variable réelle : limites et continuité, dérivabilité, convexité » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
+**À la fin de ce cours, vous saurez :**
+
+- estimer une valeur sans calculatrice avec la tangente (exercice 1) ;
+- dériver une fonction composée, réciproque ou hyperbolique (exercices 2, 4 et 5) ;
+- propager une incertitude de mesure (exemple travaillé, exercices 5, 6 et 7) ;
+- chiffrer l'erreur d'une approximation (exercices 3 et 4).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Zoomer sur une courbe : elle devient droite
 
+La Terre est ronde, et pourtant votre rue paraît plate. Vous n'en voyez qu'un tout petit morceau, et sur ce morceau la courbure ne se remarque pas. Une courbe dessinée sur une feuille se comporte de la même façon quand on la regarde de près.
 <!-- zone-niveau linearisation-tangente : Première → BAC+1 -->
 ::: niveau Première
 Zoomons sur le point $A(a \,; f(a))$ de la courbe d'une fonction $f$ dérivable en $a$. À chaque zoom, la courbe paraît plus droite ; au bout de quelques zooms, elle se confond avec la **tangente** en $A$, la droite de coefficient directeur $f'(a)$ :
@@ -40,7 +55,7 @@ Prenez n'importe quelle courbe lisse et zoomez sur un de ses points, comme avec 
 C'est l'idée centrale de la fiche F111 : **près d'un point, toute fonction dérivable se comporte comme une fonction affine**. On dit qu'on la **linéarise**.
 :::
 
-C'est ce que fait sans le dire tout métrologue : un comparateur, une jauge de contrainte, un capteur inductif donnent une sortie proportionnelle à un petit déplacement, parce que, sur une petite plage, leur loi physique est presque droite.
+Les instruments de mesure s'en servent. Un capteur de déplacement donne un signal proportionnel au déplacement, parce que sa loi physique est presque droite sur une petite plage.
 
 ::: facile
 On regarde une courbe avec une loupe.
@@ -106,7 +121,7 @@ En $x = 0{,}5$, elle vaut $0{,}875$, pour $\cos 0{,}5 \approx 0{,}8776$. Remplac
 :::
 
 ::: niveau BAC+1
-Quand la tangente ne suffit plus (un angle qui n'est pas si petit, une précision exigeante), on ajoute un terme qui épouse la **courbure** : on remplace la courbe par une parabole qui la colle encore mieux. C'est le **développement limité** : une fonction compliquée remplacée, près d'un point, par un polynôme simple.
+La tangente ne suffit pas toujours : l'angle est trop grand, ou la précision demandée trop fine. On ajoute alors un terme qui suit la **courbure**. Une parabole remplace la droite et colle mieux à la courbe. C'est le **développement limité** : une fonction compliquée remplacée, près d'un point, par un polynôme simple.
 :::
 
 ::: facile
@@ -119,7 +134,11 @@ C'est le **développement limité**.
 
 ## De nouvelles fonctions à dériver
 
-La fiche ajoute la dérivée d'une **fonction composée** (une fonction d'une fonction, comme $\cosh(3x)$), les fonctions **réciproques** des fonctions trigonométriques ($\arcsin$, $\arctan$ : retrouver un angle à partir d'un sinus ou d'une pente) et les fonctions **hyperboliques** ($\cosh$, $\sinh$), qui décrivent la forme d'un câble suspendu.
+Ce cours en ajoute trois sortes :
+
+- les fonctions **composées**, une fonction dans une autre, comme $\sin(3x)$ ;
+- les fonctions **réciproques** $\arcsin$ et $\arctan$, qui retrouvent un angle à partir d'un sinus ou d'une pente ;
+- les fonctions **hyperboliques** $\cosh$ et $\sinh$, qui décrivent la forme d'un câble suspendu.
 
 ```mermaid
 flowchart TB
@@ -143,27 +162,91 @@ Les fonctions $\cosh$ et $\sinh$ décrivent un câble qui pend.
 
 ## Dérivée d'une fonction composée
 
-Si $y = f(u)$ avec $u$ elle-même fonction de $x$ :
+Une fonction composée enchaîne deux fonctions : on calcule $u(x)$, puis $f$ de ce résultat. Sa dérivée est :
 
 $$\big(f(u(x))\big)' = u'(x) \times f'\big(u(x)\big)$$
 
-On dérive « l'extérieur » en gardant l'intérieur, puis on multiplie par la dérivée de l'intérieur. Exemples :
+- $u$ : la fonction intérieure, calculée en premier ;
+- $f$ : la fonction extérieure ;
+- $f'\big(u(x)\big)$ : la dérivée de l'extérieur, **prise en** $u(x)$.
 
-$$\left(e^{-3t}\right)' = -3\,e^{-3t}$$
+On dérive « l'extérieur » en gardant l'intérieur, puis on multiplie par la dérivée de l'intérieur. Par exemple :
 
-$$\big(\sin(\omega t)\big)' = \omega \cos(\omega t)$$
+$$\left(e^{-3t}\right)' = -3\,e^{-3t} \qquad \big(\sin(\omega t)\big)' = \omega \cos(\omega t)$$
+
+Avec une racine, où l'intérieur est $1 + x^2$ :
 
 $$\left(\sqrt{1 + x^2}\right)' = \frac{2x}{2\sqrt{1 + x^2}} = \frac{x}{\sqrt{1 + x^2}}$$
 
+::: demonstration La dérivée d'une fonction composée
+
+**Données.** $u$ est dérivable en $x$, et $f$ est dérivable en $u(x)$. On suppose $u(x + h) \neq u(x)$ pour $h$ petit et non nul.
+
+**On cherche.** La limite du taux de variation de $x \mapsto f(u(x))$ quand $h$ tend vers 0.
+
+**Raisonnement.** Démonstration directe : on multiplie et on divise par la variation de $u$.
+
+:::: calcul Du taux de variation à la dérivée
+- [3] On pose $k = u(x + h) - u(x)$, qui n'est pas nul. On fait apparaître deux taux :
+
+  $$\frac{f(u(x+h)) - f(u(x))}{h} = \frac{f(u(x) + k) - f(u(x))}{k} \times \frac{k}{h}$$
+
+- [4] Quand $h$ tend vers 0, le second facteur tend vers $u'(x)$. Comme $u$ est continue, $k$ tend aussi vers 0, donc le premier facteur tend vers $f'(u(x))$.
+- [1] Le produit tend vers le produit des limites :
+
+  $$\big(f(u(x))\big)' = u'(x) \times f'\big(u(x)\big)$$
+
+::::
+
+**Conclusion.** La dérivée d'une composée est la dérivée de l'intérieur, multipliée par celle de l'extérieur prise en $u(x)$. Le cas où $u(x + h) = u(x)$ aussi près de $x$ qu'on veut est admis : la formule reste vraie.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7, proposition 4](https://exo7.emath.fr/cours/ch_derivee.pdf)
+
+:::
+
 ## La différentielle et l'incertitude
+
+La différentielle est la montée de la tangente pour une avance $\mathrm{d}x$ :
 
 $$\mathrm{d}y = f'(x)\,\mathrm{d}x$$
 
-Pour une puissance $y = k\,x^n$, on divise par $y$ et on obtient l'incertitude **relative** :
+- $\mathrm{d}x$ : la petite variation, ou l'incertitude, sur $x$ ;
+- $\mathrm{d}y$ : son effet sur $y = f(x)$, lu sur la tangente.
+
+Pour une puissance $y = k\,x^n$, on obtient l'incertitude **relative** :
 
 $$\frac{\mathrm{d}y}{y} = n\,\frac{\mathrm{d}x}{x}$$
 
-Un carré double l'incertitude relative, un cube la triple.
+Par exemple, un côté de carré connu à 1 % près donne une aire connue à 2 % près. Un cube triple l'incertitude relative.
+
+::: demonstration L'incertitude relative d'une puissance
+
+**Données.** $y = k\,x^n$, avec $k \neq 0$ et $x > 0$.
+
+**On cherche.** Le lien entre $\dfrac{\mathrm{d}y}{y}$ et $\dfrac{\mathrm{d}x}{x}$.
+
+**Raisonnement.** Démonstration directe : on écrit la différentielle, puis on divise par $y$.
+
+:::: calcul De la différentielle au rapport
+- [3] La dérivée de $k\,x^n$ est $k\,n\,x^{n-1}$ :
+
+  $$\mathrm{d}y = k\,n\,x^{n-1}\,\mathrm{d}x$$
+
+- [4] On divise par $y = k\,x^n$, qui n'est pas nul :
+
+  $$\frac{\mathrm{d}y}{y} = \frac{k\,n\,x^{n-1}\,\mathrm{d}x}{k\,x^n}$$
+
+- [1] On simplifie par $k$ et par $x^{n-1}$ :
+
+  $$\frac{\mathrm{d}y}{y} = n\,\frac{\mathrm{d}x}{x}$$
+
+::::
+
+**Conclusion.** L'exposant multiplie l'incertitude relative, un rapport sans unité.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7, parties « Tangente » et « Dérivée de fonctions usuelles »](https://exo7.emath.fr/cours/ch_derivee.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -178,17 +261,57 @@ Un carré double l'incertitude relative, un cube la triple.
 
 ## Le développement limité
 
-Au voisinage de $a$, à l'ordre 1 (la tangente), puis à l'ordre 2 (on ajoute la courbure) :
+Au voisinage de $a$, l'ordre 1 donne la tangente :
 
 $$f(a + h) \approx f(a) + f'(a)\,h$$
 
+L'ordre 2 ajoute la courbure, avec la dérivée seconde $f''$ :
+
 $$f(a + h) \approx f(a) + f'(a)\,h + \frac{f''(a)}{2}\,h^2$$
 
-Les développements à connaître, au voisinage de 0 :
+- $a$ : le point où l'on connaît la fonction ;
+- $h$ : l'écart à ce point, petit.
+
+L'erreur se borne : si $\lvert f''' \rvert \le M$ entre $a$ et $a + h$, l'ordre 2 se trompe d'au plus $M\,\dfrac{\lvert h \rvert^3}{6}$.
+
+Voici les développements à connaître, au voisinage de 0 :
 
 $$e^h \approx 1 + h + \frac{h^2}{2} \qquad \sin h \approx h - \frac{h^3}{6} \qquad \cos h \approx 1 - \frac{h^2}{2}$$
 
+Deux autres servent souvent :
+
 $$\sqrt{1 + h} \approx 1 + \frac{h}{2} - \frac{h^2}{8} \qquad \ln(1 + h) \approx h - \frac{h^2}{2}$$
+
+::: demonstration Le développement à l'ordre 2 et son erreur
+
+**Données.** $f$ est dérivable trois fois, $f'''$ est continue, et $\lvert f''' \rvert \le M$ entre $a$ et $a + h$. On prend $h > 0$ ; le cas $h < 0$ se traite de la même façon.
+
+**On cherche.** Un majorant de l'écart entre $f(a + h)$ et son développement à l'ordre 2.
+
+**Raisonnement.** Démonstration directe : on intègre trois fois l'encadrement de $f'''$, à chaque fois de 0 à $t$.
+
+:::: calcul Trois intégrations
+- [3] On part de $-M \le f'''(a + t) \le M$ et on intègre une première fois :
+
+  $$\lvert f''(a + t) - f''(a) \rvert \le M\,t$$
+
+- [4] Une deuxième intégration donne, car une primitive de $t$ est $\dfrac{t^2}{2}$ :
+
+  $$\lvert f'(a + t) - f'(a) - f''(a)\,t \rvert \le \frac{M\,t^2}{2}$$
+
+- [1] La troisième, de 0 à $h$, donne l'écart cherché :
+
+  $$\left\lvert f(a + h) - f(a) - f'(a)\,h - \frac{f''(a)}{2}\,h^2 \right\rvert \le \frac{M\,h^3}{6}$$
+
+::::
+
+**Les développements usuels.** On calcule les dérivées en 0. Pour $\sqrt{1 + h}$, elles valent $1$, $\dfrac{1}{2}$ et $-\dfrac{1}{4}$, d'où $1 + \dfrac{h}{2} - \dfrac{h^2}{8}$.
+
+**Conclusion.** À l'ordre 2, l'erreur est au plus $\dfrac{M\,\lvert h \rvert^3}{6}$, dans l'unité de $f$. Diviser $h$ par 10 divise cette borne par 1 000.
+
+**Source.** [Arnaud Bodin, *Développements limités*, Exo7, partie « Formules de Taylor »](https://exo7.emath.fr/cours/ch_dl.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -201,30 +324,112 @@ $$\sqrt{1 + h} \approx 1 + \frac{h}{2} - \frac{h^2}{8} \qquad \ln(1 + h) \approx
 
 ## Fonctions réciproques et hyperboliques
 
-$\arcsin x$ est l'angle de $\left[-\frac{\pi}{2} \,; \frac{\pi}{2}\right]$ dont le sinus vaut $x$ ; $\arctan x$ est l'angle de $\left]-\frac{\pi}{2} \,; \frac{\pi}{2}\right[$ dont la tangente vaut $x$.
+Une fonction réciproque remonte du résultat au départ :
+
+- $\arcsin x$ est l'angle de $\left[-\frac{\pi}{2} \,; \frac{\pi}{2}\right]$ dont le sinus vaut $x$ ;
+- $\arctan x$ est l'angle de $\left]-\frac{\pi}{2} \,; \frac{\pi}{2}\right[$ dont la tangente vaut $x$.
+
+Leurs dérivées ne contiennent plus de trigonométrie :
 
 $$(\arcsin x)' = \frac{1}{\sqrt{1 - x^2}} \quad (-1 < x < 1) \qquad (\arctan x)' = \frac{1}{1 + x^2}$$
 
-Les fonctions hyperboliques sont construites avec l'exponentielle :
+Par exemple, une pente de 1 correspond à $\arctan 1 = \dfrac{\pi}{4}$, soit 45°.
+
+::: demonstration La dérivée de l'arcsinus et de l'arctangente
+
+**Données.** $\sin(\arcsin x) = x$ pour $-1 < x < 1$, et $\tan(\arctan x) = x$ pour tout réel $x$. On admet que ces deux fonctions réciproques sont dérivables.
+
+**On cherche.** $(\arcsin x)'$ et $(\arctan x)'$.
+
+**Raisonnement.** Démonstration directe : on dérive chaque égalité comme une fonction composée.
+
+**Étape 1, l'arcsinus.** On pose $y = \arcsin x$ :
+
+:::: calcul Dériver sin y = x
+- [3] La dérivée de $\sin y$ est $y' \cos y$, celle de $x$ est 1 :
+
+  $$y' \cos y = 1$$
+
+- [4] L'angle $y$ est entre $-\dfrac{\pi}{2}$ et $\dfrac{\pi}{2}$, donc $\cos y > 0$ :
+
+  $$\cos y = \sqrt{1 - \sin^2 y} = \sqrt{1 - x^2}$$
+
+- [1] On divise :
+
+  $$(\arcsin x)' = \frac{1}{\sqrt{1 - x^2}}$$
+
+::::
+
+**Étape 2, l'arctangente.** On pose $y = \arctan x$ :
+
+:::: calcul Dériver tan y = x
+- [3] La dérivée de $\tan y$ est $y'\,(1 + \tan^2 y)$ :
+
+  $$y'\,(1 + \tan^2 y) = 1$$
+
+- [4] On a posé $y = \arctan x$, donc $\tan y = x$ et $1 + \tan^2 y = 1 + x^2$, qui n'est jamais nul.
+- [1] On divise par $1 + x^2$ :
+
+  $$(\arctan x)' = \frac{1}{1 + x^2}$$
+
+::::
+
+**Conclusion.** Les deux dérivées sont positives : ces fonctions sont croissantes. Les angles sont en radians.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Fonctions usuelles*, Exo7, partie « Fonctions circulaires inverses »](https://exo7.emath.fr/cours/ch_usuelles.pdf)
+
+:::
+
+Les fonctions **hyperboliques** sont construites avec l'exponentielle :
 
 $$\cosh x = \frac{e^x + e^{-x}}{2} \qquad \sinh x = \frac{e^x - e^{-x}}{2}$$
 
+Chacune est la dérivée de l'autre, et leurs carrés sont liés :
+
 $$(\cosh x)' = \sinh x \qquad (\sinh x)' = \cosh x \qquad \cosh^2 x - \sinh^2 x = 1$$
+
+::: demonstration Les trois formules hyperboliques
+
+**Données.** Les définitions de $\cosh x$ et de $\sinh x$, et $\left(e^{-x}\right)' = -e^{-x}$.
+
+**On cherche.** Les deux dérivées et la différence des carrés.
+
+**Raisonnement.** Démonstration directe : on dérive les définitions, puis on factorise une différence de carrés.
+
+:::: calcul Dériver, puis factoriser
+- [3] On dérive terme à terme :
+
+  $$(\cosh x)' = \frac{e^x - e^{-x}}{2} = \sinh x \qquad (\sinh x)' = \frac{e^x + e^{-x}}{2} = \cosh x$$
+
+- [4] La somme et la différence se simplifient : $\cosh x + \sinh x = e^x$ et $\cosh x - \sinh x = e^{-x}$.
+- [1] On utilise $A^2 - B^2 = (A + B)(A - B)$ :
+
+  $$\cosh^2 x - \sinh^2 x = e^x \times e^{-x} = 1$$
+
+::::
+
+**Conclusion.** Il n'y a pas de signe moins dans les dérivées, et la différence des carrés vaut 1 pour tout $x$.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Fonctions usuelles*, Exo7, proposition 5](https://exo7.emath.fr/cours/ch_usuelles.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Panneau 1 : la courbe de $\arctan$. Panneau 2 : $\cosh x$, $\sinh x$, $e^x$ et $e^{-x}$.
 - **Méthode.** On lit la pente de $\arctan$ en 0 avec $(\arctan x)' = 1/(1 + x^2)$, et on prend la moyenne de $e^x$ et $e^{-x}$.
-- **Résultat.** $(\arctan)'(0) = 1$, $\arctan x \to \pi/2$ quand $x \to +\infty$, et $\cosh 0 = (1 + 1)/2 = 1$.
+- **Résultat.** La pente de $\arctan$ en 0 vaut 1, $\arctan x$ tend vers $\pi/2$ quand $x$ tend vers $+\infty$, et $\cosh 0 = (1 + 1)/2 = 1$.
 - **Interprétation.** Une pente très forte donne un angle proche de 90° ; $\cosh$ a la forme d'une **chaînette**, la courbe d'un câble pendu entre deux points.
 
 ![1. La courbe arctan x qui part de −π/2, passe par 0 avec une pente 1 et tend vers π/2. 2. cosh x, moyenne de eˣ et e⁻ˣ, en forme de chaînette, et sinh x qui passe par l'origine](img/diff-arc-ch.svg)
 
-| Symbole | Signification | Exemple GMP |
+## Tableau des symboles
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\mathrm{d}x$ | petite variation, incertitude de mesure | ±0,05 mm au pied à coulisse |
 | $\mathrm{d}y$ | variation de $y$ lue sur la tangente | incertitude sur un volume calculé |
-| $\frac{\mathrm{d}y}{y}$ | incertitude relative | 0,42 % sur une masse |
+| $\frac{\mathrm{d}y}{y}$ | incertitude relative | 0,42 % sur un volume |
 | $h$ | petit écart au point de référence | petit angle d'une règle sinus |
 | $\cosh$, $\sinh$ | cosinus, sinus hyperboliques | câble de levage, ligne suspendue |
 
@@ -243,7 +448,7 @@ flowchart TB
 
 Au lycée, la [dérivée](derivation-vitesse.md) servait à étudier des variations. Ici, elle devient un **outil de mesure** : la pente dit combien d'erreur sur $x$ atterrit sur $y$.
 
-Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 6, et c'est la porte des [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), où l'on combine les incertitudes en somme quadratique.
+Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 6. Le cours [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md) prend la suite et combine les incertitudes en somme quadratique.
 
 Le développement limité sert aussi dans les [équations différentielles](equations-differentielles.md) : remplacer $\sin\theta$ par $\theta$ pour un petit angle rend linéaire l'équation d'un pendule ou d'un bras oscillant.
 
@@ -276,15 +481,39 @@ La différentielle (15,71) ne se trompe que de $\pi \times 0{,}1^2 \approx 0{,}0
 - **Panneau 1.** Autour de 25 mm, la parabole $\pi R^2$ et sa tangente, de pente $2\pi \times 25 \approx 157$ mm² par mm, sont indiscernables.
 - **Panneau 2.** La flèche verticale, placée exactement en $R = 25{,}1$, monte de 15,7 mm² ; courbe et tangente restent confondues.
 - **Panneau 3.** Le zoom montre l'écart : tangente à $1\,963{,}495 + 15{,}708 \approx 1\,979{,}20$ mm², courbe à $\pi \times 25{,}1^2 \approx 1\,979{,}23$ mm².
-- **Interprétation.** 0,03 mm² de différence : pour une incertitude de mesure, la différentielle suffit toujours.
+- **Interprétation.** 0,03 mm² de différence sur 15,7 : ici, la différentielle suffit largement.
 
 # Pièges classiques
 
-> **Piège classique** : utiliser l'approximation loin du point. $f(a + h) \approx f(a) + f'(a)\,h$ n'est valable que pour $h$ **petit** devant l'échelle où la courbe tourne. Pour $\sin\theta \approx \theta$, l'erreur est de 0,02 % à 2°, de 0,13 % à 5°, de 0,5 % à 10°. Toujours chiffrer l'erreur avant d'approximer.
+> **Piège classique** : utiliser l'approximation loin du point.
+>
+> - **Copie fautive.** « $\sin\theta \approx \theta$, donc $\sin 1{,}5 \approx 1{,}5$. »
+> - **Diagnostic.** Un sinus ne dépasse jamais 1. L'angle 1,5 rad (86°) est loin de 0.
+> - **Correction.** $\sin 1{,}5 \approx 0{,}997$. L'erreur de $\sin\theta \approx \theta$ est de 0,13 % à 5°, de 0,5 % à 10° : on la chiffre avant d'approximer.
 
-> **Piège n°2** : oublier la dérivée intérieure d'une composée. $\left(\cosh(3x)\right)' = 3\sinh(3x)$, pas $\sinh(3x)$ ; $\left(e^{-t/\tau}\right)' = -\frac{1}{\tau}\,e^{-t/\tau}$. Le réflexe : « dérivée de l'extérieur, fois dérivée de l'intérieur ».
+> **Piège n°2** : oublier la dérivée intérieure.
+>
+> - **Copie fautive.** « $\left(\cosh(3x)\right)' = \sinh(3x)$. »
+> - **Diagnostic.** On a dérivé l'extérieur, et oublié que $3x$ avance trois fois plus vite que $x$.
+> - **Correction.** $\left(\cosh(3x)\right)' = 3\sinh(3x)$.
 
-> **Piège n°3** : dériver $\cosh$ comme $\cos$. $(\cosh x)' = \sinh x$ et $(\sinh x)' = \cosh x$, **sans** signe moins. Et $\cosh^2 - \sinh^2 = 1$ (signe moins), alors que $\cos^2 + \sin^2 = 1$.
+> **Piège n°3** : dériver $\cosh$ comme $\cos$.
+>
+> - **Copie fautive.** « $(\cosh x)' = -\sinh x$. »
+> - **Diagnostic.** Pour $x > 0$, $\cosh$ croît : sa dérivée est positive.
+> - **Correction.** $(\cosh x)' = \sinh x$, **sans** signe moins.
+
+> **Piège n°4** : confondre $\arctan$ et l'inverse de la tangente.
+>
+> - **Copie fautive.** « $\arctan 1 = 1/\tan 1 \approx 0{,}64$. »
+> - **Diagnostic.** La touche Arctan de la calculatrice donne la fonction réciproque. L'inverse d'une tangente se calcule avec une division.
+> - **Correction.** $\arctan 1$ est l'angle dont la tangente vaut 1 : $\pi/4 \approx 0{,}785$ rad.
+
+> **Piège n°5** : laisser les incertitudes se compenser.
+>
+> - **Copie fautive.** « $\mathrm{d}S = b\,\mathrm{d}a - a\,\mathrm{d}b$ avec $\mathrm{d}a = \mathrm{d}b$ : les deux erreurs s'annulent presque. »
+> - **Diagnostic.** On ne connaît pas le signe des erreurs. Elles peuvent s'ajouter.
+> - **Correction.** Pour un majorant, on additionne les valeurs absolues : $b\,\lvert\mathrm{d}a\rvert + a\,\lvert\mathrm{d}b\rvert$.
 
 # Exercices corrigés
 
@@ -314,21 +543,27 @@ Sur un plan, on doit estimer rapidement deux valeurs : $\sqrt{4{,}1}$ et $\dfrac
 
 ::: demonstration
 
-**Données.** $f(x) = \sqrt{x}$ en $x = 4$ avec $\mathrm{d}x = 0{,}1$ ; $g(x) = \dfrac{1}{x}$ en $x = 1$ avec $\mathrm{d}x = -0{,}02$.
+**Données.** $f(x) = \sqrt{x}$ en $a = 4$ avec $h = 0{,}1$ ; $g(x) = \dfrac{1}{x}$ en $b = 1$ avec $k = -0{,}02$.
 
-**On cherche.** Des valeurs approchées de $f(4{,}1)$ et $g(0{,}98)$.
+**On cherche.** Des valeurs approchées de $f(a + h)$ et de $g(b + k)$.
 
-**Raisonnement.** Démonstration directe : près d'un point $a$, $f(a + \mathrm{d}x) \approx f(a) + f'(a)\,\mathrm{d}x$.
+**Raisonnement.** Démonstration directe : on remplace chaque courbe par sa tangente.
 
-**Étape 1.** La dérivée de $\sqrt{x}$ est $\dfrac{1}{2\sqrt{x}}$ ; en $x = 4$, elle vaut $\dfrac{1}{4}$. On applique l'approximation :
+:::: calcul Les deux tangentes
+- [3] La dérivée de $\sqrt{x}$ est $\dfrac{1}{2\sqrt{x}}$ :
 
-$$f(4{,}1) \approx 2 + 0{,}25 \times 0{,}1 = 2{,}025$$
+  $$\sqrt{a + h} \approx \sqrt{a} + \frac{h}{2\sqrt{a}}$$
 
-**Étape 2.** La dérivée de $\dfrac{1}{x}$ est $-\dfrac{1}{x^2}$ ; en $x = 1$, elle vaut $-1$. On applique l'approximation :
+- [4] La dérivée de $\dfrac{1}{x}$ est $-\dfrac{1}{x^2}$, donc $g'(b) = -\dfrac{1}{b^2}$.
+- [1] On avance de $k$ sur la tangente :
 
-$$g(0{,}98) \approx 1 - 1 \times (-0{,}02) = 1{,}02$$
+  $$\frac{1}{b + k} \approx \frac{1}{b} - \frac{k}{b^2}$$
 
-**Étape 3.** Les valeurs exactes sont $2{,}024\,85$ et $1{,}020\,41$ : l'écart est de l'ordre de $(\mathrm{d}x)^2$, le terme que la différentielle néglige.
+::::
+
+**Application numérique.** On remplace $a$ et $h$, puis $b$ et $k$ :
+
+$$\sqrt{4{,}1} \approx 2 + \frac{0{,}1}{4} = 2{,}025 \qquad \frac{1}{0{,}98} \approx 1 + 0{,}02 = 1{,}02$$
 
 **Conclusion.** $\sqrt{4{,}1} \approx 2{,}025$ et $1/0{,}98 \approx 1{,}02$, à quelques dix-millièmes près.
 
@@ -343,8 +578,12 @@ INVERSE_POINT, INVERSE_STEP = 1, -0.02
 root_estimate = sqrt(ROOT_POINT) + ROOT_STEP / (2 * sqrt(ROOT_POINT))
 inverse_estimate = 1 / INVERSE_POINT - INVERSE_STEP / INVERSE_POINT**2
 
-print(f"√4,1 ≈ {root_estimate:.5f} ; exact {sqrt(ROOT_POINT + ROOT_STEP):.5f}")
-print(f"1/0,98 ≈ {inverse_estimate:.5f} ; exact {1 / (INVERSE_POINT + INVERSE_STEP):.5f}")
+text = (f"√4,1 ≈ {root_estimate:.5f} ; exact "
+        f"{sqrt(ROOT_POINT + ROOT_STEP):.5f}")
+print(text.replace(".", ","))
+text = (f"1/0,98 ≈ {inverse_estimate:.5f} ; exact "
+        f"{1 / (INVERSE_POINT + INVERSE_STEP):.5f}")
+print(text.replace(".", ","))
 ```
 
 ![La courbe y = √x pour x de 3 à 5 et sa tangente en x = 4, y = 2 + (x − 4)/4 ; en x = 4,1, la tangente donne 2,025 et la courbe 2,02485](img/diff-racine.svg)
@@ -381,19 +620,30 @@ Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donn
 
 **On cherche.** $f'$, $g'$, $h'$ et la tangente à la courbe de $h$ au point d'abscisse 1.
 
-**Raisonnement.** Démonstration directe : la dérivée d'une composée donne chaque dérivée, puis la formule de la tangente.
+**Raisonnement.** Démonstration directe : la dérivée d'une composée, puis l'équation de la tangente.
 
-**Étape 1.** Par la dérivée d'une composée $(v \circ u)' = u' \times (v' \circ u)$ et $\arcsin'(u) = \dfrac{1}{\sqrt{1 - u^2}}$, avec $u = 2x$ et $|2x| < 1$ :
+:::: calcul Trois composées et une tangente
+- [3] Pour $f$, l'intérieur est $u = 2x$, avec $\lvert 2x \rvert < 1$ :
 
-$$f'(x) = \frac{2}{\sqrt{1 - 4x^2}}$$
+  $$f'(x) = \frac{2}{\sqrt{1 - (2x)^2}} = \frac{2}{\sqrt{1 - 4x^2}}$$
 
-**Étape 2.** Comme $\cosh' = \sinh$ : $g'(x) = 3\sinh(3x)$. Comme $\ln'(u) = \dfrac{u'}{u}$ et $\cosh x > 0$ :
+- [4] Pour $g$, l'intérieur est $3x$ et $\cosh' = \sinh$ :
 
-$$h'(x) = \frac{\sinh x}{\cosh x} = \tanh x$$
+  $$g'(x) = 3\sinh(3x)$$
 
-**Étape 3.** La tangente en 1 a pour équation $y = h'(1)(x - 1) + h(1)$, avec $h(1) = \ln(\cosh 1) \approx 0{,}434$ et $h'(1) = \tanh 1 \approx 0{,}762$.
+- [4] Pour $h$, l'intérieur est $\cosh x > 0$, et la dérivée de $\ln u$ est $\dfrac{u'}{u}$ :
 
-**Conclusion.** $f'(x) = \dfrac{2}{\sqrt{1 - 4x^2}}$ sur $]-\frac{1}{2} \,; \frac{1}{2}[$, $g'(x) = 3\sinh(3x)$, $h'(x) = \tanh x$, et la tangente en 1 est $y \approx 0{,}762\,(x - 1) + 0{,}434$.
+  $$h'(x) = \frac{\sinh x}{\cosh x} = \tanh x$$
+
+- [1] La tangente à la courbe de $h$ en $a$ est :
+
+  $$y = h'(a)\,(x - a) + h(a)$$
+
+::::
+
+**Application numérique.** En $a = 1$, $h(1) = \ln(\cosh 1) \approx 0{,}434$ et $h'(1) = \tanh 1 \approx 0{,}762$.
+
+**Conclusion.** Les dérivées sont $\dfrac{2}{\sqrt{1 - 4x^2}}$ sur $\left]-\frac{1}{2} \,; \frac{1}{2}\right[$, $3\sinh(3x)$ et $\tanh x$. La tangente en 1 est $y \approx 0{,}762\,(x - 1) + 0{,}434$.
 
 :::
 
@@ -419,11 +669,13 @@ def h(x):
 
 numeric_f = derivative(f, X_F)
 formula_f = 2 / sqrt(1 - 4 * X_F**2)
-print(f"f'(0,2) : dérivée numérique {numeric_f:.3f}, formule {formula_f:.3f}")
+text = f"f'(0,2) : dérivée numérique {numeric_f:.3f}, formule {formula_f:.3f}"
+print(text.replace(".", ","))
 height = h(X_H)
 slope = derivative(h, X_H)
-print(f"h(1) ≈ {height:.3f} ; h'(1) ≈ {slope:.3f} ; tanh 1 ≈ {tanh(X_H):.3f}")
-print(f"tangente : y ≈ {slope:.3f} (x - 1) + {height:.3f}")
+text = f"h(1) ≈ {height:.3f} ; h'(1) ≈ {slope:.3f} ; tanh 1 ≈ {tanh(X_H):.3f}"
+print(text.replace(".", ","))
+print(f"tangente : y ≈ {slope:.3f} (x - 1) + {height:.3f}".replace(".", ","))
 ```
 
 ![1. La courbe h(x) = ln(cosh x) entre −3 et 3, en forme de U arrondi, et sa tangente en x = 1 de pente 0,762. 2. Sa dérivée tanh x, qui passe de −1 à 1 et vaut 0,762 en x = 1](img/diff-graphe-ex1.svg)
@@ -470,37 +722,33 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 
 ::: demonstration
 
-**Données.** $L = 100$ mm, $H = L\sin\theta$, $\theta = 5°$ ; tolérance d'erreur 0,01 mm.
+**Données.** $H = L\sin\theta$ avec $L = 100$ mm et $\theta = 5°$. L'erreur tolérée est $E = 0{,}01$ mm.
 
-**On cherche.** L'erreur de l'approximation $\sin\theta \approx \theta$, son estimation par le développement limité et l'angle limite.
+**On cherche.** L'erreur commise avec $\sin\theta \approx \theta$, puis l'angle limite.
 
-**Raisonnement.** Démonstration directe : le calcul direct de l'erreur, son estimation par le développement limité, puis une inéquation en $\theta$.
+**Raisonnement.** Démonstration directe : le développement limité donne l'erreur, puis on résout une inéquation.
 
-**Étape 1.** En radians :
+:::: calcul De l'erreur à l'angle limite
+- [3] Au voisinage de 0, $\sin\theta \approx \theta - \dfrac{\theta^3}{6}$ avec $\theta$ en radians. L'erreur est donc :
 
-$$\theta = \frac{5\pi}{180} \approx 0{,}087266$$
+  $$L\,\theta - L\sin\theta \approx \frac{L\,\theta^3}{6}$$
 
-On calcule $L\sin\theta \approx 8{,}7156$ et $L\theta \approx 8{,}7266$, d'où une erreur de 0,0111 mm.
+- [4] On veut cette erreur au plus égale à $E$. On multiplie par $\dfrac{6}{L}$, positif :
 
-**Étape 2.** Le développement limité à l'ordre 3 en 0 s'écrit $\sin\theta = \theta - \dfrac{\theta^3}{6} + o(\theta^3)$, donc :
+  $$\theta^3 \le \frac{6E}{L}$$
 
-$$L\theta - L\sin\theta = L\,\frac{\theta^3}{6} + o(\theta^3) \approx 100 \times \frac{0{,}087266^3}{6} \approx 0{,}0111$$
+- [1] La racine cubique est croissante, donc l'ordre est conservé :
 
-**Étape 3.** On cherche les angles positifs tels que l'erreur reste sous 0,01 mm :
+  $$\theta \le \sqrt[3]{\frac{6E}{L}}$$
 
-$$\frac{100\,\theta^3}{6} \le 0{,}01$$
+::::
 
-On multiplie les deux membres par $6/100$, un nombre positif, ce qui garde le sens de l'inégalité :
+**Application numérique.** $\theta = 5\pi/180 \approx 0{,}08727$ rad :
 
-$$\theta^3 \le 0{,}0006$$
+- **Erreur à 5°.** $100 \times 0{,}08727^3/6 \approx 0{,}0111$ mm, comme le calcul direct $8{,}7266 - 8{,}7156$.
+- **Angle limite.** $\sqrt[3]{0{,}0006} \approx 0{,}0843$ rad, soit environ 4,8°.
 
-La fonction racine cubique est croissante : on l'applique aux deux membres sans changer le sens.
-
-$$\theta \le \sqrt[3]{0{,}0006} \approx 0{,}0843 \text{ rad}$$
-
-On convertit en degrés en multipliant par $180/\pi$ : environ 4,8°.
-
-**Conclusion.** À 5°, l'approximation $\sin\theta \approx \theta$ fait une erreur de 0,0111 mm, prévue par le terme $\frac{L\theta^3}{6}$ ; l'erreur reste sous 0,01 mm jusqu'à 4,8° environ.
+**Conclusion.** À 5°, l'approximation se trompe de 0,0111 mm. L'erreur reste sous 0,01 mm jusqu'à 4,8° environ.
 
 :::
 
@@ -515,12 +763,15 @@ exact_height = LENGTH * sin(ANGLE)
 approx_height = LENGTH * ANGLE
 error = approx_height - exact_height
 predicted_error = LENGTH * ANGLE**3 / 6
-print(f"H ≈ {exact_height:.4f} mm ; Lθ ≈ {approx_height:.4f} mm")
-print(f"erreur ≈ {error:.4f} mm ; Lθ³/6 ≈ {predicted_error:.4f} mm")
+text = f"H ≈ {exact_height:.4f} mm ; Lθ ≈ {approx_height:.4f} mm"
+print(text.replace(".", ","))
+text = f"erreur ≈ {error:.4f} mm ; Lθ³/6 ≈ {predicted_error:.4f} mm"
+print(text.replace(".", ","))
 max_angle = (6 * TOLERANCE / LENGTH) ** (1 / 3)
 error_at_max = LENGTH * (max_angle - sin(max_angle))
-print(f"θmax ≈ {max_angle:.4f} rad ≈ {degrees(max_angle):.1f}°")
-print(f"erreur exacte à θmax ≈ {error_at_max:.4f} mm")
+text = f"θmax ≈ {max_angle:.4f} rad ≈ {degrees(max_angle):.1f}°"
+print(text.replace(".", ","))
+print(f"erreur exacte à θmax ≈ {error_at_max:.4f} mm".replace(".", ","))
 ```
 
 ![1. H = 100 sin θ (exact) et 100 θ (approché) pour θ de 0 à 12° : les deux courbes se séparent peu à peu. 2. L'erreur 100 θ − 100 sin θ, qui croît comme θ³ : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10° ; elle passe la ligne des 0,01 mm à 4,8°](img/diff-graphe-ex2.svg)
@@ -555,29 +806,33 @@ $$y(x) = 20\left(\cosh\frac{x}{20} - 1\right) \qquad (x \text{ et } y \text{ en 
 
 ::: demonstration
 
-**Données.** $y(x) = 20\left(\cosh\dfrac{x}{20} - 1\right)$ sur $[-10 \,; 10]$ ; $\cosh u \approx 1 + \dfrac{u^2}{2}$ près de 0.
+**Données.** $y(x) = c\left(\cosh\dfrac{x}{c} - 1\right)$ avec $c = 20$ m. L'attache est en $x_A = 10$ m.
 
-**On cherche.** $y(10)$, la parabole approchée et sa flèche, puis $y'(10)$ et l'angle à l'attache.
+**On cherche.** La flèche $y(x_A)$, la parabole approchée, puis la pente et l'angle à l'attache.
 
-**Raisonnement.** Démonstration directe : valeur de $\cosh$, développement limité à l'ordre 2, dérivée d'une composée et fonction réciproque $\arctan$.
+**Raisonnement.** Démonstration directe : développement limité à l'ordre 2, dérivée d'une composée, puis fonction réciproque.
 
-**Étape 1.** On remplace $x$ par 10 : $y(10) = 20\,(\cosh 0{,}5 - 1)$. Par définition de $\cosh$ :
+:::: calcul La parabole et la pente
+- [3] Avec $u = \dfrac{x}{c}$ et $\cosh u - 1 \approx \dfrac{u^2}{2}$ :
 
-$$\cosh 0{,}5 = \frac{e^{0{,}5} + e^{-0{,}5}}{2} \approx 1{,}127\,63$$
+  $$y(x) \approx c \times \frac{x^2}{2c^2} = \frac{x^2}{2c}$$
 
-D'où $y(10) \approx 20 \times 0{,}127\,63 \approx 2{,}553$.
+- [4] On dérive $y$ ; la dérivée intérieure est $\dfrac{1}{c}$ et compense le facteur $c$ :
 
-**Étape 2.** Avec $u = \frac{x}{20}$, petit devant 1, le développement donne $\cosh u - 1 \approx \dfrac{u^2}{2}$. On multiplie par 20 :
+  $$y'(x) = c \times \frac{1}{c}\,\sinh\frac{x}{c} = \sinh\frac{x}{c}$$
 
-$$y(x) \approx 20 \times \frac{x^2}{2 \times 400} = \frac{x^2}{40}$$
+- [1] La pente est la tangente de l'angle avec l'horizontale :
 
-En $x = 10$, on obtient 2,5 ; l'écart vaut $2{,}553 - 2{,}5 = 0{,}053$ m.
+  $$\alpha = \arctan\big(y'(x_A)\big)$$
 
-**Étape 3.** La dérivée de $\cosh$ est $\sinh$ ; par la dérivée des composées, $y'(x) = 20 \times \dfrac{1}{20}\sinh\dfrac{x}{20} = \sinh\dfrac{x}{20}$. En $x = 10$, $y'(10) = \sinh 0{,}5 \approx 0{,}5211$.
+::::
 
-**Étape 4.** La pente est la tangente de l'angle avec l'horizontale ; la fonction réciproque donne l'angle : $\arctan(0{,}5211) \approx 0{,}480$ rad, soit 27,5°.
+**Application numérique.** On remplace $c$ par 20 et $x_A$ par 10 :
 
-**Conclusion.** La flèche vaut environ 2,553 m ; la parabole $\dfrac{x^2}{40}$ donne 2,5 m, à 5 cm près ; le câble arrive à l'attache avec une pente de 0,521, soit environ 27,5°.
+- **Flèche.** $20\,(\cosh 0{,}5 - 1) \approx 2{,}553$ m ; la parabole donne $100/40 = 2{,}5$ m.
+- **Attache.** La pente vaut $\sinh 0{,}5 \approx 0{,}521$, et $\alpha \approx 27{,}5°$.
+
+**Conclusion.** La flèche vaut environ 2,553 m, et la parabole se trompe de 5 cm. Le câble arrive à l'attache avec un angle de 27,5°.
 
 :::
 
@@ -591,8 +846,12 @@ sag = CATENARY_PARAMETER * (cosh(HALF_SPAN / CATENARY_PARAMETER) - 1)
 parabola_sag = HALF_SPAN**2 / (2 * CATENARY_PARAMETER)
 slope = sinh(HALF_SPAN / CATENARY_PARAMETER)
 
-print(f"flèche du câble : {sag:.3f} m ; parabole : {parabola_sag:.3f} m ; écart {sag - parabola_sag:.3f} m")
-print(f"pente à l'attache : {slope:.4f} ; angle : {degrees(atan(slope)):.1f}°")
+text = (f"flèche du câble : {sag:.3f} m ; parabole : "
+        f"{parabola_sag:.3f} m ; écart {sag - parabola_sag:.3f} m")
+print(text.replace(".", ","))
+text = (f"pente à l'attache : {slope:.4f} ; angle : "
+        f"{degrees(atan(slope)):.1f}°")
+print(text.replace(".", ","))
 ```
 
 ![Le câble y = 20 (cosh(x/20) − 1) pour x de −10 à 10 m, comparé à la parabole y = x²/40 ; aux appuis : 2,553 m pour le câble et 2,5 m pour la parabole ; à l'appui, la pente du câble vaut 0,521, soit 27,5°](img/diff-chainette.svg)
@@ -628,33 +887,30 @@ L'angle d'une rampe de came se contrôle par deux mesures au pied à coulisse : 
 
 ::: demonstration
 
-**Données.** $h = 30{,}0 \pm 0{,}05$ mm ; $b = 50{,}0 \pm 0{,}05$ mm ; $\alpha = \arctan\dfrac{h}{b}$ ; tolérance $\pm 5'$.
+**Données.** $\alpha = \arctan\dfrac{h}{b}$, avec $h = 30{,}0$ mm et $b = 50{,}0$ mm, chacun à $e = 0{,}05$ mm près. Tolérance : 5 minutes d'angle.
 
 **On cherche.** $\alpha$, l'expression de $\mathrm{d}\alpha$, puis un majorant de $\lvert\mathrm{d}\alpha\rvert$.
 
-**Raisonnement.** Démonstration directe : dérivée de $\arctan$ et des composées, une différentielle par mesure, puis inégalité triangulaire.
+**Raisonnement.** Démonstration directe : une différentielle par mesure, puis l'inégalité triangulaire.
 
-**Étape 1.** $\dfrac{h}{b} = 0{,}6$, donc $\alpha = \arctan 0{,}6 \approx 0{,}5404$ rad, soit 30,96°.
+:::: calcul De la différentielle au majorant
+- [3] On pose $u = \dfrac{h}{b}$. On dérive par rapport à $h$, puis à $b$, et on additionne :
 
-**Étape 2.** On pose $u = \dfrac{h}{b}$. En différentiant par rapport à $h$, puis à $b$, et en additionnant :
+  $$\mathrm{d}u = \frac{\mathrm{d}h}{b} - \frac{h\,\mathrm{d}b}{b^2} = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2}$$
 
-$$\mathrm{d}u = \frac{\mathrm{d}h}{b} - \frac{h\,\mathrm{d}b}{b^2} = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2}$$
+- [4] La dérivée de $\arctan$ donne $\mathrm{d}\alpha = \dfrac{\mathrm{d}u}{1 + u^2}$, avec $1 + u^2 = \dfrac{b^2 + h^2}{b^2}$ :
 
-La dérivée de $\arctan$ donne $\mathrm{d}\alpha = \dfrac{\mathrm{d}u}{1 + u^2}$, et $1 + u^2 = \dfrac{b^2 + h^2}{b^2}$. On remplace :
+  $$\mathrm{d}\alpha = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$$
 
-$$\mathrm{d}\alpha = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$$
+- [1] Au pire, les deux erreurs s'ajoutent :
 
-**Étape 3.** Par l'inégalité triangulaire, $\lvert b\,\mathrm{d}h - h\,\mathrm{d}b\rvert \le b\,\lvert\mathrm{d}h\rvert + h\,\lvert\mathrm{d}b\rvert$. Avec $b^2 + h^2 = 3\,400$ :
+  $$\lvert\mathrm{d}\alpha\rvert \le \frac{(b + h)\,e}{b^2 + h^2}$$
 
-$$\lvert\mathrm{d}\alpha\rvert \le \frac{2{,}5 + 1{,}5}{3\,400} \approx 0{,}001\,176$$
+::::
 
-**Étape 4.** On convertit les radians en degrés, puis en minutes d'angle :
+**Application numérique.** $\alpha = \arctan 0{,}6 \approx 30{,}96°$. Le majorant vaut $80 \times 0{,}05/3\,400 \approx 0{,}001\,18$ rad, soit $0{,}067°$, ou 4,0 minutes d'angle.
 
-$$0{,}001\,176 \times \frac{180}{\pi} \approx 0{,}0674°$$
-
-Et $0{,}0674 \times 60 \approx 4{,}0'$.
-
-**Conclusion.** $\alpha \approx 30{,}96°$ ; $\mathrm{d}\alpha = \dfrac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$ ; l'incertitude ne dépasse pas 4′, sous la tolérance de 5′.
+**Conclusion.** L'angle vaut 30,96°, à 4 minutes près au pire. C'est sous la tolérance de 5 minutes.
 
 :::
 
@@ -668,10 +924,15 @@ MINUTES_PER_DEGREE = 60
 
 angle = degrees(atan(HEIGHT / BASE))
 bound = (BASE * CALIPER_ERROR + HEIGHT * CALIPER_ERROR) / (BASE**2 + HEIGHT**2)
-worst = degrees(atan((HEIGHT + CALIPER_ERROR) / (BASE - CALIPER_ERROR))) - angle
+worst_ratio = (HEIGHT + CALIPER_ERROR) / (BASE - CALIPER_ERROR)
+worst = degrees(atan(worst_ratio)) - angle
 
-print(f"α = {angle:.2f}° ; majorant de dα = {bound:.6f} rad = {degrees(bound) * MINUTES_PER_DEGREE:.2f}′")
-print(f"pire cas exact : {worst * MINUTES_PER_DEGREE:.2f}′ pour {ANGLE_TOLERANCE}′ tolérées")
+text = (f"α = {angle:.2f}° ; majorant de dα = {bound:.6f} rad = "
+        f"{degrees(bound) * MINUTES_PER_DEGREE:.2f}′")
+print(text.replace(".", ","))
+text = (f"pire cas exact : {worst * MINUTES_PER_DEGREE:.2f}′ pour "
+        f"{ANGLE_TOLERANCE}′ tolérées")
+print(text.replace(".", ","))
 ```
 
 ![L'angle α(h) = arctan(h/50), en degrés, pour h de 0 à 60 mm ; en h = 30 mm, α ≈ 30,96° et la tangente a une pente de 0,843° par mm](img/diff-came.svg)
@@ -752,35 +1013,42 @@ for plan, d_diameter, d_length in PLANS:
     diameter_part = pi * DIAMETER * LENGTH / 2 * d_diameter
     length_part = pi * DIAMETER**2 / 4 * d_length
     d_volume = diameter_part + length_part
-    relative = d_volume / volume
-    verdict = "tenu" if relative <= REQUIREMENT else "non tenu"
-    print(f"{plan} : dV ≈ {diameter_part:.0f} + {length_part:.0f} = {d_volume:.0f} mm³, "
-          f"soit {100 * relative:.2f} % -> {verdict}")
+    percent = f"{100 * d_volume / volume:.2f}".replace(".", ",")
+    verdict = "tenu" if d_volume <= REQUIREMENT * volume else "non tenu"
+    print(f"{plan} : {diameter_part:.0f} + {length_part:.0f}",
+          f"= {d_volume:.0f} mm³, soit {percent} % : {verdict}")
 ```
 
 ::: demonstration
 
-**Données.** $V = \dfrac{\pi D^2}{4}\,L$ ; $D = 40{,}0 \pm 0{,}05$ mm, $L = 120{,}0 \pm 0{,}2$ mm ; exigence $\dfrac{\Delta V}{V} \le 0{,}25\,\%$.
+**Données.** $V = \dfrac{\pi D^2 L}{4}$, avec $D = 40{,}0$ mm et $L = 120{,}0$ mm. L'incertitude relative sur $V$ doit rester sous 0,25 %.
 
 **On cherche.** $\mathrm{d}V$, l'incertitude relative et la mesure à améliorer.
 
-**Raisonnement.** Raisonnement par disjonction de cas : après la différentielle, on compare l'amélioration du diamètre et celle de la longueur.
+**Raisonnement.** Démonstration directe : une différentielle par cote, puis on divise par $V$.
 
-**Étape 1.** On différencie par rapport à chaque variable, l'autre étant fixée :
+:::: calcul De la différentielle à la forme relative
+- [3] On dérive par rapport à $D$, puis à $L$, l'autre cote étant fixée :
 
-$$\mathrm{d}V = \frac{\pi D L}{2}\,\mathrm{d}D + \frac{\pi D^2}{4}\,\mathrm{d}L$$
+  $$\mathrm{d}V = \frac{\pi D L}{2}\,\mathrm{d}D + \frac{\pi D^2}{4}\,\mathrm{d}L$$
 
-**Étape 2.** En majorant chaque terme par sa valeur absolue :
+- [4] On divise chaque terme par $V$ et on simplifie :
 
-$$\Delta V = \frac{\pi \times 40 \times 120}{2} \times 0{,}05 + \frac{\pi \times 1600}{4} \times 0{,}2 \approx 377 + 251 = 628$$
+  $$\frac{\mathrm{d}V}{V} = 2\,\frac{\mathrm{d}D}{D} + \frac{\mathrm{d}L}{L}$$
 
-**Étape 3.** En divisant par $V$, on obtient la forme logarithmique :
+- [1] Au pire, les erreurs s'ajoutent :
 
-$$\frac{\Delta V}{V} = 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L} = 2 \times \frac{0{,}05}{40} + \frac{0{,}2}{120} \approx 0{,}42\,\%$$
+  $$\frac{\Delta V}{V} \le 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L}$$
 
-**Étape 4.** Avec $\Delta D = 0{,}005$ : $\dfrac{\Delta V}{V} \approx 0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$. Avec $\Delta L = 0{,}02$ : $\dfrac{\Delta V}{V} \approx 0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
+::::
 
-**Conclusion.** $V \approx 150\,796$ mm³ à 628 mm³ près (0,42 %) : l'exigence n'est pas tenue ; il faut mesurer le diamètre au micromètre (0,19 %), car améliorer la longueur ne suffit pas (0,27 %).
+**Application numérique.** On compare les trois plans de mesure :
+
+- **Pied à coulisse.** $2 \times 0{,}125\,\% + 0{,}167\,\% \approx 0{,}42\,\%$.
+- **Micromètre sur $D$.** $0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$.
+- **Banc sur $L$.** $0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
+
+**Conclusion.** Le volume vaut 150 796 mm³, à 628 mm³ près : l'exigence n'est pas tenue. Elle l'est si l'on mesure le diamètre au micromètre (0,19 %).
 
 :::
 
@@ -801,8 +1069,9 @@ for plan, d_diameter, d_length in PLANS:
     diameter_term = 2 * d_diameter / DIAMETER
     length_term = d_length / LENGTH
     relative = diameter_term + length_term
-    print(f"{plan} : ΔV/V ≈ {100 * diameter_term:.3f} % + {100 * length_term:.3f} % "
-          f"≈ {100 * relative:.2f} %, ΔV ≈ {relative * volume:.0f} mm³")
+    text = (f"{plan} : {100 * diameter_term:.3f} + {100 * length_term:.3f}"
+            f" ≈ {100 * relative:.2f} %, ΔV ≈ {relative * volume:.0f} mm³")
+    print(text.replace(".", ","))
 ```
 
 ![Barres empilées de l'incertitude sur V pour trois plans de mesure : pied à coulisse 377 (D) + 251 (L) = 628 mm³ ; micromètre sur D 38 + 251 = 289 mm³ ; banc sur L 377 + 25 = 402 mm³ ; ligne de l'exigence à 377 mm³ (0,25 %)](img/diff-graphe-ex3.svg)
@@ -814,13 +1083,13 @@ for plan, d_diameter, d_length in PLANS:
 - **Micromètre sur D.** La grande part bleue s'écrase : $\Delta V = 38 + 251 = 289 < 377$ mm³.
 - **Interprétation.** On améliore la cote qui pèse le plus, celle qui est au carré.
 
-**Décision : on mesure le diamètre au micromètre et on garde le pied à coulisse pour la longueur ; l'incertitude tombe à 0,19 %, sous l'exigence de 0,25 %. On investit en précision sur la cote qui pèse le plus, celle qui est au carré.**
+**Décision : on mesure le diamètre au micromètre et on garde le pied à coulisse pour la longueur. L'incertitude tombe à 0,19 %, sous l'exigence de 0,25 %.**
 
 ## Exercice 7 — Monter une couronne par frettage (exercice pivot : assemblage à chaud)
 
 **Difficulté : 5/5**
 
-Une couronne dentée en acier doit être frettée sur un moyeu.
+Fretter une pièce, c'est la monter serrée : on chauffe la pièce extérieure pour l'agrandir, on l'enfile, et elle se resserre en refroidissant. Ici, une couronne dentée en acier doit être frettée sur un moyeu.
 
 À 20 °C, l'alésage de la couronne mesure $D_0 = 80{,}000$ mm et le moyeu 80,060 mm : il y a 0,060 mm de serrage. Pour l'enfiler, on chauffe la couronne ; il faut alors un **jeu de montage d'au moins 0,030 mm**, donc un alésage d'au moins 80,090 mm. Le moyeu reste à 20 °C.
 
@@ -830,7 +1099,7 @@ Une couronne dentée en acier doit être frettée sur un moyeu.
 2. Le coefficient de cet acier n'est connu qu'à $\pm 1 \times 10^{-6}$ près. Avec la différentielle de $\Delta\theta = \dfrac{0{,}090}{\alpha\,D_0}$ par rapport à $\alpha$, estimer l'incertitude sur $\Delta\theta$. Comparer au calcul exact pour $\alpha = 11 \times 10^{-6}$.
 3. La couronne sort du four à 150 °C et refroidit à l'air : $\theta(t) = 20 + 130\,e^{-0{,}25\,t}$ ($t$ en min). De combien de temps dispose-t-on pour l'enfiler, dans le cas nominal puis dans le cas le plus défavorable ?
 
-**Rappel.** Un solide de longueur $L$ chauffé de $\Delta\theta$ s'allonge de $\Delta L = \alpha\,L\,\Delta\theta$, et un trou s'agrandit dans la même proportion (voir le cours [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md)). Pour une pièce qui refroidit dans un atelier, c'est l'écart à la température ambiante qui décroît en exponentielle ; le logarithme donne l'instant où une température est atteinte (voir le cours [Exponentielle et logarithme](exponentielle-logarithme.md)).
+**Rappel.** Un solide de longueur $L$ chauffé de $\Delta\theta$ s'allonge de $\Delta L = \alpha\,L\,\Delta\theta$, et un trou s'agrandit dans la même proportion : voir [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md). L'écart d'une pièce chaude à la température de l'atelier décroît en exponentielle, et le logarithme donne l'instant cherché : voir [Exponentielle et logarithme](exponentielle-logarithme.md).
 
 **Solution**
 
@@ -854,37 +1123,50 @@ Une couronne dentée en acier doit être frettée sur un moyeu.
 
 ::: demonstration
 
-**Données.** $D_0 = 80$ mm ; jeu voulu : dilatation d'au moins 0,090 mm ; $\alpha = (12 \pm 1) \times 10^{-6}$ par °C ; $\theta(t) = 20 + 130\,e^{-0{,}25\,t}$.
+**Données.** Alésage $D_0 = 80$ mm, dilatation voulue $j = 0{,}090$ mm, $\alpha = (12 \pm 1) \times 10^{-6}$ par °C. Refroidissement : $\theta(t) = T_a + E_0\,e^{-kt}$, avec $T_a = 20$ °C, $E_0 = 130$ °C et $k = 0{,}25$ par minute.
 
-**On cherche.** $\theta_{\min}$, l'incertitude sur $\Delta\theta$, puis la durée pendant laquelle $\theta(t) \ge \theta_{\min}$.
+**On cherche.** L'échauffement $\Delta\theta$, son incertitude, puis la durée disponible pour le montage.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on traite la valeur nominale de $\alpha$, puis la valeur la plus défavorable ; la différentielle estime l'écart, le logarithme résout l'inéquation du refroidissement.
+**Raisonnement.** Démonstration directe : la dilatation donne $\Delta\theta$, la différentielle son incertitude, et le logarithme la durée.
 
-**Étape 1.** L'alésage grandit de $\alpha\,D_0\,\Delta\theta$ ; il faut que cette quantité atteigne 0,090 mm. Comme $\alpha\,D_0 = 9{,}6 \times 10^{-4}$ mm par °C :
+**Étape 1, l'échauffement et son incertitude.** L'alésage grandit de $\alpha\,D_0\,\Delta\theta$ :
 
-$$\Delta\theta \ge \frac{0{,}090}{9{,}6 \times 10^{-4}} = 93{,}75$$
+:::: calcul L'effet du coefficient α
+- [3] Il faut $\alpha\,D_0\,\Delta\theta \ge j$. Le minimum est donc :
 
-**Étape 2.** On dérive $\Delta\theta(\alpha) = \dfrac{0{,}090}{D_0}\,\alpha^{-1}$ par rapport à $\alpha$ :
+  $$\Delta\theta = \frac{j}{\alpha\,D_0}$$
 
-$$\frac{\mathrm{d}(\Delta\theta)}{\mathrm{d}\alpha} = -\frac{0{,}090}{D_0\,\alpha^2} = -\frac{\Delta\theta}{\alpha}$$
+- [4] On dérive par rapport à $\alpha$, avec $\left(\dfrac{1}{\alpha}\right)' = -\dfrac{1}{\alpha^2}$ :
 
-Avec $\lvert\mathrm{d}\alpha\rvert = 1 \times 10^{-6}$, on multiplie par $\lvert\mathrm{d}\alpha\rvert$ :
+  $$\frac{\mathrm{d}(\Delta\theta)}{\mathrm{d}\alpha} = -\frac{j}{\alpha^2 D_0} = -\frac{\Delta\theta}{\alpha}$$
 
-$$\lvert\mathrm{d}(\Delta\theta)\rvert = 93{,}75 \times \frac{1 \times 10^{-6}}{12 \times 10^{-6}} \approx 7{,}8 \text{ °C}$$
+- [1] On passe aux valeurs absolues :
 
-Le calcul exact avec $\alpha = 11 \times 10^{-6}$ donne $\Delta\theta \approx 102{,}3$ : la différentielle sous-estime de 0,7 °C, car $\frac{1}{\alpha}$ est convexe.
+  $$\lvert\mathrm{d}(\Delta\theta)\rvert = \Delta\theta \times \frac{\lvert\mathrm{d}\alpha\rvert}{\alpha}$$
 
-**Étape 3.** On cherche les $t$ tels que $20 + 130\,e^{-0{,}25\,t} \ge \theta_{\min}$. On soustrait 20, puis on divise par 130 :
+::::
 
-$$e^{-0{,}25\,t} \ge \frac{\theta_{\min} - 20}{130}$$
+**Étape 2, la durée de montage.** L'écart à l'atelier doit rester au moins égal à $\Delta\theta$ :
 
-La fonction $\ln$ est strictement croissante ; on divise ensuite par $-0{,}25$, négatif, ce qui change le sens :
+:::: calcul L'inéquation du refroidissement
+- [3] On divise $E_0\,e^{-kt} \ge \Delta\theta$ par $E_0$, puis on applique $\ln$, croissant :
 
-$$t \le 4 \ln\frac{130}{\theta_{\min} - 20}$$
+  $$-k\,t \ge \ln\frac{\Delta\theta}{E_0}$$
 
-**Étape 4.** Cas nominal, $\theta_{\min} - 20 = 93{,}75$ : $t \le 4 \ln 1{,}3867 \approx 1{,}31$ min. Cas défavorable, $\theta_{\min} - 20 = 102{,}3$ : $t \le 4 \ln 1{,}2708 \approx 0{,}96$ min.
+- [4] On divise par $-k$, **négatif** : le sens change. On a aussi $-\ln\dfrac{\Delta\theta}{E_0} = \ln\dfrac{E_0}{\Delta\theta}$.
+- [1] On obtient la durée maximale :
 
-**Conclusion.** Il faut chauffer à 113,75 °C au moins ; l'incertitude sur $\alpha$ ajoute environ 8 °C (122,3 °C au pire) ; sortie du four à 150 °C, la couronne doit être enfilée en moins de 78 s dans le cas nominal, et en moins de 58 s pour couvrir l'incertitude.
+  $$t \le \frac{1}{k}\,\ln\frac{E_0}{\Delta\theta}$$
+
+::::
+
+**Application numérique.** On traite la valeur nominale, puis la plus défavorable :
+
+- **Nominal.** $\Delta\theta = 0{,}090/(12 \times 10^{-6} \times 80) = 93{,}75$ °C, donc $t \le 1{,}31$ min, soit 78 s.
+- **Incertitude.** $93{,}75/12 \approx 7{,}8$ °C.
+- **Défavorable.** Avec $\alpha = 11 \times 10^{-6}$, $\Delta\theta \approx 102{,}3$ °C, donc $t \le 0{,}96$ min, soit 58 s.
+
+**Conclusion.** Il faut chauffer à 113,75 °C au moins, ou à 122,3 °C si le coefficient est défavorable. Depuis 150 °C, on dispose de 78 s, et de 58 s dans le cas défavorable.
 
 :::
 
@@ -911,10 +1193,19 @@ def mounting_time(alpha):
 nominal = required_heating(NOMINAL_ALPHA)
 differential = nominal * ALPHA_ERROR / NOMINAL_ALPHA
 worst = required_heating(NOMINAL_ALPHA - ALPHA_ERROR)
-print(f"Δθ nominal = {nominal:.2f} °C ; différentielle ±{differential:.2f} °C ; exact au pire {worst:.2f} °C")
-for name, alpha in (("nominal", NOMINAL_ALPHA), ("défavorable", NOMINAL_ALPHA - ALPHA_ERROR)):
+text = (f"Δθ nominal = {nominal:.2f} °C ; différentielle "
+        f"±{differential:.2f} °C ; exact au pire {worst:.2f} °C")
+print(text.replace(".", ","))
+cases = [
+    ("nominal", NOMINAL_ALPHA),
+    ("défavorable", NOMINAL_ALPHA - ALPHA_ERROR),
+]
+for name, alpha in cases:
     minutes = mounting_time(alpha)
-    print(f"{name} : θmin = {ROOM + required_heating(alpha):.2f} °C ; montage en {minutes:.2f} min = {minutes * SECONDS_PER_MINUTE:.0f} s")
+    seconds = minutes * SECONDS_PER_MINUTE
+    text = (f"{name} : θmin = {ROOM + required_heating(alpha):.2f} °C ; "
+            f"montage en {minutes:.2f} min = {seconds:.0f} s")
+    print(text.replace(".", ","))
 ```
 
 ![La température θ(t) = 20 + 130 e^(−0,25 t) de la couronne pour t de 0 à 3 min : 150 °C à la sortie du four ; elle passe sous 122,3 °C à 0,96 min (58 s) et sous 113,75 °C à 1,31 min (78 s) ; zone verte : montage sûr](img/diff-frettage-graphe.svg)
@@ -926,21 +1217,46 @@ for name, alpha in (("nominal", NOMINAL_ALPHA), ("défavorable", NOMINAL_ALPHA -
 - **Ligne orange.** 122,3 °C, le minimum si $\alpha = 11 \times 10^{-6}$ : franchie à 0,96 min (58 s).
 - **Interprétation.** L'incertitude sur un seul coefficient retire 21 s au monteur : un écart de 8 % sur $\alpha$ coûte 27 % du temps disponible.
 
-**Décision : chauffer la couronne à 150 °C et l'enfiler en moins de 50 s (58 s au pire, avec une marge) ; si le poste ne le permet pas, chauffer à 170 °C plutôt que de compter sur la valeur nominale de $\alpha$.**
+**Décision : on chauffe la couronne à 150 °C et on l'enfile en moins de 50 s, ce qui garde une marge sur les 58 s du cas défavorable. Si le poste ne le permet pas, on chauffe davantage, après avoir vérifié la température admise par l'acier.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Malik affirme : « Le rayon d'une bille est connu à 1 % près, donc son volume aussi. » Vrai ou faux ? Donnez la bonne valeur.
+2. Dérivez $e^{x^2}$.
+3. On veut $\sqrt{1{,}02}$ sans calculatrice.
+   - **Question a.** Que donne l'ordre 1 ?
+   - **Question b.** Que donne l'ordre 2 ?
+4. Quel angle, en radians, a pour tangente 1 ? Quelle est la pente de la courbe de $\arctan$ en $\boldsymbol{x = 1}$ ?
+5. Cette question vient du cours sur les intégrales. Calculez $\displaystyle\int_0^2 3x^2\,\mathrm{d}x$.
+
+**Solution**
+
+1. **Faux : 3 % environ.** Le volume est proportionnel à $R^3$, et l'exposant multiplie l'incertitude relative. À revoir : [La différentielle et l'incertitude](#la-differentielle-et-l-incertitude).
+2. **$2x\,e^{x^2}$.** L'intérieur est $x^2$, de dérivée $2x$. À revoir : [Dérivée d'une fonction composée](#derivee-d-une-fonction-composee).
+3. **On utilise $\sqrt{1 + h}$ avec $\boldsymbol{h = 0{,}02}$.** À revoir : [Le développement limité](#le-developpement-limite).
+   - **Réponse a.** $\boldsymbol{1 + 0{,}01 = 1{,}01}$.
+   - **Réponse b.** $\boldsymbol{1{,}01 - 0{,}02^2/8 = 1{,}009\,95}$.
+4. **$\frac{\pi}{4}$, et une pente de $\frac{1}{2}$.** On a $\boldsymbol{\frac{1}{1 + 1^2} = \frac{1}{2}}$. À revoir : [Fonctions réciproques et hyperboliques](#fonctions-reciproques-et-hyperboliques).
+5. **8.** $\boldsymbol{\big[x^3\big]_0^2 = 8}$. À revoir : [intégrales](integrales.md).
+
+## L'essentiel
 
 - Dérivée d'une composée : extérieur, fois intérieur :
   - $\boldsymbol{\big(f(u)\big)' = u' \times f'(u)}$
 - La différentielle propage une petite variation, ou une incertitude :
   - $\boldsymbol{\mathrm{d}y = f'(x)\,\mathrm{d}x}$
-  - $\boldsymbol{\dfrac{\mathrm{d}y}{y} = n\,\dfrac{\mathrm{d}x}{x} \quad \text{pour } y = k\,x^n}$
+  - $\boldsymbol{\dfrac{\mathrm{d}y}{y} = n\,\dfrac{\mathrm{d}x}{x}}$ pour $\boldsymbol{y = k\,x^n}$
 - Le développement limité remplace la courbe par un polynôme près d'un point :
   - $\boldsymbol{f(a + h) \approx f(a) + f'(a)\,h + \dfrac{f''(a)}{2}\,h^2}$
 - Réciproques et hyperboliques :
+  - $\boldsymbol{(\arcsin x)' = \dfrac{1}{\sqrt{1 - x^2}}}$
   - $\boldsymbol{(\arctan x)' = \dfrac{1}{1 + x^2}}$
-  - $\boldsymbol{(\cosh x)' = \sinh x}$
-- Image mentale : la loupe qui zoome sur la courbe jusqu'à ne plus voir que sa tangente.
+  - $\boldsymbol{(\cosh x)' = \sinh x}$ et $\boldsymbol{(\sinh x)' = \cosh x}$
+- Image mentale : la rue qui paraît plate sur une Terre ronde. De près, la courbe et sa tangente se confondent.
 
 # Récapitulatif / antisèche
 
@@ -958,6 +1274,14 @@ for name, alpha in (("nominal", NOMINAL_ALPHA), ("défavorable", NOMINAL_ALPHA -
 | Incertitude due à un coefficient | $\lvert\mathrm{d}y\rvert = \lvert y'(\alpha)\rvert\,\lvert\mathrm{d}\alpha\rvert$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7](https://exo7.emath.fr/cours/ch_derivee.pdf) : dérivée d'une composée, tangente, dérivées usuelles.
+- [Arnaud Bodin, *Développements limités*, Exo7](https://exo7.emath.fr/cours/ch_dl.pdf) : formules de Taylor et développements usuels.
+- [Arnaud Bodin, Niels Borne et Laura Desideri, *Fonctions usuelles*, Exo7](https://exo7.emath.fr/cours/ch_usuelles.pdf) : arcsinus, arctangente, fonctions hyperboliques.
+
+## Vidéos et liens
 
 - [Vidéo — Exo7 (Université de Lille) : Dérivées, partie 1 : définition](https://pod.univ-lille.fr/exo7/derivees/video/1021-derivees-partie-1-definition/)
 - [Vidéo — Exo7 (Université de Lille) : Dérivées, partie 2 : calculs](https://pod.univ-lille.fr/exo7/derivees/video/1022-derivees-partie-2-calculs/)

@@ -5,6 +5,7 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, intégrale, primitive, aire, valeur moyenne, énergie]
+metiers: [Méthodes, Maintenance, Conception mécanique et calcul]
 ordre: 7
 resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la courbe, limite d'une somme de rectangles. Elle fait le chemin inverse de la dérivée, de la vitesse à la distance et de la puissance à l'énergie.
 ---
@@ -13,10 +14,25 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 
 > **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · primitives, équations différentielles y′ = f ; calcul intégral : intégrale d'une fonction continue positive comme aire sous la courbe, théorème fondamental, linéarité, positivité, relation de Chasles, valeur moyenne, intégration par parties ; méthode des rectangles (algorithmique)
 
+**À la fin de ce cours, vous saurez :**
+
+- lire une aire sous une courbe et l'approcher par des rectangles (exemple travaillé, exercice 1) ;
+- calculer une intégrale avec une primitive (exercices 1, 2 et 4) ;
+- distinguer un déplacement d'une distance (exercice 3) ;
+- intégrer un produit par parties (exercice 5) ;
+- trouver une énergie, une moyenne ou un travail (exercices 5, 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Additionner ce qui varie
 
+Votre compteur de vélo est cassé pour les kilomètres, mais il affiche encore la vitesse. Vous la notez toutes les minutes. Le soir, vous pouvez retrouver la distance : chaque minute, vous avez avancé d'environ « vitesse × 1 minute ». Il reste à tout additionner. L'intégrale fait cela, avec des tranches de temps aussi fines qu'on veut.
 <!-- zone-niveau additionner-ce-qui-varie : Seconde → Terminale -->
 ::: niveau Seconde
 Un plateau roule à 20 m/min pendant 10 min. La distance parcourue vaut :
@@ -89,7 +105,7 @@ Le signe $\int$ est un S allongé, pour « somme ».
 ::: niveau Terminale
 Avec 2 rectangles, on fait une erreur visible : les coins des rectangles débordent ou manquent. Avec 5, l'erreur diminue ; avec 20, on ne la voit plus. L'**intégrale** est la valeur vers laquelle tend la somme quand le nombre de tranches devient infini.
 
-En terminale, pour une fonction $f$ **continue et positive** sur $[a \,; b]$, on la définit directement comme l'**aire**, en unités d'aire, du domaine compris entre la courbe, l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note
+En terminale, on prend une fonction $f$ **continue et positive** sur $[a \,; b]$. Son intégrale est l'**aire**, en unités d'aire, du domaine sous la courbe. Ce domaine est limité par l'axe des abscisses et les droites d'équations $x = a$ et $x = b$. On la note :
 
 $$\int_a^b f(x)\,\mathrm{d}x$$
 
@@ -112,20 +128,20 @@ Si l'on connaît la distance et la durée, on trouve la vitesse moyenne en divis
 
 $$v = \frac{d}{t} = \frac{200}{10} = 20 \text{ m/min}$$
 
-L'intégrale fait le **chemin inverse** : en additionnant vitesse × durée, tranche après tranche, on retrouve la distance. Si l'on connaît la position $F(t)$ du plateau à chaque instant, inutile d'additionner une infinité de rectangles : s'il avance sans jamais reculer, la distance parcourue entre les instants $a$ et $b$ vaut $F(b) - F(a)$.
+L'intégrale fait le **chemin inverse** : en additionnant vitesse × durée, tranche après tranche, on retrouve la distance. Parfois, on connaît la position $F(t)$ du plateau à chaque instant. S'il avance sans jamais reculer, la distance parcourue entre les instants $a$ et $b$ vaut $F(b) - F(a)$. On n'a plus besoin des rectangles.
 :::
 
 ::: niveau Première
 Dériver la position donne la vitesse : $F'(t) = v(t)$. Intégrer fait le **chemin inverse** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue.
 
-Le **théorème fondamental**, vu en terminale, évite d'additionner une infinité de rectangles. Il suffit de trouver une fonction $F$ dont la dérivée est $f$, appelée **primitive** de $f$ :
+Le **théorème fondamental**, vu en terminale, évite d'additionner une infinité de rectangles. Il suffit de trouver une fonction $F$ dont la dérivée est $f$, appelée **primitive** de $f$. Si $F' = f$, alors :
 
-$$F' = f \quad \Longrightarrow \quad \int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
+$$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
 
 :::
 
 ::: niveau Terminale
-Dériver faisait **descendre** : de la position à la vitesse. Intégrer fait **remonter** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue. Ce lien, le **théorème fondamental**, rend le calcul possible sans additionner une infinité de rectangles : il suffit de trouver une fonction $F$ dont la dérivée est $f$, une **primitive**.
+Dériver faisait **descendre** : de la position à la vitesse. Intégrer fait **remonter** : en additionnant la vitesse instant après instant, on retrouve la distance parcourue. Ce lien est le **théorème fondamental**. Il évite d'additionner une infinité de rectangles : il suffit de trouver une **primitive** de $f$, une fonction $F$ dont la dérivée est $f$.
 :::
 
 ```mermaid
@@ -165,7 +181,6 @@ $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
 ![La vitesse v(t) = 6t − 0,3t² sur [0 ; 10] découpée en 2, 5 et 20 rectangles : les sommes valent 206,25, puis 201, puis 200,06, et se rapprochent de l'aire exacte 200](img/integ-rectangles.svg)
 
-
 ::: demonstration Les sommes de rectangles tendent vers l'intégrale
 
 **Données.** Une fonction $f$ continue, positive et croissante sur $[a \,; b]$, l'aire $I = \int_a^b f(x)\,\mathrm{d}x$ et les points $x_i = a + i\,h$, avec $h = \frac{b - a}{n}$.
@@ -178,7 +193,7 @@ $$\int_a^b f(x)\,\mathrm{d}x = \lim_{n \to \infty} S_n$$
 
 $$f(x_{i-1}) \le f(m_i) \le f(x_i)$$
 
-**Étape 2, encadrer l'aire.** L'aire de la tranche est comprise entre le rectangle sous la courbe, de hauteur $f(x_{i-1})$, et le rectangle au-dessus, de hauteur $f(x_i)$, tous deux de largeur $h$. On note $s_n$ la somme des $n$ rectangles du dessous et $T_n$ celle des $n$ rectangles du dessus :
+**Étape 2, encadrer l'aire.** L'aire de la tranche est comprise entre deux rectangles de largeur $h$ : celui du dessous, de hauteur $f(x_{i-1})$, et celui du dessus, de hauteur $f(x_i)$. On note $s_n$ la somme des $n$ rectangles du dessous et $T_n$ celle des $n$ rectangles du dessus :
 
 $$s_n = h \times \big(f(x_0) + f(x_1) + \dots + f(x_{n-1})\big)$$
 
@@ -250,7 +265,6 @@ On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
 ![L'aire A(x) sous la courbe f de a à x ; quand x avance de h, l'aire gagne une bande de hauteur f(x) et de largeur h : A(x + h) − A(x) ≈ f(x) × h, donc A′(x) = f(x)](img/integ-fondamental.svg)
 
-
 ::: demonstration Le théorème fondamental
 
 **Données.** Une fonction $f$ continue, positive et croissante sur $[a \,; b]$, l'aire $A(x) = \int_a^x f(t)\,\mathrm{d}t$ et une primitive $F$ de $f$.
@@ -261,7 +275,7 @@ On écrit souvent $\big[F(x)\big]_a^b$ pour $F(b) - F(a)$.
 
 **Étape 1, encadrer la bande.** Soit $x$ dans $[a \,; b[$ et $h > 0$ tel que $x + h \le b$. La différence $A(x + h) - A(x)$ est l'aire de la bande comprise entre $x$ et $x + h$.
 
-Sur cette bande, la fonction croît, donc $f(x) \le f(t) \le f(x + h)$ pour tout $t$ de $[x \,; x + h]$ : la bande contient le rectangle de largeur $h$ et de hauteur $f(x)$, et elle est contenue dans celui de hauteur $f(x + h)$.
+Sur cette bande, la fonction croît, donc $f(x) \le f(t) \le f(x + h)$ pour tout $t$ de $[x \,; x + h]$. La bande contient le rectangle de largeur $h$ et de hauteur $f(x)$. Elle est contenue dans celui de hauteur $f(x + h)$ :
 
 $$h\,f(x) \le A(x + h) - A(x) \le h\,f(x + h)$$
 
@@ -330,7 +344,6 @@ $$\int_a^b \big(\alpha f + \beta g\big) = \alpha \int_a^b f + \beta \int_a^b g$$
 
 $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
-
 ::: demonstration Les primitives du tableau
 
 **Données.** Les fonctions du tableau, chacune sur un intervalle où elle est définie, avec $n$ entier relatif, $n \neq -1$ (et $x \neq 0$ si $n < 0$), et $k$ réel non nul.
@@ -385,7 +398,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
 ::: demonstration Linéarité et relation de Chasles
 
-**Données.** Deux fonctions $f$ et $g$ continues sur un intervalle qui contient $a$, $b$ et $c$, deux réels $\alpha$ et $\beta$, une primitive $F$ de $f$ et une primitive $G$ de $g$.
+**Données.** Deux fonctions $f$ et $g$ continues sur un intervalle qui contient $a$, $b$ et $c$. Leurs primitives sont $F$ et $G$ ; $\alpha$ et $\beta$ sont deux réels.
 
 **On cherche.** Pourquoi l'intégrale est linéaire et se découpe en $c$.
 
@@ -438,12 +451,11 @@ $$\mu = \frac{1}{b - a} \int_a^b f(x)\,\mathrm{d}x$$
 - **Données.** Le plateau parcourt 200 m en 10 min.
 - **Méthode.** On divise l'aire par la largeur de l'intervalle : $\mu = 200 / 10$.
 - **Résultat.** $\mu = 20$ m/min.
-- **Interprétation.** Le rectangle de hauteur 20 a la même aire que la zone sous la courbe : ce que la courbe dépasse au-dessus du rectangle compense exactement ce qui manque en dessous (dessin de l'exemple travaillé).
-
+- **Interprétation.** Le rectangle de hauteur 20 a la même aire que la zone sous la courbe. Ce qui dépasse au-dessus du rectangle compense ce qui manque en dessous (dessin de l'exemple travaillé).
 
 ::: demonstration La valeur moyenne
 
-**Données.** Une fonction $f$ continue sur $[a \,; b]$, avec $a < b$, son minimum $m$ et son maximum $M$ sur cet intervalle (une fonction continue sur un intervalle fermé borné y atteint un minimum et un maximum : résultat admis en terminale).
+**Données.** Une fonction $f$ continue sur $[a \,; b]$, avec $a < b$. On admet qu'elle y atteint un minimum $m$ et un maximum $M$.
 
 **On cherche.** Pourquoi le rectangle de hauteur $\mu$ a la même aire, et pourquoi $\mu$ est une valeur prise par $f$.
 
@@ -476,9 +488,9 @@ Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangl
 
 ::::
 
-**Étape 3, une valeur atteinte.** La fonction $f$ est continue sur $[a \,; b]$ et prend les valeurs $m$ et $M$, en deux points de cet intervalle. Le réel $\mu$ est compris entre $m$ et $M$ : par le théorème des valeurs intermédiaires, appliqué entre ces deux points, il existe $c$ dans $[a \,; b]$ tel que $f(c) = \mu$.
+**Étape 3, une valeur atteinte.** La fonction $f$ est continue sur $[a \,; b]$ et prend les valeurs $m$ et $M$, en deux points de cet intervalle. Le réel $\mu$ est compris entre $m$ et $M$. Le théorème des valeurs intermédiaires donne donc un réel $c$ de $[a \,; b]$ tel que $f(c) = \mu$.
 
-**Conclusion.** La valeur moyenne est la hauteur du rectangle de même aire ; elle est comprise entre le minimum et le maximum, et la fonction l'atteint au moins une fois.
+**Conclusion.** La valeur moyenne est la hauteur du rectangle de même aire. Elle est comprise entre le minimum et le maximum, et la fonction l'atteint au moins une fois.
 
 **Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.2.1, corollaire 2.2.1 et proposition 2.2.9](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, positivité et intégration des inégalités, valeur moyenne d'une fonction](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
@@ -487,7 +499,6 @@ Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangl
 ## Aire au-dessus et en dessous de l'axe
 
 Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 3).
-
 
 ::: demonstration L'aire comptée en négatif
 
@@ -530,7 +541,54 @@ $$\int_a^b \big(-f(x)\big)\,\mathrm{d}x = \mathcal{A}$$
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+## L'intégration par parties
+
+Elle sert à intégrer un **produit**, quand l'un des facteurs devient plus simple en le dérivant :
+
+$$\int_a^b u(x)\,v'(x)\,\mathrm{d}x = \big[u(x)\,v(x)\big]_a^b - \int_a^b u'(x)\,v(x)\,\mathrm{d}x$$
+
+- $u$ : le facteur que l'on dérive, souvent $x$ ou $t$ ;
+- $v'$ : le facteur dont on connaît une primitive $v$ ;
+- $u$ et $v$ sont dérivables, et leurs dérivées sont continues.
+
+**Ce que cela représente.**
+
+- **Données.** On cherche $\int_0^1 x\,e^{x}\,\mathrm{d}x$. On prend $u = x$ et $v' = e^x$, donc $u' = 1$ et $v = e^x$.
+- **Résultat.** $\int_0^1 x\,e^{x}\,\mathrm{d}x = \big[x\,e^x\big]_0^1 - \int_0^1 e^x\,\mathrm{d}x = e - (e - 1) = 1$.
+- **Interprétation.** Le facteur $x$ a disparu de la seconde intégrale : elle se calcule avec le tableau des primitives.
+
+::: demonstration L'intégration par parties
+
+**Données.** Deux fonctions $u$ et $v$ dérivables sur $[a \,; b]$, dont les dérivées sont continues.
+
+**On cherche.** Le lien entre l'intégrale de $u\,v'$ et celle de $u'\,v$.
+
+**Raisonnement.** Démonstration directe : on intègre la dérivée d'un produit.
+
+:::: calcul De la dérivée du produit à la formule
+- [3] La dérivée d'un produit est $(u\,v)' = u'\,v + u\,v'$. On isole le terme cherché :
+
+  $$u\,v' = (u\,v)' - u'\,v$$
+
+- [4] On intègre de $a$ à $b$, avec la linéarité :
+
+  $$\int_a^b u\,v' = \int_a^b (u\,v)' - \int_a^b u'\,v$$
+
+- [1] Le produit $u\,v$ est une primitive de $(u\,v)'$, donc le théorème fondamental donne :
+
+  $$\int_a^b u\,v' = \big[u\,v\big]_a^b - \int_a^b u'\,v$$
+
+::::
+
+**Conclusion.** Intégrer $u\,v'$ revient à calculer $u\,v$ aux deux bornes, puis à intégrer $u'\,v$.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Calcul intégral »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, intégration par parties](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+
+:::
+
+## Tableau des symboles
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\int_a^b$ | somme de $a$ à $b$ | de $t = 0$ à $t = 10$ min |
 | $f(x)\,\mathrm{d}x$ | un rectangle : valeur × tranche | vitesse × petite durée |
@@ -552,7 +610,11 @@ flowchart TB
 
 La [dérivation](derivation-vitesse.md) donnait la vitesse à partir de la position ; l'intégrale fait le chemin inverse. Elle s'applique aussi à l'[exponentielle](exponentielle-logarithme.md), indispensable pour les énergies de démarrage et les refroidissements.
 
-Au BUT, le [calcul intégral (F211)](calcul-integral.md) ajoute des techniques (intégration par parties, intégrales sur un intervalle infini pour la fiabilité) ; les [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md) passent de l'aire sous une courbe au **volume sous une surface** ; les [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) additionnent de petits morceaux d'arc pour mesurer la longueur d'une trajectoire d'outil.
+Au BUT, trois cours s'en servent :
+
+- le [calcul intégral (F211)](calcul-integral.md) ajoute des techniques, et des intégrales sur un intervalle infini pour la fiabilité ;
+- les [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md) passent de l'aire sous une courbe au **volume sous une surface** ;
+- les [courbes paramétrées (F411)](../fil-2-geometrie-vecteurs/courbes-parametrees.md) additionnent de petits morceaux d'arc pour mesurer une trajectoire d'outil.
 
 # Exemple travaillé
 
@@ -585,11 +647,11 @@ def speed(t):
 for slices in [2, 5, 20, 100]:
     width = DURATION / slices
     distance = width * sum(speed((i + 0.5) * width) for i in range(slices))
-    print(f"{slices:>4} rectangles : {distance:.3f} m")
+    print(f"{slices:>4} rectangles : {distance:.3f} m".replace(".", ","))
 
 # distance holds the finest sum, with 100 rectangles
 mean_speed = distance / DURATION
-print(f"vitesse moyenne : {mean_speed:.1f} m/min")
+print(f"vitesse moyenne : {mean_speed:.1f} m/min".replace(".", ","))
 ```
 
 ![1. La vitesse v(t) = 6t − 0,3t² sur [0 ; 10], l'aire sous la courbe (200 m) et le rectangle de même aire, de hauteur 20 m/min. 2. La position X(t) = 3t² − 0,1t³, qui part de 0 et arrive à 200 m ; sa pente en t = 5 vaut v(5) = 22,5](img/integ-graphe-ex.svg)
@@ -603,11 +665,35 @@ print(f"vitesse moyenne : {mean_speed:.1f} m/min")
 
 # Pièges classiques
 
-> **Piège classique** : oublier de diviser par le nouvel exposant. Une primitive de $t^2$ est $\frac{t^3}{3}$, pas $t^3$. Le réflexe : dériver le résultat pour vérifier qu'on retrouve la fonction de départ.
+> **Piège classique** : oublier de diviser par le nouvel exposant.
+>
+> - **Copie fautive.** « Une primitive de $t^2$ est $t^3$. »
+> - **Diagnostic.** La dérivée de $t^3$ est $3t^2$, trois fois trop.
+> - **Correction.** On divise par 3 : une primitive est $\dfrac{t^3}{3}$. On dérive toujours pour vérifier.
 
-> **Piège n°2** : oublier le facteur $\frac{1}{k}$ pour l'exponentielle. Une primitive de $e^{-t/2}$ est $\frac{e^{-t/2}}{-1/2} = -2\,e^{-t/2}$ : le signe moins et le facteur 2 comptent tous les deux.
+> **Piège n°2** : oublier le facteur de l'exponentielle.
+>
+> - **Copie fautive.** « Une primitive de $e^{-t/2}$ est $e^{-t/2}$. »
+> - **Diagnostic.** La dérivée de $e^{-t/2}$ est $-\dfrac{1}{2}\,e^{-t/2}$.
+> - **Correction.** On divise par $k = -\dfrac{1}{2}$ : une primitive est $-2\,e^{-t/2}$. Le signe et le facteur 2 comptent tous les deux.
 
-> **Piège n°3** : intégrer une vitesse qui change de signe sans découper. Si $v$ devient négative, $\int v$ donne le **déplacement** final, pas la **distance** parcourue. Pour la distance (usure d'un guidage, temps de cycle), on découpe aux instants où $v = 0$ et on additionne les valeurs absolues.
+> **Piège n°3** : confondre distance et déplacement.
+>
+> - **Copie fautive.** « $v(t) = 2 - 2t$ de 0 à 2 : l'intégrale est nulle, donc rien n'a bougé. »
+> - **Diagnostic.** L'objet avance de 1, puis recule de 1. Les deux aires se compensent.
+> - **Correction.** On découpe en $t = 1$, où la vitesse s'annule. La distance vaut $1 + 1 = 2$.
+
+> **Piège n°4** : oublier la valeur en 0.
+>
+> - **Copie fautive.** « $\int_0^1 e^{t}\,\mathrm{d}t = e^1 = e$. »
+> - **Diagnostic.** On a écrit $F(b)$ sans retrancher $F(a)$. Or $e^0 = 1$, et pas 0.
+> - **Correction.** $\int_0^1 e^{t}\,\mathrm{d}t = e - 1 \approx 1{,}718$.
+
+> **Piège n°5** : prendre la moyenne des deux bouts.
+>
+> - **Copie fautive.** « $f(x) = x^2$ de 0 à 3 : la moyenne est $(0 + 9)/2 = 4{,}5$. »
+> - **Diagnostic.** Ce calcul ne marche que pour une droite. La parabole reste longtemps basse.
+> - **Correction.** $\mu = \left(\int_0^3 x^2\,\mathrm{d}x\right)/3 = 9/3 = 3$.
 
 # Exercices corrigés
 
@@ -634,21 +720,30 @@ Une tôle a la forme du domaine compris entre l'axe des abscisses, les droites $
 
 ::: demonstration
 
-**Données.** $f(x) = 2x + 1$ sur $[0 \,; 4]$, positive.
+**Données.** $f(x) = m\,x + p$ sur $[0 \,; L]$, positive, avec $m = 2$, $p = 1$ et $L = 4$ dm.
 
-**On cherche.** $\displaystyle\int_0^4 f(x)\,\mathrm{d}x$, puis la comparaison avec l'aire du trapèze.
+**On cherche.** L'intégrale de $f$, puis la comparaison avec l'aire du trapèze.
 
 **Raisonnement.** Démonstration directe : théorème fondamental, puis formule géométrique.
 
-**Étape 1.** La fonction $F(x) = x^2 + x$ a pour dérivée $2x + 1$ : c'est une primitive de $f$. Le théorème fondamental donne :
+:::: calcul L'intégrale et le trapèze
+- [3] La fonction $F(x) = \dfrac{m\,x^2}{2} + p\,x$ a pour dérivée $m\,x + p$, et $F(0) = 0$ :
 
-$$\int_0^4 f(x)\,\mathrm{d}x = F(4) - F(0) = 20 - 0 = 20$$
+  $$\int_0^L f(x)\,\mathrm{d}x = F(L) - F(0) = \frac{m\,L^2}{2} + p\,L$$
 
-**Étape 2.** Le domaine est un trapèze de bases parallèles $f(0) = 1$ et $f(4) = 9$, de hauteur 4. Son aire vaut la demi-somme des bases fois la hauteur :
+- [4] Le trapèze a pour bases $f(0) = p$ et $f(L) = m\,L + p$, et pour hauteur $L$ :
 
-$$\frac{1 + 9}{2} \times 4 = 20$$
+  $$\mathcal{A} = \frac{p + (m\,L + p)}{2} \times L$$
 
-**Conclusion.** L'intégrale vaut 20 et la tôle mesure 20 dm² : pour une fonction positive, l'intégrale est bien l'aire sous la courbe.
+- [1] On développe, et l'on retrouve l'intégrale :
+
+  $$\mathcal{A} = \frac{m\,L^2}{2} + p\,L$$
+
+::::
+
+**Application numérique.** $\mathcal{A} = 2 \times 4^2/2 + 1 \times 4 = 16 + 4 = 20$ dm².
+
+**Conclusion.** Les deux calculs donnent 20 dm², l'aire de la tôle.
 
 :::
 
@@ -662,10 +757,13 @@ def line(x):
 
 
 width = (UPPER - LOWER) / RECTANGLE_COUNT
-riemann = sum(line(LOWER + (i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
+middles = [LOWER + (i + 0.5) * width for i in range(RECTANGLE_COUNT)]
+riemann = width * sum(line(x) for x in middles)
 primitive = (UPPER**2 + UPPER) - (LOWER**2 + LOWER)
 trapezoid = (line(LOWER) + line(UPPER)) * (UPPER - LOWER) / 2
-print(f"rectangles : {riemann:.4f} ; primitive : {primitive} ; trapèze : {trapezoid}")
+text = (f"rectangles : {riemann:.4f} ; primitive : {primitive} ; "
+        f"trapèze : {trapezoid}")
+print(text.replace(".", ","))
 ```
 
 ![La droite y = 2x + 1 pour x de 0 à 5 ; entre 0 et 4, l'aire sous la droite est un trapèze de bases 1 et 9 et de hauteur 4 : 20](img/integ-trapeze.svg)
@@ -705,27 +803,32 @@ print(f"rectangles : {riemann:.4f} ; primitive : {primitive} ; trapèze : {trape
 
 ::: demonstration
 
-**Données.** $f(x) = x^3$, $g(t) = e^{-0{,}5t}$, $h(t) = 4\cos t$.
+**Données.** $f(x) = x^n$ avec $n = 3$ ; $g(t) = e^{-kt}$ avec $k = 0{,}5$ ; $h(t) = A\cos t$ avec $A = 4$. La borne $b$ vaut 2 pour les deux premières.
 
 **On cherche.** Une primitive de chacune, puis les trois intégrales.
 
-**Raisonnement.** Démonstration directe : une primitive vérifiée en dérivant, puis le théorème fondamental de l'analyse.
+**Raisonnement.** Démonstration directe : on lit le tableau des primitives, puis on applique le théorème fondamental.
 
-**Étape 1.** Par lecture inverse du tableau des dérivées : $F(x) = \dfrac{x^4}{4}$, $G(t) = -2\,e^{-0{,}5t}$, $H(t) = 4\sin t$. On vérifie en dérivant : $F'(x) = x^3$, $G'(t) = -2 \times (-0{,}5)\,e^{-0{,}5t} = e^{-0{,}5t}$, $H'(t) = 4\cos t$.
+:::: calcul Trois primitives, trois intégrales
+- [3] Pour la puissance, $F(x) = \dfrac{x^{n+1}}{n+1}$, et $F(0) = 0$ :
 
-**Étape 2.** Par le théorème fondamental, $\int_a^b f = F(b) - F(a)$. Pour la première, on évalue $F$ en 2 puis en 0 :
+  $$\int_0^b x^n\,\mathrm{d}x = \frac{b^{n+1}}{n+1}$$
 
-$$\int_0^2 x^3\,\mathrm{d}x = \frac{2^4}{4} - \frac{0^4}{4} = 4$$
+- [4] Pour l'exponentielle, $G(t) = -\dfrac{1}{k}\,e^{-kt}$, et $G(0) = -\dfrac{1}{k}$ :
 
-**Étape 3.** Pour la deuxième, on évalue $G$ en 2 puis en 0, avec $e^0 = 1$ :
+  $$\int_0^b e^{-kt}\,\mathrm{d}t = G(b) - G(0) = \frac{1}{k}\left(1 - e^{-kb}\right)$$
 
-$$\int_0^2 e^{-0{,}5t}\,\mathrm{d}t = -2\,e^{-1} - (-2) = 2(1 - e^{-1})$$
+- [1] Pour le cosinus, $H(t) = A \sin t$, avec $\sin(\pi/2) = 1$ et $\sin 0 = 0$ :
 
-**Étape 4.** Pour la troisième, on évalue $H$ en $\pi/2$ puis en 0, avec $\sin(\pi/2) = 1$ et $\sin 0 = 0$ :
+  $$\int_0^{\pi/2} A\cos t\,\mathrm{d}t = A$$
 
-$$\int_0^{\pi/2} 4\cos t\,\mathrm{d}t = 4 \times 1 - 4 \times 0 = 4$$
+::::
 
-**Conclusion.** Les trois intégrales valent 4, $2(1 - e^{-1}) \approx 1{,}264$ et 4.
+**Application numérique.** On remplace $n$, $k$, $A$ et $b$ :
+
+$$\frac{2^4}{4} = 4 \qquad \frac{1 - e^{-1}}{0{,}5} \approx 1{,}264 \qquad A = 4$$
+
+**Conclusion.** Les trois intégrales valent 4, $2\,(1 - e^{-1}) \approx 1{,}264$ et 4.
 
 :::
 
@@ -753,10 +856,14 @@ def four_cos(t):
 
 
 exact_decay = 2 * (1 - exp(-1))
-print("∫ x³ de 0 à 2 ≈", round(midpoint_sum(cube, 0, 2), 3))
-print("∫ e^(-0,5t) de 0 à 2 ≈", round(midpoint_sum(decay, 0, 2), 3))
-print("formule 2(1 - e^(-1)) ≈", round(exact_decay, 3))
-print("∫ 4 cos t de 0 à π/2 ≈", round(midpoint_sum(four_cos, 0, pi / 2), 3))
+results = [
+    ("∫ x³ de 0 à 2", midpoint_sum(cube, 0, 2)),
+    ("∫ e^(-0,5t) de 0 à 2", midpoint_sum(decay, 0, 2)),
+    ("formule 2(1 - e^(-1))", exact_decay),
+    ("∫ 4 cos t de 0 à π/2", midpoint_sum(four_cos, 0, pi / 2)),
+]
+for label, value in results:
+    print(label, "≈", f"{value:.3f}".replace(".", ","))
 ```
 
 ![Trois aires : 1. sous x³ de 0 à 2, aire 4 ; 2. sous e^(−0,5 t) de 0 à 2, aire 1,264 ; 3. sous 4 cos t de 0 à π/2, aire 4](img/integ-graphe-ex1.svg)
@@ -796,23 +903,34 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 
 ::: demonstration
 
-**Données.** $v(t) = 30 - 10t$ (m/min) pour $t \in [0 \,; 5]$.
+**Données.** $v(t) = v_0 - a\,t$ sur $[0 \,; T]$, avec $v_0 = 30$ m/min, $a = 10$ m/min par minute et $T = 5$ min.
 
-**On cherche.** L'instant d'arrêt, le déplacement $\int_0^5 v$ et la distance $\int_0^5 |v|$.
+**On cherche.** L'instant d'arrêt, le déplacement et la distance parcourue.
 
 **Raisonnement.** Démonstration directe : le signe de $v$, une primitive, puis la relation de Chasles là où $v$ change de signe.
 
-**Étape 1.** $v(t) = 0$ équivaut à $t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
+:::: calcul De la vitesse à la distance
+- [3] La vitesse s'annule en $t_s$, positive avant, négative après :
 
-**Étape 2.** $X(t) = 30t - 5t^2$ est une primitive de $v$, donc :
+  $$t_s = \frac{v_0}{a}$$
 
-$$\int_0^5 v(t)\,\mathrm{d}t = X(5) - X(0) = 150 - 125 = 25$$
+- [4] Une primitive de $v$ est $X(t) = v_0\,t - \dfrac{a\,t^2}{2}$, avec $X(0) = 0$. Le déplacement est :
 
-**Étape 3.** Par la relation de Chasles, on découpe en 3, où $v$ change de signe ; d'après l'étape 1, $|v| = v$ sur $[0 \,; 3]$ et $|v| = -v$ sur $[3 \,; 5]$, et la linéarité fait sortir le signe moins :
+  $$\int_0^T v(t)\,\mathrm{d}t = X(T)$$
 
-$$\int_0^5 |v(t)|\,\mathrm{d}t = \int_0^3 v(t)\,\mathrm{d}t - \int_3^5 v(t)\,\mathrm{d}t = (X(3) - X(0)) - (X(5) - X(3)) = 45 - (-20) = 65$$
+- [4] Pour la distance, on découpe en $t_s$. Sur $[t_s \,; T]$, on a $\lvert v \rvert = -v$ :
 
-**Conclusion.** La navette s'arrête à $t = 3$ min ; son déplacement final est 25 m et la distance parcourue est 65 m (45 m aller, 20 m retour).
+  $$D = \big(X(t_s) - X(0)\big) - \big(X(T) - X(t_s)\big)$$
+
+- [1] On regroupe :
+
+  $$D = 2\,X(t_s) - X(T)$$
+
+::::
+
+**Application numérique.** $t_s = 30/10 = 3$ min, $X(3) = 90 - 45 = 45$ m et $X(5) = 150 - 125 = 25$ m. Donc $D = 2 \times 45 - 25 = 65$ m.
+
+**Conclusion.** La navette s'arrête à 3 min. Son déplacement est de 25 m, et elle a parcouru 65 m.
 
 :::
 
@@ -835,9 +953,10 @@ forward = width * sum(speed(t) for t in midpoints if t < stop_time)
 backward = -width * sum(speed(t) for t in midpoints if t > stop_time)
 distance = forward + backward
 print(f"arrêt : t = {stop_time:.0f} min")
-print(f"déplacement ≈ {displacement:.1f} m")
-print(f"aller ≈ {forward:.1f} m, retour ≈ {backward:.1f} m")
-print(f"distance ≈ {distance:.1f} m")
+print(f"déplacement ≈ {displacement:.1f} m".replace(".", ","))
+print(f"aller ≈ {forward:.1f} m".replace(".", ","))
+print(f"retour ≈ {backward:.1f} m".replace(".", ","))
+print(f"distance ≈ {distance:.1f} m".replace(".", ","))
 ```
 
 ![1. La vitesse v(t) = 30 − 10t sur [0 ; 5] : aire positive 45 de 0 à 3 (aller), aire négative 20 de 3 à 5 (retour). 2. La position X(t) = 30t − 5t² monte jusqu'à 45 m en t = 3, puis redescend à 25 m](img/integ-graphe-ex2.svg)
@@ -872,23 +991,31 @@ Une plaque est découpée entre la parabole $y = 4x - x^2$ et la droite $y = x$ 
 
 ::: demonstration
 
-**Données.** $f(x) = 4x - x^2$, $g(x) = x$ ; tôle de 8 kg/m².
+**Données.** $f(x) = p\,x - x^2$ avec $p = 4$, et $g(x) = x$, en dm. La tôle a une masse surfacique $\rho = 8$ kg/m².
 
 **On cherche.** Les intersections, la position relative, l'aire entre les courbes et la masse.
 
 **Raisonnement.** Démonstration directe : on étudie le signe de $f - g$, puis on intègre $f - g$ entre les intersections.
 
-**Étape 1.** On résout $f(x) = g(x)$ : $4x - x^2 - x = 0$, soit $x\,(3 - x) = 0$. Un produit est nul si et seulement si l'un des facteurs est nul : $x = 0$ ou $x = 3$.
+:::: calcul De l'écart à l'aire
+- [3] On pose $d = p - 1$ et l'on factorise l'écart :
 
-**Étape 2.** Pour $0 \le x \le 3$, on a $x \ge 0$ et $3 - x \ge 0$ ; donc $f(x) - g(x) = x\,(3 - x) \ge 0$ : la parabole est au-dessus.
+  $$f(x) - g(x) = p\,x - x^2 - x = x\,(d - x)$$
 
-**Étape 3.** L'aire entre deux courbes est l'intégrale de « haut moins bas ». Une primitive de $3x - x^2$ est $\frac{3x^2}{2} - \frac{x^3}{3}$ :
+- [4] Un produit est nul quand l'un des facteurs est nul : $x = 0$ ou $x = d$. Entre les deux, $x \ge 0$ et $d - x \ge 0$, donc $f \ge g$.
+- [4] On intègre « haut moins bas », avec la primitive $\dfrac{d\,x^2}{2} - \dfrac{x^3}{3}$, nulle en 0 :
 
-$$\mathcal{A} = \left(\frac{27}{2} - 9\right) - 0 = 4{,}5$$
+  $$\mathcal{A} = \int_0^d (d\,x - x^2)\,\mathrm{d}x = \frac{d^3}{2} - \frac{d^3}{3}$$
 
-**Étape 4.** 1 dm² vaut $0{,}01$ m², donc $\mathcal{A} = 0{,}045$ m², et la masse vaut $8 \times 0{,}045 = 0{,}36$ kg.
+- [1] On réduit au même dénominateur, puis on multiplie par la masse surfacique :
 
-**Conclusion.** Les courbes se coupent en $(0 \,; 0)$ et $(3 \,; 3)$ ; la plaque mesure 4,5 dm² et pèse 0,36 kg.
+  $$\mathcal{A} = \frac{d^3}{6} \qquad M = \rho\,\mathcal{A}$$
+
+::::
+
+**Application numérique.** $d = 3$, donc $\mathcal{A} = 27/6 = 4{,}5$ dm², soit $0{,}045$ m². Et $M = 8 \times 0{,}045 = 0{,}36$ kg.
+
+**Conclusion.** Les courbes se coupent en $(0 \,; 0)$ et $(3 \,; 3)$. La plaque mesure 4,5 dm² et pèse 0,36 kg.
 
 :::
 
@@ -904,8 +1031,11 @@ def gap(x):
 
 
 width = (UPPER - LOWER) / RECTANGLE_COUNT
-area = sum(gap(LOWER + (i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
-print(f"aire ≈ {area:.4f} dm² ; masse ≈ {SHEET_DENSITY * area / DM2_PER_M2:.3f} kg")
+middles = [LOWER + (i + 0.5) * width for i in range(RECTANGLE_COUNT)]
+area = width * sum(gap(x) for x in middles)
+text = (f"aire ≈ {area:.4f} dm² ; masse ≈ "
+        f"{SHEET_DENSITY * area / DM2_PER_M2:.3f} kg")
+print(text.replace(".", ","))
 ```
 
 ![La parabole y = 4x − x² et la droite y = x pour x de 0 à 4 dm ; elles se coupent en (0 ; 0) et (3 ; 3) ; l'aire entre elles vaut 4,5 dm²](img/integ-plaque.svg)
@@ -942,27 +1072,30 @@ Au démarrage, le débit d'une pompe doseuse vaut $Q(t) = 6\,t\,e^{-t/2}$ (L/min
 
 ::: demonstration
 
-**Données.** $Q(t) = 6\,t\,e^{-t/2}$ sur $[0 \,; 4]$ ; bac de 15 L.
+**Données.** $Q(t) = A\,t\,e^{-kt}$ sur $[0 \,; T]$, avec $A = 6$ L/min par minute, $k = 0{,}5$ par minute et $T = 4$ min. Le bac contient 15 L.
 
-**On cherche.** $\displaystyle\int_0^4 t\,e^{-t/2}\,\mathrm{d}t$, le volume $V = \displaystyle\int_0^4 Q(t)\,\mathrm{d}t$, le débit moyen, puis la comparaison avec 15 L.
+**On cherche.** L'intégrale de $t\,e^{-kt}$, le volume $V$ et le débit moyen.
 
 **Raisonnement.** Démonstration directe : intégration par parties, linéarité, puis définition de la valeur moyenne.
 
-**Étape 1.** On pose $u(t) = t$ et $v'(t) = e^{-t/2}$ ; alors $u'(t) = 1$ et $v(t) = -2\,e^{-t/2}$, car la dérivée de $-2\,e^{-t/2}$ est $e^{-t/2}$. La formule $\displaystyle\int_a^b u\,v' = \big[u\,v\big]_a^b - \int_a^b u'\,v$ donne :
+:::: calcul L'intégration par parties
+- [3] On pose $u = t$ et $v' = e^{-kt}$, donc $u' = 1$ et $v = -\dfrac{1}{k}\,e^{-kt}$ :
 
-$$\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = -8\,e^{-2} + 2\int_0^4 e^{-t/2}\,\mathrm{d}t$$
+  $$\int_0^T t\,e^{-kt}\,\mathrm{d}t = \left[-\frac{t}{k}\,e^{-kt}\right]_0^T + \frac{1}{k}\int_0^T e^{-kt}\,\mathrm{d}t$$
 
-**Étape 2.** Une primitive de $e^{-t/2}$ est $-2\,e^{-t/2}$ ; l'intégrale restante vaut $2\,(1 - e^{-2})$. On regroupe :
+- [4] Le crochet est nul en 0. La seconde intégrale vaut $\dfrac{1}{k}\left(1 - e^{-kT}\right)$ :
 
-$$\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = -8\,e^{-2} + 4 - 4\,e^{-2} = 4 - 12\,e^{-2}$$
+  $$\int_0^T t\,e^{-kt}\,\mathrm{d}t = -\frac{T}{k}\,e^{-kT} + \frac{1}{k^2}\left(1 - e^{-kT}\right)$$
 
-**Étape 3.** Par linéarité, $V = 6\,(4 - 12\,e^{-2}) = 24 - 72\,e^{-2} \approx 14{,}256$.
+- [1] Par linéarité, puis en divisant par la durée :
 
-**Étape 4.** Le débit moyen est l'intégrale divisée par la durée :
+  $$V = A \int_0^T t\,e^{-kt}\,\mathrm{d}t \qquad \mu = \frac{V}{T}$$
 
-$$\bar{Q} = \frac{24 - 72\,e^{-2}}{4} \approx 3{,}564$$
+::::
 
-**Conclusion.** En 4 min, la pompe débite $24 - 72\,e^{-2} \approx 14{,}26$ L, soit 3,56 L/min en moyenne : le bac de 15 L n'est pas plein.
+**Application numérique.** $\dfrac{T}{k} = 8$ et $1/k^2 = 4$, donc l'intégrale vaut $-8\,e^{-2} + 4 - 4\,e^{-2} = 4 - 12\,e^{-2}$. Puis $V = 24 - 72\,e^{-2} \approx 14{,}26$ L et $\mu \approx 3{,}56$ L/min.
+
+**Conclusion.** En 4 min, la pompe débite 14,26 L environ, soit 3,56 L/min en moyenne. Le bac de 15 L n'est pas plein.
 
 :::
 
@@ -983,8 +1116,10 @@ def flow(time):
 width = DURATION / RECTANGLE_COUNT
 volume = sum(flow((i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
 exact = 24 - 72 * exp(-2)
-print(f"volume ≈ {volume:.3f} L ; formule {exact:.3f} L ; débit moyen {exact / DURATION:.3f} L/min")
-print(f"manque pour remplir le bac : {TANK - exact:.2f} L")
+text = (f"volume ≈ {volume:.3f} L ; formule {exact:.3f} L ; débit "
+        f"moyen {exact / DURATION:.3f} L/min")
+print(text.replace(".", ","))
+print(f"manque pour remplir le bac : {TANK - exact:.2f} L".replace(".", ","))
 ```
 
 ![Le débit Q(t) = 6t e^(−t/2), en L/min, pour t de 0 à 6 min : maximum 12/e ≈ 4,41 en t = 2 ; l'aire de 0 à 4 min est le volume pompé, 14,26 L ; la ligne du débit moyen est à 3,56 L/min](img/integ-pompe.svg)
@@ -1037,25 +1172,34 @@ print(f"manque pour remplir le bac : {TANK - exact:.2f} L")
 
 ::: demonstration
 
-**Données.** $P(t) = 15\,e^{-t/2}$ et $P_2(t) = 20\,e^{-t}$ (kW) sur $[0 \,; 8]$ ; 1 kWh = 3 600 kJ ; 0,15 €/kWh.
+**Données.** Une puissance $P(t) = P_0\,e^{-kt}$ sur $[0 \,; T]$, avec $T = 8$ s. Presse : $P_0 = 15$ kW et $k = 0{,}5$ par seconde. Servo-presse : $P_0 = 20$ kW et $k = 1$ par seconde.
 
-**On cherche.** Les énergies par cycle, le coût de 10 000 cycles et le gain annuel sur un million de cycles.
+**On cherche.** L'énergie par cycle de chaque machine, la puissance moyenne et le gain annuel.
 
-**Raisonnement.** Démonstration directe : une primitive de chaque puissance donne l'énergie, puis la positivité de l'intégrale contrôle l'ordre de grandeur.
+**Raisonnement.** Démonstration directe : une primitive de la puissance donne l'énergie.
 
-**Étape 1.** $-30\,e^{-t/2}$ est une primitive de $P$, donc :
+:::: calcul L'énergie d'un cycle
+- [3] Une primitive de $P$ est $-\dfrac{P_0}{k}\,e^{-kt}$ :
 
-$$W = \Big[-30\,e^{-t/2}\Big]_0^8 = -30\,e^{-4} + 30 = 30(1 - e^{-4}) \approx 29{,}45$$
+  $$W = \int_0^T P_0\,e^{-kt}\,\mathrm{d}t = \left[-\frac{P_0}{k}\,e^{-kt}\right]_0^T$$
 
-**Étape 2.** Pour 10 000 cycles : $29{,}45 \times 10^4 \div 3\,600 \approx 81{,}8$ kWh, soit environ 12,3 €.
+- [4] On évalue aux deux bornes, avec $e^0 = 1$ :
 
-**Étape 3.** La fonction $P$ est positive et majorée par $P(0) = 15$ sur $[0 \,; 8]$ ; par positivité de l'intégrale, $W \le 15 \times 8 = 120$, et l'écart est grand car $P$ décroît vite. La valeur moyenne vaut $29{,}45 \div 8 \approx 3{,}7$ kW.
+  $$W = \frac{P_0}{k}\left(1 - e^{-kT}\right)$$
 
-**Étape 4.** $-20\,e^{-t}$ est une primitive de $P_2$, donc $W_2 = 20(1 - e^{-8}) \approx 19{,}99$. Le gain vaut $W - W_2 \approx 9{,}46$ kJ par cycle, soit sur un million de cycles :
+- [1] Comme $P(t) \le P_0$, l'énergie est majorée par le rectangle du pic :
 
-$$\frac{(W - W_2) \times 10^6}{3\,600} = \frac{9{,}457\ldots \times 10^6}{3\,600} \approx 2\,627 \text{ kWh}$$
+  $$W \le P_0\,T$$
 
-**Conclusion.** La presse consomme environ 29,45 kJ par cycle (12,3 € pour 10 000 cycles), quatre fois moins que l'estimation de 120 kJ ; la servo-presse consomme 19,99 kJ et fait gagner environ 2 627 kWh, soit 394 € par an.
+::::
+
+**Application numérique.** Une énergie en kW·s est en kJ :
+
+- **Presse.** $W = 30\,(1 - e^{-4}) \approx 29{,}45$ kJ, bien moins que $15 \times 8 = 120$ kJ. La puissance moyenne vaut $29{,}45 / 8 \approx 3{,}7$ kW.
+- **Servo-presse.** $W_2 = 20\,(1 - e^{-8}) \approx 19{,}99$ kJ.
+- **Gain.** L'écart est de 9,46 kJ par cycle. Pour un million de cycles, il vaut environ 2 627 kWh, soit 394 €.
+
+**Conclusion.** La presse consomme 29,45 kJ par cycle, quatre fois moins que l'estimation du fournisseur. La servo-presse consomme 19,99 kJ et fait gagner 394 € par an.
 
 :::
 
@@ -1085,12 +1229,13 @@ saving_per_cycle = press_energy - servo_energy
 yearly_kwh = saving_per_cycle * CYCLES_PER_YEAR / KJ_PER_KWH
 yearly_euros = yearly_kwh * PRICE_PER_KWH
 
-print(f"presse : W = {press_energy:.2f} kJ par cycle")
-print(f"10 000 cycles : {batch_kwh:.1f} kWh, {batch_cost:.1f} €")
+print(f"presse : W = {press_energy:.2f} kJ par cycle".replace(".", ","))
+text = f"10 000 cycles : {batch_kwh:.1f} kWh, {batch_cost:.1f} €"
+print(text.replace(".", ","))
 print(f"estimation {peak_estimate} kJ, environ {overestimate:.0f} fois trop")
-print(f"puissance moyenne : {mean_power:.1f} kW")
-print(f"servo-presse : W2 = {servo_energy:.2f} kJ par cycle")
-print(f"écart : {saving_per_cycle:.2f} kJ par cycle")
+print(f"puissance moyenne : {mean_power:.1f} kW".replace(".", ","))
+print(f"servo-presse : W2 = {servo_energy:.2f} kJ par cycle".replace(".", ","))
+print(f"écart : {saving_per_cycle:.2f} kJ par cycle".replace(".", ","))
 print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 ```
 
@@ -1102,7 +1247,7 @@ print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 - **Courbe orange.** La servo-presse part plus haut, mais retombe beaucoup plus vite : son aire vaut 19,99 kJ.
 - **Interprétation.** **C'est l'aire qui se paie, pas le pic.**
 
-**Décision : on choisit la servo-presse, qui économise environ 2 600 kWh et 394 € par an malgré son pic de puissance plus élevé (à vérifier : l'abonnement électrique doit accepter le pic de 20 kW).**
+**Décision : pour l'énergie, on choisit la servo-presse. Elle économise environ 2 600 kWh et 394 € par an. Avant de commander, on vérifie que l'abonnement électrique accepte son pic de 20 kW, et l'on compare les prix d'achat.**
 
 ## Exercice 7 — Arrêter un chariot sur une butée à ressort (exercice pivot : sécurité d'un convoyeur)
 
@@ -1121,7 +1266,7 @@ La butée peut s'écraser de 0,40 m au plus, et la décélération du chariot ne
 3. Montrer que cette équation a une seule solution, comprise entre 0,36 et 0,37 m.
 4. La butée convient-elle ?
 
-**Rappel.** Une force constante $F$ qui agit le long d'un déplacement $\ell$, dans le sens de ce déplacement, fournit le travail $W = F \times \ell$ (voir le cours [Travail d'une force et énergie potentielle de pesanteur](../../physique/fil-3-energie-puissance/travail-energie.md)). La variation de l'énergie cinétique $E_c = \frac{1}{2}\,m\,v^2$ est égale à la somme des travaux des forces (voir le cours [Énergie cinétique, énergie mécanique et conservation](../../physique/fil-3-energie-puissance/energie-cinetique-potentielle.md)).
+**Rappel.** Une force constante $F$ fournit, sur un déplacement $\ell$ dans son sens, le travail $W = F\,\ell$ : voir [Travail d'une force](../../physique/fil-3-energie-puissance/travail-energie.md). La variation de l'énergie cinétique $E_c = \frac{1}{2}\,m\,v^2$ est égale à la somme des travaux : voir [Énergie cinétique](../../physique/fil-3-energie-puissance/energie-cinetique-potentielle.md).
 
 **Solution**
 
@@ -1141,29 +1286,42 @@ La butée peut s'écraser de 0,40 m au plus, et la décélération du chariot ne
 
 ::: demonstration
 
-**Données.** $m = 200$ kg ; $v_0 = 1{,}5$ m/s ; $F(x) = 2\,000\,x + 6\,000\,x^2$ ; écrasement au plus 0,40 m ; décélération au plus 9,81 m/s².
+**Données.** $m = 200$ kg, $v_0 = 1{,}5$ m/s, $F(x) = \alpha\,x + \beta\,x^2$ avec $\alpha = 2\,000$ N/m et $\beta = 6\,000$ N/m². Écrasement au plus 0,40 m, décélération au plus 9,81 m/s².
 
-**On cherche.** $W(d)$, l'équation de l'arrêt, sa solution, puis la vérification des deux limites.
+**On cherche.** Le travail $W(d)$, l'écrasement à l'arrêt, puis les deux vérifications.
 
-**Raisonnement.** Démonstration directe : travail d'une force variable comme intégrale, théorème de l'énergie cinétique, puis théorème des valeurs intermédiaires pour une fonction strictement croissante.
+**Raisonnement.** Démonstration directe : travail comme intégrale, théorème de l'énergie cinétique, puis théorème des valeurs intermédiaires.
 
-**Étape 1.** On découpe $[0 \,; d]$ en petits écrasements ; sur chacun, la force est presque constante et fournit $F(x) \times \mathrm{d}x$. La somme de ces travaux tend vers l'aire sous $F$, donc $W(d) = \displaystyle\int_0^d F(x)\,\mathrm{d}x$. Une primitive de $F$ est $1\,000\,x^2 + 2\,000\,x^3$, qui vaut 0 en 0 :
+**Étape 1, le travail et l'arrêt.** Sur un petit écrasement, la force est presque constante. La somme des petits travaux est l'aire sous $F$ :
 
-$$W(d) = 1\,000\,d^2 + 2\,000\,d^3$$
+:::: calcul L'équation de l'arrêt
+- [3] Une primitive de $F$ est $\dfrac{\alpha\,x^2}{2} + \dfrac{\beta\,x^3}{3}$, nulle en 0 :
 
-**Étape 2.** L'énergie cinétique initiale vaut :
+  $$W(d) = \int_0^d F(x)\,\mathrm{d}x = \frac{\alpha\,d^2}{2} + \frac{\beta\,d^3}{3}$$
 
-$$E_c = \frac{1}{2} \times 200 \times 2{,}25 = 225 \text{ J}$$
+- [4] Le poids et la réaction du rail ne travaillent pas. La butée s'oppose au mouvement, donc son travail est $-W(d)$ :
 
-Le poids et la réaction du rail ne travaillent pas (déplacement horizontal) ; la force de la butée s'oppose au déplacement, son travail vaut $-W(d)$. Le théorème de l'énergie cinétique donne $0 - 225 = -W(d)$, soit $W(d) = 225$.
+  $$0 - \frac{1}{2}\,m\,v_0^2 = -W(d)$$
 
-**Étape 3.** Pour $d > 0$, $W'(d) = F(d) > 0$ : $W$ est continue et strictement croissante sur $[0 \,; 0{,}4]$. Or $W(0{,}36) = 129{,}6 + 93{,}312 = 222{,}912$ et $W(0{,}37) = 136{,}9 + 101{,}306 = 238{,}206$ ; 225 est entre les deux. Par le théorème des valeurs intermédiaires, il existe un unique $d$ dans $]0{,}36 \,; 0{,}37[$ tel que $W(d) = 225$.
+- [1] À l'arrêt, la butée a absorbé toute l'énergie du chariot :
 
-**Étape 4.** La dichotomie donne $d \approx 0{,}3614$. Comme $F$ est croissante, la force est maximale en fin d'écrasement : $F(d) \approx 1\,506$ N. La décélération maximale vaut :
+  $$W(d) = \frac{1}{2}\,m\,v_0^2$$
 
-$$a_{\max} = \frac{F(d)}{m} \approx \frac{1\,506}{200} \approx 7{,}53 \text{ m/s}^2$$
+::::
 
-**Conclusion.** $W(d) = 1\,000\,d^2 + 2\,000\,d^3$ ; le chariot s'arrête après $d \approx 0{,}361$ m d'écrasement, sous les 0,40 m disponibles, avec une décélération d'au plus 7,5 m/s², sous 1 g : la butée convient.
+**Étape 2, une seule solution.** Pour $d > 0$, $W'(d) = F(d) > 0$. La fonction $W$ est donc continue et strictement croissante. Si l'énergie est comprise entre deux valeurs de $W$, le théorème des valeurs intermédiaires donne une solution unique entre les deux points.
+
+**Étape 3, la décélération.** La force est maximale en fin d'écrasement, car $F$ est croissante :
+
+$$a_{\max} = \frac{F(d)}{m}$$
+
+**Application numérique.** On remplace :
+
+- **Énergie.** $0{,}5 \times 200 \times 1{,}5^2 = 225$ J, et $W(d) = 1\,000\,d^2 + 2\,000\,d^3$.
+- **Encadrement.** $W(0{,}36) \approx 222{,}9$ et $W(0{,}37) \approx 238{,}2$. La dichotomie donne $d \approx 0{,}361$ m.
+- **Décélération.** $F(d) \approx 1\,506$ N, donc $a_{\max} \approx 7{,}5$ m/s².
+
+**Conclusion.** Le chariot s'arrête après 0,361 m, sous les 0,40 m disponibles. La décélération atteint 7,5 m/s², sous la limite de 9,81 m/s² : la butée convient.
 
 :::
 
@@ -1192,9 +1350,13 @@ while high - low > PRECISION:
     else:
         high = middle
 stop = (low + high) / 2
-print(f"Ec = {kinetic_energy:.0f} J ; W(0,36) = {work(0.36):.3f} ; W(0,37) = {work(0.37):.3f}")
-print(f"arrêt à d = {stop:.4f} m (course {MAX_TRAVEL} m)")
-print(f"force maximale {force(stop):.0f} N ; décélération {force(stop) / MASS:.2f} m/s² (limite {MAX_DECELERATION})")
+text = (f"Ec = {kinetic_energy:.0f} J ; W(0,36) = {work(0.36):.3f} "
+        f"; W(0,37) = {work(0.37):.3f}")
+print(text.replace(".", ","))
+print(f"arrêt à d = {stop:.4f} m (course {MAX_TRAVEL} m)".replace(".", ","))
+text = (f"force maximale {force(stop):.0f} N ; décélération "
+        f"{force(stop) / MASS:.2f} m/s² (limite {MAX_DECELERATION})")
+print(text.replace(".", ","))
 ```
 
 ![La force de la butée F(x) = 2 000x + 6 000x², en N, pour x de 0 à 0,4 m ; l'aire sous la courbe de 0 à d ≈ 0,361 m vaut 225 J ; F(d) ≈ 1 506 N ; la fin de course est à 0,40 m](img/integ-butee-graphe.svg)
@@ -1207,19 +1369,45 @@ print(f"force maximale {force(stop):.0f} N ; décélération {force(stop) / MASS
 - **Ligne rouge.** La fin de course, à 0,40 m.
 - **Interprétation.** L'aire grossit de plus en plus vite en fin d'écrasement : les derniers centimètres absorbent beaucoup d'énergie, et il reste ici 4 cm de marge.
 
-**Décision : la butée convient (0,361 m d'écrasement pour 0,40 m, 7,5 m/s² pour 9,81 m/s²) ; si la vitesse d'arrivée pouvait dépasser 1,5 m/s, il faudrait refaire le calcul, car la marge de course n'est que de 4 cm.**
+**Décision : la butée convient. Il reste 4 cm de course et la décélération est sous la limite. Si le chariot peut arriver plus vite que 1,5 m/s, on refait le calcul.**
 
 # Ce qu'il faut retenir
 
-- L'intégrale est l'aire sous la courbe, limite des sommes de rectangles ; on la calcule avec une primitive :
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Inès affirme : « Une intégrale est une aire, donc elle est toujours positive. » Vrai ou faux ? Donnez un contre-exemple.
+2. Calculez $\displaystyle\int_1^3 2x\,\mathrm{d}x$.
+3. Une puissance suit $\boldsymbol{P(t) = 3t^2}$, en watts, de 0 à 2 s.
+   - **Question a.** Quelle est l'énergie consommée ?
+   - **Question b.** Quelle est la puissance moyenne ?
+4. Donnez une primitive de $e^{5t}$, puis vérifiez en dérivant.
+5. Cette question vient du cours sur l'exponentielle. Résolvez $\boldsymbol{e^{-0{,}1\,t} = 0{,}5}$.
+
+**Solution**
+
+1. **Faux.** $\boldsymbol{\int_0^1 (-1)\,\mathrm{d}x = -1}$. Sous l'axe, l'aire est comptée en négatif. À revoir : [Aire au-dessus et en dessous de l'axe](#aire-au-dessus-et-en-dessous-de-l-axe).
+2. **8.** $\boldsymbol{\big[x^2\big]_1^3 = 9 - 1}$. À revoir : [Le théorème fondamental](#le-theoreme-fondamental).
+3. **On intègre, puis on divise par la durée.** À revoir : [La valeur moyenne](#la-valeur-moyenne).
+   - **Réponse a.** $\boldsymbol{\big[t^3\big]_0^2 = 8}$ J.
+   - **Réponse b.** $\boldsymbol{8/2 = 4}$ W.
+4. **$\frac{e^{5t}}{5}$.** Sa dérivée est $\boldsymbol{\frac{5\,e^{5t}}{5} = e^{5t}}$. À revoir : [Les primitives à connaître](#les-primitives-a-connaitre).
+5. **$\boldsymbol{t = 10 \ln 2 \approx 6{,}93}$.** À revoir : [exponentielle et logarithme](exponentielle-logarithme.md).
+
+## L'essentiel
+
+- L'intégrale est l'aire sous la courbe. On la calcule avec une primitive :
   - $\boldsymbol{\displaystyle\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)}$, avec $\boldsymbol{F' = f}$
-- Les primitives à connaître :
-  - $\boldsymbol{x^n \;\to\; \dfrac{x^{n+1}}{n+1}}$
-  - $\boldsymbol{e^{kt} \;\to\; \dfrac{e^{kt}}{k}}$
+- Deux primitives servent partout :
+  - une primitive de $\boldsymbol{x^n}$ est $\boldsymbol{\dfrac{x^{n+1}}{n+1}}$, pour $\boldsymbol{n \neq -1}$
+  - une primitive de $\boldsymbol{e^{kt}}$ est $\boldsymbol{\dfrac{e^{kt}}{k}}$
 - La valeur moyenne est la hauteur du rectangle de même aire :
   - $\boldsymbol{\mu = \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,\mathrm{d}x}$
-- Distance = intégrale de la vitesse ; énergie = intégrale de la puissance ; si la vitesse change de signe, on découpe.
-- Image mentale : l'aire sous la courbe, découpée en rectangles de plus en plus fins.
+- Un produit s'intègre souvent par parties :
+  - $\boldsymbol{\displaystyle\int_a^b u\,v' = \big[u\,v\big]_a^b - \int_a^b u'\,v}$
+- L'intégrale de la vitesse donne le déplacement, celle de la puissance donne l'énergie. Pour une distance, on découpe là où la vitesse s'annule.
+- Image mentale : le carnet du cycliste. Chaque minute ajoute un petit rectangle, et leur somme est le chemin parcouru.
 
 # Récapitulatif / antisèche
 
@@ -1230,12 +1418,20 @@ print(f"force maximale {force(stop):.0f} N ; décélération {force(stop) / MASS
 | Approcher une intégrale numériquement | somme de rectangles au milieu | Exemple travaillé |
 | Distance à partir d'une vitesse | $\int \lvert v \rvert$, découpé aux arrêts | Exercice 3 |
 | Aire entre deux courbes | $\int_a^b (f - g)$, avec $f \ge g$ entre les intersections | Exercice 4 |
-| Intégrer un produit $t\,e^{kt}$ | par parties : $\int u\,v' = \big[u\,v\big] - \int u'\,v$ | Exercice 5 |
+| Intégrer un produit $t\,e^{kt}$ | par parties : $\int u\,v' = \big[u\,v\big] - \int u'\,v$ | L'intégration par parties, exercice 5 |
 | Énergie à partir d'une puissance | $W = \int P\,\mathrm{d}t$ | Exercice 6 |
 | Valeur moyenne | $\mu = \frac{1}{b-a}\int_a^b f$ | Les formules, exercices 5 et 6 |
 | Travail d'une force variable | $W = \int_0^d F(x)\,\mathrm{d}x$, puis théorème de l'énergie cinétique | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) : sommes de rectangles, théorème fondamental, linéarité, valeur moyenne.
+- [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf) : calcul intégral au lycée, intégration par parties.
+- [Programme de spécialité mathématiques de terminale (Éduscol)](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) : contenus et capacités attendues.
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calcul intégral : tout le cours en vidéo](https://youtu.be/pFKzXZrMVxs)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer une intégrale par calcul d'aire](https://youtu.be/jkxNKkmEXZA)

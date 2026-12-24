@@ -176,7 +176,8 @@ L'exponentielle est toujours strictement positive et croissante. Avec un $k$ né
 
   $$\left(e^{kt}\right)' = k\,\exp'(kt)$$
 
-- [1] Comme $\exp' = \exp$ :
+- [4] L'exponentielle est sa propre dérivée : $\exp' = \exp$.
+- [1] On remplace :
 
   $$\left(e^{kt}\right)' = k\,e^{kt}$$
 
@@ -307,7 +308,7 @@ Pour une décroissance, la **demi-vie** est le temps au bout duquel la grandeur 
 
 $$t_{1/2} = \frac{\ln 2}{|k|}$$
 
-Par exemple, avec $k = 0{,}1$ par heure, une grandeur triple en $\dfrac{\ln 3}{0{,}1} \approx 11$ h.
+Par exemple, avec $k = 0{,}1$ par heure, une grandeur triple en $(\ln 3)/0{,}1 \approx 11$ h.
 
 ::: demonstration Le modèle, le temps et la demi-vie
 
@@ -341,7 +342,8 @@ Par exemple, avec $k = 0{,}1$ par heure, une grandeur triple en $\dfrac{\ln 3}{0
 
   $$\ln\frac{y}{y_0} = k\,t$$
 
-- [1] On divise par $k$ :
+- [4] $k$ n'est pas nul, car la grandeur varie : on peut diviser par $k$.
+- [1] On obtient le temps :
 
   $$t = \frac{1}{k}\,\ln\frac{y}{y_0}$$
 
@@ -564,11 +566,11 @@ continuous_doubling = log(2) / CONTINUOUS_RATE
 stepwise_doubling = log(2) / log(HOURLY_FACTOR)
 continuous_factor = exp(CONTINUOUS_RATE)
 
-texte = (f"continu : {continuous_doubling:.2f} h ; par bonds : "
-         f"{stepwise_doubling:.2f} h")
-print(texte.replace(".", ","))
-texte = f"coefficient horaire continu : {continuous_factor:.4f}"
-print(texte.replace(".", ","))
+text = (f"continu : {continuous_doubling:.2f} h ; par bonds : "
+        f"{stepwise_doubling:.2f} h")
+print(text.replace(".", ","))
+text = f"coefficient horaire continu : {continuous_factor:.4f}"
+print(text.replace(".", ","))
 ```
 
 ![Les courbes e^(0,08 t) (continu) et les points 1,08ⁿ (par bonds) pour t de 0 à 12 h ; la ligne y = 2 est atteinte à 8,66 h en continu et vers 9 h par bonds](img/expo-graphe-ex1.svg)
@@ -648,11 +650,11 @@ OFF_THRESHOLD = 0.25  # signal jugé éteint en dessous
 half_time = -log(HALF) / DECAY_RATE
 off_time = -log(OFF_THRESHOLD) / DECAY_RATE
 
-texte = f"moitié : {half_time:.2f} ms ; éteint après {off_time:.2f} ms"
-print(texte.replace(".", ","))
-texte = (f"s(13) = {exp(-DECAY_RATE * 13):.3f} ; s(14) = "
-         f"{exp(-DECAY_RATE * 14):.3f}")
-print(texte.replace(".", ","))
+text = f"moitié : {half_time:.2f} ms ; éteint après {off_time:.2f} ms"
+print(text.replace(".", ","))
+text = (f"s(13) = {exp(-DECAY_RATE * 13):.3f} ; s(14) = "
+        f"{exp(-DECAY_RATE * 14):.3f}")
+print(text.replace(".", ","))
 print(f"e^(2 ln 3) = {exp(2 * log(3)):.6f}".replace(".", ","))
 ```
 
@@ -733,14 +735,16 @@ MEASURED_PRESSURE = 5.4  # bar, mesurée après MEASURE_TIME
 MEASURE_TIME = 10  # min
 MIN_PRESSURE = 4.0  # bar, minimum des vérins
 
+
 def pressure(time, rate):
     return START_PRESSURE * exp(-rate * time)
+
 
 leak_rate = log(START_PRESSURE / MEASURED_PRESSURE) / MEASURE_TIME
 working_time = log(START_PRESSURE / MIN_PRESSURE) / leak_rate
 
-texte = f"k = {leak_rate:.5f} /min ; t = {working_time:.1f} min"
-print(texte.replace(".", ","))
+text = f"k = {leak_rate:.5f} /min ; t = {working_time:.1f} min"
+print(text.replace(".", ","))
 print(f"p(t) = {pressure(working_time, leak_rate):.2f} bar".replace(".", ","))
 print(f"p(10) = {pressure(MEASURE_TIME, leak_rate):.2f} bar".replace(".", ","))
 ```
@@ -802,7 +806,7 @@ $$c(t) = 50\,t\,e^{-0{,}2\,t} \qquad (\text{mg/L}, \; t \text{ en min})$$
 
 ::::
 
-**Application numérique.** $t_m = \dfrac{1}{0{,}2} = 5$ min et $c(5) = \dfrac{250}{e} \approx 91{,}97$ mg/L.
+**Application numérique.** $t_m = 1/0{,}2 = 5$ min et $c(5) = 250/e \approx 91{,}97$ mg/L.
 
 **Conclusion.** $c'(t) = 50\,(1 - 0{,}2\,t)\,e^{-0{,}2\,t}$. La concentration est maximale 5 min après l'injection et vaut environ 92 mg/L.
 
@@ -815,14 +819,16 @@ AMPLITUDE = 50  # mg/L par minute
 DECAY_RATE = 0.2  # par minute
 DURATION = 30  # min
 
+
 def concentration(time):
     return AMPLITUDE * time * exp(-DECAY_RATE * time)
 
+
 peak_time = max(range(DURATION + 1), key=concentration)
-texte = f"pic à t = {peak_time} min : c = {concentration(peak_time):.2f} mg/L"
-print(texte.replace(".", ","))
-texte = f"c(4) = {concentration(4):.2f} ; c(6) = {concentration(6):.2f} mg/L"
-print(texte.replace(".", ","))
+text = f"pic à t = {peak_time} min : c = {concentration(peak_time):.2f} mg/L"
+print(text.replace(".", ","))
+text = f"c(4) = {concentration(4):.2f} ; c(6) = {concentration(6):.2f} mg/L"
+print(text.replace(".", ","))
 ```
 
 ![La concentration c(t) = 50 t e^(−0,2 t) pour t de 0 à 30 min : elle monte jusqu'au maximum (5 ; ≈ 92), où la tangente est horizontale, puis redescend vers 0](img/expo-additif.svg)
@@ -907,11 +913,11 @@ constant = LIFE_1 * SPEED_1 ** exponent
 target_speed = exp((log(constant) - log(TARGET_LIFE)) / exponent)
 
 print(f"n = {exponent:.3f} ; C = {constant:.3e}".replace(".", ","))
-texte = f"v pour T = {TARGET_LIFE} min : {target_speed:.2f} m/min"
-print(texte.replace(".", ","))
-texte = (f"contrôle : T({target_speed:.2f}) = "
-         f"{constant / target_speed ** exponent:.2f} min")
-print(texte.replace(".", ","))
+text = f"v pour T = {TARGET_LIFE} min : {target_speed:.2f} m/min"
+print(text.replace(".", ","))
+text = (f"contrôle : T({target_speed:.2f}) = "
+        f"{constant / target_speed ** exponent:.2f} min")
+print(text.replace(".", ","))
 ```
 
 ![La durée de vie T(v) = 6 × 10⁷ / v³ pour v de 80 à 220 m/min : essai 1 (100 ; 60), essai 2 (200 ; 7,5) et le point (126 ; 30) choisi pour une durée de vie de 30 min](img/expo-taylor.svg)
@@ -987,10 +993,10 @@ $$T(t) = 20 + 600\,e^{-0{,}03\,t} \qquad (\text{°C}, \; t \text{ en min})$$
 
 ::::
 
-**Application numérique.** Le rapport vaut $\dfrac{600}{50} = 12$ :
+**Application numérique.** Le rapport vaut $600/50 = 12$ :
 
-- **Arbres habituels.** $t \ge \dfrac{\ln 12}{0{,}03} \approx 82{,}8$ min ; à 90 min, ils sont à 60 °C.
-- **Arbres massifs.** $t \ge \dfrac{\ln 12}{0{,}025} \approx 99{,}4$ min ; à 90 min, ils sont encore à 83 °C, et à 120 min à 50 °C.
+- **Arbres habituels.** $t \ge (\ln 12)/0{,}03 \approx 82{,}8$ min ; à 90 min, ils sont à 60 °C.
+- **Arbres massifs.** $t \ge (\ln 12)/0{,}025 \approx 99{,}4$ min ; à 90 min, ils sont encore à 83 °C, et à 120 min à 50 °C.
 
 **Conclusion.** On peut mesurer après 83 min pour les arbres habituels et après 100 min pour les arbres massifs. La règle « 1 h 30 » ne tient plus pour les seconds. La consigne de 2 h convient aux deux.
 
@@ -1077,7 +1083,8 @@ Une butée de fin de course se trouve à 4,5 m devant le chariot. Derrière elle
 
   $$E_c(t) = \frac{1}{2}\,m\,v_0^2\,e^{-2kt} = E_0\,e^{-2kt}$$
 
-- [1] On dérive, puis on change le signe :
+- [4] La dérivée de $e^{-2kt}$ est $-2k\,e^{-2kt}$. La puissance dissipée est l'opposé de la dérivée de l'énergie.
+- [1] On change donc le signe :
 
   $$P(t) = -E_c'(t) = 2k\,E_0\,e^{-2kt}$$
 
@@ -1109,17 +1116,18 @@ La fonction $P$ décroît, donc son maximum est $P(0) = 2k\,E_0$.
 
   $$x'(t) = \frac{v_0}{k} \times k\,e^{-kt} = v_0\,e^{-kt} = v(t)$$
 
-- [1] On a $x(0) = 0$ et, comme $e^{-kt} > 0$ :
+- [4] Au départ, $e^0 = 1$, donc $x(0) = 0$. Ensuite, $e^{-kt} > 0$, donc $1 - e^{-kt} < 1$.
+- [1] La position reste en deçà de :
 
   $$x(t) < \frac{v_0}{k}$$
 
 ::::
 
-**Étape 4, les nombres.** $E_0 = \frac{1}{2} \times 500 \times 2^2 = 1\,000$ J et $2k = 1$ par seconde :
+**Étape 4, les nombres.** $E_0 = 0{,}5 \times 500 \times 2^2 = 1\,000$ J et $2k = 1$ par seconde :
 
 - **Puissance.** $P(0) = 1\,000$ W, inférieure à 1 200 W.
 - **Temps.** $t_E = \ln 2 \approx 0{,}69$ s, $t_v = 2 \ln 2 \approx 1{,}39$ s, accès après $\ln 200 \approx 5{,}30$ s.
-- **Position.** $x(t) < \dfrac{2}{0{,}5} = 4$ m, avant la butée à 4,5 m.
+- **Position.** $x(t) < 2/0{,}5 = 4$ m, avant la butée à 4,5 m.
 
 **Conclusion.** L'énergie est divisée par 2 en 0,69 s, la vitesse en 1,39 s. L'amortisseur convient. L'opérateur peut entrer après 5,30 s. Le chariot reste en deçà de 4 m et ne touche pas la butée.
 
@@ -1135,21 +1143,24 @@ DAMPER_RATING = 1200  # W
 SAFE_ENERGY = 5  # J
 STOP_DISTANCE = 4.5  # m, position de la butée
 
+
 def kinetic_energy(time):
     speed = START_SPEED * exp(-DECAY_RATE * time)
     return MASS * speed ** 2 / 2
 
+
 def position(time):
     return START_SPEED / DECAY_RATE * (1 - exp(-DECAY_RATE * time))
+
 
 access_time = log(kinetic_energy(0) / SAFE_ENERGY)
 print(f"Ec(0) = {kinetic_energy(0):.0f} J")
 print(f"Ec(ln 2) = {kinetic_energy(log(2)):.0f} J")
 peak_power = 2 * DECAY_RATE * kinetic_energy(0)
 print(f"puissance maximale {peak_power:.0f} W pour {DAMPER_RATING} W admis")
-texte = (f"accès après {access_time:.2f} s ; Ec = "
-         f"{kinetic_energy(access_time):.2f} J")
-print(texte.replace(".", ","))
+text = (f"accès après {access_time:.2f} s ; Ec = "
+        f"{kinetic_energy(access_time):.2f} J")
+print(text.replace(".", ","))
 print(f"position à {access_time:.2f} s : {position(access_time):.2f} m ;"
       f" à 10 s : {position(10):.3f} m < {STOP_DISTANCE} m")
 ```
@@ -1172,22 +1183,22 @@ print(f"position à {access_time:.2f} s : {position(access_time):.2f} m ;"
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
 
 1. Sofiane affirme : « $\ln 0{,}5$ n'existe pas, car 0,5 est plus petit que 1. » Vrai ou faux ? Donnez un contre-exemple ou une valeur.
-2. Résolvez $e^{2x} = 7$.
-3. Une grandeur vaut 80 au départ et suit $y(t) = 80\,e^{-0{,}05\,t}$, avec $t$ en heures.
+2. Résolvez $\boldsymbol{e^{2x} = 7}$.
+3. Une grandeur vaut 80 au départ et suit $\boldsymbol{y(t) = 80\,e^{-0{,}05\,t}}$, avec $t$ en heures.
    - **Question a.** Quelle est sa demi-vie ?
    - **Question b.** Combien vaut-elle après deux demi-vies ?
-4. Une soupe à 90 °C refroidit dans une cuisine à 20 °C, avec $k = 0{,}04$ par minute. Quelle est sa température après 25 min ?
+4. Une soupe à 90 °C refroidit dans une cuisine à 20 °C, avec $\boldsymbol{k = 0{,}04}$ par minute. Quelle est sa température après 25 min ?
 5. Cette question vient du cours sur les suites. Quelle est la limite de $0{,}7^n$ quand $n$ tend vers $+\infty$ ?
 
 **Solution**
 
-1. **Faux : $\ln 0{,}5 \approx -0{,}693$.** Il faut seulement un nombre strictement positif. Entre 0 et 1, le logarithme est négatif. À revoir : [Le logarithme népérien](#le-logarithme-neperien).
-2. **$x = \frac{\ln 7}{2} \approx 0{,}973$.** On applique $\ln$ : $2x = \ln 7$. À revoir : [Le logarithme népérien](#le-logarithme-neperien).
+1. **Faux : $\boldsymbol{\ln 0{,}5 \approx -0{,}693}$.** Il faut seulement un nombre strictement positif. Entre 0 et 1, le logarithme est négatif. À revoir : [Le logarithme népérien](#le-logarithme-neperien).
+2. **$\boldsymbol{x = \ln 7/2 \approx 0{,}973}$.** On applique $\ln$ : $\boldsymbol{2x = \ln 7}$. À revoir : [Le logarithme népérien](#le-logarithme-neperien).
 3. **La grandeur est divisée par 2 à chaque demi-vie.** À revoir : [Le modèle continu](#le-modele-continu-et-le-temps-pour-atteindre-une-valeur).
-   - **Réponse a.** $\frac{\ln 2}{0{,}05} \approx 13{,}9$ h.
+   - **Réponse a.** $\boldsymbol{\ln 2/0{,}05 \approx 13{,}9}$ h.
    - **Réponse b.** 80, puis 40, puis 20.
-4. **Environ 46 °C.** $T(25) = 20 + 70\,e^{-1} \approx 45{,}8$. À revoir : [Le refroidissement](#le-refroidissement).
-5. **0**, car $-1 < 0{,}7 < 1$. À revoir : [suites et limites](suites-limites.md).
+4. **Environ 46 °C.** $\boldsymbol{T(25) = 20 + 70\,e^{-1} \approx 45{,}8}$. À revoir : [Le refroidissement](#le-refroidissement).
+5. **0**, car $\boldsymbol{-1 < 0{,}7 < 1}$. À revoir : [suites et limites](suites-limites.md).
 
 ## L'essentiel
 
@@ -1204,7 +1215,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
   - $\boldsymbol{t_{1/2} = \dfrac{\ln 2}{|k|}}$
 - Refroidissement, l'écart à l'air ambiant décroît :
   - $\boldsymbol{T(t) = T_a + (T_0 - T_a)\,e^{-k t}}$
-- Image mentale : l'escalier de la suite lissé en courbe, et son reflet $\ln$ dans le miroir $y = x$.
+- Image mentale : l'escalier de la suite lissé en courbe, et son reflet $\ln$ dans le miroir $\boldsymbol{y = x}$.
 
 # Récapitulatif / antisèche
 

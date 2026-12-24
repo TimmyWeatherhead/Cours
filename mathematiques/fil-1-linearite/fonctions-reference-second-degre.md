@@ -414,7 +414,7 @@ Deux fois plus vite, le chariot a besoin de 8 cm, et non de 6 : c'est l'effet du
 >
 > - **Copie fautive.** « L'inverse est décroissante, et $-1 < 1$, donc $\frac{1}{-1} > \frac{1}{1}$. »
 > - **Diagnostic.** L'inverse est décroissante sur chaque morceau, pas d'un morceau à l'autre.
-> - **Correction.** $\frac{1}{-1} = -1$ et $\frac{1}{1} = 1$, donc $\frac{1}{-1} < \frac{1}{1}$. La règle demande deux nombres de même signe.
+> - **Correction.** $1/(-1) = -1$ et $1/1 = 1$, donc $1/(-1) < 1/1$. La règle demande deux nombres de même signe.
 
 > **Piège n°3** : additionner des racines carrées.
 >
@@ -573,6 +573,7 @@ $$D \ge \frac{30\,000}{500} = 60$$
 def vitesse(d):
     return 30_000 / d
 
+
 print(f"N(20) = {vitesse(20):.0f} tr/min, N(50) = {vitesse(50):.0f} tr/min")
 print(f"N(40) / N(20) = {vitesse(40) / vitesse(20):.2f}".replace(".", ","))
 plus_petit = next(d for d in range(1, 200) if vitesse(d) <= 500)
@@ -647,8 +648,8 @@ Le magasin stocke des plaques de tôle carrées d'aire $A = 0{,}25$ m², $0{,}5$
 from math import sqrt
 for aire in (0.25, 0.5, 1):
     print(f"A = {aire} m² : côté {sqrt(aire):.3f} m".replace(".", ","))
-texte = f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}"
-print(texte.replace(".", ","))
+text = f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}"
+print(text.replace(".", ","))
 ```
 
 ![La courbe c = √A avec les points (0,25 ; 0,5), (0,5 ; 0,707) et (1 ; 1)](img/second-degre-plaques.svg)
@@ -724,11 +725,14 @@ Soit $f(x) = 2x^2 - 12x + 10$. On donne deux autres écritures : $2(x - 3)^2 - 8
 def f(x):
     return 2 * x**2 - 12 * x + 10
 
+
 def avec_carre(x):
     return 2 * (x - 3)**2 - 8
 
+
 def en_produit(x):
     return 2 * (x - 1) * (x - 5)
+
 
 for x in range(0, 7):
     print(f"x = {x} : {f(x)}, {avec_carre(x)}, {en_produit(x)}")
@@ -812,8 +816,9 @@ où $v$ est la vitesse en km/h.
 def distance(v):
     return 0.01 * v ** 2 + 0.2 * v
 
-texte = f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m"
-print(texte.replace(".", ","))
+
+text = f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m"
+print(text.replace(".", ","))
 print(f"rapport : {distance(20) / distance(10):.2f}".replace(".", ","))
 vitesses = [k / 10 for k in range(0, 401)]
 admises = [v for v in vitesses if distance(v) <= 8 + 1e-9]
@@ -1010,15 +1015,17 @@ Le rectangle existe si $x > 0$ et $h > 0$, donc $0 < x < 60$.
 def hauteur(x):
     return 40 - 2 * x / 3
 
+
 def aire(x):
     return x * hauteur(x)
+
 
 xs = [k / 10 for k in range(1, 600)]
 meilleur = max(xs, key=aire)
 print(f"meilleur x = {meilleur:.0f} cm, h = {hauteur(meilleur):.0f} cm")
 print(f"aire = {aire(meilleur):.0f} cm²")
-texte = f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}"
-print(texte.replace(".", ","))
+text = f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}"
+print(text.replace(".", ","))
 admis = [x for x in xs if aire(x) >= 450 - 1e-9]
 print(f"aire ≥ 450 cm² pour x de {min(admis):.0f} à {max(admis):.0f} cm")
 ```
@@ -1042,34 +1049,34 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 1. Yanis affirme : « Une pizza de 40 cm de diamètre contient deux fois plus de pizza que celle de 20 cm. » Vrai ou faux ? Justifiez avec une fonction de référence.
 2. Sans calculatrice, rangez dans l'ordre croissant : $\frac{1}{7}$, $\frac{1}{5}$ et $\frac{1}{9}$.
-3. Une balle suit la courbe $h(x) = -(x - 3)^2 + 10$, en mètres. Quelle est sa hauteur maximale ? Pour quelle valeur de $x$ ?
-4. On donne $f(x) = (x - 2)(x - 8)$.
-   - **Question a.** Pour quelles valeurs de $x$ a-t-on $f(x) = 0$ ?
-   - **Question b.** Sur quel intervalle a-t-on $f(x) < 0$ ?
+3. Une balle suit la courbe $\boldsymbol{h(x) = -(x - 3)^2 + 10}$, en mètres. Quelle est sa hauteur maximale ? Pour quelle valeur de $x$ ?
+4. On donne $\boldsymbol{f(x) = (x - 2)(x - 8)}$.
+   - **Question a.** Pour quelles valeurs de $\boldsymbol{x}$ a-t-on $\boldsymbol{f(x) = 0}$ ?
+   - **Question b.** Sur quel intervalle a-t-on $\boldsymbol{f(x) < 0}$ ?
 5. Cette question vient du cours sur la proportionnalité. Un taxi prend 4 € de prise en charge, puis 2 € par kilomètre. Écrivez le prix $p(x)$ pour $x$ kilomètres. Cette fonction est-elle linéaire ou affine ?
 
 **Solution**
 
-1. **Faux : elle en contient quatre fois plus.** L'aire d'un disque dépend du carré du diamètre, et $2^2 = 4$. À revoir : [Quatre courbes à reconnaître](#quatre-courbes-a-reconnaitre).
-2. **$\frac{1}{9} < \frac{1}{7} < \frac{1}{5}$.** Pour les nombres positifs, l'inverse change l'ordre. À revoir : [Les fonctions de référence](#les-fonctions-de-reference).
-3. **10 m, pour $x = 3$.** Le carré est précédé d'un signe moins : il ne peut que faire baisser la hauteur. À revoir : [Le sommet, lu sur un carré](#le-sommet-lu-sur-un-carre).
+1. **Faux : elle en contient quatre fois plus.** L'aire d'un disque dépend du carré du diamètre, et $\boldsymbol{2^2 = 4}$. À revoir : [Quatre courbes à reconnaître](#quatre-courbes-a-reconnaitre).
+2. **$\boldsymbol{\frac{1}{9} < \frac{1}{7} < \frac{1}{5}}$.** Pour les nombres positifs, l'inverse change l'ordre. À revoir : [Les fonctions de référence](#les-fonctions-de-reference).
+3. **10 m, pour $\boldsymbol{x = 3}$.** Le carré est précédé d'un signe moins : il ne peut que faire baisser la hauteur. À revoir : [Le sommet, lu sur un carré](#le-sommet-lu-sur-un-carre).
 4. **Racines 2 et 8, négatif entre les deux.** À revoir : [Les racines et le signe, lus sur un produit](#les-racines-et-le-signe-lus-sur-un-produit).
    - **Réponse a.** Un des facteurs doit être nul : 2 ou 8.
-   - **Réponse b.** Sur $]2 \,; 8[$. Les bornes sont exclues, car $f$ y vaut 0.
-5. **$p(x) = 2x + 4$, une fonction affine.** Les 4 € fixes l'empêchent d'être linéaire. À revoir : [proportionnalité et fonctions](proportionnalite-fonctions.md).
+   - **Réponse b.** Sur $\boldsymbol{]2 \,; 8[}$. Les bornes sont exclues, car $\boldsymbol{f}$ y vaut 0.
+5. **$\boldsymbol{p(x) = 2x + 4}$, une fonction affine.** Les 4 € fixes l'empêchent d'être linéaire. À revoir : [proportionnalité et fonctions](proportionnalite-fonctions.md).
 
 ## L'essentiel
 
 - Les courbes à reconnaître :
-  - $\boldsymbol{x^2}$ : un U ; doubler $x$ multiplie par 4
-  - $\boldsymbol{\dfrac{1}{x}}$ : descend sur chaque morceau ; doubler $x$ divise par 2
+  - $\boldsymbol{x^2}$ : un U ; doubler $\boldsymbol{x}$ multiplie par 4
+  - $\boldsymbol{\dfrac{1}{x}}$ : descend sur chaque morceau ; doubler $\boldsymbol{x}$ divise par 2
   - $\boldsymbol{\sqrt{x}}$ : monte de moins en moins vite
-  - $\boldsymbol{x^3}$ : monte de plus en plus vite ; doubler $x$ multiplie par 8
+  - $\boldsymbol{x^3}$ : monte de plus en plus vite ; doubler $\boldsymbol{x}$ multiplie par 8
   - $\boldsymbol{|x|}$ : un V, la distance à 0
 - Une fonction croissante garde l'ordre, une fonction décroissante l'inverse
 - La parabole, selon son écriture :
-  - $\boldsymbol{a(x - \alpha)^2 + \beta}$ : le sommet est $S(\alpha \,; \beta)$
-  - $\boldsymbol{a(x - x_1)(x - x_2)}$ : les racines sont $x_1$ et $x_2$
+  - $\boldsymbol{a(x - \alpha)^2 + \beta}$ : le sommet est $\boldsymbol{S(\alpha \,; \beta)}$
+  - $\boldsymbol{a(x - x_1)(x - x_2)}$ : les racines sont $\boldsymbol{x_1}$ et $\boldsymbol{x_2}$
   - signe de $\boldsymbol{a}$, sauf entre les racines
 - Image mentale : la gouttière qu'on plie. Trop basse ou trop haute, elle contient peu d'eau ; le meilleur pli est au milieu.
 

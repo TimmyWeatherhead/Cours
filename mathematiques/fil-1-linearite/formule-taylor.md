@@ -5,6 +5,7 @@ niveau: avance
 classe: BAC+1
 filiere: [BUT, prépa, licence]
 tags: [but-gmp, F111, Taylor, développement limité, approximation, reste de Lagrange, FAO]
+metiers: [Méthodes, Réglage machine, Conception mécanique et calcul]
 ordre: 9
 resume: Un polynôme qui a la même valeur, la même pente, la même courbure… qu'une fonction en un point la copie autour de ce point. La formule de Taylor le construit et le reste de Lagrange dit de combien il se trompe. Application : la tolérance de corde d'un parcours d'outil en FAO.
 ---
@@ -13,11 +14,27 @@ resume: Un polynôme qui a la même valeur, la même pente, la même courbure…
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.03 « Mathématiques appliquées et outils scientifiques » (fonctions, dérivées) et usages en FAO (ressources de fabrication) ; repère : fiche F111 (développements limités, formule de Taylor, approximation d'une fonction par un polynôme, calcul d'erreur) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitre « Analyse asymptotique » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
 
+**À la fin de ce cours, vous saurez :**
+
+- écrire le polynôme de Taylor d'une fonction en un point (exercices 1, 2 et 4) ;
+- garantir une précision avec le reste de Lagrange (exemple travaillé, exercices 2, 3 et 5) ;
+- choisir le nombre de termes nécessaire (exercice 3) ;
+- intégrer une fonction sans primitive usuelle (exercice 5) ;
+- simplifier une formule d'atelier et chiffrer l'erreur (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une calculatrice ne connaît que les quatre opérations
 
-Une calculatrice, un automate ou une commande numérique ne savent faire que des additions, des soustractions, des multiplications et des divisions. Pourtant, ils affichent $e^{0{,}2}$, $\sin 35°$ ou $\sqrt{102}$. Comment ? En remplaçant la fonction par un **polynôme**, c'est-à-dire une somme de puissances de $x$ multipliées par des nombres : un calcul fait seulement de multiplications et d'additions.
+Vous tapez $\sin 35°$ sur une calculatrice et la réponse s'affiche aussitôt. Pourtant, son processeur ne sait faire que des additions, des soustractions, des multiplications et des divisions. Il n'a dessiné aucun triangle.
+
+Il a remplacé la fonction par un **polynôme**, une somme de puissances de $x$ multipliées par des nombres. Ce calcul demande seulement des multiplications et des additions. Dans une machine à commande numérique, le calculateur procède dans le même esprit.
 
 Toute la question est de choisir les bons nombres. La formule de Taylor les donne, et elle dit en plus **de combien on se trompe**.
 
@@ -33,7 +50,7 @@ La **formule de Taylor** donne ce polynôme.
 
 <!-- zone-niveau copie-derivees : Première → BAC+1 -->
 ::: niveau Première
-Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : la droite qui a, en $a$, la même valeur et le même nombre dérivé que la courbe. Pour $f(x) = e^x$ en 0, $f(0) = 1$ et $f'(0) = 1$, d'où la tangente $y = 1 + x$.
+Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente**. Cette droite a, en $a$, la même valeur et le même nombre dérivé que la courbe. Pour $f(x) = e^x$ en 0, $f(0) = 1$ et $f'(0) = 1$, d'où la tangente $y = 1 + x$.
 
 Une fonction du second degré fait mieux :
 
@@ -55,7 +72,7 @@ Un polynôme de degré 3 recopie en plus la dérivée troisième, et ainsi de su
 :::
 
 ::: niveau BAC+1
-Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : une droite qui a, au point $a$, la même valeur et la même pente que la courbe. C'est un polynôme de degré 1.
+Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente**. Cette droite a, au point $a$, la même valeur et la même pente que la courbe. C'est un polynôme de degré 1.
 
 On peut aller plus loin :
 
@@ -121,7 +138,7 @@ La formule de Taylor donne une **borne** du reste : on sait de combien, au plus,
 ::: niveau Terminale
 Un polynôme n'est jamais exactement la fonction (sauf si elle est elle-même un polynôme) : l'écart $R = f(x) - P(x)$ s'appelle le **reste**.
 
-Le reste de Lagrange, un résultat du supérieur admis ici (il n'est pas au programme de terminale), écrit ce reste comme le premier terme oublié, avec une dérivée prise en un point $c$ entre $a$ et $x$. Pour la tangente $1 + x$ à $e^x$ en 0, en $x = 0{,}5$ :
+La formule de Lagrange, étudiée après le bac et admise ici, donne ce reste. Il ressemble au premier terme oublié, avec une dérivée prise en un point $c$ entre $a$ et $x$. Pour la tangente $1 + x$ à $e^x$ en 0, en $x = 0{,}5$ :
 
 $$R = e^{c} \times \frac{0{,}5^2}{2} \quad \text{avec } 0 < c < 0{,}5$$
 
@@ -158,48 +175,154 @@ On connaît alors la précision du calcul.
 
 ## Le polynôme de Taylor
 
-Pour une fonction $f$ dérivable $n$ fois en $a$, le **polynôme de Taylor d'ordre $n$** est
+Pour une fonction $f$ dérivable $n$ fois en $a$, le **polynôme de Taylor d'ordre $n$** est :
 
 $$P_n(x) = f(a) + f'(a)\,(x-a) + \frac{f''(a)}{2!}\,(x-a)^2 + \dots + \frac{f^{(n)}(a)}{n!}\,(x-a)^n$$
 
-En écriture condensée, avec le symbole somme $\sum$ (« on additionne pour $k$ allant de 0 à $n$ ») :
+- $a$ : le point où l'on connaît la fonction et ses dérivées ;
+- $f^{(k)}(a)$ : la dérivée $k$-ième, prise en $a$ ;
+- $k!$ : la factorielle, par exemple $4! = 4 \times 3 \times 2 \times 1 = 24$.
+
+Le symbole somme $\sum$ (« on additionne pour $k$ allant de 0 à $n$ ») condense l'écriture :
 
 $$P_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\,(x-a)^k$$
 
-L'ordre 1 est la tangente du cours F111 ; l'ordre 2 est le développement limité « avec courbure » du même cours. Quand $a = 0$, on parle souvent de formule de Mac-Laurin.
+L'ordre 1 est la tangente. L'ordre 2 est le développement limité avec courbure du cours [dérivées et différentielles](derivees-differentielles.md).
+
+Par exemple, pour $f(x) = e^{2x}$ en 0, on a $f(0) = 1$, $f'(0) = 2$ et $f''(0) = 4$. Donc $P_2(x) = 1 + 2x + 2x^2$.
+
+::: demonstration Le polynôme recopie les dérivées
+
+**Données.** $P_n(x) = \displaystyle\sum_{j=0}^{n} \frac{f^{(j)}(a)}{j!}\,(x-a)^j$, et un entier $k$ compris entre 0 et $n$.
+
+**On cherche.** La dérivée $k$-ième de $P_n$ en $a$.
+
+**Raisonnement.** Démonstration directe : on dérive $k$ fois chaque terme, puis on remplace $x$ par $a$.
+
+:::: calcul Dériver k fois le terme de degré j
+- [3] Si $j < k$, le terme disparaît : après $j$ dérivations il est constant, et la suivante donne 0.
+- [4] Si $j > k$, il reste au moins un facteur $(x - a)$, nul en $x = a$ :
+
+  $$\big((x-a)^j\big)^{(k)} = j\,(j-1) \cdots (j-k+1)\,(x-a)^{j-k}$$
+
+- [4] Si $j = k$, il reste $k\,(k-1) \cdots 1 = k!$, sans $x$.
+- [1] Un seul terme compte en $a$, et sa factorielle se simplifie :
+
+  $$P_n^{(k)}(a) = \frac{f^{(k)}(a)}{k!} \times k! = f^{(k)}(a)$$
+
+::::
+
+**Conclusion.** $P_n$ a en $a$ la même valeur que $f$, et les mêmes dérivées jusqu'à l'ordre $n$.
+
+**Source.** [Arnaud Bodin, *Développements limités*, Exo7, partie « Formules de Taylor »](https://exo7.emath.fr/cours/ch_dl.pdf)
+
+:::
 
 ## Le reste de Lagrange : borner l'erreur
 
-Si $f$ est dérivable $n + 1$ fois entre $a$ et $x$, il existe un nombre $c$ entre $a$ et $x$ tel que
+Si $f$ est dérivable $n + 1$ fois entre $a$ et $x$, il existe un nombre $c$ entre $a$ et $x$ tel que :
 
 $$f(x) - P_n(x) = \frac{f^{(n+1)}(c)}{(n+1)!}\,(x-a)^{n+1}$$
 
-On ne connaît pas $c$, mais on n'en a pas besoin : si $M$ est un majorant de $|f^{(n+1)}|$ entre $a$ et $x$,
+On ne connaît pas $c$, et on n'en a pas besoin. Si $M$ est un majorant de $|f^{(n+1)}|$ entre $a$ et $x$ :
 
 $$\big|f(x) - P_n(x)\big| \le M\,\frac{|x-a|^{n+1}}{(n+1)!}$$
 
-Chaque morceau de la borne se comprend : $|x - a|^{n+1}$ dit que l'erreur fond très vite quand on se rapproche de $a$ ; $(n+1)!$ grandit si vite que chaque ordre ajouté gagne beaucoup ; $M$ dit que plus la fonction « tourne » vite (grandes dérivées), plus il faut d'ordres.
+Chaque morceau de la borne se comprend :
+
+- $|x - a|^{n+1}$ : l'erreur fond très vite quand on se rapproche de $a$ ;
+- $(n+1)!$ : elle grandit si vite que chaque ordre ajouté gagne beaucoup ;
+- $M$ : plus la fonction « tourne » vite, plus il faut d'ordres.
+
+Par exemple, pour $\sin x \approx x$ avec $|x| \le 0{,}3$, on prend $n = 2$, car le terme en $x^2$ est nul, et $M = 1$. L'erreur est d'au plus $0{,}3^3/6 = 0{,}0045$.
+
+::: demonstration Le reste de Lagrange
+
+**Données.** $f$ est dérivable $n + 1$ fois sur un intervalle qui contient $a$ et $b$, avec $b \neq a$.
+
+**On cherche.** Un nombre $c$ entre $a$ et $b$ qui donne l'écart $f(b) - P_n(b)$.
+
+**Raisonnement.** Démonstration directe : on construit une fonction nulle en $a$ et en $b$, puis on applique plusieurs fois le théorème de Rolle. Il dit qu'une fonction dérivable qui prend deux fois la même valeur a une dérivée nulle entre les deux points.
+
+:::: calcul Une fonction auxiliaire
+- [3] On choisit le nombre $K$ pour que la fonction $\varphi$ suivante soit nulle en $b$ :
+
+  $$\varphi(t) = f(t) - P_n(t) - K\,\frac{(t-a)^{n+1}}{(n+1)!}$$
+
+- [4] $P_n$ recopie les dérivées de $f$ en $a$, donc $\varphi$, $\varphi'$, …, $\varphi^{(n)}$ sont toutes nulles en $a$.
+- [4] $\varphi$ est nulle en $a$ et en $b$ : $\varphi'$ s'annule entre les deux, en $c_1$. Puis $\varphi'$ est nulle en $a$ et en $c_1$ : $\varphi''$ s'annule entre les deux. On recommence jusqu'à $\varphi^{(n+1)}(c) = 0$.
+- [4] $P_n$ est de degré $n$ au plus, donc sa dérivée d'ordre $n + 1$ est nulle :
+
+  $$\varphi^{(n+1)}(t) = f^{(n+1)}(t) - K$$
+
+- [1] En $c$, on trouve $K = f^{(n+1)}(c)$. Comme $\varphi(b) = 0$ :
+
+  $$f(b) - P_n(b) = \frac{f^{(n+1)}(c)}{(n+1)!}\,(b-a)^{n+1}$$
+
+::::
+
+**La borne.** On prend la valeur absolue et on remplace $|f^{(n+1)}(c)|$ par son majorant $M$.
+
+**Conclusion.** Le reste a la forme du premier terme oublié, avec la dérivée prise en $c$. L'erreur est dans l'unité de $f$.
+
+**Source.** [Arnaud Bodin, *Développements limités*, Exo7, théorème 2 et corollaire 1](https://exo7.emath.fr/cours/ch_dl.pdf) (la preuve de ce cours passe par une intégrale) · [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7, théorème de Rolle](https://exo7.emath.fr/cours/ch_derivee.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** L'erreur réelle $|f(x) - P_n(x)|$, qu'on ne connaît pas, et le premier terme oublié.
 - **Méthode.** On remplace la dérivée inconnue par son pire cas : $|f^{(n+1)}(c)| \le M$.
-- **Résultat.** $|f(x) - P_n(x)| \le M\,|x-a|^{n+1}/(n+1)!$ : la taille du premier terme oublié, dans le pire des cas.
-- **Interprétation.** Dans l'exemple travaillé, la borne est toujours **juste au-dessus** de l'erreur réelle : elle est sûre, sans être pessimiste à l'excès.
+- **Résultat.** $|f(x) - P_n(x)| \le M\,|x-a|^{n+1}/(n+1)!$ : c'est la taille du premier terme oublié, dans le pire des cas.
+- **Interprétation.** Dans l'exemple travaillé, la borne est toujours **juste au-dessus** de l'erreur réelle.
 
 ## Les développements à connaître (en 0)
 
+L'exponentielle garde toutes les puissances :
+
 $$e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots + \frac{x^n}{n!} + \dots$$
 
-$$\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \dots$$
+Le sinus garde les puissances impaires, le cosinus les puissances paires, avec des signes alternés :
 
-$$\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \dots$$
+$$\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \dots \qquad \cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \dots$$
+
+Le logarithme n'a pas de factorielle :
 
 $$\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \dots \quad (-1 < x \le 1)$$
 
+Pour une puissance quelconque $\alpha$ :
+
 $$(1 + x)^\alpha = 1 + \alpha x + \frac{\alpha(\alpha-1)}{2}\,x^2 + \dots \quad (-1 < x < 1)$$
 
-Le dernier contient $\sqrt{1+x}$ ($\alpha = \frac{1}{2}$) et $\frac{1}{1+x}$ ($\alpha = -1$). Toutes les dérivées de $e^x$ valent 1 en 0, d'où les coefficients $\frac{1}{n!}$. Celles de $\sin$ valent tour à tour 0, 1, 0, −1 : seules les puissances impaires restent, avec des signes alternés.
+Ce dernier contient $\sqrt{1+x}$ avec $\alpha = \frac{1}{2}$, et $\dfrac{1}{1+x}$ avec $\alpha = -1$. Par exemple, $\dfrac{1}{1+x} \approx 1 - x + x^2$.
+
+::: demonstration D'où viennent les coefficients
+
+**Données.** Les cinq fonctions, dérivables autant de fois qu'on veut près de 0.
+
+**On cherche.** Leurs dérivées successives en 0, puis les coefficients $\dfrac{f^{(k)}(0)}{k!}$.
+
+**Raisonnement.** Démonstration directe : on dérive plusieurs fois et on repère la règle.
+
+:::: calcul Les dérivées en 0
+- [3] Pour $e^x$, toutes les dérivées valent $e^0 = 1$ : le coefficient est $\dfrac{1}{k!}$.
+- [4] Pour $\sin x$, les dérivées sont $\cos x$, $-\sin x$, $-\cos x$, puis $\sin x$. En 0, on lit 0, 1, 0, −1, puis cela recommence. Pour $\cos x$, on lit 1, 0, −1, 0.
+- [4] Pour $\ln(1+x)$, la première dérivée est $(1+x)^{-1}$. Chaque dérivation fait ensuite descendre l'exposant :
+
+  $$f^{(k)}(x) = (-1)^{k-1}\,(k-1)!\,(1+x)^{-k}$$
+
+- [4] En 0, on divise par $k!$, et $\dfrac{(k-1)!}{k!} = \dfrac{1}{k}$. Le coefficient est $\dfrac{(-1)^{k-1}}{k}$.
+- [1] Pour $(1+x)^\alpha$, les deux premières dérivées en 0 sont :
+
+  $$f'(0) = \alpha \qquad f''(0) = \alpha\,(\alpha - 1)$$
+
+::::
+
+**Conclusion.** On retrouve les coefficients du tableau. On admet que la somme sans fin redonne exactement la fonction sur l'intervalle indiqué.
+
+**Source.** [Arnaud Bodin, *Développements limités*, Exo7, partie « DL des fonctions usuelles à l'origine »](https://exo7.emath.fr/cours/ch_dl.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -210,14 +333,16 @@ Le dernier contient $\sqrt{1+x}$ ($\alpha = \frac{1}{2}$) et $\frac{1}{1+x}$ ($\
 
 ![sin x et ses polynômes de Taylor en 0 d'ordre 1 (x), 3, 5 et 7 ; chacun suit la courbe un peu plus loin avant de s'en écarter ; à l'ordre 7, l'écart en x = π est d'environ 0,08](img/tay-sin.svg)
 
-| Symbole | Signification | Exemple GMP |
+## Tableau des symboles
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $a$ | point où l'on copie la fonction | rayon nominal, angle 0 |
 | $x - a$ | écart au point de copie | petit déplacement, petite corde |
 | $n!$ | factorielle : $1 \times 2 \times \dots \times n$ | $5! = 120$ |
-| $P_n$ | polynôme de Taylor d'ordre $n$ | calcul de $\cos$ dans une CN |
+| $P_n$ | polynôme de Taylor d'ordre $n$ | calcul de $\cos$ dans une commande numérique |
 | $M$ | majorant de la dérivée $(n+1)$-ième | $e^{0{,}2} < 1{,}25$ |
-| reste | $f(x) - P_n(x)$, l'erreur commise | flèche négligée d'une corde |
+| reste | $f(x) - P_n(x)$, l'erreur commise | terme négligé dans la flèche d'une corde |
 
 # Le lien dans le fil rouge
 
@@ -268,7 +393,7 @@ $$|R_2| \le 1{,}25 \times \frac{0{,}2^3}{6} \approx 0{,}001\,67$$
 
 $$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
 
-**Étape 4, comparer avec la vraie valeur.** $e^{0{,}2} \approx 1{,}221\,403$. Les erreurs réelles valent $\approx 0{,}0214$ ; $\approx 0{,}0014$ et $\approx 0{,}000\,069$ : **chacune est sous sa borne**. À l'ordre 3, on garantit 4 décimales justes avec trois multiplications.
+**Étape 4, comparer avec la vraie valeur.** $e^{0{,}2} \approx 1{,}221\,403$. Les erreurs réelles valent $\approx 0{,}0214$ ; $\approx 0{,}0014$ et $\approx 0{,}000\,069$ : **chacune est sous sa borne**. À l'ordre 3, on garantit une erreur inférieure à 0,0001, sans connaître la vraie valeur.
 
 ![1. eˣ, P₁ = 1 + x et P₂ = 1 + x + x²/2 entre −0,6 et 1, lecture en x = 0,2. 2. En échelle logarithmique, pour les ordres 1, 2 et 3 : borne de Lagrange 0,025 ; 0,0017 ; 0,00008 et erreur réelle 0,0214 ; 0,0014 ; 0,00007](img/tay-graphe-ex.svg)
 
@@ -281,11 +406,35 @@ $$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
 
 # Pièges classiques
 
-> **Piège classique** : oublier la factorielle. Le terme d'ordre 3 de $e^x$ est $\frac{x^3}{3!} = \frac{x^3}{6}$, pas $\frac{x^3}{3}$. Pour vérifier, dériver le terme trois fois : il doit rester $f'''(a)$, ici 1.
+> **Piège classique** : oublier la factorielle.
+>
+> - **Copie fautive.** « Le terme d'ordre 3 de $e^x$ est $\dfrac{x^3}{3}$. »
+> - **Diagnostic.** Dérivé trois fois, ce terme donne 2, alors que la dérivée troisième de $e^x$ en 0 vaut 1.
+> - **Correction.** On divise par $3! = 6$ : le terme est $\dfrac{x^3}{6}$.
 
-> **Piège n°2** : utiliser le développement loin du point. Taylor est **local** : les polynômes de $\sin x$ en 0 partent à l'infini dès qu'on s'éloigne (dessin de $\sin$). Toujours borner le reste sur l'intervalle **réellement utilisé**, et recentrer en un autre point $a$ si besoin. $M$ majore $|f^{(n+1)}|$ sur **tout** l'intervalle entre $a$ et $x$, pas seulement en $a$.
+> **Piège n°2** : utiliser le développement loin du point.
+>
+> - **Copie fautive.** « $\ln(1 + 3) \approx 3 - 3^2/2 = -1{,}5$. »
+> - **Diagnostic.** $\ln 4$ est positif. La valeur $x = 3$ est très loin de 0.
+> - **Correction.** On développe près d'une valeur connue, et on borne le reste sur l'intervalle utilisé.
 
-> **Piège n°3** : travailler en degrés. Les développements de $\sin$ et $\cos$ ne valent qu'en **radians** : $\sin 5° \approx 5$ est absurde, $\sin 0{,}0873 \approx 0{,}0873$ est juste.
+> **Piège n°3** : travailler en degrés.
+>
+> - **Copie fautive.** « $\sin 5° \approx 5$. »
+> - **Diagnostic.** Les développements du sinus et du cosinus supposent un angle en **radians**.
+> - **Correction.** $5° \approx 0{,}0873$ rad, donc $\sin 5° \approx 0{,}0873$.
+
+> **Piège n°4** : garder $x$ au lieu de $x - a$.
+>
+> - **Copie fautive.** « Pour $\sqrt{x}$ en $a = 9$, $P_1(x) = 3 + \dfrac{x}{6}$. »
+> - **Diagnostic.** En $x = 9$, ce polynôme donne 4,5 au lieu de 3.
+> - **Correction.** $P_1(x) = 3 + \dfrac{x - 9}{6}$. On vérifie toujours que $P_n(a) = f(a)$.
+
+> **Piège n°5** : prendre $M$ au mauvais endroit.
+>
+> - **Copie fautive.** « Pour $e^x$ sur $[0 \,; 1]$, je prends $M = e^0 = 1$. »
+> - **Diagnostic.** L'exponentielle croît : elle dépasse 1 dans tout l'intervalle.
+> - **Correction.** $M$ majore la dérivée sur **tout** l'intervalle : ici $M = e$, ou 3 pour rester simple.
 
 # Exercices corrigés
 
@@ -314,19 +463,25 @@ Une commande numérique ne sait faire que les quatre opérations. On veut $e^{0{
 
 ::: demonstration
 
-**Données.** $f(x) = e^x$, $a = 0$, ordre 3, $x = 0{,}1$.
+**Données.** $f(x) = e^x$, développée en $a = 0$ à l'ordre 3, puis calculée en $x = 0{,}1$.
 
-**On cherche.** $P_3$ puis $P_3(0{,}1)$.
+**On cherche.** $P_3(x)$, puis $P_3(0{,}1)$.
 
-**Raisonnement.** Démonstration directe : on applique la formule $P_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}(x - a)^k$.
+**Raisonnement.** Démonstration directe : on applique la formule du polynôme de Taylor.
 
-**Étape 1.** La dérivée de $e^x$ est $e^x$ ; donc $f^{(k)}(0) = e^0 = 1$ pour tout $k$. Avec $2! = 2$ et $3! = 6$ :
+:::: calcul Le polynôme d'ordre 3
+- [3] La dérivée de $e^x$ est $e^x$, donc chaque dérivée en 0 vaut 1 :
 
-$$P_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6}$$
+  $$P_3(x) = \frac{1}{0!} + \frac{x}{1!} + \frac{x^2}{2!} + \frac{x^3}{3!}$$
 
-**Étape 2.** On remplace $x$ par 0,1 : $0{,}1^2 = 0{,}01$ et $0{,}1^3 = 0{,}001$.
+- [4] Les factorielles valent $0! = 1$, $1! = 1$, $2! = 2$ et $3! = 6$.
+- [1] On obtient :
 
-$$P_3(0{,}1) = 1 + 0{,}1 + 0{,}005 + 0{,}000\,166\,7 \approx 1{,}105\,167$$
+  $$P_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6}$$
+
+::::
+
+**Application numérique.** $P_3(0{,}1) = 1 + 0{,}1 + 0{,}005 + 0{,}000\,167 \approx 1{,}105\,167$.
 
 **Conclusion.** $P_3(0{,}1) \approx 1{,}105\,167$, à environ $4 \times 10^{-6}$ de $e^{0{,}1}$.
 
@@ -339,8 +494,11 @@ POINT = 0.1
 ORDER = 3
 
 estimate = sum(POINT**k / factorial(k) for k in range(ORDER + 1))
-print(f"P3(0,1) = {estimate:.6f} ; e^0,1 = {exp(POINT):.6f} ; écart {exp(POINT) - estimate:.1e}")
-print(f"terme suivant : {POINT**(ORDER + 1) / factorial(ORDER + 1):.1e}")
+text = (f"P3(0,1) = {estimate:.6f} ; e^0,1 = {exp(POINT):.6f} ; "
+        f"écart {exp(POINT) - estimate:.1e}")
+print(text.replace(".", ","))
+next_term = POINT**(ORDER + 1) / factorial(ORDER + 1)
+print(f"terme suivant : {next_term:.1e}".replace(".", ","))
 ```
 
 ![La courbe y = eˣ et son polynôme de Taylor d'ordre 3 en 0, P₃(x) = 1 + x + x²/2 + x³/6, pour x de −2 à 2 ; en x = 0,1, les deux valent 1,10517](img/tay-expo.svg)
@@ -389,23 +547,32 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
 ::: demonstration
 
-**Données.** $f(x) = \sqrt{x}$, $a = 100$, $x = 102$.
+**Données.** $f(x) = \sqrt{x}$, développée en $a = 100$, avec un écart $h = 2$.
 
-**On cherche.** $P_1(102)$, $P_2(102)$ et une borne de l'erreur $|f(102) - P_2(102)|$.
+**On cherche.** $P_1(a + h)$, $P_2(a + h)$ et une borne de l'erreur du second.
 
-**Raisonnement.** Démonstration directe : la formule de Taylor donne le polynôme, puis la formule de Taylor-Lagrange borne l'erreur.
+**Raisonnement.** Démonstration directe : les dérivées donnent le polynôme, puis le reste de Lagrange borne l'erreur.
 
-**Étape 1.** $f(100) = 10$, $f'(100) = \dfrac{1}{20}$, $f''(100) = -\dfrac{1}{4000}$ et $f'''(x) = \dfrac{3}{8\,x^{5/2}}$.
+:::: calcul Le polynôme et son erreur
+- [3] On écrit $f(x) = x^{1/2}$ et on dérive trois fois :
 
-**Étape 2.** La formule de Taylor à l'ordre 2 en $a = 100$ avec $h = 2$ donne :
+  $$f'(x) = \frac{1}{2}\,x^{-1/2} \qquad f''(x) = -\frac{1}{4}\,x^{-3/2} \qquad f'''(x) = \frac{3}{8}\,x^{-5/2}$$
 
-$$P_2(102) = 10 + \frac{1}{20} \times 2 - \frac{1}{4000} \times \frac{2^2}{2} = 10{,}1 - 0{,}0005 = 10{,}0995$$
+- [4] On prend ces dérivées en $a$ et on applique la formule à l'ordre 2 :
 
-**Étape 3.** Par la formule de Taylor-Lagrange, il existe $c \in \, ]100 \,; 102[$ tel que $f(102) - P_2(102) = f'''(c)\,\dfrac{2^3}{3!}$. La fonction $f'''$ est positive et décroissante sur $[100 \,; 102]$, donc $0 < f'''(c) \le f'''(100) = 3{,}75 \times 10^{-6}$ et :
+  $$P_2(a + h) = \sqrt{a} + \frac{h}{2\sqrt{a}} - \frac{h^2}{8\,a\sqrt{a}}$$
 
-$$0 < f(102) - P_2(102) \le 3{,}75 \times 10^{-6} \times \frac{8}{6} = 5 \times 10^{-6}$$
+- [1] $f'''$ est positive et décroissante, donc son maximum sur $[a \,; a + h]$ est $f'''(a)$ :
 
-**Conclusion.** $P_1(102) = 10{,}1$ et $P_2(102) = 10{,}0995$, qui approche $\sqrt{102}$ par défaut à moins de $5 \times 10^{-6}$ près.
+  $$0 < f(a + h) - P_2(a + h) \le \frac{3}{8\,a^2\sqrt{a}} \times \frac{h^3}{6}$$
+
+::::
+
+**Application numérique.** On remplace $a$ par 100 et $h$ par 2 :
+
+$$P_1 = 10{,}1 \qquad P_2 = 10{,}1 - 0{,}0005 = 10{,}0995 \qquad \text{borne} : 5 \times 10^{-6}$$
+
+**Conclusion.** $\sqrt{102} \approx 10{,}0995$, par défaut, à moins de $5 \times 10^{-6}$ près.
 
 :::
 
@@ -423,8 +590,10 @@ p2 = p1 + second_derivative * STEP**2 / factorial(2)
 error_bound = third_derivative_max * STEP**3 / factorial(3)
 exact_value = sqrt(A + STEP)
 real_error = exact_value - p2
-print("P1 =", round(p1, 4), " P2 =", round(p2, 4), " √102 =", round(exact_value, 6))
-print(f"erreur réelle = {real_error:.1e}  borne = {error_bound:.1e}")
+results = f"P1 = {p1:.1f} ; P2 = {p2:.4f} ; √102 = {exact_value:.6f}"
+errors = f"erreur réelle = {real_error:.1e} ; borne = {error_bound:.1e}"
+print(results.replace(".", ","))
+print(errors.replace(".", ","))
 ```
 
 ![1. √x entre 60 et 140 avec sa tangente P₁ et sa parabole P₂ en 100, confondues sur tout le tracé. 2. Zoom en x = 102 : P₁ = 10,1 est 0,0005 au-dessus ; P₂ = 10,0995 et √102 ≈ 10,099505 sont séparés de 0,000005, invisible à cette échelle](img/tay-graphe-ex1.svg)
@@ -459,7 +628,7 @@ On exige une erreur inférieure à $10^{-9}$.
 
    | Dernier terme gardé | Borne de l'erreur | Tenu ? |
    |---|---|---|
-   | $x^2$ | $\frac{0{,}785^4}{4!} \approx 0{,}016$ | non |
+   | $x^2$ | $\dfrac{0{,}785^4}{4!} \approx 0{,}016$ | non |
    | $x^4$ | $\frac{0{,}785^6}{6!} \approx 3{,}3 \times 10^{-4}$ | non |
    | $x^6$ | $\frac{0{,}785^8}{8!} \approx 3{,}6 \times 10^{-6}$ | non |
    | $x^8$ | $\frac{0{,}785^{10}}{10!} \approx 2{,}5 \times 10^{-8}$ | non |
@@ -473,29 +642,37 @@ from math import cos, pi, factorial
 X_MAX = pi / 4
 for m in range(1, 6):
     degree = 2 * m
-    taylor_value = sum((-1)**k * X_MAX**(2 * k) / factorial(2 * k) for k in range(m + 1))
-    real_error = abs(cos(X_MAX) - taylor_value)
+    terms = [(-1)**k * X_MAX**(2 * k) / factorial(2 * k)
+             for k in range(m + 1)]
+    real_error = abs(cos(X_MAX) - sum(terms))
     error_bound = X_MAX**(degree + 2) / factorial(degree + 2)
-    print(f"jusqu'à x^{degree:<2} : erreur réelle {real_error:.1e}, borne {error_bound:.1e}")
+    text = f"x^{degree:<2} : erreur {real_error:.1e}, borne {error_bound:.1e}"
+    print(text.replace(".", ","))
 ```
 
 ::: demonstration
 
-**Données.** $\cos$ sur $[0 \,; \frac{\pi}{4}]$, polynôme $P_{2m}$ ; erreur exigée inférieure à $10^{-9}$.
+**Données.** $\cos$ sur $[0 \,; X]$ avec $X = \dfrac{\pi}{4}$, polynôme $P_{2m}$. L'erreur doit rester sous $10^{-9}$.
 
 **On cherche.** Une borne de l'erreur et le plus petit degré qui convient.
 
-**Raisonnement.** Démonstration directe : l'inégalité de Taylor-Lagrange donne une borne, puis on la calcule pour les degrés successifs.
+**Raisonnement.** Démonstration directe : le reste de Lagrange donne une borne, qu'on calcule pour les degrés successifs.
 
-**Étape 1.** Toutes les dérivées de $\cos$ valent $\pm\cos$ ou $\pm\sin$, donc $|\cos^{(k)}(x)| \le 1$ pour tout $k$ et tout $x$.
+:::: calcul La borne du reste
+- [3] Toutes les dérivées de $\cos$ sont $\pm\cos$ ou $\pm\sin$. Le majorant est donc $M = 1$.
+- [4] La dérivée d'ordre $2m + 1$ en 0 vaut $\pm\sin 0 = 0$. Le polynôme d'ordre $2m + 1$ est donc encore $P_{2m}$, et le reste contient $x^{2m+2}$ :
 
-**Étape 2.** La dérivée d'ordre $2m + 1$ de $\cos$ en 0 vaut $\pm\sin 0 = 0$ : le polynôme de Taylor d'ordre $2m + 1$ en 0 est égal à $P_{2m}$. L'inégalité de Taylor-Lagrange à l'ordre $2m + 1$ donne, pour $0 \le x \le \frac{\pi}{4}$ :
+  $$|\cos x - P_{2m}(x)| \le \frac{x^{2m+2}}{(2m+2)!}$$
 
-$$|\cos x - P_{2m}(x)| \le \frac{x^{2m+2}}{(2m+2)!} \le \frac{(\pi/4)^{2m+2}}{(2m+2)!}$$
+- [1] Cette borne croît avec $x$ ; le pire cas est $x = X$ :
 
-**Étape 3.** La borne vaut environ $2{,}5 \times 10^{-8}$ pour $2m = 8$ et $1{,}2 \times 10^{-10}$ pour $2m = 10$.
+  $$|\cos x - P_{2m}(x)| \le \frac{X^{2m+2}}{(2m+2)!}$$
 
-**Conclusion.** L'erreur est au plus $\dfrac{(\pi/4)^{2m+2}}{(2m+2)!}$ ; il faut aller jusqu'au terme en $x^{10}$, soit 6 termes, pour garantir une erreur inférieure à $10^{-9}$.
+::::
+
+**Application numérique.** La borne vaut environ $2{,}5 \times 10^{-8}$ pour $2m = 8$, et $1{,}2 \times 10^{-10}$ pour $2m = 10$.
+
+**Conclusion.** Il faut aller jusqu'au terme en $x^{10}$, soit 6 termes, pour garantir une erreur inférieure à $10^{-9}$.
 
 :::
 
@@ -506,8 +683,9 @@ X_MAX = pi / 4
 TOLERANCE = 1e-9
 for degree in range(2, 12, 2):
     error_bound = X_MAX**(degree + 2) / factorial(degree + 2)
-    verdict = "< 1e-9" if error_bound < TOLERANCE else ""
-    print(f"2m = {degree:2d} : borne {error_bound:.1e} {verdict}")
+    verdict = "convient" if error_bound < TOLERANCE else "trop grande"
+    text = f"2m = {degree:2d} : borne {error_bound:.1e}, {verdict}"
+    print(text.replace(".", ","))
 ```
 
 ![1. cos x, P₂ = 1 − x²/2 et P₄ entre 0 et π ; dans la zone utile [0 ; π/4], les trois courbes sont confondues. 2. Borne de l'erreur sur [0 ; π/4] en échelle log : 0,016 ; 3,3·10⁻⁴ ; 3,6·10⁻⁶ ; 2,5·10⁻⁸ ; 1,2·10⁻¹⁰ ; seule la dernière passe sous 10⁻⁹](img/tay-graphe-ex2.svg)
@@ -544,23 +722,34 @@ Dans un essai de traction, une éprouvette de longueur $L_0$ s'allonge jusqu'à 
 
 ::: demonstration
 
-**Données.** $g(\varepsilon) = \ln(1 + \varepsilon)$, $a = 0$ ; $\varepsilon = 0{,}05$ ; tolérance relative 1 %.
+**Données.** $g(\varepsilon) = \ln(1 + \varepsilon)$ au voisinage de 0. Déformation $\varepsilon = 0{,}05$, puis écart relatif toléré $\eta = 0{,}01$.
 
-**On cherche.** Le développement d'ordre 3, la valeur approchée pour 0,05, puis l'allongement maximal.
+**On cherche.** Le développement d'ordre 3, la valeur pour 0,05, puis l'allongement maximal.
 
-**Raisonnement.** Démonstration directe : dérivées successives de $\ln(1 + \varepsilon)$ en 0, puis comparaison de $\varepsilon$ et de son logarithme.
+**Raisonnement.** Démonstration directe : dérivées successives en 0, puis comparaison de $\varepsilon$ et de son logarithme.
 
-**Étape 1.** $g'(\varepsilon) = (1 + \varepsilon)^{-1}$, $g''(\varepsilon) = -(1 + \varepsilon)^{-2}$, $g'''(\varepsilon) = 2(1 + \varepsilon)^{-3}$. En 0 : $g(0) = 0$, $g'(0) = 1$, $g''(0) = -1$, $g'''(0) = 2$. La formule de Taylor donne :
+:::: calcul Le développement et le seuil
+- [3] On dérive trois fois :
 
-$$P_3(\varepsilon) = \varepsilon - \frac{\varepsilon^2}{2} + \frac{2\,\varepsilon^3}{6} = \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3}$$
+  $$g'(\varepsilon) = \frac{1}{1 + \varepsilon} \qquad g''(\varepsilon) = -\frac{1}{(1 + \varepsilon)^2} \qquad g'''(\varepsilon) = \frac{2}{(1 + \varepsilon)^3}$$
 
-**Étape 2.** Avec $\varepsilon = 0{,}05$, on a $\varepsilon^2 = 0{,}0025$ et $\varepsilon^3 = 0{,}000\,125$ :
+- [4] En 0, on lit $g(0) = 0$, $g'(0) = 1$, $g''(0) = -1$ et $g'''(0) = 2$ :
 
-$$P_3(0{,}05) = 0{,}05 - 0{,}001\,25 + 0{,}000\,041\,7 \approx 0{,}048\,792$$
+  $$P_3(\varepsilon) = \varepsilon - \frac{\varepsilon^2}{2} + \frac{2\,\varepsilon^3}{6} = \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3}$$
 
-**Étape 3.** L'écart entre $\varepsilon$ et $\ln(1 + \varepsilon)$ vaut, à l'ordre 2, $\frac{\varepsilon^2}{2}$ ; rapporté à $\ln(1 + \varepsilon) \approx \varepsilon$, il vaut $\frac{\varepsilon}{2}$. La condition $\frac{\varepsilon}{2} \le 0{,}01$ équivaut à $\varepsilon \le 0{,}02$.
+- [4] L'écart entre $\varepsilon$ et $\ln(1 + \varepsilon)$ est donc proche de $\dfrac{\varepsilon^2}{2}$. On le rapporte à $\varepsilon$ :
 
-**Conclusion.** $\ln(1 + \varepsilon) \approx \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3}$ ; pour 5 %, la déformation vraie vaut 0,04879 ; la déformation nominale reste à moins de 1 % près jusqu'à 2 % d'allongement.
+  $$\frac{\varepsilon - \ln(1 + \varepsilon)}{\varepsilon} \approx \frac{\varepsilon}{2}$$
+
+- [1] On veut cet écart relatif au plus égal à $\eta$ :
+
+  $$\varepsilon \le 2\eta$$
+
+::::
+
+**Application numérique.** $P_3(0{,}05) = 0{,}05 - 0{,}001\,25 + 0{,}000\,042 \approx 0{,}048\,792$, et $2\eta = 0{,}02$.
+
+**Conclusion.** Pour 5 % d'allongement, la déformation vraie vaut 0,0488. La déformation nominale reste à 1 % près jusqu'à 2 % d'allongement.
 
 :::
 
@@ -572,11 +761,14 @@ RELATIVE_TOLERANCE = 0.01
 CANDIDATES = (0.01, 0.02, 0.03)
 
 series = STRAIN - STRAIN**2 / 2 + STRAIN**3 / 3
-print(f"développement : {series:.6f} ; exact : {log(1 + STRAIN):.6f}")
+text = f"développement : {series:.6f} ; exact : {log(1 + STRAIN):.6f}"
+print(text.replace(".", ","))
 for strain in CANDIDATES:
     true_strain = log(1 + strain)
     gap = (strain - true_strain) / true_strain
-    print(f"ε = {strain} : écart relatif {100 * gap:.2f} % (tolérance {100 * RELATIVE_TOLERANCE:.0f} %)")
+    text = (f"ε = {strain} : écart relatif {100 * gap:.2f} % "
+            f"(tolérance {100 * RELATIVE_TOLERANCE:.0f} %)")
+    print(text.replace(".", ","))
 ```
 
 ![La déformation vraie ln(1 + ε), la déformation nominale ε et l'approximation ε − ε²/2, pour ε de 0 à 0,3 ; en ε = 0,05, la déformation vraie vaut 0,04879](img/tay-deformation.svg)
@@ -618,27 +810,34 @@ La fonction $x \mapsto e^{-x^2}$, qui intervient dans la loi normale des écarts
 
 ::: demonstration
 
-**Données.** $I = \displaystyle\int_0^1 e^{-x^2}\,\mathrm{d}x$ ; $e^u = \sum_{k=0}^{4} \frac{u^k}{k!} + R_4(u)$ ; précision voulue $10^{-3}$.
+**Données.** $I = \displaystyle\int_0^1 e^{-x^2}\,\mathrm{d}x$, à calculer à $10^{-3}$ près. On développe $e^u$ à l'ordre 4 avec $u = -x^2$.
 
 **On cherche.** Une valeur approchée de $I$ et un majorant de l'erreur.
 
 **Raisonnement.** Démonstration directe : développement de l'exponentielle, reste de Lagrange, puis intégration d'une inégalité.
 
-**Étape 1.** On remplace $u$ par $-x^2$ : $u^2 = x^4$, $u^3 = -x^6$, $u^4 = x^8$, d'où le polynôme $Q(x) = 1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \frac{x^8}{24}$ et $e^{-x^2} = Q(x) + R_4(-x^2)$.
+:::: calcul Du développement à l'intégrale
+- [3] On remplace $u$ par $-x^2$ dans le développement de $e^u$ :
 
-**Étape 2.** Le reste de Lagrange de l'exponentielle à l'ordre 4 s'écrit $R_4(u) = \frac{e^{c}}{5!}\,u^5$, avec $c$ entre $u$ et 0. Si $u \le 0$, alors $c \le 0$ et $0 < e^c \le 1$ ; avec $5! = 120$, on obtient $\lvert R_4(u)\rvert \le \frac{\lvert u\rvert^5}{120}$. Pour $u = -x^2$, cela donne $\lvert R_4(-x^2)\rvert \le \frac{x^{10}}{120}$.
+  $$Q(x) = 1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \frac{x^8}{24}$$
 
-**Étape 3.** Une primitive de $x^{2k}$ est $\frac{x^{2k+1}}{2k+1}$ ; par linéarité :
+- [4] Le reste vaut $\dfrac{e^c}{5!}\,u^5$ avec $c$ entre $u$ et 0. Comme $u \le 0$, on a $e^c \le 1$ :
 
-$$\int_0^1 Q(x)\,\mathrm{d}x = 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} \approx 0{,}747\,487$$
+  $$\left\lvert e^{-x^2} - Q(x) \right\rvert \le \frac{x^{10}}{120}$$
 
-**Étape 4.** On intègre l'inégalité de l'étape 2 sur $[0 \,; 1]$ :
+- [4] On intègre $Q$ terme à terme, avec $\int_0^1 x^p\,\mathrm{d}x = \dfrac{1}{p + 1}$ :
 
-$$\left\lvert I - \int_0^1 Q(x)\,\mathrm{d}x\right\rvert \le \int_0^1 \frac{x^{10}}{120}\,\mathrm{d}x = \frac{1}{11 \times 120} = \frac{1}{1\,320}$$
+  $$\int_0^1 Q(x)\,\mathrm{d}x = 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216}$$
 
-Or $\frac{1}{1\,320} \approx 0{,}000\,76 < 10^{-3}$.
+- [1] On intègre aussi l'inégalité du reste :
 
-**Conclusion.** $I \approx 0{,}7475$ à moins de $0{,}000\,76$ près ; la précision de $10^{-3}$ est garantie (la valeur exacte est $0{,}746\,82$).
+  $$\left\lvert I - \int_0^1 Q(x)\,\mathrm{d}x \right\rvert \le \frac{1}{120} \times \frac{1}{11} = \frac{1}{1\,320}$$
+
+::::
+
+**Application numérique.** La somme vaut environ 0,747 487, et $1/1\,320 \approx 0{,}000\,76$, sous la tolérance de $10^{-3}$.
+
+**Conclusion.** $I \approx 0{,}7475$, à moins de 0,000 76 près. La valeur exacte est 0,746 82.
 
 :::
 
@@ -648,13 +847,17 @@ from math import erf, factorial, pi, sqrt
 ORDER = 4  # dernier terme du développement de exp
 TOLERANCE = 1e-3
 
-series_integral = sum((-1)**k / ((2 * k + 1) * factorial(k)) for k in range(ORDER + 1))
+terms = [(-1)**k / ((2 * k + 1) * factorial(k)) for k in range(ORDER + 1)]
+series_integral = sum(terms)
 error_bound = 1 / ((2 * ORDER + 3) * factorial(ORDER + 1))
 exact = sqrt(pi) / 2 * erf(1)
 
-print(f"intégrale du polynôme : {series_integral:.6f}")
-print(f"majorant de l'erreur : {error_bound:.6f} (tolérance {TOLERANCE})")
-print(f"valeur exacte : {exact:.6f} ; écart réel {series_integral - exact:.6f}")
+print(f"intégrale du polynôme : {series_integral:.6f}".replace(".", ","))
+text = f"majorant de l'erreur : {error_bound:.6f} (tolérance {TOLERANCE})"
+print(text.replace(".", ","))
+text = (f"valeur exacte : {exact:.6f} ; écart réel "
+        f"{series_integral - exact:.6f}")
+print(text.replace(".", ","))
 ```
 
 ![La courbe y = e^(−x²) et le polynôme 1 − x² + x⁴/2 − x⁶/6 + x⁸/24 pour x positif ; de 0 à 1, l'aire bleue vaut 0,7468 sous la courbe et 0,7475 sous le polynôme](img/tay-gauss.svg)
@@ -670,9 +873,9 @@ print(f"valeur exacte : {exact:.6f} ; écart réel {series_integral - exact:.6f}
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un logiciel de FAO transforme le contour d'une pièce en suite de segments (des déplacements G1) que la commande numérique exécute.
+Un logiciel de fabrication assistée par ordinateur (FAO) prépare le trajet de l'outil sur une fraiseuse. Il transforme le contour de la pièce en suite de petits segments, que la machine exécute l'un après l'autre.
 
-Sur un congé en quart de cercle de rayon $R = 50$ mm, chaque segment est une **corde** de longueur $L$ ; entre la corde et l'arc, la matière laissée ou enlevée en trop est la **flèche** $e$. Le bureau des méthodes fixe une **tolérance de corde** $e \le 0{,}01$ mm.
+Ici, le contour est un quart de cercle de rayon $R = 50$ mm. Chaque segment est une **corde** de longueur $L$. L'écart maximal entre la corde et l'arc est la **flèche** $e$. Le service des méthodes fixe une **tolérance de corde** : $e \le 0{,}01$ mm.
 
 ![1. Quart de cercle de rayon R = 50 remplacé par 4 cordes (dessin à l'échelle : L ≈ 19,5 et e ≈ 0,96). 2. Agrandissement d'une corde : triangle rectangle O, H, A avec OA = R, AH = L/2, OH = R − e ; la flèche e sépare le milieu H de la corde du milieu M de l'arc](img/tay-corde.svg)
 
@@ -702,11 +905,15 @@ Sur un congé en quart de cercle de rayon $R = 50$ mm, chaque segment est une **
 
 3. **Longueur de corde et nombre de segments.**
 
-   $$\frac{L^2}{8R} \le 0{,}01 \quad\Longleftrightarrow\quad L \le \sqrt{8 \times 50 \times 0{,}01} = 2{,}00 \text{ mm}$$
+   La condition $\frac{L^2}{8R} \le 0{,}01$ donne :
 
-   Le quart de cercle mesure $\pi R / 2 \approx 78{,}54$ mm. Une corde de 2 mm couvre un arc à peine plus long ($2R \arcsin(L/2R) \approx 2{,}0001$ mm), donc
+   $$L \le \sqrt{8 \times 50 \times 0{,}01} = 2{,}00 \text{ mm}$$
 
-   $$n = \frac{78{,}54}{2{,}0001} \approx 39{,}3 \quad\Rightarrow\quad 40 \text{ segments}$$
+   Le quart de cercle mesure $\pi R / 2 \approx 78{,}54$ mm. Une corde de 2 mm couvre un arc à peine plus long ($2R \arcsin(L/2R) \approx 2{,}0001$ mm), donc :
+
+   $$n = \frac{78{,}54}{2{,}0001} \approx 39{,}3$$
+
+   On arrondit au-dessus : **40 segments**.
 
    Pour $e \le 0{,}001$ mm : $L \le \sqrt{8 \times 50 \times 0{,}001} \approx 0{,}632$ mm, et :
 
@@ -724,59 +931,44 @@ for tolerance in (0.01, 0.001):
     exact_sagitta = RADIUS - sqrt(RADIUS**2 - chord**2 / 4)
     arc = 2 * RADIUS * asin(chord / (2 * RADIUS))
     segments = ceil(quarter_arc / arc)
-    print(f"e = {tolerance} mm : L = {chord:.3f} mm,",
-          f"flèche exacte {exact_sagitta:.6f} mm, {segments} segments")
+    text = (f"e = {tolerance} mm : L = {chord:.3f} mm ; flèche exacte "
+            f"{exact_sagitta:.6f} mm ; {segments} segments")
+    print(text.replace(".", ","))
 ```
 
 ::: demonstration
 
-**Données.** Arc de rayon $R = 50$ mm, corde de longueur $L$, flèche $e$ ; tolérance $e \le 0{,}01$ mm puis $0{,}001$ mm.
+**Données.** Un arc de rayon $R = 50$ mm, une corde de longueur $L$ et sa flèche $e$. La tolérance $e_m$ vaut 0,01 mm, puis 0,001 mm.
 
-**On cherche.** L'expression exacte de $e$, son approximation, la longueur de corde maximale et le nombre de segments.
+**On cherche.** L'expression de $e$, son approximation, la longueur de corde maximale et le nombre de segments.
 
-**Raisonnement.** Démonstration directe : le théorème de Pythagore donne $e$, puis le développement limité de $\sqrt{1 - u}$ et une inéquation donnent la corde.
+**Raisonnement.** Démonstration directe : le théorème de Pythagore donne $e$, puis le développement limité de $\sqrt{1 - u}$ donne la corde.
 
-**Étape 1.** Dans le triangle $OHA$ rectangle en $H$ ($H$ milieu de $[AB]$), $OA = R$, $AH = L/2$ et $OH = R - e$. Par le théorème de Pythagore ([sa démonstration](https://www.demonstrations-mathematiques.com/theoreme-de-pythagore/)) :
+:::: calcul De Pythagore à la formule d'atelier
+- [3] Le triangle $OHA$ est rectangle en $H$, avec $OA = R$, $AH = \dfrac{L}{2}$ et $OH = R - e$. Comme $R - e > 0$ :
 
-$$(R - e)^2 + \frac{L^2}{4} = R^2$$
+  $$e = R - \sqrt{R^2 - \frac{L^2}{4}}$$
 
-On retranche $L^2/4$ aux deux membres :
+- [4] On met $R$ en facteur, avec $u = \dfrac{L^2}{4R^2}$, puis on utilise $\sqrt{1 - u} \approx 1 - \dfrac{u}{2} - \dfrac{u^2}{8}$ :
 
-$$(R - e)^2 = R^2 - \frac{L^2}{4}$$
+  $$e = R\left(1 - \sqrt{1 - u}\right) \approx R\left(\frac{u}{2} + \frac{u^2}{8}\right)$$
 
-Comme $R - e > 0$, on prend la racine carrée des deux membres :
+- [4] On remplace $u$ :
 
-$$R - e = \sqrt{R^2 - \frac{L^2}{4}}$$
+  $$e \approx \frac{L^2}{8R} + \frac{L^4}{128\,R^3}$$
 
-On isole $e$ en ajoutant $e$ et en retranchant la racine aux deux membres :
+- [1] On garde le premier terme et on impose $e \le e_m$ ; la racine carrée est croissante :
 
-$$e = R - \sqrt{R^2 - \frac{L^2}{4}}$$
+  $$L \le \sqrt{8\,R\,e_m}$$
 
-**Étape 2.** Avec $u = \dfrac{L^2}{4R^2}$, $e = R\,(1 - \sqrt{1 - u})$. Le développement limité $\sqrt{1 - u} = 1 - \frac{u}{2} - \frac{u^2}{8} + o(u^2)$ donne :
+::::
 
-$$e = \frac{L^2}{8R} + \frac{L^4}{128\,R^3} + o(L^4)$$
+**Application numérique.** Le quart de cercle mesure $\pi R/2 \approx 78{,}54$ mm :
 
-**Étape 3.** Au premier ordre, la tolérance s'écrit $L^2/(8R) \le 0{,}01$. On multiplie les deux membres par $8R = 400$, positif :
+- **Tolérance 0,01 mm.** $L \le \sqrt{4} = 2$ mm. Le second terme vaut $10^{-6}$ mm, négligeable. Il faut $78{,}54 / 2{,}0001 \approx 39{,}3$, donc 40 segments.
+- **Tolérance 0,001 mm.** $L \le \sqrt{0{,}4} \approx 0{,}632$ mm. Il faut $78{,}54 / 0{,}632 \approx 124{,}2$, donc 125 segments.
 
-$$L^2 \le 8 \times 50 \times 0{,}01 = 4$$
-
-La racine carrée est croissante ; on l'applique aux deux membres, avec $L > 0$ :
-
-$$L \le \sqrt{4} = 2 \text{ mm}$$
-
-Le second terme vaut alors $10^{-6}$ mm, négligeable. Le quart de cercle mesure
-
-$$\frac{\pi R}{2} \approx 78{,}54 \text{ mm}$$
-
-et chaque corde de 2 mm sous-tend un arc de longueur
-
-$$2R\arcsin\frac{L}{2R} \approx 2{,}0001 \text{ mm}$$
-
-d'où $78{,}54 / 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
-
-**Étape 4.** Pour $e = 0{,}001$ : $L \le \sqrt{0{,}4} \approx 0{,}632$ mm et $78{,}54 \div \sqrt{0{,}4} \approx 124{,}2$, soit 125 segments.
-
-**Conclusion.** $e = R - \sqrt{R^2 - L^2/4} \approx \dfrac{L^2}{8R}$ ; avec une tolérance de 0,01 mm, les cordes font au plus 2 mm et le quart de cercle demande 40 segments ; avec 0,001 mm, 125 segments.
+**Conclusion.** La flèche vaut environ $\dfrac{L^2}{8R}$. Le quart de cercle demande 40 segments à 0,01 mm, et 125 à 0,001 mm.
 
 :::
 
@@ -785,14 +977,15 @@ from math import sqrt, pi, asin, ceil
 
 RADIUS = 50.0
 quarter_arc = pi * RADIUS / 2
-print(f"quart de cercle = {quarter_arc:.2f} mm")
+print(f"quart de cercle = {quarter_arc:.2f} mm".replace(".", ","))
 for tolerance in (0.01, 0.001):
     chord = sqrt(8 * RADIUS * tolerance)
     second_term = chord**4 / (128 * RADIUS**3)
     arc = 2 * RADIUS * asin(chord / (2 * RADIUS))
     ratio = quarter_arc / arc
-    print(f"e = {tolerance} mm : L = {chord:.3f} mm,",
-          f"terme 2 = {second_term:.1e} mm, n = {ratio:.1f} → {ceil(ratio)}")
+    text = (f"e = {tolerance} mm : second terme {second_term:.1e} mm ; "
+            f"n = {ratio:.1f}, donc {ceil(ratio)} segments")
+    print(text.replace(".", ","))
 ```
 
 ![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (≈ 4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)
@@ -803,13 +996,15 @@ for tolerance in (0.01, 0.001):
 - **Panneau 2.** Dans la zone utile, les deux courbes sont superposées ; elles coupent la ligne de tolérance de 0,01 mm en $L = \sqrt{8 \times 50 \times 0{,}01} = 2{,}00$ mm.
 - **Interprétation.** Pour des cordes courtes devant le rayon, la formule de Taylor suffit pour régler la FAO.
 
-**Décision : on règle la FAO avec une tolérance de corde de 0,01 mm, soit des segments d'au plus 2 mm et 40 segments par quart de cercle de rayon 50. Pour une finition à 0,001 mm, on passe à 125 segments ; la formule $L = \sqrt{8Re}$, tirée de Taylor, suffit pour régler le logiciel.**
+**Décision : on règle le logiciel sur une tolérance de corde de 0,01 mm, soit 40 segments d'au plus 2 mm. Pour une finition à 0,001 mm, on passe à 125 segments.**
 
 ## Exercice 7 — Accélération du piston d'un compresseur (exercice pivot : dimensionner un axe)
 
 **Difficulté : 5/5**
 
-Un compresseur d'atelier est entraîné par un système bielle-manivelle : manivelle $OA$ de rayon $r = 40$ mm, bielle $AB$ de longueur $l = 160$ mm, rotation à 3 000 tr/min. On note $\theta$ l'angle de la manivelle, $x = OB$ la position du piston et $\lambda = \frac{r}{l} = 0{,}25$.
+Un compresseur d'atelier comprime l'air avec un piston. Une manivelle qui tourne pousse et tire ce piston par l'intermédiaire d'une tige, la bielle.
+
+La manivelle $OA$ a pour rayon $r = 40$ mm et la bielle $AB$ pour longueur $l = 160$ mm. L'ensemble tourne à 3 000 tr/min. On note $\theta$ l'angle de la manivelle, $x = OB$ la position du piston et $\lambda = \frac{r}{l} = 0{,}25$.
 
 ![Système bielle-manivelle : manivelle OA de rayon r = 40 mm tournant à 3 000 tr/min autour de O, bielle AB de longueur l = 160 mm, piston B qui coulisse sur l'axe ; θ angle de la manivelle, x = OB position du piston ; H projeté de A sur l'axe](img/tay-bielle.svg)
 
@@ -839,35 +1034,68 @@ Un compresseur d'atelier est entraîné par un système bielle-manivelle : maniv
 
 ::: demonstration
 
-**Données.** $r = 40$ mm, $l = 160$ mm, $\lambda = 0{,}25$ ; $N = 3\,000$ tr/min ; masse du piston $m = 0{,}3$ kg ; $\theta = \omega t$.
+**Données.** $r = 40$ mm, $l = 160$ mm, $\lambda = \dfrac{r}{l} = 0{,}25$, $\theta = \omega t$ avec $N = 3\,000$ tr/min. Masse du piston : $m = 0{,}3$ kg.
 
-**On cherche.** $x(\theta)$, son approximation, un majorant de l'erreur, puis l'accélération aux points morts et l'effort d'inertie maximal.
+**On cherche.** $x(\theta)$, son approximation, un majorant de l'erreur, puis l'accélération aux points morts et l'effort d'inertie.
 
-**Raisonnement.** Démonstration directe : Pythagore, développement de $\sqrt{1 - u}$ avec reste de Lagrange, formule de duplication, puis dérivation deux fois.
+**Raisonnement.** Démonstration directe : Pythagore, développement de $\sqrt{1 - u}$ avec son reste, puis deux dérivations.
 
-**Étape 1.** $H$ est le projeté de $A$ sur l'axe ; dans le triangle $OHA$, $OH = r\cos\theta$ et $AH = r\sin\theta$. Le triangle $AHB$ est rectangle en $H$, donc $HB^2 = l^2 - r^2\sin^2\theta$, et $x = OH + HB = r\cos\theta + \sqrt{l^2 - r^2\sin^2\theta}$.
+**Étape 1, la position.** $H$ est le projeté de $A$ sur l'axe, donc $OH = r\cos\theta$ et $AH = r\sin\theta$. Le triangle $AHB$ est rectangle en $H$ :
 
-**Étape 2.** On factorise $l^2$ sous la racine : $\sqrt{l^2 - r^2\sin^2\theta} = l\sqrt{1 - u}$, avec $u = \lambda^2\sin^2\theta$, compris entre 0 et $0{,}0625$. Le développement à l'ordre 1 et $l\,\lambda^2 = r\lambda$ donnent :
+:::: calcul De Pythagore au développement
+- [3] La position est $x = OH + HB$ :
 
-$$l\sqrt{1 - u} \approx l - \frac{r\lambda}{2}\sin^2\theta$$
+  $$x(\theta) = r\cos\theta + \sqrt{l^2 - r^2\sin^2\theta}$$
 
-On remplace $\sin^2\theta$ par $\frac{1 - \cos 2\theta}{2}$ et l'on ajoute $r\cos\theta$ :
+- [4] On met $l$ en facteur, avec $u = \lambda^2\sin^2\theta$, et on développe à l'ordre 1 :
 
-$$x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$$
+  $$\sqrt{l^2 - r^2\sin^2\theta} = l\sqrt{1 - u} \approx l - \frac{l\,\lambda^2}{2}\sin^2\theta$$
 
-**Étape 3.** Pour $h(u) = \sqrt{1 - u}$, $h''(u) = -\frac{1}{4}(1 - u)^{-3/2}$. Le reste de Lagrange d'ordre 1 vaut $\frac{h''(c)}{2}\,u^2$, avec $c$ entre 0 et $u$ ; sa valeur absolue est au plus $\frac{u^2}{8\,(1 - u)^{3/2}}$, car $(1 - c)^{-3/2}$ croît avec $c$. Avec $u \le 0{,}0625$ et le facteur $l = 160$ :
+- [4] On utilise $l\,\lambda^2 = r\lambda$ et $\sin^2\theta = \dfrac{1 - \cos 2\theta}{2}$ :
 
-$$\lvert\text{erreur}\rvert \le 160 \times \frac{0{,}0625^2}{8 \times 0{,}9375^{3/2}} \approx 0{,}086$$
+  $$l\sqrt{1 - u} \approx l - \frac{r\lambda}{4} + \frac{r\lambda}{4}\cos 2\theta$$
 
-**Étape 4.** Avec $\theta = \omega t$, on dérive deux fois par rapport à $t$ ; la constante disparaît, $\cos(\omega t)$ donne $-\omega^2\cos(\omega t)$ et $\cos(2\omega t)$ donne $-4\omega^2\cos(2\omega t)$ :
+- [1] On ajoute $r\cos\theta$ :
 
-$$a = -r\omega^2\left(\cos\theta + \lambda\cos 2\theta\right)$$
+  $$x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$$
 
-**Étape 5.** $\omega = \frac{2\pi \times 3\,000}{60} = 100\pi$ rad/s et $r\omega^2 = 0{,}04 \times 10\,000\,\pi^2 \approx 3\,948$ m/s². En $\theta = 0$, $\cos 0 + \lambda\cos 0 = 1{,}25$ ; en $\theta = 180°$, $\cos\pi + \lambda\cos 2\pi = -0{,}75$. D'où $\lvert a\rvert \approx 4\,935$ puis $2\,961$ m/s².
+::::
 
-**Étape 6.** L'effort d'inertie vaut $m\,\lvert a\rvert$, maximal au point mort haut : $0{,}3 \times 4\,935 \approx 1\,480$ N.
+**Étape 2, l'erreur.** On majore le reste de Lagrange de $h(u) = \sqrt{1 - u}$ :
 
-**Conclusion.** $x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$ à 0,086 mm près ; l'accélération vaut environ 4 935 m/s² au point mort haut et 2 961 m/s² au point mort bas ; l'axe de piston doit supporter 1 480 N d'effort d'inertie.
+:::: calcul Le reste d'ordre 1
+- [3] On dérive deux fois : $h''(u) = -\dfrac{1}{4}\,(1 - u)^{-3/2}$. Le reste est $\dfrac{h''(c)}{2}\,u^2$, avec $c$ entre 0 et $u$.
+- [4] La fonction $(1 - c)^{-3/2}$ croît avec $c$, et $u \le \lambda^2$. Le pire cas est $c = u = \lambda^2$.
+- [1] On multiplie par $l$ :
+
+  $$\lvert \text{erreur} \rvert \le \frac{l\,\lambda^4}{8\,(1 - \lambda^2)^{3/2}}$$
+
+::::
+
+**Étape 3, l'accélération.** Dériver deux fois $\cos(k\,\omega t)$ le multiplie par $-k^2\omega^2$ :
+
+:::: calcul Deux dérivations
+- [3] La constante disparaît ; $k = 1$ pour le premier terme et $k = 2$ pour le second :
+
+  $$a = r\left(-\omega^2\cos\theta - \frac{\lambda}{4} \times 4\,\omega^2\cos 2\theta\right)$$
+
+- [4] On met $-r\omega^2$ en facteur :
+
+  $$a = -r\omega^2\left(\cos\theta + \lambda\cos 2\theta\right)$$
+
+- [1] Aux points morts, $\cos\theta = \pm 1$ et $\cos 2\theta = 1$ :
+
+  $$\lvert a(0) \rvert = r\omega^2(1 + \lambda) \qquad \lvert a(\pi) \rvert = r\omega^2(1 - \lambda)$$
+
+::::
+
+**Application numérique.** $\omega = \dfrac{2\pi \times 3\,000}{60} = 100\pi$ rad/s et $r\omega^2 \approx 3\,948$ m/s² :
+
+- **Erreur.** Au plus $160 \times 0{,}0625^2/(8 \times 0{,}9375^{3/2}) \approx 0{,}086$ mm.
+- **Accélérations.** $1{,}25 \times 3\,948 \approx 4\,935$ m/s² en haut, $0{,}75 \times 3\,948 \approx 2\,961$ m/s² en bas.
+- **Effort.** $m\,\lvert a(0) \rvert = 0{,}3 \times 4\,935 \approx 1\,480$ N.
+
+**Conclusion.** La formule approchée est juste à 0,086 mm près. L'accélération atteint 4 935 m/s² au point mort haut, et l'axe de piston doit supporter 1 480 N d'effort d'inertie.
 
 :::
 
@@ -889,17 +1117,24 @@ def exact_position(angle):
 
 
 def approx_position(angle):
-    return ROD - CRANK * ratio / 4 + CRANK * (cos(angle) + ratio / 4 * cos(2 * angle))
+    variable_part = cos(angle) + ratio / 4 * cos(2 * angle)
+    return ROD - CRANK * ratio / 4 + CRANK * variable_part
 
 
 angles = [2 * pi * i / SAMPLES for i in range(SAMPLES + 1)]
 max_error = max(abs(exact_position(a) - approx_position(a)) for a in angles)
 step = 1e-4  # rad, pour la dérivée seconde numérique
-second_derivative = (exact_position(step) - 2 * exact_position(0) + exact_position(-step)) / step**2
+neighbours = exact_position(step) + exact_position(-step)
+second_derivative = (neighbours - 2 * exact_position(0)) / step**2
+exact_top = abs(second_derivative) * omega**2
+top = CRANK * omega**2 * (1 + ratio)
+bottom = CRANK * omega**2 * (1 - ratio)
 
-print(f"erreur maximale : {1000 * max_error:.3f} mm (majorant 0,086 mm)")
-print(f"a(0) exacte ≈ {abs(second_derivative) * omega**2:.0f} m/s² ; formule {CRANK * omega**2 * (1 + ratio):.0f} m/s²")
-print(f"a(180°) ≈ {CRANK * omega**2 * (1 - ratio):.0f} m/s² ; effort maximal {PISTON_MASS * CRANK * omega**2 * (1 + ratio):.0f} N")
+text = f"erreur maximale : {1000 * max_error:.3f} mm (majorant 0,086 mm)"
+print(text.replace(".", ","))
+print(f"a(0) exacte ≈ {exact_top:.0f} m/s² ; formule {top:.0f} m/s²")
+print(f"a(180°) ≈ {bottom:.0f} m/s²")
+print(f"effort maximal ≈ {PISTON_MASS * top:.0f} N")
 ```
 
 ![L'accélération du piston a(θ) = r ω² (cos θ + λ cos 2θ), en km/s², pour θ de 0 à 360° avec r = 40 mm, ω = 100π rad/s et l = 160 mm : 4,93 en 0° et −2,96 en 180° ; en tirets, r ω² cos θ pour une bielle infinie](img/tay-bielle-graphe.svg)
@@ -911,9 +1146,33 @@ print(f"a(180°) ≈ {CRANK * omega**2 * (1 - ratio):.0f} m/s² ; effort maximal
 - **Écart.** Le terme $\lambda\cos 2\theta$, apporté par le développement, ajoute 25 % en haut et retire 25 % en bas.
 - **Interprétation.** Dimensionner l'axe avec la sinusoïde seule sous-estimerait l'effort de 20 % ($3\,948$ contre $4\,935$ m/s²).
 
-**Décision : dimensionner l'axe de piston pour 1 480 N d'effort d'inertie au point mort haut, et non pour les 1 184 N que donnerait une bielle infinie.**
+**Décision : on dimensionne l'axe de piston pour 1 480 N d'effort d'inertie, la valeur au point mort haut. Avec la formule sans $\lambda$, on aurait retenu 1 184 N, donc un axe trop faible.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Yasmine affirme : « Avec un polynôme de Taylor d'ordre 10 en 0, je peux calculer $\sin 20$ sans problème. » Vrai ou faux ? Dites pourquoi.
+2. Écrivez le polynôme de Taylor d'ordre 2 de $\cos x$ en 0.
+3. On prend $\boldsymbol{f(x) = \dfrac{1}{1 - x}}$ en 0.
+   - **Question a.** Quel est son polynôme de Taylor d'ordre 2 ?
+   - **Question b.** Quelle valeur donne-t-il pour $\boldsymbol{x = 0{,}1}$ ? Comparez à la valeur exacte.
+4. On remplace $\sin x$ par $x$ pour $\boldsymbol{|x| \le 0{,}1}$ rad. Majorez l'erreur.
+5. Cette question vient du cours sur les dérivées et différentielles. Dérivez $\arctan(2x)$.
+
+**Solution**
+
+1. **Faux.** 20 est très loin de 0. Le polynôme y vaut environ 1,2 million, alors qu'un sinus reste entre −1 et 1. À revoir : [Les développements à connaître](#les-developpements-a-connaitre-en-0).
+2. **$1 - \frac{x^2}{2}$.** En 0, le cosinus vaut 1, sa dérivée 0 et sa dérivée seconde −1. À revoir : [Le polynôme de Taylor](#le-polynome-de-taylor).
+3. **On prend $(1 + x)^\alpha$ avec $\boldsymbol{\alpha = -1}$, et $-x$ à la place de $x$.** À revoir : [Les développements à connaître](#les-developpements-a-connaitre-en-0).
+   - **Réponse a.** $\boldsymbol{1 + x + x^2}$.
+   - **Réponse b.** $\boldsymbol{1{,}11}$, contre $\boldsymbol{1/0{,}9 \approx 1{,}1111}$.
+4. **0,000 17 au plus.** Le terme en $x^2$ est nul, donc l'erreur est au plus $\frac{0{,}1^3}{6}$. À revoir : [Le reste de Lagrange](#le-reste-de-lagrange-borner-l-erreur).
+5. **$\frac{2}{1 + 4x^2}$.** L'intérieur est $2x$. À revoir : [dérivées et différentielles](derivees-differentielles.md).
+
+## L'essentiel
 
 - Le polynôme de Taylor recopie les dérivées de $f$ en $a$ :
   - $\boldsymbol{P_n(x) = \displaystyle\sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\,(x-a)^k}$
@@ -923,10 +1182,11 @@ print(f"a(180°) ≈ {CRANK * omega**2 * (1 - ratio):.0f} m/s² ; effort maximal
   - $\boldsymbol{e^x = 1 + x + \dfrac{x^2}{2} + \dfrac{x^3}{6} + \dots}$
   - $\boldsymbol{\sin x = x - \dfrac{x^3}{6} + \dots}$
   - $\boldsymbol{\cos x = 1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} - \dots}$
+  - $\boldsymbol{\ln(1 + x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dots}$
   - $\boldsymbol{(1 + x)^\alpha = 1 + \alpha x + \dfrac{\alpha(\alpha - 1)}{2}\,x^2 + \dots}$
-- Flèche d'une corde (FAO) :
+- Flèche d'une corde sur un arc :
   - $\boldsymbol{e \approx \dfrac{L^2}{8R}}$
-- Image mentale : un polynôme qui copie la courbe en un point, dérivée par dérivée, et colle de plus en plus loin.
+- Image mentale : un faussaire qui copie une courbe à partir d'un seul point. Plus il relève de dérivées, plus sa copie tient loin.
 
 # Récapitulatif / antisèche
 
@@ -942,6 +1202,13 @@ print(f"a(180°) ≈ {CRANK * omega**2 * (1 - ratio):.0f} m/s² ; effort maximal
 | Simplifier une racine de mécanisme | $\sqrt{1 - u} \approx 1 - \frac{u}{2}$ ; bielle-manivelle : $a \approx -r\omega^2(\cos\theta + \lambda\cos 2\theta)$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Arnaud Bodin, *Développements limités*, Exo7](https://exo7.emath.fr/cours/ch_dl.pdf) : formules de Taylor, reste, développements usuels.
+- [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7](https://exo7.emath.fr/cours/ch_derivee.pdf) : théorème de Rolle.
+
+## Vidéos et liens
 
 - [Vidéo — Exo7 (Université de Lille) : Développements limités, partie 1 : formules de Taylor](https://pod.univ-lille.fr/exo7/video/1017-developpements-limites-partie-1-formules-de-taylor/)
 - [YouTube — formule de Taylor, intuition géométrique](https://www.youtube.com/results?search_query=formule+de+Taylor+intuition+g%C3%A9om%C3%A9trique)

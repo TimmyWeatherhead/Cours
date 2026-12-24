@@ -278,6 +278,7 @@ $$x = \frac{-b + \sqrt{\Delta}}{2a} \quad \text{ou} \quad x = \frac{-b - \sqrt{\
 ```python run
 import math
 
+
 def solve(a, b, c):
     delta = b**2 - 4 * a * c
     if delta < 0:
@@ -287,8 +288,10 @@ def solve(a, b, c):
     root = math.sqrt(delta)
     return delta, [(-b - root) / (2 * a), (-b + root) / (2 * a)]
 
+
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
+
 
 for a, b, c in [(1, -2, -3), (1, -2, 1), (1, -2, 2)]:
     delta, roots = solve(a, b, c)
@@ -324,7 +327,7 @@ Les racines $x_1$ et $x_2$ sont liées aux coefficients $a$, $b$, $c$ :
 
 $$x_1 + x_2 = -\frac{b}{a} \qquad x_1 x_2 = \frac{c}{a}$$
 
-Par exemple, $2x^2 - 10x + 12$ a pour racines 2 et 3 : leur somme vaut $\dfrac{10}{2} = 5$, leur produit $\dfrac{12}{2} = 6$.
+Par exemple, $2x^2 - 10x + 12$ a pour racines 2 et 3 : leur somme vaut $10/2 = 5$, leur produit $12/2 = 6$.
 
 Si $\Delta = 0$, $f(x) = a(x - x_0)^2$. Si $\Delta < 0$, $f(x)$ ne se factorise pas en facteurs du premier degré.
 
@@ -694,11 +697,14 @@ Soit $f(x) = (2x - 6)(4 - x)$ pour tout réel $x$.
 def f(x):
     return (2 * x - 6) * (4 - x)
 
+
 def developed(x):
     return -2 * x**2 + 14 * x - 24
 
+
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
+
 
 grid = [k / 100 for k in range(100, 601)]
 same = all(abs(f(x) - developed(x)) < 1e-9 for x in grid)
@@ -773,13 +779,13 @@ Soit $g(x) = 2x^2 - 7x + 5$ et $h(x) = x^2 - 2x + 3$.
 
 ::::
 
-**Étape 2, la fonction $g$.** On calcule $g(1) = 2 - 7 + 5 = 0$, donc $x_1 = 1$. La formule donne $x_2 = \dfrac{5}{2} = 2{,}5$ :
+**Étape 2, la fonction $g$.** On calcule $g(1) = 2 - 7 + 5 = 0$, donc $x_1 = 1$. La formule donne $x_2 = 5/2 = 2{,}5$ :
 
 $$g(x) = 2(x - 1)(x - 2{,}5) = (x - 1)(2x - 5)$$
 
 Le coefficient 2 est positif : $g(x) \le 0$ entre les racines, donc pour $1 \le x \le 2{,}5$.
 
-**Étape 3, la fonction $h$.** On a $\alpha = \dfrac{2}{2} = 1$ et $h(1) = 1 - 2 + 3 = 2$ :
+**Étape 3, la fonction $h$.** On a $\alpha = 2/2 = 1$ et $h(1) = 1 - 2 + 3 = 2$ :
 
 $$h(x) = (x - 1)^2 + 2$$
 
@@ -792,14 +798,18 @@ Un carré est positif ou nul, donc $h(x) \ge 2$ pour tout $x$.
 ```python run
 from fractions import Fraction
 
+
 def g(x):
     return 2 * x**2 - 7 * x + 5
+
 
 def h(x):
     return x**2 - 2 * x + 3
 
+
 def fr(value):
     return f"{round(float(value), 3):g}".replace(".", ",")
+
 
 other_root = Fraction(5, 2) / 1
 print("g(1) =", g(1), "; autre racine :", fr(other_root))
@@ -883,7 +893,7 @@ Les solutions sont 10 et 15. Si un côté mesure 10 cm, l'autre mesure 15 cm.
 
 **Étape 3, aire de 160 cm².** $\Delta = 625 - 640 = -15$ est négatif : l'équation n'a pas de solution réelle.
 
-**Étape 4, la plus grande aire.** Il existe un rectangle quand $\Delta \ge 0$, donc quand $p \le \dfrac{s^2}{4}$. Ici, $\dfrac{625}{4} = 156{,}25$.
+**Étape 4, la plus grande aire.** Il existe un rectangle quand $\Delta \ge 0$, donc quand $p \le \dfrac{s^2}{4}$. Ici, $625/4 = 156{,}25$.
 
 **Conclusion.** La plaque mesure 10 cm sur 15 cm. Aucune plaque de périmètre 50 cm n'a une aire de 160 cm², car l'aire maximale est 156,25 cm².
 
@@ -975,6 +985,7 @@ En développant $-0{,}5(x + 2)(x - 6)$, on trouve $-0{,}5\,x^2 + 2x + 6$.
 def f(x):
     return -0.5 * (x + 2) * (x - 6)
 
+
 print(f"f(-2) = {f(-2):.0f}, f(6) = {abs(f(6)):.0f}")
 print(f"f(0) = {f(0):.0f}, f(2) = {f(2):.0f}")
 xs = [k / 10 for k in range(-40, 81)]
@@ -1050,9 +1061,9 @@ for m in (-8, -6, 0, 6, 10):
     delta = m ** 2 - 36
     if delta > 0:
         r = sqrt(delta)
-        texte = (f"m = {m} : Δ = {delta}, deux solutions "
-                 f"{(-m - r) / 2:.2f} et {(-m + r) / 2:.2f}")
-        print(texte.replace(".", ","))
+        text = (f"m = {m} : Δ = {delta}, deux solutions "
+                f"{(-m - r) / 2:.2f} et {(-m + r) / 2:.2f}")
+        print(text.replace(".", ","))
     elif delta == 0:
         print(f"m = {m} : Δ = 0, une solution {-m / 2:.0f}")
     else:
@@ -1195,8 +1206,10 @@ $$f(17{,}5) = -0{,}02 \times (-22{,}5)^2 + 32 = -10{,}125 + 32 = 21{,}875$$
 def profile(x):
     return -0.02 * x * (x - 80)
 
+
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
+
 
 for x in (40, 10, 70):
     print(f"f({x}) =", fr(profile(x)), "mm")
@@ -1259,6 +1272,7 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
    $$1 + 4t - 5t^2 = 1{,}6 \qquad \text{donc} \qquad 5t^2 - 4t + 0{,}6 = 0$$
 
    On calcule le discriminant, puis les deux dates :
+
    $$\Delta = 16 - 12 = 4 \qquad t_1 = \frac{4 - 2}{10} = 0{,}2 \qquad t_2 = \frac{4 + 2}{10} = 0{,}6$$
 
    La pièce atteint le carter au premier instant, **$t = 0{,}2$ s**, puis s'y arrête.
@@ -1304,7 +1318,7 @@ La pièce ne touche pas le carter quand $z_{\max} < H$, donc quand $v_0^2 < 2g(H
 
 $$v_0 < \sqrt{2g(H - z_0)}$$
 
-**Étape 2, le sommet.** On remplace : $t_S = \dfrac{4}{10} = 0{,}4$ s et $z_{\max} = 1 + \dfrac{16}{20} = 1{,}8$ m.
+**Étape 2, le sommet.** On remplace : $t_S = 4/10 = 0{,}4$ s et $z_{\max} = 1 + 16/20 = 1{,}8$ m.
 
 **Étape 3, les dates.** Avec les nombres, $z(t) = -5t^2 + 4t + 1$. On vérifie deux factorisations en les développant :
 
@@ -1321,19 +1335,21 @@ La première donne le retour au sol, à $t = 1$ s, car $t \ge 0$. La seconde don
 ```python run
 from math import sqrt
 
+
 def altitude(t, v0=4):
     return 1 + v0 * t - 5 * t ** 2
 
-texte = (f"sommet : z(0,4) = {altitude(0.4):.2f} m ; retour au sol : "
-         f"z(1) = {altitude(1):.2f} m")
-print(texte.replace(".", ","))
+
+text = (f"sommet : z(0,4) = {altitude(0.4):.2f} m ; retour au sol : "
+        f"z(1) = {altitude(1):.2f} m")
+print(text.replace(".", ","))
 dates = [k / 1000 for k in range(0, 1001)]
 contact = next(t for t in dates if altitude(t) >= 1.6 - 1e-9)
 print(f"première date à 1,6 m : t = {contact:.3f} s".replace(".", ","))
 v_limite = sqrt(12)
-texte = (f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte "
-         f"{1 + v_limite ** 2 / 20:.2f} m")
-print(texte.replace(".", ","))
+text = (f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte "
+        f"{1 + v_limite ** 2 / 20:.2f} m")
+print(text.replace(".", ","))
 ```
 
 ![La parabole z(t) = 1 + 4 t − 5 t² de la trajectoire sans carter : départ (0 ; 1), sommet (0,4 ; 1,8), ligne du carter à 1,6 m coupée en t = 0,2 et t = 0,6 s, retour au sol (1 ; 0)](img/poly2-ejection-graphe.svg)
@@ -1354,22 +1370,22 @@ print(texte.replace(".", ","))
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
 
 1. Sarah affirme : « Si le discriminant est négatif, la fonction est toujours négative. » Vrai ou faux ? Donnez un exemple.
-2. Une balle suit la courbe $h(x) = -x^2 + 6x + 1$, en mètres. Quelle est sa hauteur maximale ?
-3. Résolvez $x^2 - 5x + 4 = 0$ sans calculer de discriminant.
-4. On donne $f(x) = -2(x - 1)(x - 7)$.
-   - **Question a.** Pour quelles valeurs de $x$ a-t-on $f(x) > 0$ ?
+2. Une balle suit la courbe $\boldsymbol{h(x) = -x^2 + 6x + 1}$, en mètres. Quelle est sa hauteur maximale ?
+3. Résolvez $\boldsymbol{x^2 - 5x + 4 = 0}$ sans calculer de discriminant.
+4. On donne $\boldsymbol{f(x) = -2(x - 1)(x - 7)}$.
+   - **Question a.** Pour quelles valeurs de $\boldsymbol{x}$ a-t-on $\boldsymbol{f(x) > 0}$ ?
    - **Question b.** Quelle est l'abscisse du sommet ?
 5. Cette question vient du cours sur les fonctions de référence. Sans calculatrice, comparez $\frac{1}{2{,}1}$ et $\frac{1}{2{,}2}$.
 
 **Solution**
 
 1. **Faux : elle garde le signe de $a$.** Par exemple, $x^2 + 1$ a pour discriminant $-4$ et il est toujours positif. À revoir : [Le signe d'une fonction polynôme du second degré](#le-signe-d-une-fonction-polynome-du-second-degre).
-2. **10 m.** Le sommet est en $\alpha = -\frac{6}{-2} = 3$, et $h(3) = -9 + 18 + 1 = 10$. À revoir : [La forme canonique](#la-forme-canonique).
-3. **Les solutions sont 1 et 4.** On voit que $1 - 5 + 4 = 0$. Le produit des racines vaut 4, donc l'autre est 4. À revoir : [La forme factorisée, la somme et le produit des racines](#la-forme-factorisee-la-somme-et-le-produit-des-racines).
+2. **10 m.** Le sommet est en $\boldsymbol{\alpha = -6/(-2) = 3}$, et $\boldsymbol{h(3) = -9 + 18 + 1 = 10}$. À revoir : [La forme canonique](#la-forme-canonique).
+3. **Les solutions sont 1 et 4.** On voit que $\boldsymbol{1 - 5 + 4 = 0}$. Le produit des racines vaut 4, donc l'autre est 4. À revoir : [La forme factorisée, la somme et le produit des racines](#la-forme-factorisee-la-somme-et-le-produit-des-racines).
 4. **Positif entre les racines, sommet au milieu.** À revoir : [Choisir la bonne écriture](#choisir-la-bonne-ecriture).
-   - **Réponse a.** $a = -2$ est négatif, donc $f(x) > 0$ sur $]1 \,;\, 7[$.
-   - **Réponse b.** $\frac{1 + 7}{2} = 4$.
-5. **$\frac{1}{2{,}1} > \frac{1}{2{,}2}$.** L'inverse est décroissante pour les nombres positifs : elle change l'ordre. À revoir : [Fonctions de référence et second degré](fonctions-reference-second-degre.md).
+   - **Réponse a.** $\boldsymbol{a = -2}$ est négatif, donc $\boldsymbol{f(x) > 0}$ sur $\boldsymbol{]1 \,;\, 7[}$.
+   - **Réponse b.** $\boldsymbol{(1 + 7)/2 = 4}$.
+5. **$\boldsymbol{\frac{1}{2{,}1} > \frac{1}{2{,}2}}$.** L'inverse est décroissante pour les nombres positifs : elle change l'ordre. À revoir : [Fonctions de référence et second degré](fonctions-reference-second-degre.md).
 
 ## L'essentiel
 
@@ -1382,7 +1398,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
   - $\boldsymbol{\beta = f(\alpha)}$
 - Le discriminant compte les racines et les donne :
   - $\boldsymbol{\Delta = b^2 - 4ac}$
-  - $\boldsymbol{x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}}$ si $\Delta > 0$
+  - $\boldsymbol{x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}}$ si $\boldsymbol{\Delta > 0}$
 - La somme et le produit contrôlent les racines :
   - $\boldsymbol{x_1 + x_2 = -\dfrac{b}{a}}$
   - $\boldsymbol{x_1 x_2 = \dfrac{c}{a}}$
