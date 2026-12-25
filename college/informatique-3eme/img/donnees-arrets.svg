@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux classements</title>
+<rect x="1" y="1" width="818" height="258" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="32.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">nombre d&#x27;arrêts</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="82.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">bourrage</text>
+<rect x="128.0" y="55.0" width="200.0" height="42.0" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="336.0" y="82.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="144.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">capteur</text>
+<rect x="128.0" y="117.0" width="80.0" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="216.0" y="144.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="206.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">réglage</text>
+<rect x="128.0" y="179.0" width="40.0" height="42.0" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="176.0" y="206.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="32.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">temps perdu</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="82.0" font-size="15" fill="#7c3aed" text-anchor="end" font-weight="bold">réglage</text>
+<rect x="518.0" y="55.0" width="198.0" height="42.0" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="724.0" y="82.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">30 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="144.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">bourrage</text>
+<rect x="518.0" y="117.0" width="165.0" height="42.0" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="691.0" y="144.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">25 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="206.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">capteur</text>
+<rect x="518.0" y="179.0" width="132.0" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="658.0" y="206.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">20 min</text>
+<line x1="410.0" y1="20.0" x2="410.0" y2="240.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+</svg>
