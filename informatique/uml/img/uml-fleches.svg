@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 450" width="860" height="450" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Six traits UML et leur lecture</title>
+<rect x="1" y="1" width="858" height="448" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="52.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Association</text>
+<rect x="200.0" y="25.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="51.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">WorkOrder</text>
+<rect x="660.0" y="25.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="51.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Machine</text>
+<line x1="360.0" y1="46.0" x2="660.0" y2="46.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="37.0" font-size="13" fill="#6b7280" text-anchor="middle">est lié à</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="121.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Association fléchée</text>
+<rect x="200.0" y="94.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="120.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Intervention</text>
+<rect x="660.0" y="94.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="120.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Technician</text>
+<line x1="360.0" y1="115.0" x2="658.0" y2="115.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="106.0" font-size="13" fill="#6b7280" text-anchor="middle">connaît</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="190.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Agrégation</text>
+<rect x="200.0" y="163.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="189.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">MaintenanceTeam</text>
+<rect x="660.0" y="163.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="189.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Technician</text>
+<line x1="386.0" y1="184.0" x2="660.0" y2="184.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="360,184 373,176 386,184 373,192" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="175.0" font-size="13" fill="#6b7280" text-anchor="middle">regroupe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="259.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Composition</text>
+<rect x="200.0" y="232.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="258.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">WorkOrder</text>
+<rect x="660.0" y="232.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="258.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Intervention</text>
+<line x1="386.0" y1="253.0" x2="660.0" y2="253.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="360,253 373,245 386,253 373,261" fill="#1f2937" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="244.0" font-size="13" fill="#6b7280" text-anchor="middle">possède</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="328.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Généralisation</text>
+<rect x="200.0" y="301.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="327.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Corrective</text>
+<rect x="660.0" y="301.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="327.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Intervention</text>
+<line x1="360.0" y1="322.0" x2="642.0" y2="322.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="660,322 642,312 642,332" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="313.0" font-size="13" fill="#6b7280" text-anchor="middle">est une</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="397.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">Réalisation</text>
+<rect x="200.0" y="370.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="396.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">SqlRepository</text>
+<rect x="660.0" y="370.0" width="160.0" height="42.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="396.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Repository</text>
+<line x1="360.0" y1="391.0" x2="642.0" y2="391.0" stroke="#1f2937" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="660,391 642,381 642,401" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="382.0" font-size="13" fill="#6b7280" text-anchor="middle">respecte le contrat de</text>
+</svg>
