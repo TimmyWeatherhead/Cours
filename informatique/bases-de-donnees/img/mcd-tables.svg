@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les cinq tables du magasin</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="20.0" y="30.0" width="150.0" height="90.0" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="20.0" y="30.0" width="150.0" height="34.0" rx="4" fill="#059669" stroke="#059669" stroke-width="2.5"/>
+<text x="95.0" y="53" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">famille</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="86.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="32.0" y1="90.0" x2="49.2" y2="90.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="113.0" font-size="16.5" fill="#1f2937" text-anchor="start">nom</text>
+<rect x="270.0" y="30.0" width="170.0" height="117.0" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="270.0" y="30.0" width="170.0" height="34.0" rx="4" fill="#059669" stroke="#059669" stroke-width="2.5"/>
+<text x="355.0" y="53" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">outil</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="86.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="282.0" y1="90.0" x2="299.2" y2="90.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="113.0" font-size="16.5" fill="#1f2937" text-anchor="start">designation</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="140.0" font-size="16.5" fill="#7c3aed" text-anchor="start" font-weight="bold">famille_id</text>
+<rect x="540.0" y="60.0" width="180.0" height="144.0" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="540.0" y="60.0" width="180.0" height="34.0" rx="4" fill="#059669" stroke="#059669" stroke-width="2.5"/>
+<text x="630.0" y="83" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">emprunt</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="552.0" y="116.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">outil_id</text>
+<line x1="552.0" y1="120.0" x2="620.8" y2="120.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="552.0" y="143.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">sorti_le</text>
+<line x1="552.0" y1="147.0" x2="620.8" y2="147.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="552.0" y="170.0" font-size="16.5" fill="#7c3aed" text-anchor="start" font-weight="bold">employe_id</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="552.0" y="197.0" font-size="16.5" fill="#1f2937" text-anchor="start">rendu_le</text>
+<rect x="270.0" y="240.0" width="170.0" height="117.0" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="270.0" y="240.0" width="170.0" height="34.0" rx="4" fill="#059669" stroke="#059669" stroke-width="2.5"/>
+<text x="355.0" y="263" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">employe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="296.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="282.0" y1="300.0" x2="299.2" y2="300.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="323.0" font-size="16.5" fill="#1f2937" text-anchor="start">nom</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="282.0" y="350.0" font-size="16.5" fill="#7c3aed" text-anchor="start" font-weight="bold">casier_id</text>
+<rect x="20.0" y="240.0" width="150.0" height="90.0" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="20.0" y="240.0" width="150.0" height="34.0" rx="4" fill="#059669" stroke="#059669" stroke-width="2.5"/>
+<text x="95.0" y="263" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">casier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="296.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="32.0" y1="300.0" x2="49.2" y2="300.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="323.0" font-size="16.5" fill="#1f2937" text-anchor="start">numero</text>
+<line x1="266.0" y1="134.0" x2="174.0" y2="88.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+<line x1="536.0" y1="112.0" x2="444.0" y2="84.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+<line x1="536.0" y1="166.0" x2="444.0" y2="290.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+<line x1="266.0" y1="344.0" x2="174.0" y2="298.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="300.0" font-size="16" fill="#1f2937" text-anchor="start">souligné : clé primaire</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="328.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">flèche : clé étrangère</text>
+</svg>

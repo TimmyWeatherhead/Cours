@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Modèle conceptuel du magasin d&#x27;outillage</title>
+<rect x="1" y="1" width="738" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="200.0" y1="75.0" x2="520.0" y2="75.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="620.0" y1="120.0" x2="620.0" y2="350.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="200.0" y1="400.0" x2="520.0" y2="400.0" stroke="#1f2937" stroke-width="2.4"/>
+<rect x="20.0" y="30.0" width="180.0" height="92.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="20.0" y="30.0" width="180.0" height="34.0" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="2.5"/>
+<text x="110.0" y="53" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">FAMILLE</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="87.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="34.0" y1="91.0" x2="52.4" y2="91.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="114.0" font-size="16.5" fill="#1f2937" text-anchor="start">nom</text>
+<rect x="520.0" y="30.0" width="200.0" height="92.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="520.0" y="30.0" width="200.0" height="34.0" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="2.5"/>
+<text x="620.0" y="53" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">OUTIL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="87.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="534.0" y1="91.0" x2="552.4" y2="91.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="114.0" font-size="16.5" fill="#1f2937" text-anchor="start">désignation</text>
+<rect x="520.0" y="350.0" width="200.0" height="92.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="520.0" y="350.0" width="200.0" height="34.0" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="2.5"/>
+<text x="620.0" y="373" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">EMPLOYÉ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="407.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="534.0" y1="411.0" x2="552.4" y2="411.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="434.0" font-size="16.5" fill="#1f2937" text-anchor="start">nom</text>
+<rect x="20.0" y="350.0" width="180.0" height="92.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="20.0" y="350.0" width="180.0" height="34.0" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="2.5"/>
+<text x="110.0" y="373" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">CASIER</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="407.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">id</text>
+<line x1="34.0" y1="411.0" x2="52.4" y2="411.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="434.0" font-size="16.5" fill="#1f2937" text-anchor="start">numéro</text>
+<ellipse cx="360" cy="75" rx="72" ry="32" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="81.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">classer</text>
+<ellipse cx="620" cy="236" rx="104" ry="46" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="231.5" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">emprunter</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="252.5" font-size="15.5" fill="#1f2937" text-anchor="middle">sortie, retour</text>
+<ellipse cx="360" cy="400" rx="72" ry="32" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="406.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">attribuer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="64.0" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">0,n</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="64.0" font-size="18" fill="#dc2626" text-anchor="end" font-weight="bold">1,1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="148.0" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">0,n</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="336.0" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">0,n</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="389.0" font-size="18" fill="#dc2626" text-anchor="end" font-weight="bold">0,1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="389.0" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">0,1</text>
+</svg>

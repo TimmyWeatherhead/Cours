@@ -369,6 +369,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Entités, objets-valeurs, agrégats](informatique/conception-logicielle/entites-objets-valeurs-agregats.md)
 - cours : [Jointures SQL](informatique/bases-de-donnees/jointures-sql.md)
 - cours : [Bases orientées graphe](informatique/bases-de-donnees/bases-orientees-graphe.md)
+- cours : [Concevoir une base](informatique/bases-de-donnees/concevoir-une-base.md)
 
 ## Fonction : Développement avec l'IA
 
