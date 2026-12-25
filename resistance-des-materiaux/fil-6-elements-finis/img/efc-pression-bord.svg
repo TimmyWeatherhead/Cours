@@ -35,10 +35,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="74.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">F = 7 500 N à 33,3 mm du nœud 1</text>
 <line x1="130.0" y1="316.0" x2="130.0" y2="336.0" stroke="#2563eb" stroke-width="4"/>
 <polygon points="130.0,346.0 125.0,336.0 135.0,336.0" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="346.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">f1 = 2 500 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="346.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">f<tspan font-size="12" baseline-shift="sub">1</tspan> = 2 500 N</text>
 <line x1="730.0" y1="316.0" x2="730.0" y2="366.0" stroke="#2563eb" stroke-width="4"/>
 <polygon points="730.0,376.0 725.0,366.0 735.0,366.0" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="742.0" y="376.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">f2 = 5 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="742.0" y="376.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">f<tspan font-size="12" baseline-shift="sub">2</tspan> = 5 000 N</text>
 <line x1="160.0" y1="316.0" x2="160.0" y2="351.0" stroke="#6b7280" stroke-width="2"/>
 <polygon points="160.0,361.0 155.0,351.0 165.0,351.0" fill="#6b7280"/>
 <line x1="700.0" y1="316.0" x2="700.0" y2="351.0" stroke="#6b7280" stroke-width="2"/>

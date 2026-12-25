@@ -43,5 +43,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="359.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">plat 200 × 50 mm, épaisseur 10 mm, acier S235</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="66.0" font-size="14" fill="#dc2626" text-anchor="middle">tirets rouges : déformée amplifiée × 3 000</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="middle">u2 = u3 = 0,00934 mm ; σxx = 9,81 MPa dans les éléments 1 et 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="middle">u<tspan font-size="12" baseline-shift="sub">2</tspan> = u<tspan font-size="12" baseline-shift="sub">3</tspan> = 0,00934 mm ; σ<tspan font-size="12" baseline-shift="sub">xx</tspan> = 9,81 MPa dans les éléments 1 et 2</text>
 </svg>

@@ -31,7 +31,7 @@
 <line x1="18.0" y1="388.0" x2="18.0" y2="354.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="62.0" y="393.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">x</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="18.0" y="346.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">y</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. fonction de forme N1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. fonction de forme N<tspan font-size="12" baseline-shift="sub">1</tspan></text>
 <polygon points="520.0,330.0 808.0,279.6 613.6,114.0" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round"/>
 <line x1="592.0" y1="317.4" x2="543.4" y2="276.0" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="7 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.7" y="290.7" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">0,75</text>

@@ -44,9 +44,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="56.0" font-size="14" fill="#ea580c" text-anchor="start">nœuds 1 à 4 (orange) : déplacements imposés</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="start">u = 4·10⁻⁴ x + 2·10⁻⁴ y ; v = −1,2·10⁻⁴ y</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="112.0" font-size="14" fill="#059669" text-anchor="start">nœud 5 (vert) : libre, calculé</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="136.0" font-size="14" fill="#1f2937" text-anchor="start">u5 = 0,011 mm ; v5 = −0,003 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="136.0" font-size="14" fill="#1f2937" text-anchor="start">u<tspan font-size="12" baseline-shift="sub">5</tspan> = 0,011 mm ; v<tspan font-size="12" baseline-shift="sub">5</tspan> = −0,003 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="176.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">dans les quatre éléments :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="204.0" font-size="15" fill="#2563eb" text-anchor="start">σxx = 84 MPa ; σyy = 0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="230.0" font-size="15" fill="#2563eb" text-anchor="start">σxy = 16,15 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="204.0" font-size="15" fill="#2563eb" text-anchor="start">σ<tspan font-size="12" baseline-shift="sub">xx</tspan> = 84 MPa ; σ<tspan font-size="12" baseline-shift="sub">yy</tspan> = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="230.0" font-size="15" fill="#2563eb" text-anchor="start">σ<tspan font-size="12" baseline-shift="sub">xy</tspan> = 16,15 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="270.0" font-size="14" fill="#dc2626" text-anchor="start">tirets rouges : déformée × 400</text>
 </svg>

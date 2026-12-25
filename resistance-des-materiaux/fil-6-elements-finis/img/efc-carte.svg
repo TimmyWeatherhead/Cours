@@ -681,5 +681,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="907.0" y="95.0" font-size="13" fill="#1f2937" text-anchor="end">160</text>
 <line x1="915.0" y1="111.1" x2="947.0" y2="111.1" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="949.0" y="116.1" font-size="12" fill="#1f2937" text-anchor="start">Kirsch</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="927.0" y="60.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">σxx (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="927.0" y="60.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">xx</tspan> (MPa)</text>
 </svg>

@@ -53,9 +53,9 @@
 <line x1="110.0" y1="370.0" x2="804.0" y2="370.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <line x1="110.0" y1="370.0" x2="110.0" y2="56.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.0" y="392.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">m (échelle log.)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="50.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Kt calculé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="50.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">K<tspan font-size="12" baseline-shift="sub">t</tspan> calculé</text>
 <line x1="110.0" y1="103.3" x2="726.3" y2="103.3" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.9" y="93.3" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Kirsch : Kt = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.9" y="93.3" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Kirsch : K<tspan font-size="12" baseline-shift="sub">t</tspan> = 3</text>
 <polyline points="152.5,346.7 258.8,234.1 365.0,145.2 471.2,110.3 577.5,103.3 683.8,102.7" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="152.5" cy="346.7" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="166.5" y="352.7" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">1,54 (−48,7 %)</text>
