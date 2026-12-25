@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" width="820" height="290" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le courant fait le tour</title>
+<rect x="1" y="1" width="818" height="288" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<path d="M230,60 H590 V230 H230 Z" fill="none" stroke="#1f2937" stroke-width="3"/>
+<rect x="200.0" y="138.0" width="60.0" height="14.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<line x1="202.0" y1="138.0" x2="258.0" y2="138.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="216.0" y1="152.0" x2="244.0" y2="152.0" stroke="#1f2937" stroke-width="7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="139.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">+</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="163.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">−</text>
+<rect x="380.0" y="50.0" width="60.0" height="20.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<circle cx="380.0" cy="60.0" r="5" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<circle cx="440.0" cy="60.0" r="5" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="380.0" y1="60.0" x2="440.0" y2="60.0" stroke="#059669" stroke-width="4"/>
+<circle cx="590" cy="145" r="28" fill="#fef3c7" stroke="#ea580c" stroke-width="3"/>
+<line x1="570.2" y1="125.2" x2="609.8" y2="164.8" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="570.2" y1="164.8" x2="609.8" y2="125.2" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="285.0" y1="60.0" x2="330.0" y2="60.0" stroke="#dc2626" stroke-width="4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="300.0" y="42.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">courant</text>
+<line x1="430.0" y1="230.0" x2="370.0" y2="230.0" stroke="#dc2626" stroke-width="4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="150.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">pile</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="95.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">interrupteur fermé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="150.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">lampe</text>
+</svg>

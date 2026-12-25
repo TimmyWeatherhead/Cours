@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Écouter le fond</title>
+<rect x="1" y="1" width="818" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="10.0" y="70.0" width="800.0" height="250.0" rx="0" fill="#dbeafe" stroke="#dbeafe" stroke-width="0"/>
+<line x1="10.0" y1="70.0" x2="810.0" y2="70.0" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M10,290 H520 L535,266 H650 L668,290 H810 V330 H10 Z" fill="#d6b98c" stroke="#1f2937" stroke-width="2"/>
+<path d="M150,52 H270 L252,82 H168 Z" fill="#fed7aa" stroke="#1f2937" stroke-width="2.5"/><path d="M192,52 V30 H232 V52 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="198.0" y1="88.0" x2="198.0" y2="288.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#m2563eb)"/>
+<line x1="222.0" y1="288.0" x2="222.0" y2="88.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="184.0" y="180.0" font-size="17" fill="#2563eb" text-anchor="end" font-weight="bold">600 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="236.0" y="180.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">0,80 s</text>
+<path d="M530,52 H650 L632,82 H548 Z" fill="#fed7aa" stroke="#1f2937" stroke-width="2.5"/><path d="M572,52 V30 H612 V52 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="578.0" y1="88.0" x2="578.0" y2="264.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#m2563eb)"/>
+<line x1="602.0" y1="264.0" x2="602.0" y2="88.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="564.0" y="180.0" font-size="17" fill="#2563eb" text-anchor="end" font-weight="bold">570 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="616.0" y="180.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">0,76 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="592.0" y="314.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">épave ?</text>
+</svg>

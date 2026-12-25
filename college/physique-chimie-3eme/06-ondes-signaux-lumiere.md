@@ -6,351 +6,445 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, onde, signal, lumière, vitesse c, fréquence, longueur d'onde, spectre]
 ordre: 6
-resume: Une onde transporte de l'énergie sans déplacer de matière : le son, la houle, la lumière. La lumière est une onde électromagnétique qui se propage dans le vide à c = 3,0 × 10⁸ m/s. Toute onde périodique a une fréquence f et une longueur d'onde λ, liées par c = λ·f. Le spectre de la lumière visible va du violet (400 nm) au rouge (800 nm).
+resume: Quand vous regardez une étoile, vous voyez le passé. Quand une voiture recule, elle « écoute » le mur. Ce cours compare la lumière et le son, apprend à mesurer une distance avec un écho, explique ce qu'est une fréquence, et montre comment protéger ses oreilles.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Vient de** : [circuits électriques](05-circuits-electriques-loi-ohm.md) (ondes électromagnétiques) · **Sert à** : [signaux et codage de l'information](../technologie-3eme/07-signaux-codage-information.md), [objets communicants](../technologie-3eme/08-objets-communicants-iot.md) (Wi-Fi, Li-Fi) → ondes et signaux (1re/tle)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [mouvement et vitesse](02-mouvement-vitesse-referentiel.md), [circuits électriques](05-circuits-electriques-loi-ohm.md) · **Sert à** : [signaux et codage de l'information](../technologie-3eme/07-signaux-codage-information.md), [objets communicants](../technologie-3eme/08-objets-communicants-iot.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · des signaux pour observer et communiquer : signaux lumineux et sonores, vitesse de propagation, notion de fréquence
 
-> **Au-delà du programme** · La longueur d'onde se voit au lycée. En 3ème, on attend la vitesse de propagation, l'année-lumière et la notion de fréquence.
+> **Au-delà du programme** · La longueur d'onde se voit au lycée : elle n'est pas utilisée ici. En 3e, on attend la vitesse de propagation, l'année-lumière et la notion de fréquence.
+
+**À la fin de ce cours, vous saurez :**
+
+- comparer un signal lumineux et un signal sonore (exercice 1) ;
+- calculer une distance ou une durée de trajet (exercices 2 et 4) ;
+- lire une fréquence et dire si le son est audible (exercice 3) ;
+- utiliser l'année-lumière (exercice 5) ;
+- protéger vos oreilles et régler un détecteur (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
-## Une onde transporte de l'énergie, pas de matière
+## Une vague qui passe, l'eau qui reste
 
-Quand le robot à ventouses de la cellule signale un carton par un **buzzer**, l'air vibre : une **onde sonore** se propage. L'air ne se déplace pas jusqu'à ton oreille : ce sont les molécules d'air qui oscillent sur place et transmettent la vibration de proche en proche. Une **onde** transporte de l'énergie **sans déplacer de matière**.
+Dans un stade, les spectateurs font la « ola ». La vague fait le tour, mais chacun reste à sa place : il se lève, puis se rassoit. Un son se propage de la même façon. L'air vibre sur place, et la vibration avance.
 
-::: facile
-Une **onde** transporte de l'énergie sans déplacer de matière.
-Exemples : le son dans l'air, la houle à la surface de l'eau, la lumière.
-:::
-
-## Signal périodique : période, fréquence
-
-Un signal qui se répète identique à lui-même est **périodique**. La **période** $T$ est la durée d'un motif (en secondes, s). La **fréquence** $f$ est le nombre de motifs par seconde :
-
-$$f = \frac{1}{T}$$
-
-Unité SI : le **hertz (Hz)**. $T = 0{,}02\,s$ donne $f = 50\,Hz$ : c'est la fréquence du courant alternatif du réseau (50 Hz en Europe).
-
-![Un signal sinusoïdal : un motif dure T = 0,02 s, donc f = 1/T = 50 Hz](img/ondes-signal-periodique.svg)
-
-## Longueur d'onde et vitesse de propagation
-
-Sur une corde ou à la surface de l'eau, les « bosses » de l'onde sont séparées d'une distance appelée **longueur d'onde** $\lambda$ (en mètres). Si l'onde avance de $c$ mètres par seconde, chaque bosse met $T$ à arriver : on a $\lambda = c \times T$, donc :
-
-$$c = \lambda \times f$$
-
-## La lumière est une onde électromagnétique
-
-La **lumière** se propage dans le vide à la vitesse constante :
-
-$$c = 3{,}0 \times 10^8\,\text{m/s} = 300\,000\,\text{km/s}$$
-
-Elle ne transporte que de l'énergie (pas de matière), et n'a pas besoin de milieu matériel : elle nous vient du Soleil à travers le vide. Le **spectre visible** va du violet ($\lambda \approx 400\,nm$) au rouge ($\lambda \approx 800\,nm$) ; au-delà, il y a l'ultraviolet et l'infrarouge (invisibles).
+Une **onde** transporte ainsi de l'énergie et de l'information, sans transporter la matière d'un bout à l'autre.
 
 ::: facile
-La lumière va à c = 3,0 × 10⁸ m/s dans le vide.
-La relation générale : c = λ × f.
-Spectre visible : de 400 nm (violet) à 800 nm (rouge).
+Dans la ola, chacun reste à sa place.
+C'est la vague qui avance.
+Le son fait pareil avec l'air.
 :::
 
-```mermaid
-flowchart TB
-    S["Signal périodique<br/>période T, fréquence f = 1/T"] --> L["Longueur d'onde λ<br/>λ = c × T"]
-    L --> R["c = λ × f<br/>(toutes les ondes)"]
-    R --> LU["Lumière : c = 3,0 × 10⁸ m/s<br/>spectre 400–800 nm"]
-    R --> SO["Son dans l'air : ≈ 340 m/s"]
-```
+## Le son a besoin de matière, pas la lumière
 
-> **À retenir** : toute onde périodique vérifie $c = \lambda f$ ; dans le vide, la lumière va à $c = 3{,}0\times 10^8\,m/s$.
+| | Son | Lumière |
+|---|---|---|
+| Dans le vide | il ne passe pas | elle passe |
+| Dans l'air | environ 340 m/s | environ 300 000 km/s |
+| Dans l'eau | environ 1 500 m/s | environ 225 000 km/s |
+
+Dans l'espace, une explosion se voit, mais ne s'entend pas. La lumière est presque un million de fois plus rapide que le son dans l'air : c'est pourquoi on voit l'éclair avant d'entendre le tonnerre.
+
+::: facile
+Le son traverse l'air, l'eau et les murs.
+Dans le vide, c'est le silence.
+La lumière traverse aussi le vide.
+Elle est bien plus rapide que le son.
+:::
+
+## Grave ou aigu : la fréquence
+
+Une corde de guitare vibre des centaines de fois par seconde. Ce nombre de vibrations par seconde est la **fréquence**, en hertz (Hz). Plus elle est grande, plus le son est **aigu**.
+
+Une oreille jeune entend environ de 20 Hz à 20 000 Hz. Au-dessous, ce sont les **infrasons**. Au-dessus, les **ultrasons**, que les chiens et les chauves-souris entendent.
+
+![Une règle des fréquences : infrasons au-dessous de 20 hertz, sons audibles jusqu'à 20 000, ultrasons au-delà](img/signal-frequences.svg)
+
+**Sur le schéma.**
+
+- **Zone verte.** Ce que nous entendons.
+- **Chaque graduation.** La fréquence est multipliée par 10.
+- **Interprétation.** Le sifflet pour chien est à droite de la zone verte : il paraît muet pour nous.
+
+::: facile
+Peu de vibrations : son grave.
+Beaucoup de vibrations : son aigu.
+Le chien entend des sons trop aigus pour nous.
+:::
+
+## Fort n'est pas aigu
+
+Le **niveau sonore**, en décibels (dB), dit si un son est fort ou faible. Une contrebasse peut jouer très fort un son grave. Un moustique produit un son aigu, mais faible.
+
+Un son trop fort abîme l'oreille pour toujours. Les cellules détruites ne repoussent pas.
+
+::: facile
+Les hertz : grave ou aigu.
+Les décibels : faible ou fort.
+Un son trop fort abîme l'oreille pour toujours.
+:::
 
 # Les formules
 
-## Fréquence, longueur d'onde, vitesse
+## Distance, vitesse, durée
 
-$$f = \frac{1}{T} \qquad T = \frac{1}{f} \qquad c = \lambda \times f \qquad \lambda = \frac{c}{f}$$
+C'est la formule du [chapitre 2](02-mouvement-vitesse-referentiel.md) :
+
+$$d = v \times t$$
+
+**Avec un écho**, le signal fait l'aller **et** le retour. On divise donc par deux.
+
+## L'année-lumière
+
+Malgré son nom, c'est une **distance** : celle que la lumière parcourt en une année. Elle vaut environ 9 500 milliards de kilomètres, soit $9{,}5 \times 10^{12}$ km.
 
 **Ce que cela représente.**
 
-- **Données.** Une onde sonore dans l'air : $c_{son} \approx 340\,m/s$, fréquence $f = 440\,Hz$ (la du diapason).
-- **Méthode.** $\lambda = \dfrac{c}{f}$.
-- **Résultat.**
+- **Données.** L'étoile Proxima du Centaure est à 4,2 années-lumière.
+- **Résultat.** $4{,}2 \times 9{,}5 \times 10^{12} \approx 4 \times 10^{13}$ km.
+- **Interprétation.** Sa lumière met 4,2 ans à venir : nous la voyons telle qu'elle était il y a quatre ans.
 
-  $$\lambda = \frac{340}{440} \approx 0{,}77\,m$$
+## Fréquence et période
 
-- **Interprétation.** Les « bosses » de l'onde sonore sont espacées d'environ 77 cm : c'est la longueur d'onde du la 440.
+La **période** $T$ est la durée d'une seule vibration, en secondes. La fréquence $f$, en hertz, vaut :
 
-| Symbole | Signification | Unité SI |
-|---|---|---|
-| $T$ | période | s |
-| $f$ | fréquence | Hz = 1/s |
-| $\lambda$ | longueur d'onde | m (souvent nm pour la lumière) |
-| $c$ | vitesse de propagation (célérité) | m/s |
+$$f = \frac{1}{T}$$
 
-## Le regard du Système international
+![Un signal qui se répète : le même motif revient toutes les 2,5 millisecondes](img/signal-periode.svg)
 
-- Unités de base : **seconde (s)** et **mètre (m)** (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Le hertz est une unité dérivée : $1\,\text{Hz} = 1\,\text{s}^{-1}$.
-- Pour la lumière, $\lambda$ est souvent en **nanomètres** : $1\,nm = 10^{-9}\,m$. Convertir avant : $\lambda = 600\,nm = 6{,}0\times 10^{-7}\,m$.
+**Sur le graphique.**
 
-**Tableau d'homogénéité.**
+- **Flèche rouge.** Une période, de sommet à sommet : 2,5 ms.
+- **Calcul.** 2,5 ms = 0,0025 s, et $1 \div 0{,}0025 = 400$ Hz.
+- **Interprétation.** Le motif se répète 400 fois par seconde : c'est un son audible, proche du *la* d'un diapason (440 Hz).
 
-| Formule | Vérification |
-|---|---|
-| $f = \dfrac{1}{T}$ | $s^{-1} = Hz$ ✓ |
-| $c = \lambda \times f$ | $m \times s^{-1} = m/s$ ✓ |
-| $\lambda = \dfrac{c}{f}$ | $\dfrac{m/s}{s^{-1}} = m$ ✓ |
+::: demonstration La fréquence est l'inverse de la période
 
-**Exemple de conversion complète.** Lumière orange, $\lambda = 600\,nm = 6{,}0\times 10^{-7}\,m$ :
+**Données.** Une vibration dure $T$ secondes. Elle se répète sans s'arrêter.
 
-$$f = \frac{c}{\lambda} = \frac{3{,}0\times 10^8}{6{,}0\times 10^{-7}} = 5{,}0\times 10^{14}\,\text{Hz}$$
+**On cherche.** Le nombre $f$ de vibrations en une seconde.
+
+**Raisonnement.** Démonstration directe : les $f$ vibrations remplissent exactement une seconde.
+
+**Étape 1, additionner.** $f$ vibrations de $T$ secondes durent $f \times T$ secondes.
+
+**Étape 2, égaler.** Cette durée est de 1 seconde : $f \times T = 1$.
+
+**Étape 3, isoler.** On divise par $T$ :
+
+$$f = \frac{1}{T}$$
+
+**Conclusion.** La fréquence est en « par seconde », une unité que l'on appelle le hertz (Hz). Une période deux fois plus courte donne une fréquence deux fois plus grande.
+
+**Source.** [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : le hertz est une vibration par seconde ; la vitesse de la lumière dans le vide y est fixée.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    O["Onde périodique<br/>T, f = 1/T, λ"] --> C["c = λ × f"]
-    C --> L["Lumière : c = 3,0 × 10⁸ m/s"]
-    C --> S["Son : ≈ 340 m/s dans l'air"]
-    L --> T["Signaux et codage (techno ch. 7)<br/>Wi-Fi, objets connectés (ch. 8)"]
-    S --> M["Mesures de distance<br/>(capteurs à ultrasons)"]
+    V["Vitesse<br/>chapitre 2"] --> S["Ondes et signaux<br/>ce cours"]
+    C["Tension électrique<br/>chapitre 5"] --> S
+    S --> N["Codage de l'information<br/>technologie, chapitre 7"]
+    S --> O["Objets communicants<br/>technologie, chapitre 8"]
 ```
 
-La relation $c = \lambda f$ relie trois grandeurs mesurables : c'est un outil universel. Les [signaux et codage](../technologie-3eme/07-signaux-codage-information.md) de la technologie utilisent les ondes (Wi-Fi à 2,4 GHz, infrarouge des télécommandes) pour transmettre de l'information.
+- **Avant.** La formule de la [vitesse](02-mouvement-vitesse-referentiel.md) sert à chaque calcul. Un microphone convertit le son en [tension électrique](05-circuits-electriques-loi-ohm.md).
+- **Après.** En technologie, on transforme ces signaux en [nombres](../technologie-3eme/07-signaux-codage-information.md), puis on les envoie [par radio](../technologie-3eme/08-objets-communicants-iot.md).
 
 # Exemple travaillé
 
-**Combien de temps met la lumière du Soleil à nous parvenir ?** La distance Terre-Soleil est $d = 1{,}5\times 10^{11}\,m$. La lumière va à $c = 3{,}0\times 10^8\,m/s$.
+**La situation.** Un bateau cherche une épave. Son sonar envoie un ultrason vers le fond. L'écho revient 0,8 s plus tard. Dans l'eau, le son avance à 1 500 m/s. Quelle est la profondeur ?
 
-**Étape 1, choisir la formule.** On connaît $d$ et $c$, on cherche $t$ : $c = \dfrac{d}{t}$, donc $t = \dfrac{d}{c}$.
+**Étape 1, la distance totale.**
 
-**Étape 2, calculer.**
+$$d = 1\,500 \times 0{,}8 = 1\,200 \text{ m}$$
 
-$$t = \frac{1{,}5\times 10^{11}}{3{,}0\times 10^8} = 0{,}5\times 10^3 = 500\,s$$
+**Étape 2, penser à l'aller-retour.** Le son est descendu, **puis** remonté : $1\,200 \div 2 = 600$ m.
 
-**Étape 3, convertir.** $500\,s = 8\,min\,20\,s$.
+**Étape 3, repérer l'épave.** Plus loin, l'écho revient en 0,76 s. La profondeur est de $1\,500 \times 0{,}76 \div 2 = 570$ m. Quelque chose dépasse du fond de **30 m**.
+
+![Un bateau envoie un son vers le fond ; le son descend de 600 mètres puis remonte ; au-dessus de l'épave, il ne descend que de 570 mètres](img/signal-sonar.svg)
+
+**Sur le schéma.**
+
+- **Flèches bleues.** L'aller. **Flèches oranges.** Le retour.
+- **À droite.** L'écho revient plus tôt.
+- **Interprétation.** Un écho qui revient plus vite signale un obstacle plus proche.
 
 ```python run
-c = 3.0e8
-d = 1.5e11
-t = d / c
-print(f"t = d/c = {d:.1e}/{c:.1e} = {t:.0f} s = {int(t//60)} min {int(t%60)} s")
+for delay in (0.80, 0.80, 0.76, 0.76, 0.80):
+    depth = 1500 * delay / 2
+    note = "quelque chose dépasse" if depth < 590 else "fond"
+    print(f"{delay:.2f} s".replace(".", ","), ":", round(depth), "m,", note)
 ```
-
-![La droite d = c × t : à t = 500 s, d = 1,5 × 10¹¹ m (distance Terre-Soleil)](img/ondes-exemple-soleil.svg)
-
-**Sur le graphe.** On lit $d = 1{,}5\times 10^{11}\,m$ pour $t = 500\,s$ ; la pente de la droite est $c = 3{,}0\times 10^8\,m/s$.
-
-**Étape 4, interpréter.** On voit le Soleil avec 8 min 20 s de retard : si le Soleil « s'éteignait », on ne le saurait que 8 min 20 s plus tard.
 
 # Pièges classiques
 
-> **Piège 1** : confondre fréquence et période. $T = 0{,}02\,s$ et $f = 50\,Hz$ vont ensemble : $f = 1/T$. Dire « période 50 » ou « fréquence 0,02 » inverse tout **Détection :** la période est en secondes, la fréquence en hertz (par seconde).
+> **Piège classique** : oublier le retour.
+>
+> **Copie fautive.** « $1\,500 \times 0{,}8 = 1\,200$ m de profondeur. »
+>
+> **Diagnostic.** Le son a fait deux fois le chemin.
+>
+> **Correction.** On divise par deux : **600 m**.
 
-> **Piège 2** : oublier de convertir les nm. Avec $\lambda = 600\,nm$ et $c = 3\times 10^8\,m/s$, écrire $f = \frac{3\times 10^8}{600}$ donne un nombre faux de 9 ordres de grandeur : convertir $\lambda = 6\times 10^{-7}\,m$ d'abord **Détection :** nm → m avant le calcul.
+> **Piège n°2** : prendre l'année-lumière pour une durée.
+>
+> **Copie fautive.** « Cette étoile a 100 années-lumière. »
+>
+> **Diagnostic.** C'est un nombre de kilomètres, écrit autrement.
+>
+> **Correction.** « Elle est **à** 100 années-lumière. »
 
-> **Piège 3** : croire que la lumière a besoin d'air. La lumière traverse le vide (Soleil → Terre) ; c'est le **son** qui a besoin d'un milieu matériel **Détection :** dans le vide, on voit mais on n'entend pas.
+> **Piège n°3** : mélanger km/s et m/s.
+>
+> **Copie fautive.** « La lumière avance à 300 000 m/s. »
+>
+> **Diagnostic.** 300 000 est en **kilomètres** par seconde.
+>
+> **Correction.** 300 000 km/s = 300 000 000 m/s, soit $3 \times 10^8$ m/s.
 
-> **Piège 4** : confondre vitesse du son et de la lumière. L'éclair arrive avant le tonnerre : la lumière est environ un million de fois plus rapide que le son dans l'air **Détection :** compter les secondes entre éclair et tonnerre : 3 s ≈ 1 km.
+> **Piège n°4** : confondre fort et aigu.
+>
+> **Copie fautive.** « Ce son a plus de hertz, il est donc plus fort. »
+>
+> **Diagnostic.** Les hertz comptent les vibrations.
+>
+> **Correction.** Hertz : grave ou aigu. Décibels : faible ou fort.
 
-> **Piège 5** : penser que « onde » = « danger ». Une onde transporte de l'énergie, mais l'énergie peut être faible (ondes radio) ou concentrée (ultraviolets) **Détection :** la fréquence dit la « couleur » de l'onde, donc son énergie par photon (approfondissement en terminale).
+> **Piège n°5** : laisser la période en millisecondes.
+>
+> **Copie fautive.** « $f = 1 \div 2{,}5 = 0{,}4$ Hz. »
+>
+> **Diagnostic.** 2,5 est en millisecondes. Et un son de 0,4 Hz serait inaudible.
+>
+> **Correction.** $1 \div 0{,}0025 = 400$ Hz.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Fréquence et période (×1)
+## Exercice 1 — Lumière ou son ?
 
-1. Un signal a une période $T = 0{,}5\,s$. Calculer sa fréquence.
-2. Un signal a une fréquence $f = 100\,Hz$. Calculer sa période.
+**Difficulté : 1/5**
+
+**Énoncé.** Pour chaque exemple, dites si le signal est lumineux ou sonore. Passerait-il dans le vide ?
+
+1. le clignotant d'une voiture ;
+2. une sirène de pompiers ;
+3. la télécommande d'un téléviseur, qui émet une lumière invisible ;
+4. le sonar d'un dauphin.
 
 **Solution**
 
-1. $f = \dfrac{1}{T} = \dfrac{1}{0{,}5} = 2\,Hz$.
-2. $T = \dfrac{1}{f} = \dfrac{1}{100} = 0{,}01\,s = 10\,ms$.
+1. **Lumineux.** Oui.
+2. **Sonore.** Non.
+3. **Lumineux** : c'est de l'infrarouge. Oui.
+4. **Sonore** : ce sont surtout des ultrasons. Non.
 
-::: demonstration
+## Exercice 2 — La lumière du Soleil
 
-**Données.** $T$ en s ou $f$ en Hz.
+**Difficulté : 2/5**
 
-**On cherche.** L'autre grandeur.
+**Énoncé.** Le Soleil est à environ 150 000 000 km. La lumière avance à 300 000 km/s.
 
-**Raisonnement.** Par définition, la fréquence est le nombre de périodes par seconde :
+1. Combien de temps sa lumière met-elle à venir ?
+2. La Lune est à 384 000 km. Même question.
+3. Si le son pouvait voyager dans l'espace à 340 m/s, soit 0,34 km/s, combien d'années mettrait-il depuis le Soleil ? Une année compte environ 31 500 000 secondes.
 
-$$f = \frac{1}{T} \qquad T = \frac{1}{f}$$
+**Solution**
 
-**Conclusion.** $f$ et $T$ sont inverses l'une de l'autre ✓ ($s^{-1}$ et $s$).
+1. $150\,000\,000 \div 300\,000 = 500$ s, soit **8 minutes 20 secondes**.
+2. $384\,000 \div 300\,000 = 1{,}28$ s.
+3. $150\,000\,000 \div 0{,}34 \approx 441\,000\,000$ s, soit environ **14 ans**.
 
-:::
+## Exercice 3 — Grave, aigu, inaudible
 
-```python run
-print("T = 0,5 s -> f =", 1/0.5, "Hz")
-print("f = 100 Hz -> T =", 1/100, "s =", 1/100*1000, "ms")
-```
+**Difficulté : 2/5**
 
-## Exercice 2 — Longueur d'onde du la 440 (×2)
+**Énoncé.** Voici la période de quatre signaux :
 
-Le la du diapason a une fréquence $f = 440\,Hz$. Dans l'air, le son se propage à $c \approx 340\,m/s$. Calculer sa longueur d'onde.
+- A : 10 ms ; B : 1 ms ; C : 0,025 ms ; D : 100 ms.
 
-**Solution.**
+1. Calculez leurs fréquences.
+2. Lesquels un collégien entend-il ?
+3. Lequel est le plus grave, parmi ceux que l'on entend ?
 
-$$\lambda = \frac{c}{f} = \frac{340}{440} \approx 0{,}773\,m \approx 77\,cm$$
+**Solution**
 
-Vérification : $c = \lambda f = 0{,}773 \times 440 \approx 340\,m/s$ ✓.
+1. A : $1 \div 0{,}01 = 100$ Hz. B : $1 \div 0{,}001 = 1\,000$ Hz. C : $1 \div 0{,}000025 = 40\,000$ Hz. D : $1 \div 0{,}1 = 10$ Hz.
+2. **A et B.** C est un ultrason, D un infrason.
+3. **A**, avec 100 Hz.
 
-::: demonstration
+## Exercice 4 — Le cri dans la montagne
 
-**Données.** $c$ en m/s, $f$ en Hz.
+**Difficulté : 3/5**
 
-**On cherche.** $\lambda$.
+**Énoncé.** Yanis crie face à une falaise. Il entend l'écho 1,5 s plus tard. Le son avance à 340 m/s.
 
-**Raisonnement.** De $c = \lambda f$, on divise par $f \neq 0$ :
+1. À quelle distance est la falaise ?
+2. Il avance de 85 m vers la falaise et crie encore. Au bout de combien de temps entend-il l'écho ?
+3. L'oreille ne distingue pas l'écho s'il arrive moins de 0,1 s après le cri. À quelle distance faut-il être au minimum ?
 
-$$\lambda = \frac{c}{f}$$
+**Solution**
 
-**Conclusion.** $\lambda = \dfrac{c}{f}$, homogène : $\dfrac{m/s}{1/s} = m$ ✓.
+1. $340 \times 1{,}5 \div 2 = 255$ m.
+2. Il est à $255 - 85 = 170$ m. L'aller-retour fait 340 m : **1 seconde**.
+3. $340 \times 0{,}1 \div 2 = 17$ m. Dans une petite pièce, on n'entend donc pas d'écho séparé.
 
-:::
+## Exercice 5 — Aller voir une étoile
 
-```python run
-c, f = 340, 440
-lam = c / f
-print(f"λ = {c}/{f} = {lam:.3f} m = {lam*100:.0f} cm ; vérif c = λf = {lam*f:.1f} m/s")
-```
+**Difficulté : 3/5**
 
-![Une onde sinusoïdale de fréquence 440 Hz : les crêtes sont espacées de λ ≈ 0,77 m](img/ondes-ex2-la440.svg)
+**Énoncé.**
 
-**Sur le graphe.** On mesure la distance entre deux crêtes : c'est $\lambda \approx 0{,}77\,m$, retrouvée par le calcul.
+1. Une année compte 365 jours de 24 heures. Combien cela fait-il de secondes ?
+2. Retrouvez la valeur d'une année-lumière en kilomètres.
+3. Une sonde spatiale avance à 17 km/s. Combien d'années mettrait-elle pour atteindre Proxima, à $4 \times 10^{13}$ km ?
+4. On observe une étoile à 2 000 années-lumière. Peut-elle ne plus exister ?
 
-## Exercice 3 — Fréquence d'une lumière (×3)
+**Solution**
 
-Une lumière rouge a une longueur d'onde $\lambda = 700\,nm$ dans le vide. Calculer sa fréquence (rappel : $c = 3{,}0\times 10^8\,m/s$).
+1. $365 \times 24 \times 3\,600 = 31\,536\,000$ s.
+2. $300\,000 \times 31\,536\,000 \approx 9{,}46 \times 10^{12}$ km.
+3. $4 \times 10^{13} \div 17 \approx 2{,}35 \times 10^{12}$ s. On divise par 31 536 000 : environ **75 000 ans**.
+4. **Oui**, c'est possible : nous voyons la lumière partie il y a 2 000 ans.
 
-**Solution.** Convertir d'abord : $\lambda = 700\,nm = 7{,}0\times 10^{-7}\,m$.
+## Exercice 6 — Protéger ses oreilles
 
-$$f = \frac{c}{\lambda} = \frac{3{,}0\times 10^8}{7{,}0\times 10^{-7}} = \frac{3{,}0}{7{,}0}\times 10^{15} \approx 4{,}3\times 10^{14}\,\text{Hz}$$
+**Difficulté : 4/5**
 
-::: demonstration
+**Énoncé.** On admet cette règle : écouter 80 dB pendant 8 heures par jour est la limite sans danger. Chaque fois que l'on ajoute 3 dB, il faut diviser la durée par deux.
 
-**Données.** $c$ en m/s, $\lambda$ en m (après conversion des nm).
+1. Quelle durée est permise à 83 dB ? à 86 dB ?
+2. Combien de fois a-t-on ajouté 3 dB entre 80 et 101 dB ?
+3. Quelle durée est permise à 101 dB, le niveau d'un concert ?
+4. Des bouchons d'oreilles retirent 21 dB. Que devient la durée permise au même concert ?
+5. Donnez deux autres façons de se protéger.
 
-**On cherche.** $f$.
+**Solution**
 
-**Raisonnement.** De $c = \lambda f$, on divise par $\lambda \neq 0$ :
-
-$$f = \frac{c}{\lambda}$$
-
-**Conclusion.** $f = \dfrac{c}{\lambda}$, homogène : $\dfrac{m/s}{m} = s^{-1} = Hz$ ✓.
-
-:::
-
-```python run
-c = 3.0e8
-lam_nm = 700
-lam = lam_nm * 1e-9
-f = c / lam
-print(f"λ = {lam_nm} nm = {lam:.1e} m ; f = c/λ = {f:.2e} Hz = {f/1e14:.2f} × 10¹⁴ Hz")
-```
-
-## Exercice 4 — Distance d'un orage (×4, exercice pivot : mesure par capteur)
-
-On voit l'éclair à $t = 0$ et on entend le tonnerre à $t = 6\,s$. Le son va à $340\,m/s$ et la lumière à $3{,}0\times 10^8\,m/s$. Estimer la distance de l'orage. (La cellule de palettisation utilise des capteurs à ultrasons qui mesurent des distances exactement sur ce principe : [chaîne d'information](../technologie-3eme/03-chaine-information.md).)
-
-**Solution.** La lumière arrive quasiment instantanément ($t_{lum} = \frac{d}{3\times 10^8} \approx 0$). Le son met $t = 6\,s$ :
-
-$$d = c_{son} \times t = 340 \times 6 = 2040\,m \approx 2\,km$$
-
-Règle pratique : 3 s ≈ 1 km.
-
-::: demonstration
-
-**Données.** $c_{son}$, $t$ mesuré ; $c_{lum} \gg c_{son}$.
-
-**On cherche.** $d$.
-
-**Raisonnement.** $d = c_{lum}\,t_{lum} = c_{son}\,t_{son}$. Comme $c_{lum} \gg c_{son}$, on a $t_{lum} \ll t_{son}$ et $t \approx t_{son}$, donc :
-
-$$d \approx c_{son} \times t$$
-
-**Conclusion.** $d = c_{son}\,t$ (approximation excellente ici) ✓ (m = m/s × s).
-
-:::
+1. À 83 dB : 4 h. À 86 dB : 2 h.
+2. $(101 - 80) \div 3 = 7$ fois.
+3. 8 h font 480 minutes, que l'on divise 7 fois par 2 : $480 \div 128 = 3{,}75$ min. Moins de **4 minutes** !
+4. $101 - 21 = 80$ dB : **8 heures**.
+5. S'éloigner des enceintes, et faire des pauses au calme.
 
 ```python run
-c_son, c_lum, t = 340, 3.0e8, 6
-d_son = c_son * t
-d_lum = c_lum * t
-print(f"d (son) = {d_son} m ; d (lumière) = {d_lum:.3e} m -> écart négligeable")
-print(f"distance estimée : {d_son/1000:.2f} km (règle : 3 s ≈ 1 km)")
+minutes = 8 * 60
+for level in range(80, 105, 3):
+    text = f"{level} dB : {minutes:.1f} minutes"
+    print(text.replace(".", ","))
+    minutes = minutes / 2
 ```
 
-![Un éclair à t = 0 (lumière, quasi instantanée) et le tonnerre à t = 6 s (son) : d = 340 × 6 = 2040 m](img/ondes-ex4-orage.svg)
+## Exercice 7 — Le radar de recul (exercice pivot : détection d'obstacle)
 
-**Sur le graphe.** La droite « son » (pente 340 m/s) atteint 2040 m à t = 6 s ; la droite « lumière » est verticale (pente énorme) : l'écart temporel vient de la lenteur du son.
+**Difficulté : 5/5**
 
-## Exercice 5 — c = λ·f en lettres, spectre visible (×5, synthèse)
+**Rappel.** Un capteur ne mesure pas une distance : il mesure une durée, puis un programme calcule. Voir [la chaîne d'information](../technologie-3eme/03-chaine-information.md).
 
-1. Démontrer, à partir de $\lambda = c\,T$ et $f = 1/T$, que $c = \lambda f$.
-2. Le spectre visible va de $\lambda_{violet} = 400\,nm$ à $\lambda_{rouge} = 800\,nm$. Calculer les fréquences correspondantes (valeurs approchées, en Hz).
-3. Une onde radio Wi-Fi de la cellule a $f = 2{,}4\,GHz = 2{,}4\times 10^9\,Hz$. Calculer sa longueur d'onde.
+**Énoncé.** Une voiture recule à 1 m/s. Un capteur envoie des ultrasons de 40 000 Hz et attend l'écho. Le programme utilise 340 m/s.
 
-**Solution.**
+1. L'écho revient en 5 ms. À quelle distance est le mur ?
+2. L'alarme doit sonner en continu à 30 cm. À quelle durée d'écho cela correspond-il ?
+3. Le capteur doit voir jusqu'à 5 m. Combien de temps doit-il attendre avant d'envoyer le son suivant ? Combien de mesures par seconde, au plus ?
+4. De combien la voiture recule-t-elle entre deux mesures ? Est-ce gênant ?
+5. En hiver, à −10 °C, le son avance à environ 325 m/s. Le programme affiche 1 m. Quelle est la vraie distance ? L'erreur est-elle dangereuse ?
 
-1. $\lambda = c\,T = c \times \dfrac{1}{f}$, donc $c = \lambda f$.
-2. $f_{violet} = \dfrac{3{,}0\times 10^8}{4{,}0\times 10^{-7}} = 7{,}5\times 10^{14}\,Hz$ ; $f_{rouge} = \dfrac{3{,}0\times 10^8}{8{,}0\times 10^{-7}} = 3{,}75\times 10^{14}\,Hz \approx 3{,}8\times 10^{14}\,Hz$. Le rouge a la plus petite fréquence du visible.
-3. $\lambda = \dfrac{c}{f} = \dfrac{3{,}0\times 10^8}{2{,}4\times 10^9} = 0{,}125\,m = 12{,}5\,cm$.
+**Solution**
 
-::: demonstration
+1. $340 \times 0{,}005 \div 2 = 0{,}85$ m.
 
-**Théorème.** Pour toute onde périodique de célérité $c$, période $T$, fréquence $f$ et longueur d'onde $\lambda$ :
+2. L'aller-retour fait 0,6 m : $0{,}6 \div 340 \approx 0{,}00176$ s, soit **1,8 ms**.
 
-$$c = \lambda \times f$$
+3. L'aller-retour fait 10 m : $10 \div 340 \approx 0{,}029$ s, soit **29 ms**. On peut faire au plus $1 \div 0{,}029 \approx 34$ mesures par seconde.
 
-**Démonstration.** La longueur d'onde est la distance parcourue pendant une période : $\lambda = c \times T$. Or $T = \dfrac{1}{f}$, donc :
+4. $1 \times 0{,}029 \approx 0{,}03$ m, soit 3 cm. C'est petit devant 30 cm : **ce n'est pas gênant**.
 
-$$\lambda = c \times \frac{1}{f} \Rightarrow c = \lambda \times f$$
+5. Le programme croit que l'aller-retour a duré $2 \div 340 \approx 0{,}00588$ s. En réalité, le son a parcouru $325 \times 0{,}00588 \approx 1{,}91$ m. La vraie distance est d'environ **96 cm** : le mur est 4 cm plus **près** qu'affiché. À 30 cm, l'erreur n'est plus que de 1 cm environ. Ce n'est pas dangereux, mais on garde une marge.
 
-**Interprétation** : à célérité fixée, $\lambda$ et $f$ varient en sens inverse — les grandes longueurs d'onde (radio) ont de petites fréquences. **Analyse d'unités** : $m \times s^{-1} = m/s$ ✓.
+![Une voiture recule vers un mur ; le son part du pare-chocs, touche le mur et revient ; la zone d'alarme fait 30 centimètres](img/signal-recul.svg)
 
-:::
+**Sur le schéma.**
+
+- **Flèche bleue.** L'ultrason part. **Flèche orange.** L'écho revient.
+- **Zone rouge.** Les 30 derniers centimètres.
+- **Interprétation.** La voiture n'a jamais mesuré une distance : elle a chronométré un écho.
 
 ```python run
-c = 3.0e8
-for lam_nm, nom in [(400, "violet"), (800, "rouge")]:
-    f = c / (lam_nm * 1e-9)
-    print(f"{nom} {lam_nm} nm : f = {f:.2e} Hz")
-lam_wifi = c / 2.4e9
-print(f"Wi-Fi 2,4 GHz : λ = {lam_wifi} m = {lam_wifi*100:.1f} cm")
+def displayed(true_distance, sound_speed):
+    delay = 2 * true_distance / sound_speed
+    return 340 * delay / 2
+
+
+for speed, season in ((325, "hiver"), (340, "printemps"), (352, "été")):
+    shown = displayed(0.30, speed) * 100
+    print(season, ": mur à 30 cm, affiché", f"{shown:.1f} cm".replace(".", ","))
 ```
+
+**La leçon.** Un même principe, l'écho, sert au dauphin, au bateau, à la voiture et à l'échographie. On chronomètre, on multiplie par la vitesse, on divise par deux.
 
 # Ce qu'il faut retenir
 
-- Une **onde** transporte de l'énergie sans déplacer de matière (son, houle, lumière).
-- Signal périodique : **période** $T$ (s), **fréquence** :
-  - $\boldsymbol{f = \dfrac{1}{T}}$ (Hz)
-- **Longueur d'onde** $\lambda$ (m) et célérité $c$ :
-  - $\boldsymbol{c = \lambda \times f}$, $\boldsymbol{\lambda = \dfrac{c}{f}}$
-- Lumière dans le vide : $\boldsymbol{c = 3{,}0 \times 10^8\,m/s}$ ; spectre visible 400 nm (violet) – 800 nm (rouge).
-- Son dans l'air : ≈ 340 m/s. $1\,nm = 10^{-9}\,m$ : convertir avant.
-- Image mentale : des vagues qui avancent, espacées de λ, à la vitesse c.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Pourquoi n'entend-on rien dans l'espace ?
+2. Un signal a une période de 0,02 s. Quelle est sa fréquence ?
+3. L'écho d'un sonar revient en 0,2 s, à 1 500 m/s. Quelle est la profondeur ?
+4. Une année-lumière est-elle une durée ou une distance ?
+5. Cette question vient du chapitre 5. Une résistance de 50 Ω reçoit 10 V. Quelle intensité la traverse ?
+
+**Solution**
+
+1. **Le son a besoin de matière**, et l'espace est presque vide. À revoir : [Le son a besoin de matière](#le-son-a-besoin-de-matiere-pas-la-lumiere).
+2. **50 Hz**, car $1 \div 0{,}02 = 50$. À revoir : [Fréquence et période](#frequence-et-periode).
+3. **150 m**, car $1\,500 \times 0{,}2 \div 2 = 150$. À revoir : [Distance, vitesse, durée](#distance-vitesse-duree).
+4. **Une distance.** À revoir : [L'année-lumière](#l-annee-lumiere).
+5. **0,2 A**, car $10 \div 50 = 0{,}2$. À revoir : [circuits électriques](05-circuits-electriques-loi-ohm.md).
+
+## L'essentiel
+
+- Une onde transporte de l'énergie et de l'information, sans transporter de matière.
+- Le son a besoin de matière. La lumière traverse aussi le vide, à environ 300 000 km/s.
+- Avec un écho, on divise la distance par deux.
+- La fréquence compte les vibrations par seconde :
+  - $\boldsymbol{f = \dfrac{1}{T}}$
+- Hertz pour grave ou aigu, décibels pour faible ou fort.
+- Image mentale : la ola dans un stade. La vague fait le tour, personne ne quitte sa place.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Fréquence depuis la période | $f = \frac{1}{T}$ | Exercice 1 |
-| Longueur d'onde d'un son | $\lambda = \frac{c_{son}}{f}$ | Exercice 2 |
-| Fréquence d'une lumière | $f = \frac{c}{\lambda}$ (λ en m !) | Exercice 3 |
-| Distance d'un orage | $d = 340 \times t$ (3 s ≈ 1 km) | Exercice 4 |
-| Longueur d'onde radio | $\lambda = \frac{c}{f}$ | Exercice 5 |
+| Trouver une durée de trajet | distance ÷ vitesse, mêmes unités | Exercice 2 |
+| Calculer une fréquence | 1 ÷ période en secondes | Exercice 3 |
+| Mesurer avec un écho | vitesse × durée ÷ 2 | Exercice 4 |
+| Convertir une année-lumière | $9{,}5 \times 10^{12}$ km | Exercice 5 |
+| Trouver une durée d'écoute | ÷ 2 tous les 3 dB | Exercice 6 |
+| Régler un détecteur | durée d'attente, puis mesures par seconde | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [YouTube — ondes, fréquence, longueur d'onde, 3e](https://www.youtube.com/results?search_query=onde+fr%C3%A9quence+longueur+d%27onde+3%C3%A8me+cours)
-- [YouTube — vitesse de la lumière, spectre visible](https://www.youtube.com/results?search_query=vitesse+lumi%C3%A8re+spectre+visible+3%C3%A8me)
-- [Signaux et codage de l'information (technologie 3e, ch. 7)](../technologie-3eme/07-signaux-codage-information.md)
+## Sources du cours
+
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : hertz, seconde et vitesse de la lumière.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4) : des signaux pour observer et communiquer.
+
+## Vidéos et liens
+
+- [Vidéo — Physique Efficace : signaux lumineux et sonores](https://youtu.be/0PeZOJembLY)
+- [Vidéo — Paul Olivier : qu'est-ce qu'un son ?](https://youtu.be/Oj5ijPR8uCI)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
