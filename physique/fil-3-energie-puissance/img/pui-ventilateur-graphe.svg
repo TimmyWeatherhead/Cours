@@ -57,5 +57,5 @@
 <line x1="364.0" y1="340.0" x2="364.0" y2="224.3" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="364.0" y="374.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">n ≈ 2,54</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : quand le surcoût est-il remboursé ?</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">S(n) = 567 × (1,05ⁿ − 1) / 0,05 ; S(n) ≥ 1500 ⟺ n ≥ ln 1,132 / ln 1,05 ≈ 2,54</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">S(n) = 567,4 × (1,05ⁿ − 1) / 0,05 ; S(n) ≥ 1500 dès que n ≥ ln 1,132 / ln 1,05 ≈ 2,54</text>
 </svg>

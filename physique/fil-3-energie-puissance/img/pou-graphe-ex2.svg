@@ -23,6 +23,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="331.85033936620925" y="298.04743986657036" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">brin tendu : T₁ ≈ 431 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="86.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">menée : Ø 200 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150" y="304.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">C₁ ≈ 9,88 N·m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="372" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T₁ − T₂ ≈ 247 N ; T₁ / T₂ ≈ exp(0,3 × 2,840) ≈ 2,345</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="372" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T₁ − T₂ ≈ 247 N ; T₁ / T₂ ≈ exp(0,3 θ) ≈ 2,345</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="398" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">broche : 580 tr/min, 1 440 W, C₂ ≈ 23,7 N·m</text>
 </svg>

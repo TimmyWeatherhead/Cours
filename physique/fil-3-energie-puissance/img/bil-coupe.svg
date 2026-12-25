@@ -5,7 +5,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Vue de face</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="36" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Vue de dessus</text>
 <rect x="40" y="200" width="380" height="120" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
-<rect x="230" y="200" width="190" height="26" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<rect x="40" y="200" width="110" height="26" fill="#f9fafb" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="95" y="218" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">déjà usiné</text>
+<rect x="220" y="200" width="200" height="26" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325" y="218" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">matière à enlever</text>
 <rect x="150" y="90" width="70" height="136" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="160" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">fraise</text>
@@ -17,12 +19,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="218" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">ap</text>
 <rect x="480" y="110" width="380" height="200" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
-<rect x="670" y="110" width="190" height="90" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
-<circle cx="625" cy="155" r="45" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
-<line x1="680.0" y1="155.0" x2="760.0" y2="155.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="143" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">vf</text>
-<line x1="868.0" y1="110.0" x2="868.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="868.0" y="147.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="876" y="160" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">ae</text>
+<rect x="480" y="220" width="145" height="90" fill="#f9fafb" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530" y="269" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">déjà usiné</text>
+<rect x="625" y="220" width="235" height="90" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<circle cx="625" cy="265" r="45" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="680.0" y1="265.0" x2="760.0" y2="265.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720" y="253" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">vf</text>
+<line x1="868.0" y1="220.0" x2="868.0" y2="310.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="868.0" y="257.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="876" y="270" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">ae</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="370" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Volume enlevé par minute : Q = ap × ae × vf (mm³/min)</text>
 </svg>

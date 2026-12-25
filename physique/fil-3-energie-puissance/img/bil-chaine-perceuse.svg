@@ -25,6 +25,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="282.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">pertes ≈ 0,471 kW</text>
 <line x1="550.0" y1="190.0" x2="550.0" y2="260.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="282.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">pertes ≈ 0,267 kW</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="90.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">on part de l&#x27;outil : 2,4 / 0,90 ≈ 2,667 ; 2,667 / 0,85 ≈ 3,137</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="90.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">on part de l&#x27;outil : 2,4 / 0,90 ≈ 2,667 ; 2,4 / 0,765 ≈ 3,137</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="322.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">rendement global : 0,90 × 0,85 = 0,765 ; moteur choisi : 3 kW</text>
 </svg>
