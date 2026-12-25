@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le même rayon pour les deux</title>
+<rect x="1" y="1" width="818" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<polygon points="90.0,270.0 684.0,270.0 684.0,40.5" fill="#fef9c3" stroke="#ca8a04" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="90.0,270.0 156.0,270.0 156.0,244.5" fill="#fed7aa" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="679.0" y="166.7" width="10.0" height="103.3" rx="0" fill="#a16207" stroke="#713f12" stroke-width="1.5"/>
+<ellipse cx="684" cy="113.9" rx="46" ry="73.4" fill="#86efac" fill-opacity="0.85" stroke="#059669" stroke-width="2"/>
+<line x1="684.0" y1="40.5" x2="684.0" y2="270.0" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="738.0" y="132.3" font-size="21" fill="#059669" text-anchor="start" font-weight="bold">x = ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="276.0" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="156.0" y="234.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">1,50 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="123.0" y="294.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">2 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="294.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">16 m</text>
+<line x1="90.0" y1="312.0" x2="684.0" y2="312.0" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="387.0" y="336.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">ombre de l&#x27;arbre : 18 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="337.5" y="133.2" font-size="16" fill="#374151" text-anchor="end" font-weight="bold">rayon du Soleil</text>
+</svg>

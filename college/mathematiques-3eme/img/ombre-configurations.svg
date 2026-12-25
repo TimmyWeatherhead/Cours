@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Emboîtés ou en papillon</title>
+<rect x="1" y="1" width="818" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<polygon points="190.0,30.0 70.0,260.0 370.0,260.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="190.0,30.0 130.0,145.0 280.0,145.0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="202.0" y="38.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="149.0" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="149.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="276.0" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.0" y="276.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">E</text>
+<polygon points="600.0,120.0 500.0,262.0 740.0,262.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="600.0,120.0 660.0,34.8 516.0,34.8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="616.0" y="126.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="668.0" y="38.8" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="38.8" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="276.0" font-size="19" fill="#1f2937" text-anchor="end" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="748.0" y="276.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="300.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">(BC) parallèle à (DE)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="300.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">(BC) parallèle à (DE)</text>
+</svg>

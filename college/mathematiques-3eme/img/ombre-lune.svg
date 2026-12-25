@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La même taille apparente</title>
+<rect x="1" y="1" width="818" height="268" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<circle cx="70.0" cy="130.0" r="9" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="166.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">œil</text>
+<line x1="78.0" y1="129.0" x2="640.0" y2="33.1" stroke="#059669" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="78.0" y1="131.0" x2="640.0" y2="226.9" stroke="#059669" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="210.0" y1="106.2" x2="210.0" y2="153.8" stroke="#ea580c" stroke-width="9"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="196.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">pièce</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="216.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">2,3 cm</text>
+<circle cx="640" cy="130" r="96.9" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="640.0" y="137.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">Lune</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="135.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">2,55 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="136.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">384 000 km</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="256.0" font-size="15" fill="#1f2937" text-anchor="middle">dessin sans échelle</text>
+</svg>
