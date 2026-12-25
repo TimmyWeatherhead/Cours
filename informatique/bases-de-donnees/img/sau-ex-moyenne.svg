@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 320" width="740" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La moyenne ne décrit personne</title>
+<rect x="1" y="1" width="738" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="70.0" y1="220.0" x2="720.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="80.0" y1="214.0" x2="80.0" y2="226.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle">10 ms</text>
+<line x1="320.0" y1="214.0" x2="320.0" y2="226.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle">100 ms</text>
+<line x1="560.0" y1="214.0" x2="560.0" y2="226.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle">1 s</text>
+<rect x="126.2" y="60.0" width="52.0" height="160.0" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.2" y="92.0" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">95 réponses</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.2" y="115.0" font-size="16" fill="#059669" text-anchor="start">à 20 ms</text>
+<rect x="606.2" y="211.0" width="52.0" height="9.0" rx="2" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="658.2" y="170.0" font-size="17" fill="#dc2626" text-anchor="end" font-weight="bold">5 réponses</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="658.2" y="192.0" font-size="16" fill="#dc2626" text-anchor="end">à 2 000 ms</text>
+<line x1="338.1" y1="140.0" x2="338.1" y2="220.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="338.1" y="130.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">moyenne : 119 ms</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="292.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">aucune requête ne dure 119 ms</text>
+</svg>

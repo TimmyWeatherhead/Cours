@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Loi de Little</title>
+<rect x="1" y="1" width="738" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="230.0" y="80.0" width="280.0" height="120.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="66.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">dans la base</text>
+<circle cx="262.0" cy="118.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="316.0" cy="118.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="370.0" cy="118.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="424.0" cy="118.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="478.0" cy="118.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="262.0" cy="162.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="316.0" cy="162.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="370.0" cy="162.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="424.0" cy="162.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="478.0" cy="162.0" r="11" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="60.0" y1="140.0" x2="226.0" y2="140.0" stroke="#1f2937" stroke-width="3" marker-end="url(#m1f2937)"/>
+<line x1="513.0" y1="140.0" x2="690.0" y2="140.0" stroke="#1f2937" stroke-width="3" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="122.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">400 par seconde</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="168.0" font-size="15.5" fill="#1f2937" text-anchor="middle">arrivées</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="602.0" y="122.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">400 par seconde</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="602.0" y="168.0" font-size="15.5" fill="#1f2937" text-anchor="middle">réponses</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="228.0" font-size="16" fill="#1f2937" text-anchor="middle">chacune reste 0,025 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="266.0" font-size="17.5" fill="#ea580c" text-anchor="middle" font-weight="bold">400 × 0,025 = 10 requêtes présentes en moyenne</text>
+</svg>

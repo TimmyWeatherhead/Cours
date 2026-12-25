@@ -381,6 +381,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Mesures en continu](informatique/bases-de-donnees/mesures-en-continu.md)
 - cours : [Recherche par le sens](informatique/bases-de-donnees/recherche-par-le-sens.md)
 - cours : [Données justes et vie privée](informatique/bases-de-donnees/qualite-donnees-vie-privee.md)
+- cours : [Sauvegarder et dimensionner](informatique/bases-de-donnees/sauvegarder-dimensionner.md)
 
 ## Fonction : Développement avec l'IA
 
