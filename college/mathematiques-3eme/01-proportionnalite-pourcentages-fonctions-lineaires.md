@@ -6,782 +6,439 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, proportionnalité, pourcentages, fonction linéaire, grandeurs SI, vitesse de coupe]
 ordre: 1
-resume: Deux grandeurs sont proportionnelles quand l'une se calcule à partir de l'autre par une seule multiplication : le coefficient k. Ce coefficient porte les unités du SI, comme la masse volumique en kg/m³ ou la vitesse en m/s. Le pourcentage est le cas k en centièmes, et la fonction linéaire x → kx en est la version générale, prête pour le lycée.
+resume: Un paquet de céréales garde presque le même prix, mais il pèse un peu moins lourd qu'avant. De combien a-t-il vraiment augmenté ? Une remise de 20 % vaut-elle mieux que 20 % de produit gratuit ? Une seule idée suffit pour répondre. On cherche le nombre par lequel il faut multiplier.
 ---
 
-> **Fil rouge 1 (linéarité & proportionnalité)** · **Point de départ du fil** · **Sert à** : [fonctions affines](07-fonctions-affines.md) (chapitre 7) → [équations : remonter une formule](06-equations-calcul-litteral.md) (chapitre 6, fil 5) → fonctions de référence (2de) → dérivation (1re)
+> **Fil rouge 1 (proportionnalité)** · **Point de départ du fil** · **Sert à** : [équations et calcul littéral](06-equations-calcul-litteral.md), [fonctions affines](07-fonctions-affines.md), [théorème de Thalès](10-theoreme-de-thales.md)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · propriétés de proportionnalité, pourcentages, grandeurs quotient du SI, fonction linéaire et représentation graphique
 
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître une situation de proportionnalité (exercice 1) ;
+- calculer une valeur manquante ou une vitesse (exercices 2 et 5) ;
+- appliquer et retrouver un pourcentage (exercice 3) ;
+- utiliser une fonction linéaire (exercice 4) ;
+- déjouer une étiquette trompeuse ou une échelle (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Le coefficient $k$ porte les unités
+## Toujours le même multiplicateur
 
-Deux grandeurs sont **proportionnelles** quand on passe de l'une à l'autre en multipliant toujours par un même nombre, le **coefficient de proportionnalité**. À l'atelier, la masse d'une barre d'acier se calcule à partir de son volume :
+Des pommes coûtent 3 € le kilogramme. Pour trouver le prix, on multiplie la masse par 3, quelle que soit la quantité. Le prix est **proportionnel** à la masse, et 3 est le **coefficient de proportionnalité**.
 
-$$m = \rho \times V$$
-
-($m$ en kg, $V$ en m³, $\rho$ la masse volumique en kg/m³). Ce coefficient n'est pas un nombre abstrait : **il porte des unités**. Avec $\rho$ en kg/m³, multiplier un volume en m³ donne bien une masse en kg :
-
-$$\text{kg/m}^3 \times \text{m}^3 = \text{kg}$$
-
-Les unités se multiplient et se simplifient comme des lettres : les deux m³ se simplifient, il reste des kg. C'est le premier réflexe du Système international : **un calcul de grandeurs est correct seulement si les unités se recomposent correctement**.
-
-::: facile
-Deux grandeurs proportionnelles :
-on multiplie toujours par le même nombre $k$.
-Le coefficient $k$ a des unités.
-Exemple : la masse volumique, en kg/m³.
-Si les unités ne tombent pas juste, le calcul est faux.
-:::
-
-## Le tableau de proportionnalité, version grandeurs
-
-| Volume $V$ (m³) | $V_1$ | $V_2$ | $V_3$ |
+| Masse (kg) | 1 | 2 | 5 |
 |---|---|---|---|
-| Masse $m$ (kg) | $m_1$ | $m_2$ | $m_3$ |
+| Prix (€) | 3 | 6 | 15 |
 
-avec, pour toute colonne, $m_i = \rho \times V_i$. Dans un tableau de proportionnalité :
+Un taxi, lui, demande 4 € au départ, puis 2 € par kilomètre. Pour 1 km, on paie 6 € ; pour 2 km, 8 €. La distance double, mais pas le prix : ce n'est **pas** proportionnel.
 
-- on passe d'une colonne à l'autre **sur une ligne** en multipliant par le même nombre ;
-- **on passe d'une ligne à l'autre** en multipliant par $\rho$ ;
-- le **coefficient de proportionnalité** se lit dans les unités : c'est $\rho = m/V$, exprimé en kg/m³.
+![Prix des pommes : une droite qui part de zéro ; prix du taxi : une droite qui part de 4 euros](img/lineaire-taxi.svg)
 
-**Propriétés qu'on utilise tout le temps.** Pour deux grandeurs proportionnelles $m = k\,V$ :
+**Sur le graphique.**
 
-- **additivité** : si le volume double, la masse double ($k(2V) = 2\,kV$) ; si les volumes s'ajoutent, les masses s'ajoutent ($k(V_1 + V_2) = kV_1 + kV_2$) ;
-- **quatrième proportionnelle** : connaissant trois colonnes, on obtient la quatrième par le **produit en croix** $m_2 = \dfrac{m_1 \times V_2}{V_1}$ ;
-- **réciproque** : $V = \dfrac{m}{\rho}$, en divisant par le coefficient.
+- **Droite bleue.** Les pommes : 0 kg coûte 0 €.
+- **Droite orange.** Le taxi : 0 km coûte déjà 4 €.
+- **Interprétation.** Une situation est proportionnelle si ses points sont alignés **avec l'origine**.
 
 ::: facile
-Tableau de proportionnalité :
-même multiplication dans chaque colonne.
-On double le volume, on double la masse.
-Produit en croix : la quatrième valeur.
-Et pour remonter, on divise par $k$.
+On multiplie toujours par le même nombre.
+2 fois plus de pommes : 2 fois plus cher.
+Sur le dessin, la droite part de 0.
 :::
 
-## Les grandeurs quotient du SI
+## Un pourcentage est un multiplicateur
 
-Beaucoup de coefficients de la physique sont des **grandeurs quotient** : une grandeur divisée par une autre. Chacune a son unité construite sur les unités de base du SI (https://www.bipm.org/fr/measurement-units/si-base-units) :
+« 15 % » veut dire « 15 pour 100 ». Prendre 15 % d'un nombre, c'est donc le multiplier par 0,15.
 
-| Grandeur | Formule | Unité SI | Lecture de l'unité |
-|---|---|---|---|
-| vitesse | $v = d/t$ | m/s | mètres par seconde |
-| masse volumique | $\rho = m/V$ | kg/m³ | kilogrammes par mètre cube |
-| concentration massique | $C = m/V$ | g/L | grammes par litre |
-| débit volumique | $Q = V/t$ | m³/s | mètres cubes par seconde |
-| fréquence | $N = \text{nombre}/t$ | s⁻¹ (Hz) | tours par seconde |
-
-Toutes se lisent « grandeur de départ **par** unité de l'autre » : c'est un coefficient de proportionnalité. La vitesse en km/h des voitures et la vitesse en m/s du SI sont deux coefficients du même phénomène ; passer de l'un à l'autre est une conversion :
-
-$$v_{\text{km/h}} = 3{,}6 \times v_{\text{m/s}}$$
-
-car $1$ km $= 1000$ m et $1$ h $= 3600$ s :
-
-$$1\ \text{m/s} = \frac{1\ \text{m}}{1\ \text{s}} = \frac{\frac{1}{1000}\ \text{km}}{\frac{1}{3600}\ \text{h}} = 3{,}6\ \text{km/h}$$
-
-## Le pourcentage est un coefficient en centièmes
-
-Un **pourcentage** est un coefficient de proportionnalité écrit sur une base de 100. Un acier contient 0,45 % de carbone : sur 100 kg d'acier, il y a 0,45 kg de carbone ; le coefficient est
-
-$$k = \frac{0{,}45}{100} = 0{,}0045$$
-
-**Prendre $t$ % d'une quantité**, c'est la multiplier par $\frac{t}{100}$. **Augmenter de $t$ %**, c'est multiplier par $1 + \frac{t}{100}$ ; **diminuer de $t$ %**, c'est multiplier par $1 - \frac{t}{100}$. Ces facteurs, appelés **coefficients multiplicateurs**, sont eux aussi des coefficients de proportionnalité, sans unité cette fois, car ils relient deux grandeurs de même nature.
+Quand un prix **baisse** de 30 %, il en reste 70 %. On passe directement de l'ancien au nouveau prix en multipliant par 0,70. Quand il **augmente** de 5 %, on garde 100 % et on ajoute 5 % : on multiplie par 1,05. Ce nombre s'appelle le **coefficient multiplicateur**.
 
 ::: facile
-Un pourcentage est un coefficient
-écrit sur une base de 100.
-Prendre $t$ % : multiplier par $\frac{t}{100}$.
-Augmenter de $t$ % : multiplier par $1 + \frac{t}{100}$.
-Diminuer de $t$ % : multiplier par $1 - \frac{t}{100}$.
+Baisse de 30 % : il reste 70 %.
+On multiplie par 0,70.
+Hausse de 5 % : on a 105 %.
+On multiplie par 1,05.
 :::
 
-## La fonction linéaire : le coefficient devient une machine
+## Une machine qui multiplie
 
-À chaque situation de proportionnalité correspond une **fonction linéaire**. La fonction
+Imaginons une machine : on y met un nombre, elle le multiplie par 1,5 et rend le résultat. En mathématiques, c'est une **fonction linéaire**. On la note $f(x) = 1{,}5 \times x$.
 
-$$f : x \mapsto k\,x$$
+- Si l'on entre 8, il sort 12 : 12 est l'**image** de 8.
+- Pour obtenir 21, il fallait entrer 14 : 14 est l'**antécédent** de 21.
 
-associe à chaque nombre $x$ le nombre $f(x) = k\,x$. Ici, $k$ s'appelle le **coefficient de la fonction**. Pour la masse d'acier, $f : V \mapsto \rho V$ : on donne un volume, la fonction renvoie la masse.
+![La droite de la fonction qui multiplie par 1,5 : on monte de 8 vers 12, ou on revient de 21 vers 14](img/lineaire-machine.svg)
 
-- $k\,x$ est l'**image** de $x$ par $f$ ;
-- $x$ est l'**antécédent** de $k\,x$ : on le retrouve en divisant par $k$, c'est-à-dire en **remonter la machine à l'envers** — exactement le geste du [chapitre 6](06-equations-calcul-litteral.md).
+**Sur le graphique.**
 
-**Représentation graphique.** Les points $(x\,;\,kx)$ forment une **droite qui passe par l'origine** : si le volume est nul, la masse est nulle. Le nombre $k$ est le **coefficient directeur** de cette droite.
-
-![La droite m = ρV passe par l'origine ; on part de V sur l'axe horizontal, on monte jusqu'à la droite, on lit m sur l'axe vertical ; en partant de m, on redescend pour lire l'antécédent V](img/proportionnalite-droite.svg)
-
-```mermaid
-flowchart TB
-    P["Grandeurs<br/>proportionnelles"] --> K["Coefficient k<br/>avec ses unités SI"]
-    K --> T["Tableau<br/>produit en croix"]
-    K --> PC["Pourcentage<br/>k sur base 100"]
-    K --> F["Fonction linéaire<br/>f : x ↦ kx"]
-    F --> G["Droite par<br/>l'origine"]
-    F --> A["Antécédent<br/>diviser par k"]
-```
-
-> **À retenir** : proportionnalité, pourcentage, grandeur quotient, fonction linéaire sont **la même idée sous quatre habits** : un seul coefficient, qui parfois porte des unités du SI, parfois se cache dans « pour cent ». Tout le fil 1 du lycée construit sur ce coefficient : fonctions affines, puis variations, puis dérivées.
+- **Trajet vert.** On part de 8, on lit l'image, 12.
+- **Trajet violet.** On part de 21, on lit l'antécédent, 14.
+- **Interprétation.** Dans un sens on multiplie, dans l'autre on divise.
 
 ::: facile
-Une fonction linéaire, c'est une machine :
-$x$ entre, on multiplie par $k$, $kx$ sort.
-Son dessin est une droite par l'origine.
-$k\,x$ est l'image de $x$ (le nombre qui sort).
-L'antécédent se trouve en divisant par $k$.
+La machine multiplie par 1,5.
+On entre 8, il sort 12.
+Pour revenir en arrière, on divise par 1,5.
 :::
 
 # Les formules
 
-## La situation de proportionnalité
+## Le coefficient et la valeur manquante
 
-$$m = k\,x$$
+Si la grandeur $y$ est proportionnelle à la grandeur $x$, alors $y = k \times x$, et le coefficient vaut :
 
-**Ce que cela représente.**
+$$k = \frac{y}{x}$$
 
-- **Données.** Une grandeur $x$ (en unité $U_x$ du SI) et une grandeur $m$ (en unité $U_m$), proportionnelles.
-- **Méthode.** On identifie le coefficient $k = m/x$, dont l'unité s'obtient en divisant $U_m$ par $U_x$.
-- **Résultat.** Toute valeur de $m$ se calcule par $m = k\,x$, toute valeur de $x$ par $x = m/k$.
-- **Interprétation.** Le tableau est un tableau de proportionnalité ; le produit en croix n'est qu'une autre écriture de $m_1/x_1 = m_2/x_2$.
+Pour une valeur manquante, trois chemins donnent le même résultat :
 
-## Le produit en croix
-
-$$\frac{m_1}{x_1} = \frac{m_2}{x_2} \iff m_1 \times x_2 = m_2 \times x_1 \iff m_2 = \frac{m_1 \times x_2}{x_1}$$
+- passer par **1** : le prix d'un kilogramme, puis le bon nombre ;
+- utiliser le **coefficient** ;
+- faire un **produit en croix**.
 
 **Ce que cela représente.**
 
-- **Données.** Trois valeurs connues d'un tableau de proportionnalité.
-- **Méthode.** Égalité des coefficients : $k = m_1/x_1 = m_2/x_2$, puis on multiplie les deux membres par $x_2$.
-- **Résultat.** La quatrième proportionnelle.
-- **Interprétation.** Le produit en croix n'est pas une recette : c'est l'égalité de deux coefficients, donc deux fois la même division.
+- **Données.** 4 kg de peinture couvrent 30 m². On veut couvrir 45 m².
+- **Résultat.** $4 \div 30 \times 45 = 6$ kg.
+- **Interprétation.** 45 est une fois et demie 30, et 6 est une fois et demie 4.
 
-## Les pourcentages
+## Les évolutions en pourcentage
 
-| Je veux | Je fais | Coefficient |
-|---|---|---|
-| prendre $t$ % de $Q$ | $Q \times \dfrac{t}{100}$ | $\dfrac{t}{100}$ |
-| augmenter $Q$ de $t$ % | $Q \times \left(1 + \dfrac{t}{100}\right)$ | $1 + \dfrac{t}{100}$ |
-| diminuer $Q$ de $t$ % | $Q \times \left(1 - \dfrac{t}{100}\right)$ | $1 - \dfrac{t}{100}$ |
-| retrouver $Q$ avant hausse de $t$ % | $\dfrac{Q'}{1 + \frac{t}{100}}$ | **diviser**, pas soustraire |
+| Évolution | On multiplie par |
+|---|---|
+| hausse de $t$ % | $1 + t \div 100$ |
+| baisse de $t$ % | $1 - t \div 100$ |
 
-**Ce que cela représente.**
+Pour **deux évolutions de suite**, on multiplie les deux coefficients. Pour **revenir** au prix de départ, on divise par le coefficient.
 
-- **Données.** Une quantité $Q$ et un taux $t$ %.
-- **Méthode.** Traduire le taux en coefficient multiplicateur, puis multiplier.
-- **Résultat.** La nouvelle quantité.
-- **Interprétation.** Un pourcentage est un coefficient de proportionnalité sur base 100 ; deux hausses successives de $t_1$ % et $t_2$ % valent une seule évolution de coefficient $\left(1+\frac{t_1}{100}\right)\left(1+\frac{t_2}{100}\right)$ — pas de somme des taux.
+::: demonstration Augmenter de t %, c'est multiplier une seule fois
 
-## Le regard du Système international
+**Données.** Un prix $P$ augmente de $t$ %.
 
-**Homogénéité.** Dans $m = k\,x$, l'unité de $k$ est $U_m / U_x$. Trois vérifications types :
+**On cherche.** Le nombre qui permet de passer directement de l'ancien prix au nouveau.
 
-| Formule | Analyse d'unités | Verdict |
-|---|---|---|
-| $m = \rho \times V$ | kg/m³ × m³ = kg | cohérent |
-| $d = v \times t$ | m/s × s = m | cohérent |
-| $V = \rho \times m$ (erreur type) | kg/m³ × kg = kg²/m³ | **incohérent** : ce n'est pas un volume |
+**Raisonnement.** Démonstration directe : on écrit la hausse, on l'ajoute, puis on met $P$ en facteur.
 
-**Les 7 unités de base du SI** (BIPM) : seconde (s), mètre (m), kilogramme (kg), ampère (A), kelvin (K), mole (mol), candela (cd). Toute grandeur quotient ou produit se construit dessus : le newton, unité de force, vaut $1\,\text{N} = 1\,\text{kg·m/s}^2$ ; le joule, unité d'énergie, vaut $1\,\text{J} = 1\,\text{N·m} = 1\,\text{kg·m}^2/\text{s}^2$. On y revient au [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md) avec les préfixes (k, M, m, µ…).
+**Étape 1, la hausse.** Prendre $t$ % de $P$ donne $P \times t \div 100$.
 
-| Symbole | Signification | Unité SI | Exemple atelier |
-|---|---|---|---|
-| $k$ | coefficient de proportionnalité | $U_m/U_x$ (ex. kg/m³) | masse volumique de l'acier, $\rho$ |
-| $x$ | la grandeur d'entrée | variable (m³, s, m…) | volume de la barre |
-| $m$ | la grandeur de sortie | variable (kg, m…) | masse de la barre |
-| $v$ | vitesse | m/s (ou km/h hors SI) | vitesse d'avance de la table |
-| $t$ | durée | s | temps d'usinage |
+**Étape 2, le nouveau prix.** On ajoute la hausse au prix de départ :
+
+$$P + P \times \frac{t}{100}$$
+
+**Étape 3, factoriser.** $P$ apparaît deux fois :
+
+$$P \times \left(1 + \frac{t}{100}\right)$$
+
+**Conclusion.** Le nouveau prix, en euros, est l'ancien multiplié par $1 + t \div 100$. Pour une baisse, on retire au lieu d'ajouter.
+
+**Source.** [Ministère de l'Éducation nationale, *Résoudre des problèmes de proportionnalité*, ressource de mathématiques du cycle 4, page 3](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathresoupropo555092pdf-77649.pdf) : pourcentages, évolutions et coefficient de proportionnalité.
+
+:::
+
+## La fonction linéaire
+
+Une fonction linéaire s'écrit $f(x) = k \times x$. Sa courbe est une **droite qui passe par l'origine**. Le nombre $k$ est son **coefficient directeur** : quand on avance de 1, on monte de $k$.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    P["Proportionnalité<br/>(ce chapitre)"] --> A["Fonctions affines<br/>(ch. 7)"]
-    P --> E["Remonter une formule<br/>(ch. 6, fil 5)"]
-    A --> S["Statistiques & probabilités<br/>(ch. 8-9, fil 4)"]
-    E --> D["Dichotomie & moindres<br/>carrés (lycée)"]
-    P --> L["Linéarité → dérivation<br/>(1re)"]
+    P["Proportionnalité et pourcentages<br/>ce cours"] --> E["Équations<br/>chapitre 6"]
+    P --> A["Fonctions affines<br/>chapitre 7"]
+    P --> T["Thalès<br/>chapitre 10"]
+    P --> V["Vitesse, loi d'Ohm<br/>physique-chimie"]
 ```
 
-Ce chapitre est la **première brique du fil 1** : il installe le coefficient $k$ sous ses quatre habits (tableau, grandeur quotient, pourcentage, fonction). Le [chapitre 7](07-fonctions-affines.md) lui ajoute une constante : $y = ax + b$, la fonction affine, droite qui ne passe plus par l'origine. Le [chapitre 6](06-equations-calcul-litteral.md) (fil 5) reprend la réciproque $x = y/k$ et la généralise à toutes les formules qu'on sait rembobiner.
+- **Avant.** Vous connaissez déjà les tableaux de proportionnalité, depuis la fin de l'école primaire.
+- **Après.** Le taxi du début est une [fonction affine](07-fonctions-affines.md). En physique, [vitesse, distance et durée](../physique-chimie-3eme/02-mouvement-vitesse-referentiel.md) suivent la même règle.
 
 # Exemple travaillé
 
-**Quelle masse de matière à prévoir ?** Une barre cylindrique en acier de masse volumique $\rho = 7{,}85$ g/cm³ est tournée : on enlève 30 % de la masse de départ pour obtenir la forme finale. La pièce finie doit peser 550 g.
+**La situation.** Pendant les soldes, un manteau est affiché 42 €, « après une remise de 30 % ». À la caisse, on retire encore 20 %. Quel était le prix de départ ? Combien paie-t-on ? Quelle est la remise totale ?
 
-**Étape 1, le coefficient en unités SI.** La masse volumique est le coefficient de proportionnalité entre masse et volume. On la convertit en unités SI :
+**Étape 1, le premier coefficient.** Une baisse de 30 % revient à multiplier par 0,70.
 
-$$\rho = 7{,}85\ \text{g/cm}^3 = 7850\ \text{kg/m}^3$$
+**Étape 2, revenir en arrière.** Pour défaire une multiplication, on **divise** :
 
-(car 1 g = 0,001 kg et 1 cm³ = 0,000001 m³, d'où un facteur 1000). Cette conversion g/cm³ → kg/m³ est aussi celle des essais sur matériaux : voir le [chapitre technologie 05](../technologie-3eme/05-materiaux-essais.md).
+$$\frac{42}{0{,}70} = 60 \text{ €}$$
 
-**Étape 2, remonter le pourcentage.** 30 % enlevés : la pièce finie pèse $100 - 30 = 70$ % de la barre, coefficient multiplicateur $0{,}70$. On cherche la masse de départ :
+**Étape 3, la caisse.** Une baisse de 20 % revient à multiplier par 0,80 : $42 \times 0{,}80 = 33{,}60$ €.
 
-$$m_{\text{départ}} = \frac{550}{0{,}70} = \frac{5500}{7} \approx 785{,}7\ \text{g}$$
+**Étape 4, la remise totale.** $0{,}70 \times 0{,}80 = 0{,}56$ : il reste 56 %, donc la remise est de **44 %**, et non de 50 %.
 
-**Attention** : diviser par 0,70, et non soustraire 30 % de 550 (qui donnerait 385 g, en résolvant le problème à l'envers). Et on garde la valeur **exacte** $\frac{5500}{7}$ pour la suite : l'arrondi 785,7 g n'est qu'un affichage, jamais une valeur de travail.
+**Étape 5, vérifier.** $60 \times 0{,}56 = 33{,}60$ €. C'est bien le prix payé.
 
-**Étape 3, le volume de matière.** Par la réciproque de la proportionnalité, avec la valeur exacte :
+![Le prix du manteau : 60 euros, puis 42, puis 33,60 ; chaque flèche porte son multiplicateur](img/lineaire-soldes.svg)
 
-$$V = \frac{m}{\rho} = \frac{5500/7\ \text{g}}{7{,}85\ \text{g/cm}^3} = \frac{5500}{7 \times 7{,}85} = \frac{5500}{54{,}95} \approx 100{,}1\ \text{cm}^3 = 1{,}0009 \times 10^{-4}\ \text{m}^3$$
+**Sur le schéma.**
 
-**Étape 4, vérifier en avant, sans rien réarrondir.** On recalcule avec $V = \frac{5500}{54{,}95}$ :
-
-$$m = \rho \times V = 7{,}85 \times \frac{5500}{54{,}95} = \frac{5500}{7} \approx 785{,}7\ \text{g} \qquad\text{puis}\qquad \frac{5500}{7} \times 0{,}70 = 550\ \text{g} \;✓$$
-
-La vérification tombe **exactement** juste, parce qu'aucun arrondi intermédiaire n'a déplacé les valeurs — c'est le contrôle qui prouve la chaîne de calcul.
+- **Flèches du haut.** Chaque remise multiplie le prix **du moment**.
+- **Flèche du bas.** Le trajet complet.
+- **Interprétation.** La seconde remise porte sur 42 €, pas sur 60 € : elle vaut donc moins.
 
 ```python run
-rho = 7850          # kg/m³
-m_finie = 0.550     # kg
-m_depart = m_finie / 0.70        # valeur exacte conservée
-V = m_depart / rho               # m³
-print(f"masse départ : {m_depart*1000:.4f} g  (= 5500/7)")
-print(f"volume : {V*1e6:.2f} cm³")
-print(f"contrôle : {rho*V*0.70*1000:.1f} g")   # 550,0 g, exactement
+price = 42 / 0.70
+print(f"prix de départ : {price:.2f} €".replace(".", ","))
+for discount in (30, 20):
+    price = price * (1 - discount / 100)
+    print(f"après -{discount} % : {price:.2f} €".replace(".", ","))
+print("remise totale :", round(100 * (1 - 0.70 * 0.80)), "%")
 ```
-
-![La droite m = 7850 V (m en kg, V en m³) ; le point de la barre (V = 0,0001 m³ ; 785 g), puis le point de la pièce finie à 70 % (550 g) ; la flèche remonte de la pièce finie vers la barre](img/proportionnalite-ex.svg)
-
-**Sur le graphe.**
-
-- **Droite.** À $\rho$ fixé, $m$ est proportionnelle à $V$ : droite par l'origine de coefficient directeur 7850 kg/m³.
-- **Lecture à l'envers.** On part de 0,55 kg sur l'axe vertical, on remonte à la droite, on lit le volume de la pièce finie ; puis un second passage donne le volume de la barre.
-- **Interprétation.** Les deux multiplications par 0,70 et la division par $\rho$ se lisent comme deux allers-retours sur la même droite.
-
-**Étape 5, interpréter.** Le chiffrier ou l'ERP de l'atelier calcule le coût matière au kilogramme : c'est encore une proportionnalité (même logique que les critères chiffrés en euros du [cahier des charges](../technologie-3eme/10-projet-technique-cdcf-maquettage.md)). Chaque réglage du taux d'enlèvement change le coefficient multiplicateur, donc la commande de matière brute.
 
 # Pièges classiques
 
-> **Piège 1 — Confondre « augmenter de $t$ % » et « multiplier par $t$ ».** Augmenter de 30 %, c'est multiplier par 1,30, pas par 30 ni par 0,30. Diminuer de 30 %, c'est multiplier par 0,70 : on enlève 30 centièmes de la quantité, il en reste 70. **Détection :** le coefficient multiplicateur s'écrit toujours sous la forme $1 \pm \frac{t}{100}$, jamais $t$ seul.
+> **Piège classique** : additionner deux pourcentages.
+>
+> **Copie fautive.** « −30 % puis −20 %, cela fait −50 %. »
+>
+> **Diagnostic.** Le second pourcentage s'applique à un prix déjà réduit.
+>
+> **Correction.** On multiplie : $0{,}70 \times 0{,}80 = 0{,}56$, soit −44 %.
 
-> **Piège 2 — « Revenir en arrière » en soustrayant le pourcentage.** Après une hausse de 20 %, revenir au prix initial demande de **diviser** par 1,20, pas de soustraire 20 % : $\frac{Q'}{1{,}20} \neq Q' \times 0{,}80$. Test : si on soustrait 20 % de 120, on trouve 96, pas 100. Le coefficient du retour est l'inverse du coefficient de l'aller. **Détection :** « −t % » ne défait pas « +t % » ; pour revenir en arrière, on divise par le coefficient de l'aller.
+> **Piège n°2** : revenir en arrière avec le même pourcentage.
+>
+> **Copie fautive.** « Après une hausse de 25 %, une baisse de 25 % ramène au départ. »
+>
+> **Diagnostic.** 100 devient 125, puis $125 \times 0{,}75 = 93{,}75$.
+>
+> **Correction.** On **divise** par 1,25. Cela correspond à une baisse de 20 %.
 
-> **Piège 3 — Additionner des pourcentages successifs.** Deux hausses de 10 % ne font pas 20 % mais $\left(1{,}10\right)^2 = 1{,}21$, soit 21 %. Les coefficients multiplicateurs **se multiplient**, ils ne s'additionnent pas. **Détection :** deux évolutions successives se traitent en multipliant les coefficients, jamais en ajoutant les pourcentages.
+> **Piège n°3** : croire que « ça augmente ensemble » suffit.
+>
+> **Copie fautive.** « Un enfant de 10 ans mesure 1,40 m, donc à 20 ans il mesure 2,80 m. »
+>
+> **Diagnostic.** L'âge et la taille augmentent, mais sans multiplicateur fixe.
+>
+> **Correction.** On vérifie que le **quotient** reste le même.
 
-> **Piège 4 — Mélanger les unités du SI.** Avec $\rho$ en kg/m³ et un volume en cm³, le résultat sort en kg·cm³/m³ — un non-sens. Avant de calculer, convertir **tout** en unités SI de base (kg, m³, s), puis vérifier que les unités du résultat tombent juste. Si elles ne tombent pas juste, la formule ou les données sont fausses. **Détection :** si l'unité du résultat ne se simplifie pas en l'unité attendue, une conversion a été oubliée en route.
+> **Piège n°4** : confondre 5 % et 0,5.
+>
+> **Copie fautive.** « Une hausse de 5 %, c'est multiplier par 1,5. »
+>
+> **Diagnostic.** Multiplier par 1,5, c'est ajouter la moitié.
+>
+> **Correction.** $5 \div 100 = 0{,}05$, donc on multiplie par **1,05**.
 
-> **Piège 5 — Confondre fonction linéaire et fonction affine.** Une fonction linéaire a pour formule $f(x) = kx$ : sa droite passe **toujours par l'origine**. Dès qu'une constante apparaît, $y = ax + b$, la droite ne passe plus par (0 ; 0) : c'est une fonction affine, présentée au [chapitre 7](07-fonctions-affines.md). **Détection :** si la droite dessinée ne passe pas par l'origine, la fonction n'est pas linéaire.
+> **Piège n°5** : oublier de convertir.
+>
+> **Copie fautive.** « À 60 km/h pendant 15 min, on parcourt 900 km. »
+>
+> **Diagnostic.** La vitesse est par **heure**, la durée en minutes.
+>
+> **Correction.** 15 min = 0,25 h, donc $60 \times 0{,}25 = 15$ km.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le câble au mètre (×1)
+## Exercice 1 — Proportionnel ou non ?
 
-Un atelier achète un câble facturé au mètre : 3,20 € par mètre. Le prix payé est donc proportionnel à la longueur achetée.
+**Difficulté : 1/5**
 
-1. Quel est le prix de 2,5 m de câble ?
-2. Quelle longueur de câble obtient-on pour 12 € ?
-3. Compléter le tableau :
+**Énoncé.** Dans chaque cas, les deux grandeurs sont-elles proportionnelles ?
 
-| Longueur (m) | 1 | 2,5 | ? | 10 |
-|---|---|---|---|---|
-| Prix (€) | ? | ? | 12 | ? |
-
-**Solution**
-
-1. **Multiplier par le coefficient.** Le coefficient de proportionnalité prix/longueur est le prix au mètre : $k = 3{,}20$ €/m. Pour 2,5 m :
-
-   $$p = 3{,}20 \times 2{,}5 = 8\ \text{€}$$
-
-2. **Diviser par le coefficient** (on remonte la proportionnalité) :
-
-   $$\ell = \frac{p}{k} = \frac{12}{3{,}20} = 3{,}75\ \text{m}$$
-
-3. **Tableau complété**, colonne par colonne : à 1 m on paie $3{,}20 \times 1 = 3{,}20$ € ; à 2,5 m, $3{,}20 \times 2{,}5 = 8$ € ; pour 12 €, $12 \div 3{,}20 = 3{,}75$ m ; à 10 m, $3{,}20 \times 10 = 32$ €.
-
-| Longueur (m) | 1 | 2,5 | 3,75 | 10 |
-|---|---|---|---|---|
-| Prix (€) | 3,20 | 8 | 12 | 32 |
-
-::: demonstration
-
-**Données.** Deux grandeurs proportionnelles : longueur $\ell$ (en m) et prix $p$ (en €), de coefficient $k$ en €/m.
-
-**On cherche.** Le prix pour une longueur donnée, puis la longueur pour un prix donné.
-
-**Raisonnement.** Démonstration directe : on écrit la relation de proportionnalité, puis on l'utilise dans les deux sens.
-
-**Étape 1, la relation.** Par définition de la proportionnalité, il existe un coefficient $k$ tel que, pour toute longueur $\ell$ :
-
-$$p = k \times \ell$$
-
-Ici, $k$ est le prix d'un mètre : son unité est l'euro par mètre (€/m).
-
-**Étape 2, le sens direct.** Pour calculer un prix, on multiplie la longueur par $k$ : c'est déjà écrit ci-dessus, il suffit de remplacer $\ell$.
-
-**Étape 3, le sens inverse.** On divise les deux membres de $p = k\ell$ par $k$ (qui n'est pas nul, sinon tout serait gratuit) :
-
-$$\ell = \frac{p}{k}$$
-
-**Conclusion.** Prix : $p = k\ell$ ; longueur : $\ell = p/k$. Le même coefficient sert dans les deux sens, multiplié une fois, divisé l'autre.
-
-:::
-
-```python run
-k = 3.20
-print(f"2,5 m : {k*2.5} € ; 12 € : {12/k} m ; 10 m : {k*10} €")
-```
-
-![La droite p = 3,20 ℓ (p en €, ℓ en m) passant par l'origine : points (2,5 ; 8), (3,75 ; 12) et (10 ; 32) repérés sur la droite](img/proportionnalite-graphe-ex1.svg)
-
-**Sur le graphe.**
-
-- **Droite.** $p = 3{,}20\,\ell$ : le prix au mètre est le coefficient directeur.
-- **Lecture.** Chaque question est un trajet : horizontal puis vertical (sens direct), ou vertical puis horizontal (sens inverse).
-- **Interprétation.** Le prix de 12 € tombe entre 3 m et 4 m : la lecture du graphe donne déjà l'ordre de grandeur avant le calcul.
-
-## Exercice 2 — Deux pourcentages simples (×1)
-
-1. Prendre 20 % de 150.
-2. Augmenter 80 € de 5 %.
+1. Le volume d'essence et le prix payé à la pompe.
+2. Le côté d'un carré et son périmètre.
+3. Le côté d'un carré et son aire.
+4. Un forfait à 10 € par mois, plus 0,05 € par message.
 
 **Solution**
 
-1. **Traduire le pourcentage en coefficient.** 20 % veut dire $\frac{20}{100} = 0{,}20$. Prendre 20 % de 150, c'est multiplier :
+1. **Oui** : le prix au litre est fixe.
+2. **Oui** : on multiplie le côté par 4.
+3. **Non** : un côté de 1 donne 1, un côté de 2 donne 4.
+4. **Non** : on paie 10 € même sans aucun message.
 
-   $$150 \times 0{,}20 = 30$$
+## Exercice 2 — Le câble au mètre
 
-2. **Construire le coefficient multiplicateur.** Augmenter de 5 %, c'est garder la totalité (coefficient 1) plus 5 centièmes :
+**Difficulté : 2/5**
 
-   $$1 + \frac{5}{100} = 1{,}05 \qquad 80 \times 1{,}05 = 84\ \text{€}$$
+**Énoncé.** Un câble coûte 3,20 € le mètre.
 
-::: demonstration
-
-**Données.** Une quantité $Q$ et un taux $t$ %.
-
-**On cherche.** La valeur de $t$ % de $Q$, puis la valeur de $Q$ augmentée de $t$ %.
-
-**Raisonnement.** Démonstration directe : on traduit chaque phrase en une multiplication par un coefficient.
-
-**Étape 1, prendre $t$ %.** « $t$ % » désigne le coefficient $\frac{t}{100}$ : sur une base de 100 unités, on en prend $t$. Donc :
-
-$$t\ \%\ \text{de}\ Q = Q \times \frac{t}{100}$$
-
-**Étape 2, augmenter de $t$ %.** La quantité finale est la quantité initiale **plus** $t$ % d'elle-même :
-
-$$Q + Q \times \frac{t}{100} = Q \times \left(1 + \frac{t}{100}\right)$$
-
-en factorisant $Q$ (distributivité de la multiplication).
-
-**Étape 3, diminuer de $t$ %.** De même :
-
-$$Q - Q \times \frac{t}{100} = Q \times \left(1 - \frac{t}{100}\right)$$
-
-**Conclusion.** Une évolution de $t$ % se traduit toujours par le coefficient $1 + \frac{t}{100}$ (hausse) ou $1 - \frac{t}{100}$ (baisse) : un seul coefficient, qui contient toute l'évolution.
-
-:::
-
-```python run
-print(f"20 % de 150 : {150*0.20}")
-print(f"80 € augmentés de 5 % : {80*1.05} €")
-```
-
-![Deux flèches : 150 vers 30 (multiplication par 0,20) et 80 vers 84 (multiplication par 1,05), les coefficients écrits au-dessus des flèches](img/proportionnalite-graphe-ex2.svg)
-
-**Sur le graphe.**
-
-- **Flèches.** Chaque évolution est une flèche étiquetée par son coefficient : 0,20 pour « prendre », 1,05 pour « augmenter ».
-- **Interprétation.** Revenir en arrière sur une flèche, c'est **diviser** par son coefficient — jamais multiplier par autre chose.
-
-## Exercice 3 — Quatre pourcentages (×2)
-
-1. Prendre 15 % de 260.
-2. Augmenter 80 de 25 %.
-3. Un prix passe de 45 à 54. Quel est le pourcentage d'augmentation ?
-4. Une masse de 250 g augmente de 10 %, puis diminue de 10 %. Retrouve-t-on 250 g ?
+1. Quel est le prix de 2,5 m ?
+2. Quelle longueur obtient-on pour 12 € ?
+3. Un autre magasin vend 8 m pour 24 €. Lequel est le moins cher ?
 
 **Solution**
 
-1. **Prendre une fraction.** $260 \times \frac{15}{100} = 260 \times 0{,}15 = 39$.
-2. **Augmenter.** Coefficient multiplicateur $1 + \frac{25}{100} = 1{,}25$, donc $80 \times 1{,}25 = 100$.
-3. **Coefficient multiplicateur.** Le prix a été multiplié par $\frac{54}{45} = 1{,}2$. Or $1{,}2 = 1 + \frac{t}{100}$, donc $t = 20$ : hausse de 20 %.
-4. **Deux coefficients successifs.** $250 \times 1{,}10 \times 0{,}90 = 250 \times 0{,}99 = 247{,}5$ g. On ne retrouve pas 250 g : les coefficients **se multiplient**, et $1{,}10 \times 0{,}90 = 0{,}99 \neq 1$.
+1. $3{,}20 \times 2{,}5 = 8$ €.
+2. $12 \div 3{,}20 = 3{,}75$ m.
+3. $24 \div 8 = 3$ € le mètre : le **second**.
 
-::: demonstration
+## Exercice 3 — Quatre pourcentages
 
-**Données.** Une quantité $Q$, des taux $t_1$, $t_2$ exprimés en pourcentages.
+**Difficulté : 2/5**
 
-**On cherche.** Le coefficient global d'une hausse de $t_1$ % suivie d'une baisse de $t_2$ %.
+**Énoncé.**
 
-**Raisonnement.** Démonstration directe : on traduit chaque étape par son coefficient multiplicateur, puis on compose les deux multiplications.
-
-**Étape 1, la hausse.** Après hausse de $t_1$ %, la quantité vaut :
-
-$$Q_1 = Q \times \left(1 + \frac{t_1}{100}\right)$$
-
-**Étape 2, la baisse.** Après baisse de $t_2$ %, la quantité vaut :
-
-$$Q_2 = Q_1 \times \left(1 - \frac{t_2}{100}\right) = Q \times \left(1 + \frac{t_1}{100}\right)\left(1 - \frac{t_2}{100}\right)$$
-
-**Étape 3, le coefficient global.** On développe :
-
-$$Q_2 = Q \times \left(1 + \frac{t_1}{100} - \frac{t_2}{100} - \frac{t_1\,t_2}{100^2}\right)$$
-
-**Conclusion.** Le coefficient global est $\left(1 + \frac{t_1}{100}\right)\left(1 - \frac{t_2}{100}\right)$. En général il diffère de $1 + \frac{t_1}{100} - \frac{t_2}{100}$ : le terme $\frac{t_1\,t_2}{100^2}$ manque si on se contente d'additionner les taux. Les coefficients se multiplient, ils ne s'additionnent pas.
-
-:::
-
-```python run
-Q = 250
-Q2 = Q * 1.10 * 0.90
-print(f"{Q} g → hausse 10 % → baisse 10 % : {Q2} g (écart {Q - Q2} g)")
-```
-
-![La droite Q2 = 0,99 Q passe par l'origine, un peu en dessous de la diagonale Q2 = Q : les deux évolutions successives ne reviennent pas au point de départ](img/proportionnalite-graphe-ex3.svg)
-
-**Sur le graphe.**
-
-- **Diagonale.** La droite $Q_2 = Q$ : « ne rien changer ».
-- **Droite du problème.** $Q_2 = 0{,}99\,Q$, juste en dessous : pour chaque gramme de départ, il manque 1 centième à l'arrivée.
-- **Interprétation.** Le produit des deux coefficients est le coefficient d'une **seule** évolution, ici une baisse de 1 %.
-
-## Exercice 4 — Une grandeur quotient : la vitesse (×2)
-
-Une table de machine-outil parcourt une distance $d$ de 180 mm en une durée $t$ de 6 s (cette vitesse d'avance $v$ sert au calcul de la puissance $P = F \times v$ dans la [chaîne d'énergie](../technologie-3eme/02-chaine-energie.md)).
-
-1. Calculer la vitesse en mm/s.
-2. Convertir en m/s (unité SI), puis en m/min.
-3. Quelle distance parcourt-elle en 45 s ?
+1. Calculez 15 % de 260.
+2. Un abonnement de 80 € augmente de 25 %. Quel est le nouveau prix ?
+3. Un prix passe de 45 € à 54 €. De combien de pour cent a-t-il augmenté ?
+4. Un club de 250 personnes gagne 10 % de membres, puis en perd 10 %. Combien en reste-t-il, environ ?
 
 **Solution**
 
-1. **Le coefficient.** $v = d/t = 180/6 = 30$ mm/s : l'unité est « millimètres par seconde », un quotient du mètre par la seconde.
-2. **Vers le SI.** $30\ \text{mm/s} = 0{,}03\ \text{m/s}$ (1 mm = 0,001 m). Puis $0{,}03 \times 60 = 1{,}8$ m/min.
-3. **Application de la proportionnalité.** $d = v \times t = 30 \times 45 = 1350$ mm = 1,35 m.
+1. $260 \times 0{,}15 = 39$.
+2. $80 \times 1{,}25 = 100$ €.
+3. $54 \div 45 = 1{,}20$ : hausse de **20 %**.
+4. $250 \times 1{,}10 \times 0{,}90 = 247{,}5$ : environ **247** personnes. On ne revient pas à 250.
 
-::: demonstration
+## Exercice 4 — La machine
 
-**Données.** Deux grandeurs proportionnelles : distance $d$ et durée $t$, reliées par le coefficient $v = d/t$.
+**Difficulté : 3/5**
 
-**On cherche.** La distance parcourue pour une durée quelconque $t'$.
+**Énoncé.** On considère la fonction linéaire $f(x) = 2{,}5 \times x$.
 
-**Raisonnement.** Démonstration directe : on exprime $d$ en fonction de $t$, puis on vérifie l'homogénéité des unités.
-
-**Étape 1, le coefficient.** Par définition, la vitesse est le coefficient de proportionnalité entre distance et durée :
-
-$$v = \frac{d}{t}$$
-
-Son unité SI est le m/s : des mètres par seconde, quotient de l'unité de longueur par l'unité de temps.
-
-**Étape 2, la formule directe.** On multiplie les deux membres par $t$ :
-
-$$d = v \times t$$
-
-Analyse d'unités : m/s × s = m. Les secondes se simplifient, le résultat est bien une longueur.
-
-**Étape 3, la réciproque.** On divise les deux membres par $v$ :
-
-$$t = \frac{d}{v}$$
-
-Analyse d'unités : m ÷ (m/s) = m × s/m = s. Le résultat est bien une durée.
-
-**Conclusion.** Distance, vitesse et durée forment un triangle de proportionnalité : $d = vt$, $v = d/t$, $t = d/v$. À chaque fois, les unités SI recomposent correctement — c'est le contrôle d'homogénéité.
-
-:::
-
-```python run
-d, t = 180, 6
-v_mm_s = d / t
-v_ms = v_mm_s / 1000
-print(f"v = {v_mm_s} mm/s = {v_ms} m/s = {v_ms*60} m/min")
-print(f"en 45 s : {v_mm_s * 45} mm")
-```
-
-![La droite d = 30 t (d en mm, t en s) : point (6 ; 180) connu, point (45 ; 1350) lu sur la droite, même coefficient directeur](img/proportionnalite-graphe-ex4.svg)
-
-**Sur le graphe.**
-
-- **Droite.** $d = 30t$ : droite par l'origine, coefficient directeur 30 mm/s.
-- **Lecture.** De $t = 45$ s, on monte à la droite : $d = 1350$ mm.
-- **Interprétation.** La vitesse se **lit** sur le dessin : c'est la pente, combien de millimètres gagnés par seconde.
-
-## Exercice 5 — Revenir en arrière après une remise (×3)
-
-Après une remise de 15 %, une fraise carbure coûte 102 € au comptoir.
-
-1. Quel était le prix affiché avant remise ?
-2. Vérifier le résultat en repartant du prix affiché.
-3. Un collègue propose de faire « 102 € plus 15 % » pour retrouver le prix initial. Que vaut son calcul, et pourquoi est-il faux ?
+1. Calculez l'image de 6, puis celle de −4.
+2. Quel est l'antécédent de 20 ?
+3. Une autre fonction linéaire $g$ vérifie $g(8) = 6$. Trouvez son coefficient, puis $g(12)$.
+4. Le point de coordonnées (4 ; 9) est-il sur la droite de $f$ ?
 
 **Solution**
 
-1. **Traduire l'énoncé en coefficient.** Une remise de 15 % signifie que le prix payé vaut le prix affiché multiplié par $1 - \frac{15}{100} = 0{,}85$. Donc :
+1. $2{,}5 \times 6 = 15$ et $2{,}5 \times (-4) = -10$.
+2. $20 \div 2{,}5 = 8$.
+3. $6 \div 8 = 0{,}75$. Puis $g(12) = 0{,}75 \times 12 = 9$.
+4. $2{,}5 \times 4 = 10$, et non 9 : **non**.
 
-   $$102 = P_{\text{affiché}} \times 0{,}85$$
+## Exercice 5 — Deux secondes d'inattention
 
-   **Pour trouver le prix affiché, on divise les deux côtés par 0,85** (même geste que la balance du [chapitre 6](06-equations-calcul-litteral.md)) :
+**Difficulté : 3/5**
 
-   $$P_{\text{affiché}} = \frac{102}{0{,}85} = 120\ \text{€}$$
+**Énoncé.** Une voiture roule à 90 km/h. Le conducteur regarde son téléphone pendant 2 secondes.
 
-2. **Vérifier en avant.** $120 \times 0{,}85 = 102$ € ✓.
-
-3. **Le calcul du collègue.** « 102 plus 15 % » donne :
-
-   $$102 \times 1{,}15 = 117{,}30\ \text{€}$$
-
-   C'est faux, et pas seulement de 2,70 € : les deux coefficients ne se compensent pas, car $0{,}85 \times 1{,}15 = 0{,}9775 \neq 1$. Le vrai coefficient du retour est **l'inverse** : $\frac{1}{0{,}85} \approx 1{,}176$. Les pourcentages portent sur des bases différentes (120 € puis 102 €) : ajouter 15 % de 102 n'ajoute pas les 18 € perdus.
-
-::: demonstration
-
-**Données.** Un prix initial $P$, un taux de remise $t$ %, le prix payé $P' = P \times \left(1 - \frac{t}{100}\right)$.
-
-**On cherche.** Le prix initial $P$ connaissant $P'$ et $t$.
-
-**Raisonnement.** Démonstration directe : on isole $P$ dans la relation, en divisant les deux membres par le coefficient.
-
-**Étape 1, la relation.** La remise donne :
-
-$$P' = P \times \left(1 - \frac{t}{100}\right)$$
-
-**Étape 2, isoler $P$.** Le coefficient $1 - \frac{t}{100}$ est strictement positif dès que $t < 100$ : on peut diviser les deux membres par lui :
-
-$$P = \frac{P'}{1 - \frac{t}{100}}$$
-
-**Étape 3, comparaison avec la réponse fausse.** La proposition « ajouter $t$ % » donnerait $P' \times \left(1 + \frac{t}{100}\right)$. Comparons les deux coefficients de retour :
-
-$$\frac{1}{1 - \frac{t}{100}} \quad\text{et}\quad 1 + \frac{t}{100}$$
-
-Ils ne sont égaux que si $\left(1 - \frac{t}{100}\right)\left(1 + \frac{t}{100}\right) = 1$, c'est-à-dire $1 - \frac{t^2}{100^2} = 1$, c'est-à-dire $t = 0$ : jamais pour une vraie remise.
-
-**Conclusion.** Revenir en arrière, c'est **diviser** par le coefficient de l'aller. La différence entre les deux coefficients de retour vaut $\frac{t^2}{100^2} \times \frac{1}{1 - t/100}$ : petite pour un petit $t$, mais jamais nulle.
-
-:::
-
-```python run
-P_prime = 102
-t = 15
-P = P_prime / (1 - t / 100)
-print(f"prix affiché : {P} €")
-print(f"contrôle : {P * (1 - t/100)} €")
-print(f"méthode du collègue : {P_prime * 1.15} €")
-print(f"0,85 × 1,15 = {0.85 * 1.15}")
-```
-
-![La droite P' = 0,85 P : point (120 ; 102) du problème, et le point fantôme (102 ; 117,30) du calcul du collègue, au-dessus de la droite](img/proportionnalite-graphe-ex5.svg)
-
-**Sur le graphe.**
-
-- **Droite.** $P' = 0{,}85P$, sous la diagonale (remise).
-- **Point du problème.** $(120\,;\,102)$ : on remonte verticalement de 102 jusqu'à la droite, on lit 120.
-- **Point fantôme.** $(102\,;\,117{,}30)$ du collègue n'est **pas** sur la droite : son trajet ne suit pas la proportionnalité.
-- **Interprétation.** Sur la droite, la remise de 18 € (de 120 à 102) et la « remontée » de 15,30 € ne sont pas les mêmes longueurs : les deux pourcentages ne portent pas sur la même base.
-
-## Exercice 6 — La quatrième proportionnelle d'atelier (×4, exercice pivot : usinage)
-
-**Énoncé.** Sur un tour, le temps d'usinage est proportionnel à la longueur usinée. Usiner une longueur de 150 mm prend 4 min 30 s. La pièce à produire demande une longueur totale usinée de 480 mm, et le lot compte 12 pièces.
-
-![1. Le tableau de proportionnalité longueur (mm) / temps (min) avec les colonnes 150 mm, 480 mm et le temps cherché. 2. Le produit en croix représenté : deux flèches en croix entre les colonnes](img/proportionnalite-usinage.svg)
-
-1. Calculer le temps d'usinage d'une pièce de 480 mm.
-2. En déduire le temps du lot de 12 pièces, en heures et minutes.
-3. La commande doit partir en 3 h d'atelier. Combien de pièces peut-on usiner ? Que conseiller ?
+1. Combien de mètres la voiture parcourt-elle en une heure ? en une seconde ?
+2. Quelle distance parcourt-elle pendant ces 2 secondes ?
+3. Et à 50 km/h ?
+4. Expliquez pourquoi on divise par 3,6 pour passer des km/h aux m/s.
 
 **Solution**
 
-1. **Quatrième proportionnelle.** 4 min 30 s = 4,5 min.
+1. 90 000 m en une heure. $90\,000 \div 3\,600 = 25$ m/s.
+2. $25 \times 2 = 50$ m, la longueur d'une piscine olympique.
+3. $50\,000 \div 3\,600 \approx 13{,}9$ m/s, donc environ **28 m**.
+4. On multiplie par 1 000 (des kilomètres aux mètres), puis on divise par 3 600 (des heures aux secondes). Cela revient à diviser par 3,6.
 
-   $$T = \frac{4{,}5 \times 480}{150} = 14{,}4\ \text{min}$$
+## Exercice 6 — La carte de randonnée
 
-2. **Additivité.** Douze pièces identiques : $12 \times 14{,}4 = 172{,}8$ min = 2 h 52 min 48 s (0,8 min = 48 s). Proportionnelle aussi : temps et nombre de pièces sont proportionnels, de coefficient 14,4 min/pièce.
-3. **Lecture à l'envers.** $n = \dfrac{180}{14{,}4} = 12{,}5$ : on peut usiner **12 pièces entières** en 3 h (12 pièces demandent 172,8 min, il reste 7,2 min). **Décision** : prévoir le lancement sur deux machines, ou négocier 12 pièces et non 13 — la 13ᵉ dépasserait la fenêtre de $13 \times 14{,}4 = 187{,}2$ min.
+**Difficulté : 4/5**
 
-::: demonstration
+**Énoncé.** Une carte est à l'échelle 1/25 000 : 1 cm sur la carte représente 25 000 cm sur le terrain.
 
-**Données.** Temps d'usinage $T$ proportionnel à la longueur usinée $\ell$ ; un couple connu $(\ell_0\,;\,T_0)$ ; une longueur $\ell_1$ ; un nombre de pièces $n$.
-
-**On cherche.** Le temps $T_1$ pour $\ell_1$, le temps total pour $n$ pièces, et le nombre maximal de pièces dans un créneau $T_{\max}$.
-
-**Raisonnement.** Démonstration directe : on écrit l'égalité des coefficients, puis on isole l'inconnue à chaque étape.
-
-**Étape 1, la quatrième proportionnelle.** La proportionnalité donne, pour tout couple $(\ell\,;\,T)$ :
-
-$$\frac{T}{\ell} = \frac{T_0}{\ell_0}$$
-
-On multiplie les deux membres par $\ell_1$ :
-
-$$T_1 = \frac{T_0 \times \ell_1}{\ell_0}$$
-
-**Étape 2, le lot.** Le temps total est la somme des temps identiques des $n$ pièces :
-
-$$T_{\text{lot}} = \underbrace{T_1 + T_1 + \dots + T_1}_{n \text{ fois}} = n \times T_1$$
-
-C'est l'additivité de la proportionnalité : temps et nombre de pièces sont proportionnels, de coefficient $T_1$ par pièce.
-
-**Étape 3, le créneau.** On cherche le plus grand entier $n$ tel que $n \times T_1 \leq T_{\max}$ :
-
-$$n \leq \frac{T_{\max}}{T_1}$$
-
-**Conclusion.** $T_1 = \dfrac{T_0\,\ell_1}{\ell_0}$, $T_{\text{lot}} = n\,T_1$, et le nombre maximal de pièces est la **partie entière** de $\dfrac{T_{\max}}{T_1}$ : on ne livre pas une demi-pièce, on arrondit toujours vers le bas.
-
-:::
-
-```python run
-T1 = 4.5 * 480 / 150
-lot = 12 * T1
-n_max = int(180 // T1)
-print(f"1 pièce : {T1} min ; lot de 12 : {lot} min = {lot/60:.2f} h")
-print(f"en 180 min : {int(180/T1)} pièces, reste {180 - int(180/T1)*T1} min")
-```
-
-![La droite T = 0,03 ℓ (T en min, ℓ en mm) passant par (150 ; 4,5) et (480 ; 14,4) ; la ligne horizontale T = 180 min coupe la droite en ℓ = 6000 mm, soit 12 pièces de 480 mm et un reste](img/proportionnalite-graphe-ex6.svg)
-
-**Sur le graphe.**
-
-- **Droite.** $T = 0{,}03\,\ell$ : le coefficient 0,03 min/mm est $4{,}5/150$, la vitesse d'usinage inverse.
-- **Ligne horizontale.** Le créneau de 180 min coupe la droite à $\ell = 6000$ mm, exactement $12{,}5$ pièces.
-- **Interprétation.** La partie entière de 12,5, c'est 12 : la proportionnalité donne la limite, l'atelier la convertit en décision entière.
-
-## Exercice 7 — Deux baisses successives et l'identité cachée (×5, synthèse)
-
-Une machine chaude : une pièce de 200 g subit une dilatation fictive de masse de 12 % lors d'un traitement (elle « gagne » 12 %), puis un polissage enlève 12 % de sa nouvelle masse.
-
-1. Calculer la masse après les deux opérations.
-2. Quelle évolution unique (hausse ou baisse de combien de %) revient au même ?
-3. Même question avec +20 % puis −20 %, puis avec +$a$ % puis −$a$ % pour un taux $a$ quelconque. Que remarque-t-on ?
-4. L'ordre des deux opérations change-t-il le résultat ?
-5. **Synthèse.** La pièce subit **deux fois** la succession « +12 % puis −12 % » (quatre opérations au total). Quel est le coefficient global des quatre opérations ? L'écrire sous forme de **puissance** (lien avec le [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md)) et en déduire la baisse totale exacte, en pourcentage.
+1. Combien de mètres 1 cm représente-t-il ?
+2. Un sentier mesure 18 cm sur la carte. Quelle est sa longueur réelle, en kilomètres ?
+3. On marche à 4 km/h. Combien de temps faut-il ?
+4. Un lac occupe 6 cm² sur la carte. Quelle est son aire réelle, en m² ? Attention au piège.
 
 **Solution**
 
-1. **Coefficients successifs.** Après le traitement : $200 \times 1{,}12 = 224$ g. Après le polissage (12 % de 224 enlevés) :
+1. $25\,000 \div 100 = 250$ m.
+2. $18 \times 250 = 4\,500$ m, soit **4,5 km**.
+3. $4{,}5 \div 4 = 1{,}125$ h, soit 1 h et $0{,}125 \times 60 = 7{,}5$ min.
+4. Un carré de 1 cm de côté représente un carré de 250 m de côté : $250 \times 250 = 62\,500$ m². Le lac fait $6 \times 62\,500 = 375\,000$ m². Multiplier 6 par 250 serait faux : l'aire n'est pas proportionnelle au côté.
 
-   $$224 \times 0{,}88 = 197{,}12\ \text{g}$$
+## Exercice 7 — Le paquet qui rétrécit (exercice pivot : consommation)
 
-2. **Coefficient global.** $1{,}12 \times 0{,}88 = 0{,}9856$. La masse finale vaut donc $0{,}9856 = 1 - 0{,}0144$ fois l'initiale : une **baisse unique de 1,44 %**.
+**Difficulté : 5/5**
 
-3. **Généralisation.** +20 % puis −20 % : $1{,}20 \times 0{,}80 = 0{,}96 = 1 - 0{,}04$, baisse unique de **4 %**. Pour un taux $a$ : le coefficient global est $\left(1 + \frac{a}{100}\right)\left(1 - \frac{a}{100}\right) = 1 - \left(\frac{a}{100}\right)^2$ — c'est l'**identité remarquable** $(u+v)(u-v) = u^2 - v^2$ du [chapitre 5](05-developper-factoriser-identites-remarquables.md), qu'on retrouvera partout. La baisse globale est donc $\left(\frac{a}{100}\right)^2$, en pourcentage : toujours une **baisse**, même en partant d'une hausse. Pour $a = 12$ : $(0{,}12)^2 = 0{,}0144$, soit 1,44 % — on retrouve la question 2.
+**Rappel.** Un prix au kilogramme est une grandeur quotient, comme une vitesse : on divise le prix par la masse. Voir [mouvement et vitesse](../physique-chimie-3eme/02-mouvement-vitesse-referentiel.md).
 
-4. **L'ordre.** Non : les coefficients $1{,}12$ et $0{,}88$ se multiplient, et la multiplication des nombres est **commutative**. La baisse finale de 1,44 % est la même dans les deux ordres.
+**Énoncé.** Un paquet de céréales pesait 200 g et coûtait 2,50 €. Le nouveau paquet pèse 180 g et coûte 2,60 €.
 
-5. **Synthèse, quatre opérations.** Une passe « +12 % puis −12 % » a pour coefficient $k = 0{,}9856$ (question 2). Deux passes se composent en **multipliant les coefficients** :
+1. De combien de pour cent la masse a-t-elle baissé ? Et le prix du paquet, de combien a-t-il augmenté ?
+2. Calculez le prix au kilogramme, avant et après.
+3. De combien de pour cent le prix au kilogramme a-t-il augmenté ?
+4. Quel prix faudrait-il afficher pour que rien n'ait changé ?
+5. Le magasin propose deux offres sur le nouveau paquet : « −20 % sur le prix » ou « 20 % de produit gratuit ». Laquelle est la meilleure ?
 
-   $$k_{\text{global}} = 0{,}9856 \times 0{,}9856 = (0{,}9856)^2 = 0{,}97140736$$
+**Solution**
 
-   (valeur **exacte** : $(0{,}9856)^2$ a huit décimales, aucune troncature). C'est une **puissance**, au sens du [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md) : $k_{\text{global}} = k^2$ avec $k = 0{,}9856$. La baisse totale vaut $1 - 0{,}97140736 = 0{,}02859264$, soit exactement **2,859 264 %** de baisse — bien plus que le double de 1,44 % : composer deux petites pertes fait croître l'écart comme le **carré** du coefficient, pas comme sa somme.
+1. Masse : $180 \div 200 = 0{,}90$, soit **−10 %**. Prix : $2{,}60 \div 2{,}50 = 1{,}04$, soit **+4 %**.
 
-::: demonstration
+2. Avant : $2{,}50 \div 0{,}2 = 12{,}50$ €/kg. Après : $2{,}60 \div 0{,}18 \approx 14{,}44$ €/kg.
 
-**Données.** Une quantité $Q$, deux évolutions successives de même taux $a$ % : hausse puis baisse.
+3. $14{,}44 \div 12{,}50 \approx 1{,}156$ : hausse d'environ **15,6 %**. On retrouve $1{,}04 \div 0{,}90$.
 
-**On cherche.** Le coefficient global, en fonction de $a$, et l'effet de l'ordre.
+4. $12{,}50 \times 0{,}18 = 2{,}25$ €.
 
-**Raisonnement.** Démonstration directe : on compose les coefficients, puis on reconnait une identité remarquable.
+5. Avec −20 % sur le prix, le prix au kilogramme est multiplié par 0,80. Avec 20 % de produit en plus, il est **divisé** par 1,20, soit multiplié par environ 0,83 : cela ne fait que −17 %. La **remise de 20 %** est meilleure.
 
-**Étape 1, composition.** Hausse puis baisse :
+![Prix au kilogramme : 12,50 euros avant, 14,44 après, 11,56 avec la remise, 12,04 avec le produit gratuit](img/lineaire-paquet.svg)
 
-$$Q_2 = Q \times \left(1 + \frac{a}{100}\right)\left(1 - \frac{a}{100}\right)$$
+**Sur le graphique.**
 
-**Étape 2, identité remarquable.** On pose $u = 1$ et $v = \frac{a}{100}$. La distributivité donne :
-
-$$(u+v)(u-v) = u^2 - v^2$$
-
-donc :
-
-$$Q_2 = Q \times \left(1 - \left(\frac{a}{100}\right)^2\right)$$
-
-**Étape 3, l'ordre.** L'évolution inverse, baisse puis hausse, donne le même produit car la multiplication des nombres est commutative :
-
-$$\left(1 - \frac{a}{100}\right)\left(1 + \frac{a}{100}\right) = \left(1 + \frac{a}{100}\right)\left(1 - \frac{a}{100}\right)$$
-
-**Conclusion.** Hausse puis baisse de $a$ % valent une baisse unique de $\left(\frac{a}{100}\right)^2$. Ce coefficient est toujours inférieur à 1 pour $a \neq 0$ : on ne revient jamais exactement au départ, et l'écart croît comme le **carré** du taux.
-
-:::
+- **Barres grise et rouge.** L'ancien et le nouveau prix au kilogramme.
+- **Barres bleue et orange.** Les deux offres.
+- **Interprétation.** Même avec une offre, on revient à peine au-dessous de l'ancien prix.
 
 ```python run
-Q = 200
-for a in (12, 20):
-    k = (1 + a/100) * (1 - a/100)
-    print(f"+{a} % puis −{a} % : {Q * k} g, soit {(1-k)*100:.2f} % de baisse (attendu {a**2/10000*100:.2f} %)")
-# Question 5 : deux passes complètes (+12 % puis −12 %, deux fois)
-k1 = 0.9856
-k2 = k1 * k1
-print(f"deux passes : k^2 = {k2} (exact), baisse totale = {(1-k2)*100} %")
-print(f"masse finale : {Q * k2} g")
+offers = [("ancien", 2.50, 0.200), ("nouveau", 2.60, 0.180),
+          ("remise de 20 %", 2.60 * 0.80, 0.180),
+          ("20 % gratuit", 2.60, 0.180 * 1.20)]
+for name, price, mass in offers:
+    per_kilo = price / mass
+    change = 100 * (per_kilo / 12.50 - 1)
+    print(f"{name} : {per_kilo:.2f} €/kg, {change:+.1f} %".replace(".", ","))
 ```
 
-![La parabole k = 1 − (a/100)² tracée pour a de 0 à 100 : elle part de 1 (aucun changement) et descend, lente au début (a = 12 : k = 0,9856 ; a = 20 : k = 0,96), plus vite ensuite](img/proportionnalite-graphe-ex7.svg)
-
-**Sur le graphe.**
-
-- **Courbe.** Le coefficient global $k = 1 - (a/100)^2$ en fonction du taux $a$ : une parabole inversée, sommet en $(0\,;\,1)$.
-- **Lecture.** À $a = 12$, $k = 0{,}9856$ ; à $a = 20$, $k = 0{,}96$.
-- **Interprétation.** La chute est d'abord invisible puis s'accélère : le carré du taux, aperçu ici en 3e, est exactement l'écart qu'on retrouvera dans l'identité $(u+v)(u-v) = u^2-v^2$ et, plus tard, dans les variations relatives du lycée.
-
-**Le produit en croix ne donne pas seulement un nombre : posé sur les limites de l'atelier (un créneau, un lot, un budget), il donne une décision.**
+**La leçon.** Pour comparer deux prix, on ramène tout à la même quantité. L'étiquette du rayon indique le prix au kilogramme : c'est elle qu'il faut lire.
 
 # Ce qu'il faut retenir
 
-- Deux grandeurs proportionnelles sont reliées par un seul coefficient : $\boldsymbol{m = k\,x}$, et $k$ **porte des unités** (kg/m³, m/s, g/L…).
-- Produit en croix : $\boldsymbol{\frac{m_1}{x_1} = \frac{m_2}{x_2} \iff m_2 = \frac{m_1 x_2}{x_1}}$.
-- Pourcentage = coefficient sur base 100 :
-  - prendre $t$ % : $\times\,\boldsymbol{\frac{t}{100}}$
-  - augmenter : $\times\,\boldsymbol{\left(1+\frac{t}{100}\right)}$ · diminuer : $\times\,\boldsymbol{\left(1-\frac{t}{100}\right)}$
-  - revenir en arrière : **diviser** par le coefficient, ne pas soustraire
-  - successifs : les coefficients **se multiplient** ; +$a$ % puis −$a$ % = baisse de $\left(\frac{a}{100}\right)^2$
-- Fonction linéaire $f : x \mapsto kx$ : image = multiplier par $k$, antécédent = diviser par $k$, représentation = **droite par l'origine**.
-- Contrôle du SI : les unités doivent se recomposer (kg/m³ × m³ = kg). $1\,\text{N} = 1\,\text{kg·m/s}^2$, $1\,\text{J} = 1\,\text{kg·m}^2/\text{s}^2$.
-- Image mentale : une seule droite par l'origine, dont la pente est le coefficient.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Sur un graphique, comment reconnaît-on une situation de proportionnalité ?
+2. Par quel nombre multiplie-t-on pour une baisse de 12 % ?
+3. Trois places de cinéma coûtent 25,50 €. Combien coûtent cinq places ?
+4. Soit $f(x) = 4 \times x$. Quel est l'antécédent de 10 ?
+5. Cette question vient de la classe de 4e. Un triangle rectangle a deux côtés de l'angle droit de 6 cm et 8 cm. Quelle est la longueur du troisième côté ?
+
+**Solution**
+
+1. **Les points sont alignés avec l'origine.** À revoir : [Toujours le même multiplicateur](#toujours-le-meme-multiplicateur).
+2. **0,88.** À revoir : [Un pourcentage est un multiplicateur](#un-pourcentage-est-un-multiplicateur).
+3. **42,50 €**, car $25{,}50 \div 3 \times 5 = 42{,}50$. À revoir : [Le coefficient et la valeur manquante](#le-coefficient-et-la-valeur-manquante).
+4. **2,5**, car $10 \div 4 = 2{,}5$. À revoir : [Une machine qui multiplie](#une-machine-qui-multiplie).
+5. **10 cm**, car $36 + 64 = 100$, et $10 \times 10 = 100$. À revoir : [racines carrées](04-racines-carrees.md).
+
+## L'essentiel
+
+- Deux grandeurs sont proportionnelles si l'on multiplie toujours par le même nombre.
+- Ce nombre se trouve par une division :
+  - $\boldsymbol{k = \dfrac{y}{x}}$
+- Une hausse de 5 % revient à multiplier par 1,05, une baisse de 30 % par 0,70.
+- Pour deux évolutions de suite, on multiplie les coefficients. Pour revenir en arrière, on divise.
+- Une fonction linéaire a pour courbe une droite qui passe par l'origine.
+- Image mentale : une machine avec un seul bouton, « multiplier par ». Pour revenir, on appuie sur « diviser ».
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Vérifier une proportionnalité | rapport $\frac{m}{x}$ constant | Ce que la notion représente |
-| Trouver la quatrième valeur | produit en croix $\frac{m_1 x_2}{x_1}$ | Exercices 1 et 6 |
-| Prendre / ajouter / retirer $t$ % | coefficients $\frac{t}{100}$, $1{+}\frac{t}{100}$, $1{-}\frac{t}{100}$ | Les formules |
-| Revenir avant une hausse de $t$ % | diviser par $1+\frac{t}{100}$ | Exercice 5 |
-| Composer des évolutions | multiplier les coefficients | Exercices 3 et 7 |
-| Convertir une vitesse | m/s × 3,6 = km/h | Exercice 4 |
-| Vérifier une formule de grandeurs | recomposer les unités SI | Le regard du SI |
-| Lire image / antécédent | $f(x)=kx$ : multiplier / diviser par $k$ | Exemple travaillé |
-
-# Questions fréquentes (FAQ)
-
-**Un pourcentage de 12 %, c'est quel coefficient multiplicateur ?**
-C'est 0,12 : un pourcentage se lit en centièmes, donc $12\,\% = \frac{12}{100} = 0{,}12$.
-
-**Augmenter de 20 % puis diminuer de 20 %, revient-il au prix initial ?**
-Non : on multiplie par 1,20 puis par 0,80, soit par 0,96 au total. On perd 4 %. Les pourcentages successifs ne se compensent pas.
-
-**Quand une situation est-elle proportionnelle ?**
-Quand le rapport entre les deux grandeurs est constant : $\frac{y}{x} = k$. Sur un graphique, les points sont alignés sur une droite passant par l'origine.
-
-**Fonction linéaire et fonction affine, c'est pareil ?**
-La fonction linéaire $f(x) = kx$ est un cas particulier de fonction affine $f(x) = ax + b$ avec $b = 0$ : sa droite passe par l'origine.
-
-**Que représente le coefficient $k$ dans $f(x) = kx$ ?**
-C'est le nombre par lequel on multiplie $x$ pour obtenir $y$. Il porte les unités : si $x$ est en mètres et $y$ en euros, $k$ s'exprime en €/m.
-
-**Le produit en croix, à quoi sert-il ?**
-À trouver une valeur manquante dans un tableau de proportionnalité : $\frac{a}{b} = \frac{c}{d}$ équivaut à $ad = bc$.
-
-# Glossaire
-
-| Terme | Définition |
-|---|---|
-| Coefficient de proportionnalité | rapport constant $k = \frac{y}{x}$ entre deux grandeurs |
-| Tableau de proportionnalité | tableau où chaque colonne est obtenue en multipliant par $k$ |
-| Pourcentage | coefficient exprimé en centièmes, ex. $12\,\% = 0{,}12$ |
-| Coefficient multiplicateur | nombre par lequel on multiplie pour passer d'une valeur à une autre |
-| Fonction linéaire | fonction $f(x) = kx$, droite passant par l'origine |
-| Produit en croix | égalité $ad = bc$ déduite de $\frac{a}{b} = \frac{c}{d}$ |
-| Grandeur quotient | grandeur définie par un quotient, ex. vitesse en m/s |
-| Taux d'évolution | coefficient multiplicateur moins 1, exprimé en % |
-
-# Bonnes pratiques
-
-- Toujours écrire le coefficient multiplicateur avant de calculer : augmenter de 20 % = × 1,20, diminuer de 20 % = × 0,80.
-- Ne jamais additionner des pourcentages : 20 % + 20 % ne font pas 40 % d'augmentation.
-- Vérifier l'unité du coefficient $k$ (ex. €/m) pour détecter une erreur de conversion avant le calcul.
-- Sur un tableau de proportionnalité, vérifier que la première ligne contient bien les deux grandeurs avec leurs unités.
+| Tester la proportionnalité | le quotient reste-t-il le même ? | Exercice 1 |
+| Trouver une valeur manquante | passer par 1 | Exercice 2 |
+| Trouver un pourcentage d'évolution | nouveau ÷ ancien | Exercice 3 |
+| Trouver un antécédent | diviser par le coefficient | Exercice 4 |
+| Passer des km/h aux m/s | ÷ 3,6 | Exercice 5 |
+| Comparer deux offres | prix ÷ masse | Exercice 7 |
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : La proportionnalité](https://www.youtube.com/results?search_query=yvan+monka+proportionnalit%C3%A9+3%C3%A8me)
-- [Vidéo — Yvan Monka : Pourcentages et coefficients multiplicateurs](https://www.youtube.com/results?search_query=yvan+monka+pourcentages+3%C3%A8me)
-- [Vidéo — Yvan Monka : Fonctions linéaires](https://www.youtube.com/results?search_query=yvan+monka+fonctions+lin%C3%A9aires+3%C3%A8me)
-- [Mathovore — Proportionnalité et fonctions linéaires 3e](https://mathovore.fr/proportionnalite-et-pourcentages-cours-maths-686)
-- [BIPM — Les unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Annuaire des sites de maths (cours, exercices, annales)](../../mathematiques/parcours/ressources.md)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Résoudre des problèmes de proportionnalité*, ressource de mathématiques du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathresoupropo555092pdf-77649.pdf) : les méthodes et les pourcentages.
+- [Ministère de l'Éducation nationale, *Comprendre et utiliser la notion de fonction*, ressource de mathématiques du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathdocmaitrecomprendreetutiliserfonctionsnd551033pdf-77655.pdf) : la fonction linéaire.
+
+## Vidéos et liens
+
+- [Vidéo — Yvan Monka : les pourcentages, le cours](https://youtu.be/1UV378tA_Hg)
+- [Vidéo — Yvan Monka : résoudre un problème de proportionnalité](https://youtu.be/Qd6FDygCqDI)
+- [Vidéo — Hedacademy : qu'est-ce qu'une fonction linéaire ?](https://youtu.be/87FgV4ZIBfU)
+- [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

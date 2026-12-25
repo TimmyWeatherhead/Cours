@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="820" height="210" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une part de quoi ?</title>
+<rect x="1" y="1" width="818" height="208" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="40.0" y="60.0" width="185.0" height="70.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="132.5" y="90.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">car</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="132.5" y="115.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">120 €</text>
+<rect x="225.0" y="60.0" width="222.0" height="70.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="336.0" y="90.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">repas</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="336.0" y="115.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">144 €</text>
+<rect x="447.0" y="60.0" width="333.0" height="70.0" rx="0" fill="#a7f3d0" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="613.5" y="90.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">reste</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="613.5" y="115.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">216 €</text>
+<line x1="77.0" y1="130.0" x2="77.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="114.0" y1="130.0" x2="114.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="151.0" y1="130.0" x2="151.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="188.0" y1="130.0" x2="188.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="225.0" y1="130.0" x2="225.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="262.0" y1="130.0" x2="262.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="299.0" y1="130.0" x2="299.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="336.0" y1="130.0" x2="336.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="373.0" y1="130.0" x2="373.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="410.0" y1="130.0" x2="410.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="447.0" y1="130.0" x2="447.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="484.0" y1="130.0" x2="484.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="521.0" y1="130.0" x2="521.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="558.0" y1="130.0" x2="558.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="595.0" y1="130.0" x2="595.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="632.0" y1="130.0" x2="632.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="669.0" y1="130.0" x2="669.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="706.0" y1="130.0" x2="706.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="743.0" y1="130.0" x2="743.0" y2="136.0" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="40.0" y1="46.0" x2="780.0" y2="46.0" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">480 €, en 20 parts de 24 €</text>
+<line x1="225.0" y1="150.0" x2="780.0" y2="150.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="502.0" y="175.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">après le car : 360 €, dont 2 cinquièmes pour les repas</text>
+</svg>
