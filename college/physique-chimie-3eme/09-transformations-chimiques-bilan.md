@@ -6,329 +6,449 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, réaction chimique, réactifs, produits, conservation, équation bilan, combustion]
 ordre: 9
-resume: Une transformation chimique réarrange les atomes : les réactifs disparaissent, des produits apparaissent, mais les atomes se conservent (et donc la masse). L'équation bilan s'écrit avec des coefficients pour égaliser le nombre d'atomes de chaque espèce de chaque côté. Exemple : CH₄ + 2 O₂ → CO₂ + 2 H₂O. À l'atelier, la combustion du gaz chauffe les fours de fonderie.
+resume: Une bougie brûle et devient de plus en plus petite. Sa matière a-t-elle disparu ? Non, elle est partie dans l'air, sous une autre forme. Ce cours montre comment les atomes changent de partenaires, comment les compter pour écrire une équation juste, et pourquoi un chauffage mal aéré peut tuer sans bruit et sans odeur.
 ---
 
-> **Fil rouge 2 (grandeurs SI) et 5 (logique)** · **Vient de** : [matière, atomes et molécules](01-constitution-matiere-masse-volumique.md) · **Sert à** : [mesures et incertitudes](10-mesures-incertitudes-ordres-grandeur.md) → transformations chimiques avancées (2de : avancement, réactif limitant) · [matériaux](../technologie-3eme/05-materiaux-essais.md) (corrosion, combustion)
+> **Fil rouge 2 (grandeurs) et 5 (logique)** · **Vient de** : [matière, atomes et molécules](01-constitution-matiere-masse-volumique.md), [mélanges et solutions](08-melanges-solutions-concentration.md) · **Sert à** : [mesures et ordres de grandeur](10-mesures-incertitudes-ordres-grandeur.md), [matériaux et essais](../technologie-3eme/05-materiaux-essais.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · transformations de la matière : réaction chimique, conservation de la masse et des atomes, équation bilan (équilibrage)
 
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître une transformation chimique (exercice 1) ;
+- compter les atomes et ajuster une équation (exercices 2 et 4) ;
+- utiliser la conservation de la masse (exercices 3 et 5) ;
+- lire un pH et corriger l'eau d'une piscine (exercice 6) ;
+- calculer l'air nécessaire à une combustion (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+> **À retenir** · On ne mélange **jamais** deux produits ménagers. L'eau de Javel et un détartrant acide dégagent ensemble un gaz toxique.
+
 # Ce que la notion représente
 
-## Réactifs et produits
+## De nouveaux corps apparaissent
 
-Mélange du vinaigre (acide) et du bicarbonate : des bulles apparaissent — un **gaz** (dioxyde de carbone) se dégage. Ce n'est plus le même mélange : une **transformation chimique** a eu lieu. Les constituants de départ sont les **réactifs** ; ceux qui apparaissent sont les **produits** :
+Versez du vinaigre sur du bicarbonate : cela mousse. Un gaz se forme, qui n'était ni dans le vinaigre ni dans le bicarbonate. C'est une **transformation chimique**.
 
-$$\text{r\'eactifs} \rightarrow \text{produits}$$
+- Les corps qui disparaissent sont les **réactifs**.
+- Les corps qui apparaissent sont les **produits**.
 
-## Conservation des atomes et de la masse
-
-Pendant une transformation chimique, les **atomes se réarrangent** mais ne disparaissent pas et n'apparaissent pas : chaque atome d'un réactif se retrouve dans un produit. Conséquence : la **masse se conserve** — la masse totale des réactifs égale la masse totale des produits (loi de Lavoisier). C'est une balance : rien ne se perd.
+Quand un glaçon fond, en revanche, l'eau reste de l'eau. Aucun corps nouveau n'apparaît : c'est une transformation **physique**.
 
 ::: facile
-Une **transformation chimique** : réactifs → produits.
-Les **atomes se conservent** : ils se réarrangent.
-Donc la **masse totale se conserve** (loi de Lavoisier).
+Un corps nouveau apparaît : c'est chimique.
+La glace fond : c'est encore de l'eau, donc c'est physique.
+Au départ, on a les réactifs.
+À la fin, on a les produits.
 :::
 
-![Une balance en équilibre avant et après la réaction : les mêmes atomes, réarrangés en nouvelles molécules ; la masse totale est identique](img/reaction-conservation.svg)
+## Les atomes changent de partenaires
 
-## L'équation bilan
+Avec les mêmes briques de construction, on démonte une maison et on bâtit un bateau. Rien n'est perdu, rien n'est ajouté. Les atomes font de même : les molécules se défont, d'autres se forment, mais **chaque atome est conservé**.
 
-Pour écrire la réaction, on utilise les **formules** des espèces chimiques (H₂O, CO₂, CH₄…) et on équilibre avec des **coefficients** devant chaque formule, pour avoir le même nombre d'atomes de chaque élément des deux côtés :
+![Une molécule de méthane et deux de dioxygène donnent une molécule de dioxyde de carbone et deux d'eau, avec les mêmes atomes](img/atomes-partenaires.svg)
 
-$$\text{CH}_4 + 2\,\text{O}_2 \rightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}$$
+**Sur le schéma.**
 
-Vérification : à gauche 1 C, 4 H, 4 O ; à droite 1 C, 4 H, 4 O ✓.
+- **Avant.** 1 atome de carbone (C), 4 d'hydrogène (H), 4 d'oxygène (O).
+- **Après.** 1 carbone, 4 hydrogènes, 4 oxygènes.
+- **Interprétation.** Les boules sont les mêmes. Seuls les groupes ont changé.
 
-**Méthode d'équilibrage.** 1. Compter les atomes de chaque élément de chaque côté. 2. Ajuster les coefficients un par un (souvent commencer par l'élément présent une seule fois). 3. Vérifier que chaque élément est équilibré. 4. Ne jamais toucher aux indices des formules (H₂O reste H₂O).
+::: facile
+Les atomes sont comme des briques.
+On défait les molécules et on en construit d'autres.
+On garde toutes les briques.
+:::
 
-> **À retenir** : dans une équation bilan, le nombre d'atomes de chaque élément est le même à gauche et à droite — c'est la conservation des atomes, et donc de la masse.
+## Brûler, c'est réagir avec le dioxygène
+
+Une **combustion** a besoin de trois choses : un combustible (bois, gaz, cire), du dioxygène, et de la chaleur pour démarrer. Retirez l'une des trois, et le feu s'éteint. Poser un couvercle sur une casserole en feu retire le dioxygène.
+
+- **Avec assez d'air**, le gaz de ville donne du dioxyde de carbone (CO₂) et de l'eau.
+- **Sans assez d'air**, il donne aussi du **monoxyde de carbone** (CO), un gaz mortel, invisible et sans odeur.
+
+::: facile
+Le feu a besoin d'air.
+On ferme avec un couvercle : le feu s'éteint.
+Un chauffage qui manque d'air peut empoisonner.
+Il faut donc laisser entrer l'air dans la pièce.
+:::
+
+## Acide, neutre, basique
+
+Le **pH** est un nombre, souvent entre 0 et 14, qui décrit une solution dans l'eau. Au-dessous de 7, elle est **acide**. À 7, elle est **neutre**. Au-dessus, elle est **basique**. Plus on s'éloigne de 7, plus le produit risque de brûler la peau et les yeux.
+
+![L'échelle de pH de 0 à 14 : citron vers 2, vinaigre vers 3, eau pure à 7, savon vers 10, déboucheur vers 14](img/ph-echelle.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Les acides. **À droite.** Les bases.
+- **Au milieu.** L'eau pure, neutre.
+- **Interprétation.** Le déboucheur d'évier est aussi dangereux qu'un acide fort.
+
+Quand on mélange un acide et une base, ils réagissent, et le pH se rapproche souvent de 7. Cette réaction peut chauffer fort : au collège, on la réalise avec des solutions très diluées, des lunettes et des gants.
+
+::: facile
+Citron et vinaigre : acides.
+Eau pure : neutre, son pH est 7.
+Savon : basique.
+Les 2 bouts de l'échelle sont dangereux.
+:::
 
 # Les formules
 
-## Équation de la combustion du méthane
+## Écrire l'équation
+
+On écrit les réactifs à gauche, une flèche, puis les produits. La flèche se lit « donne ».
 
 $$\text{CH}_4 + 2\,\text{O}_2 \rightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}$$
 
-**Ce que cela représente.** Le méthane (gaz de ville) brûle dans le dioxygène de l'air : il se forme du dioxygène de carbone et de l'eau. C'est la réaction du four de la fonderie (Alucast, parcours acquisition) et de la gazinière.
+- Le **petit chiffre en bas** appartient à la molécule : H₂O contient 2 hydrogènes et 1 oxygène.
+- Le **grand chiffre devant** compte les molécules : 2 H₂O, ce sont deux molécules d'eau.
 
-**Conservation de la masse, exemple chiffré.** Molaire (introduite ici, approfondie en 2de) : $M(\text{CH}_4) = 16\,g/mol$, $M(\text{O}_2) = 32\,g/mol$, $M(\text{CO}_2) = 44\,g/mol$, $M(\text{H}_2\text{O}) = 18\,g/mol$. Avec 1 « unité » de chaque réactif selon les coefficients :
+**Ajuster une équation**, c'est choisir les grands chiffres pour avoir autant d'atomes de chaque sorte des deux côtés. On ne touche **jamais** aux petits.
 
-- masse des réactifs : $16 + 2 \times 32 = 16 + 64 = 80\,g$
-- masse des produits : $44 + 2 \times 18 = 44 + 36 = 80\,g$ ✓
+## La conservation de la masse
 
-| Espèce | Rôle | Formule |
-|---|---|---|
-| méthane | réactif (combustible) | CH₄ |
-| dioxygène | réactif (comburant) | O₂ |
-| dioxyde de carbone | produit | CO₂ |
-| eau | produit | H₂O |
+La masse des réactifs **qui ont réagi** est égale à la masse des produits **formés** :
 
-## Le regard du Système international
+$$m_{\text{réactifs}} = m_{\text{produits}}$$
 
-- La masse se mesure en **kg** (SI) ; en chimie on utilise souvent le **gramme (g)** et la **mole (mol)**, unité de base du SI pour la **quantité de matière** (symbole $n$, en mol). La masse molaire $M$ (g/mol) relie les deux : $m = n \times M$.
-- BIPM : https://www.bipm.org/fr/measurement-units/si-base-units (unités de base : m, kg, s, A, K, **mol**, cd).
+**Ce que cela représente.**
 
-**Tableau d'homogénéité.**
+- **Données.** On brûle 12 g de carbone avec 32 g de dioxygène.
+- **Résultat.** $m = 12 + 32 = 44$ g de dioxyde de carbone.
+- **Interprétation.** Le gaz formé pèse plus lourd que le charbon : il contient aussi le dioxygène pris dans l'air.
 
-| Formule | Vérification |
-|---|---|
-| $m = n \times M$ | $mol \times g/mol = g$ ✓ |
-| bilan de masse | $m_{r\acute{e}actifs} = m_{produits}$ (mêmes unités des deux côtés) ✓ |
+::: demonstration La masse est conservée parce que les atomes le sont
+
+**Données.** Une transformation part de réactifs et donne des produits. Chaque atome garde sa masse, quelle que soit la molécule où il se trouve.
+
+**On cherche.** À comparer la masse des réactifs et celle des produits.
+
+**Raisonnement.** Démonstration directe : on compte les atomes, puis on additionne leurs masses.
+
+**Étape 1, les réactifs.** Leur masse est la somme des masses de tous leurs atomes.
+
+**Étape 2, la transformation.** Les atomes changent de groupe. Il y en a autant de chaque sorte avant et après.
+
+**Étape 3, les produits.** Leur masse est la somme des masses de ces mêmes atomes. On additionne donc les mêmes nombres, dans un autre ordre.
+
+**Conclusion.** Les deux masses, en grammes, sont égales.
+
+**Source.** [Ministère de l'Éducation nationale, *Ajuster l'équation d'une réaction chimique*, ressource de physique-chimie du cycle 4, page 2](https://eduscol.education.gouv.fr/sites/default/files/document/ra18c4phchajuster-equation-reaction-chimique1044111pdf-76509.pdf) : la conservation des atomes explique celle de la masse.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Atomes, molécules<br/>(ch. 1)"] --> R["Réaction chimique :<br/>réarrangement des atomes"]
-    R --> B["Équation bilan<br/>(atomes conservés)"]
-    B --> M["Conservation de la masse<br/>(loi de Lavoisier)"]
-    B --> A2["Avancement, réactif limitant<br/>(2de)"]
-    M --> ME["Mesures précises (ch. 10)"]
+    A["Atomes et molécules<br/>chapitre 1"] --> R["Transformations chimiques<br/>ce cours"]
+    S["Solutions<br/>chapitre 8"] --> R
+    R --> M["Mesures<br/>chapitre 10"]
+    R --> C["Matériaux, rouille<br/>technologie, chapitre 5"]
 ```
 
-Les atomes du [chapitre 1](01-constitution-matiere-masse-volumique.md) sont les « briques » qui se réarrangent ici sans disparaître. L'équation bilan est la « recette » de la réaction ; elle sert à calculer les masses (chapitre 10) et, en 2de, les quantités de matière (avancement).
+- **Avant.** Au [chapitre 8](08-melanges-solutions-concentration.md), les molécules se mélangeaient sans changer. Ici, elles se transforment.
+- **Après.** Une pesée confirme la conservation de la masse, à condition de savoir [lire une mesure](10-mesures-incertitudes-ordres-grandeur.md).
 
 # Exemple travaillé
 
-**Combustion du méthane : quelles masses ?** On brûle $16\,g$ de méthane (1 mol) dans un excès de dioxygène. Quelles masses de CO₂ et d'eau se forment-elles ?
+**La situation.** Une bouteille de camping contient du butane, C₄H₁₀. Il brûle avec le dioxygène, O₂. Il se forme du dioxyde de carbone, CO₂, et de l'eau, H₂O. Ajustons l'équation.
 
-**Étape 1, lire l'équation bilan.** CH₄ + 2 O₂ → CO₂ + 2 H₂O : 1 mol de CH₄ donne 1 mol de CO₂ et 2 mol de H₂O.
+**Étape 1, écrire sans chiffres devant.**
 
-**Étape 2, calculer les masses molaires.** $M(\text{CO}_2) = 12 + 2\times 16 = 44\,g/mol$ ; $M(\text{H}_2\text{O}) = 2 + 16 = 18\,g/mol$.
+$$\text{C}_4\text{H}_{10} + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$$
 
-**Étape 3, calculer les masses produites.**
+**Étape 2, le carbone.** Il y en a 4 à gauche. Il faut donc 4 CO₂.
 
-$$m_{CO_2} = 1 \times 44 = 44\,g \qquad m_{H_2O} = 2 \times 18 = 36\,g$$
+**Étape 3, l'hydrogène.** Il y en a 10 à gauche. Chaque molécule d'eau en prend 2 : il faut 5 H₂O.
 
-**Étape 4, vérifier la conservation de la masse.** Réactifs : $16 + 64 = 80\,g$ (2 mol de O₂ = 64 g). Produits : $44 + 36 = 80\,g$ ✓.
+**Étape 4, l'oxygène, en dernier.** À droite : $4 \times 2 + 5 \times 1 = 13$ atomes. À gauche, ils arrivent par deux : il faudrait 6,5 O₂.
+
+**Étape 5, éviter les moitiés.** On double **tout** :
+
+$$2\,\text{C}_4\text{H}_{10} + 13\,\text{O}_2 \rightarrow 8\,\text{CO}_2 + 10\,\text{H}_2\text{O}$$
+
+**Étape 6, vérifier.** Carbone : 8 et 8. Hydrogène : 20 et 20. Oxygène : 26 et $16 + 10 = 26$. L'équation est ajustée.
 
 ```python run
-M = {"CH4": 16, "O2": 32, "CO2": 44, "H2O": 18}
-m_CH4 = 16
-m_O2 = 2 * M["O2"] * (m_CH4 / M["CH4"])
-m_CO2 = 1 * M["CO2"] * (m_CH4 / M["CH4"])
-m_H2O = 2 * M["H2O"] * (m_CH4 / M["CH4"])
-print(f"réactifs : {m_CH4} + {m_O2} = {m_CH4 + m_O2} g")
-print(f"produits : {m_CO2} + {m_H2O} = {m_CO2 + m_H2O} g -> masse conservée : {m_CH4 + m_O2 == m_CO2 + m_H2O}")
+molecules = {
+    "C4H10": {"C": 4, "H": 10},
+    "O2": {"O": 2},
+    "CO2": {"C": 1, "O": 2},
+    "H2O": {"H": 2, "O": 1},
+}
+
+
+def count(side, atom):
+    return sum(n * molecules[name].get(atom, 0) for n, name in side)
+
+
+left = [(2, "C4H10"), (13, "O2")]
+right = [(8, "CO2"), (10, "H2O")]
+for atom in ("C", "H", "O"):
+    print(atom, ":", count(left, atom), "avant,", count(right, atom), "après")
 ```
-
-![La balance de Lavoisier : à gauche 16 g de CH₄ + 64 g de O₂ = 80 g ; à droite 44 g de CO₂ + 36 g de H₂O = 80 g](img/reaction-exemple-combustion.svg)
-
-**Sur le graphe.** Les deux plateaux portent 80 g : la balance reste horizontale, image de la conservation de la masse.
-
-**Étape 5, interpréter.** Brûler 16 g de méthane produit 44 g de CO₂ — plus lourd que le combustible ! (l'oxygène de l'air s'est ajouté). C'est pourquoi la combustion consomme beaucoup d'air.
 
 # Pièges classiques
 
-> **Piège 1** : modifier les indices des formules pour équilibrer. Dans H₂O, le 2 dit « 2 atomes H dans chaque molécule » : changer H₂O en H₂O₂ change la substance (c'est du peroxyde d'hydrogène !). On équilibre avec des **coefficients devant** **Détection :** les indices ne bougent jamais.
+> **Piège classique** : changer un petit chiffre.
+>
+> **Copie fautive.** « Il manque un oxygène dans H₂O, j'écris H₂O₂. »
+>
+> **Diagnostic.** H₂O₂ n'est plus de l'eau : c'est de l'eau oxygénée.
+>
+> **Correction.** On change seulement les chiffres placés **devant** les molécules.
 
-> **Piège 2** : croire que la masse disparaît dans une réaction avec gaz. Le CO₂ s'échappe, la cendre reste : peser seulement ce qui reste au fond donne l'impression d'une perte. Peser dans un récipient fermé : la balance ne bouge pas **Détection :** toujours préciser « système fermé ».
+> **Piège n°2** : croire que la matière brûlée disparaît.
+>
+> **Copie fautive.** « La bougie a perdu 10 g, donc 10 g ont disparu. »
+>
+> **Diagnostic.** La cire est devenue du gaz et de la vapeur d'eau.
+>
+> **Correction.** La masse est partie dans l'air. Dans un bocal **fermé**, la balance ne bougerait pas.
 
-> **Piège 3** : oublier un élément dans le comptage. Dans CH₄ + 2 O₂ → CO₂ + 2 H₂O, compter C et H mais oublier O (4 de chaque côté) laisse croire la réaction fausse **Détection :** lister tous les éléments présents, un par un.
+> **Piège n°3** : oublier le dioxygène dans une masse.
+>
+> **Copie fautive.** « 12 g de carbone donnent 12 g de dioxyde de carbone. »
+>
+> **Diagnostic.** Le dioxyde de carbone contient aussi de l'oxygène.
+>
+> **Correction.** $12 + 32 = 44$ g.
 
-> **Piège 4** : confondre transformation chimique et mélange. Dissoudre du sucre (chapitre 8) est un mélange : le sucre est toujours là, on peut le récupérer. Une réaction le transforme en autre chose **Détection :** y a-t-il apparition d'une espèce nouvelle (bulles, couleur, précipité) ?
+> **Piège n°4** : confondre dissoudre et réagir.
+>
+> **Copie fautive.** « Le sel a réagi avec l'eau, il a disparu. »
+>
+> **Diagnostic.** On retrouve le sel en faisant évaporer l'eau.
+>
+> **Correction.** C'est un **mélange**. Aucun corps nouveau n'est apparu.
 
-> **Piège 5** : écrire « + » entre réactifs et « → » avant les produits à l'envers. La flèche va toujours des réactifs vers les produits **Détection :** la flèche pointe vers ce qui se forme.
+> **Piège n°5** : croire que « plus d'eau » rend un acide neutre d'un coup.
+>
+> **Copie fautive.** « J'ajoute un peu d'eau, le pH passe de 2 à 7. »
+>
+> **Diagnostic.** Il faut multiplier le volume par 10 pour gagner environ 1 unité de pH.
+>
+> **Correction.** Diluer rapproche le pH de 7 **lentement**. Et l'on verse l'acide dans l'eau, jamais l'inverse.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Vérifier des équations (×1)
+## Exercice 1 — Chimique ou non ?
 
-Pour chaque équation, dire si elle est équilibrée (même nombre d'atomes de chaque élément des deux côtés) :
+**Difficulté : 1/5**
 
-1. $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}$
-2. $2\,\text{H}_2 + \text{O}_2 \rightarrow 2\,\text{H}_2\text{O}$
-3. $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$
+**Énoncé.** Transformation chimique, transformation physique ou mélange ?
 
-**Solution**
-
-1. Non : à gauche 2 H et 2 O ; à droite 2 H et 1 O. L'oxygène n'est pas équilibré.
-2. Oui : 4 H et 2 O des deux côtés ✓.
-3. Oui : 1 C et 2 O des deux côtés ✓.
-
-::: demonstration
-
-**Données.** Une équation avec des coefficients $a$, $b$, $c$ : $a\,\text{H}_2 + b\,\text{O}_2 \rightarrow c\,\text{H}_2\text{O}$.
-
-**On cherche.** La condition d'équilibre.
-
-**Raisonnement.** Hydrogène : $2a = 2c$, donc $a = c$. Oxygène : $2b = c$. La plus petite solution entière : $a = 2$, $c = 2$, $b = 1$.
-
-**Conclusion.** $2\,\text{H}_2 + \text{O}_2 \rightarrow 2\,\text{H}_2\text{O}$ est l'équation équilibrée ✓.
-
-:::
-
-```python run
-def compte(formule):
-    import re
-    return {e: int(n or 1) for e, n in re.findall(r"([A-Z][a-z]?)(\d*)", formule) if e}
-print("H2 + O2 -> H2O :", compte("H2"), "+", compte("O2"), "->", compte("H2O"))
-print("2 H2 + O2 -> 2 H2O :", {k: 2*v for k, v in compte("H2").items()}, "+", compte("O2"), "->", {k: 2*v for k, v in compte("H2O").items()})
-```
-
-## Exercice 2 — Équilibrer (×2)
-
-Équilibrer :
-
-1. $\text{Al} + \text{O}_2 \rightarrow \text{Al}_2\text{O}_3$
-2. $\text{C}_3\text{H}_8 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$ (combustion du propane)
+1. du beurre fond dans la poêle ;
+2. un vélo rouille sous la pluie ;
+3. on verse du sirop dans l'eau ;
+4. une allumette brûle.
 
 **Solution**
 
-1. $4\,\text{Al} + 3\,\text{O}_2 \rightarrow 2\,\text{Al}_2\text{O}_3$ (8 Al et 6 O des deux côtés ✓).
-2. $\text{C}_3\text{H}_8 + 5\,\text{O}_2 \rightarrow 3\,\text{CO}_2 + 4\,\text{H}_2\text{O}$ (3 C, 8 H, 10 O des deux côtés ✓).
+1. **Physique.**
+2. **Chimique** : la rouille est un corps nouveau.
+3. **Mélange.**
+4. **Chimique.**
 
-::: demonstration
+## Exercice 2 — Ajustée ou pas ?
 
-**Données.** Réaction $a\,\text{C}_3\text{H}_8 + b\,\text{O}_2 \rightarrow c\,\text{CO}_2 + d\,\text{H}_2\text{O}$.
+**Difficulté : 2/5**
 
-**On cherche.** Les plus petits coefficients entiers.
+**Énoncé.** Comptez les atomes de chaque côté. Quelles équations sont ajustées ?
 
-**Raisonnement.** Carbone : $3a = c$. Hydrogène : $8a = 2d$, donc $d = 4a$. Oxygène : $2b = 2c + d = 6a + 4a = 10a$, donc $b = 5a$. Avec $a = 1$ : $b = 5$, $c = 3$, $d = 4$.
+1. H₂ + O₂ → H₂O
+2. 2 H₂ + O₂ → 2 H₂O
+3. C + O₂ → CO₂
+4. 2 Fe + 3 Cl₂ → 2 FeCl₃
 
-**Conclusion.** $\text{C}_3\text{H}_8 + 5\,\text{O}_2 \rightarrow 3\,\text{CO}_2 + 4\,\text{H}_2\text{O}$ ✓.
+**Solution**
 
-:::
+1. **Non** : 2 oxygènes à gauche, 1 seul à droite.
+2. **Oui** : 4 hydrogènes et 2 oxygènes des deux côtés.
+3. **Oui** : 1 carbone et 2 oxygènes.
+4. **Oui** : 2 fers et 6 chlores.
+
+## Exercice 3 — Peser ce qui reste
+
+**Difficulté : 2/5**
+
+**Énoncé.**
+
+1. 3 g de charbon brûlent avec 8 g de dioxygène, sans rien laisser. Quelle masse de dioxyde de carbone obtient-on ?
+2. 14 g de fer réagissent exactement avec 8 g de soufre. Quelle masse de sulfure de fer se forme ?
+3. On recommence avec 14 g de fer et 10 g de soufre. Quelle masse de sulfure obtient-on ? Que reste-t-il ?
+
+**Solution**
+
+1. $3 + 8 = 11$ g.
+2. $14 + 8 = 22$ g.
+3. Encore **22 g** : tout le fer est utilisé. Il reste $10 - 8 = 2$ g de soufre.
+
+## Exercice 4 — Ajuster
+
+**Difficulté : 3/5**
+
+**Énoncé.** Ajustez ces équations.
+
+1. N₂ + H₂ → NH₃ (fabrication de l'ammoniac, pour les engrais)
+2. Al + O₂ → Al₂O₃ (l'aluminium se protège)
+3. C₃H₈ + O₂ → CO₂ + H₂O (combustion du propane)
+
+**Solution**
+
+1. **N₂ + 3 H₂ → 2 NH₃.** Azote : 2 et 2. Hydrogène : 6 et 6.
+2. **4 Al + 3 O₂ → 2 Al₂O₃.** Aluminium : 4 et 4. Oxygène : 6 et 6.
+3. **C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.** Carbone : 3 et 3. Hydrogène : 8 et 8. Oxygène : 10 et 10.
+
+## Exercice 5 — Le gaz du vinaigre
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un flacon vide pèse 100 g. On y met 250 g de vinaigre. Dans un ballon de baudruche, on place 8 g de bicarbonate, puis on fixe le ballon sur le goulot. Le ballon vide pèse 3 g.
+
+1. Quelle masse la balance affiche-t-elle avant de mélanger ?
+2. On renverse la poudre : le ballon gonfle. Quelle masse la balance devrait-elle afficher, si l'on néglige l'effet de l'air autour du ballon ?
+3. On retire le ballon et on laisse partir le gaz. On repèse tout, ballon compris : 357,3 g. Quelle masse de gaz s'est échappée ?
+4. Ce gaz pèse environ 1,8 g par litre. Quel volume occupait-il ?
+
+**Solution**
+
+1. $100 + 250 + 8 + 3 = 361$ g.
+2. **361 g** : rien n'est sorti.
+3. $361 - 357{,}3 = 3{,}7$ g.
+4. $3{,}7 \div 1{,}8 \approx 2{,}1$ L.
+
+## Exercice 6 — L'eau de la piscine
+
+**Difficulté : 4/5**
+
+**Énoncé.** Le pH d'une piscine doit rester entre 7,2 et 7,6. On mesure 8,0. La piscine contient 50 m³ d'eau. Sur la boîte, on lit : « 10 g de poudre par mètre cube font baisser le pH de 0,1 ».
+
+1. L'eau est-elle acide ou basique ?
+2. La poudre est-elle un acide ou une base ?
+3. On vise 7,4. Quelle masse de poudre faut-il ?
+4. La notice conseille de ne pas dépasser 1 000 g par jour. Combien de jours faut-il ?
+5. Par erreur, on verse 6 000 g au lieu de la bonne dose. Quel pH prévoit-on ? Est-ce acceptable ?
+
+**Solution**
+
+1. **Basique**, car 8,0 est au-dessus de 7.
+2. Un **acide**, puisqu'elle fait baisser le pH.
+3. Il faut baisser de 0,6, donc 6 fois 0,1. $6 \times 10 \times 50 = 3\,000$ g.
+4. **3 jours**, avec une mesure chaque jour.
+5. 6 000 g font baisser le pH de 1,2 : $8{,}0 - 1{,}2 = 6{,}8$. **Non** : l'eau devient trop acide, elle pique les yeux et abîme les métaux.
+
+## Exercice 7 — Une chaudière a besoin d'air (exercice pivot : sécurité)
+
+**Difficulté : 5/5**
+
+**Rappel.** La masse volumique relie une masse et un volume : le volume est la masse divisée par la masse volumique. Voir [matière et masse volumique](01-constitution-matiere-masse-volumique.md).
+
+**Énoncé.** Une chaudière brûle du méthane. On sait que 16 g de méthane réagissent avec 64 g de dioxygène, et donnent 44 g de dioxyde de carbone et de l'eau. Un soir d'hiver, elle brûle 800 g de méthane.
+
+1. Quelle masse de dioxygène consomme-t-elle ?
+2. Quelles masses de dioxyde de carbone et d'eau produit-elle ?
+3. Dans 100 g d'air, il y a environ 23 g de dioxygène. Quelle masse d'air faut-il ?
+4. Un mètre cube d'air pèse 1,2 kg. Quel volume d'air faut-il ? Comparez à une cuisine de 30 m³.
+5. La grille d'aération est bouchée. Ajustez l'équation de la mauvaise combustion : CH₄ + O₂ → CO + H₂O.
+6. Que faut-il faire si un détecteur de monoxyde de carbone sonne ?
+
+**Solution**
+
+1. $800 \div 16 = 50$ : tout est multiplié par 50. $64 \times 50 = 3\,200$ g de dioxygène.
+
+2. Dioxyde de carbone : $44 \times 50 = 2\,200$ g. L'eau, par conservation : $800 + 3\,200 - 2\,200 = 1\,800$ g.
+
+3. $3\,200 \div 0{,}23 \approx 13\,900$ g, soit **13,9 kg** d'air.
+
+4. $13{,}9 \div 1{,}2 \approx 11{,}6$ m³ : plus du **tiers** de l'air de la cuisine. Sans aération, la chaudière et les habitants manquent vite de dioxygène.
+
+5. **2 CH₄ + 3 O₂ → 2 CO + 4 H₂O.** Carbone : 2 et 2. Hydrogène : 8 et 8. Oxygène : 6 et 6.
+
+6. **Ouvrir** les fenêtres si on peut le faire sans s'attarder, **sortir** avec tout le monde, puis **appeler** le 18 ou le 112 depuis l'extérieur.
+
+![Avant : 800 grammes de méthane et 3 200 de dioxygène ; après : 2 200 de dioxyde de carbone et 1 800 d'eau ; les deux barres ont la même longueur](img/atomes-chaudiere.svg)
+
+**Sur le graphique.**
+
+- **Barre du haut.** Les réactifs : 4 000 g.
+- **Barre du bas.** Les produits : 4 000 g.
+- **Interprétation.** Le gaz payé n'est qu'un cinquième de la matière. Le reste vient de l'air.
 
 ```python run
-# vérification de l'équilibre C3H8 + 5 O2 -> 3 CO2 + 4 H2O
-import re
-def atomes(coef, formule):
-    return {e: coef * int(n or 1) for e, n in re.findall(r"([A-Z][a-z]?)(\d*)", formule) if e}
-gauche = {k: v for d in (atomes(1, "C3H8"), atomes(5, "O2")) for k, v in d.items()}
-droite = {k: v for d in (atomes(3, "CO2"), atomes(4, "H2O")) for k, v in d.items()}
-print("gauche :", gauche, " droite :", droite, " équilibré :", gauche == droite)
+for methane in (16, 160, 800):
+    oxygen = methane * 64 / 16
+    carbon_dioxide = methane * 44 / 16
+    water = methane + oxygen - carbon_dioxide
+    air = oxygen / 0.23 / 1000 / 1.2
+    print(f"{methane} g de gaz : {carbon_dioxide:.0f} g de CO2,",
+          f"{water:.0f} g d'eau, {air:.1f} m3 d'air".replace(".", ","))
 ```
 
-## Exercice 3 — Conservation de la masse (×3)
-
-On fait réagir $4\,g$ de dihydrogène avec $32\,g$ de dioxygène (équation : $2\,\text{H}_2 + \text{O}_2 \rightarrow 2\,\text{H}_2\text{O}$).
-
-1. Quelle masse d'eau se forme ?
-2. Reste-t-il un réactif en excès ? Lequel, et quelle masse ?
-
-**Solution.**
-
-1. Par conservation de la masse (système fermé) : $m_{eau} = 4 + 32 = 36\,g$.
-2. D'après l'équation, 2 mol de H₂ (4 g) réagissent avec 1 mol de O₂ (32 g) : les proportions sont exactes, **aucun réactif en excès**.
-
-::: demonstration
-
-**Données.** $m_{H_2} = 4\,g$, $m_{O_2} = 32\,g$, équation $2\,\text{H}_2 + \text{O}_2 \rightarrow 2\,\text{H}_2\text{O}$.
-
-**On cherche.** $m_{produits}$ et l'excès éventuel.
-
-**Raisonnement.** Loi de Lavoisier : $m_{r\acute{e}actifs} = m_{produits}$ dans un système fermé. Pour vérifier les proportions : $\dfrac{m_{H_2}}{M_{H_2}} = \dfrac{4}{2} = 2\,mol$ et $\dfrac{m_{O_2}}{M_{O_2}} = \dfrac{32}{32} = 1\,mol$ : rapport 2:1 conforme à l'équation, donc pas d'excès.
-
-**Conclusion.** $m_{eau} = 36\,g$ et aucun réactif en excès ✓.
-
-:::
-
-```python run
-m_H2, m_O2 = 4, 32
-print("masse d'eau formée =", m_H2 + m_O2, "g")
-print("rapport mol H2/O2 =", (m_H2/2)/(m_O2/32), "(attendu 2)")
-```
-
-## Exercice 4 — Four de fonderie : combustion du méthane (×4, exercice pivot : industrie)
-
-Le four de la fonderie (parcours acquisition) brûle du méthane : $\text{CH}_4 + 2\,\text{O}_2 \rightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}$.
-
-1. Équilibrer (déjà fait) et vérifier le nombre d'atomes de chaque élément.
-2. On brûle $32\,g$ de méthane (2 mol). Calculer la masse de dioxygène consommée et la masse de CO₂ produite.
-3. Quelle masse d'air (à 21 % de O₂ en masse) faut-il au minimum ?
-
-**Solution.**
-
-1. C : 1 = 1 ; H : 4 = 4 ; O : 4 = 4 ✓.
-2. 2 mol de CH₄ (32 g) réagissent avec 4 mol de O₂ : $m_{O_2} = 4 \times 32 = 128\,g$. Produits : 2 mol de CO₂, soit $2 \times 44 = 88\,g$, et 4 mol d'eau, $4 \times 18 = 72\,g$. Vérification : $32 + 128 = 160\,g = 88 + 72$ ✓.
-3. Masse d'air minimale : $\dfrac{128}{0{,}21} \approx 610\,g$ d'air.
-
-::: demonstration
-
-**Données.** Équation bilan, $n_{CH_4} = 2\,mol$, $M$ des espèces, 21 % de O₂ dans l'air.
-
-**On cherche.** $m_{O_2}$, $m_{CO_2}$, masse d'air.
-
-**Raisonnement.** Les coefficients de l'équation donnent les rapports de quantités de matière : $n_{O_2} = 2\,n_{CH_4}$ et $n_{CO_2} = n_{CH_4}$. Donc $m_{O_2} = 2\,n_{CH_4}\,M_{O_2}$, $m_{CO_2} = n_{CH_4}\,M_{CO_2}$. L'air fournit 21 % de sa masse en O₂ : $m_{air} = \dfrac{m_{O_2}}{0{,}21}$.
-
-**Conclusion.** $m_{O_2} = 2\,n_{CH_4} M_{O_2}$, $m_{air} = \dfrac{m_{O_2}}{0{,}21}$ ✓ (homogène en g).
-
-:::
-
-```python run
-n = 2
-M = {"CH4": 16, "O2": 32, "CO2": 44, "H2O": 18}
-m_O2 = 2 * n * M["O2"]
-m_CO2 = n * M["CO2"]
-m_air = m_O2 / 0.21
-print(f"pour {n} mol CH4 ({n*M['CH4']} g) : O2 = {m_O2} g, CO2 = {m_CO2} g, air min = {m_air:.0f} g")
-print("bilan :", n*M["CH4"] + m_O2, "=", m_CO2 + 2*n*M["H2O"])
-```
-
-![Schéma du four : CH₄ + O₂ entrent, CO₂ + H₂O sortent ; bilan 32 + 128 = 88 + 72 = 160 g](img/reaction-ex4-four.svg)
-
-**Sur le graphe.** Les flèches d'entrée totalisent 160 g, les flèches de sortie aussi : la masse se conserve à travers le four.
-
-## Exercice 5 — Équilibrage général en lettres (×5, synthèse)
-
-Équilibrer en lettres : $a\,\text{N}_2 + b\,\text{H}_2 \rightarrow c\,\text{NH}_3$ (synthèse de l'ammoniac).
-
-1. Écrire les trois équations de conservation (N, H).
-2. Trouver les plus petits coefficients entiers $(a, b, c)$.
-3. Application : quelle masse de NH₃ produit-on à partir de 28 g de N₂ ? ($M(\text{N}_2) = 28\,g/mol$, $M(\text{H}_2) = 2\,g/mol$, $M(\text{NH}_3) = 17\,g/mol$.)
-
-**Solution.**
-
-1. Azote : $2a = c$ ; hydrogène : $2b = 3c$.
-2. Avec $a = 1$ : $c = 2$ et $b = 3$. Équation : $\text{N}_2 + 3\,\text{H}_2 \rightarrow 2\,\text{NH}_3$ ✓ (2 N, 6 H des deux côtés).
-3. 28 g de N₂ = 1 mol, donc 2 mol de NH₃ : $m = 2 \times 17 = 34\,g$.
-
-::: demonstration
-
-**Théorème.** L'équation $a\,\text{N}_2 + b\,\text{H}_2 \rightarrow c\,\text{NH}_3$ est équilibrée pour $(a, b, c) = (1, 3, 2)$.
-
-**Démonstration.** Conservation de N : $2a = c$. Conservation de H : $2b = 3c$. En posant $a = 1$, on obtient $c = 2$ puis $b = 3$. C'est la plus petite solution entière (a, b, c premiers entre eux). La masse produite découle des rapports de l'équation : $n_{NH_3} = 2\,n_{N_2}$, donc $m_{NH_3} = 2\,n_{N_2}\,M_{NH_3}$.
-
-**Conclusion.** $\text{N}_2 + 3\,\text{H}_2 \rightarrow 2\,\text{NH}_3$ ; $m_{NH_3} = 2\,\dfrac{m_{N_2}}{M_{N_2}}\,M_{NH_3}$ ✓.
-
-:::
-
-```python run
-m_N2 = 28
-M = {"N2": 28, "H2": 2, "NH3": 17}
-n_N2 = m_N2 / M["N2"]
-m_NH3 = 2 * n_N2 * M["NH3"]
-print(f"{m_N2} g N2 = {n_N2} mol -> NH3 = 2 × {n_N2} × {M['NH3']} = {m_NH3} g")
-```
+**La leçon.** Compter les atomes, c'est aussi une question de sécurité : si l'air manque, la réaction change, et le produit devient un poison.
 
 # Ce qu'il faut retenir
 
-- Transformation chimique : **réactifs → produits**, les atomes se réarrangent.
-- **Conservation des atomes** → **conservation de la masse** (loi de Lavoisier, système fermé) :
-  - $\boldsymbol{m_{r\acute{e}actifs\ total} = m_{produits\ total}}$
-- **Équation bilan** : coefficients devant les formules pour équilibrer chaque élément ; les indices ne changent jamais.
-- Exemple : $\boldsymbol{\text{CH}_4 + 2\,\text{O}_2 \rightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}}$.
-- Quantité de matière : $n$ en mol (unité SI), masse molaire $M$ (g/mol), $\boldsymbol{m = n \times M}$.
-- Image mentale : une balance qui reste horizontale, avec des molécules qui changent de partenaires.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Comment s'appellent les corps qui disparaissent pendant une transformation chimique ?
+2. Combien d'atomes d'oxygène y a-t-il dans 3 CO₂ ?
+3. 5 g de carbone réagissent et donnent 18,3 g de dioxyde de carbone. Quelle masse de dioxygène a réagi ?
+4. Une solution a un pH de 4. Est-elle acide, neutre ou basique ?
+5. Cette question vient du chapitre 8. On dissout 30 g de sel dans 0,6 L de solution. Quelle est la concentration ?
+
+**Solution**
+
+1. **Les réactifs.** À revoir : [De nouveaux corps apparaissent](#de-nouveaux-corps-apparaissent).
+2. **6**, car $3 \times 2 = 6$. À revoir : [Écrire l'équation](#ecrire-l-equation).
+3. **13,3 g**, car $18{,}3 - 5 = 13{,}3$. À revoir : [La conservation de la masse](#la-conservation-de-la-masse).
+4. **Acide.** À revoir : [Acide, neutre, basique](#acide-neutre-basique).
+5. **50 g/L**, car $30 \div 0{,}6 = 50$. À revoir : [mélanges et solutions](08-melanges-solutions-concentration.md).
+
+## L'essentiel
+
+- Une transformation est chimique si un corps nouveau apparaît.
+- Les atomes sont conservés, ils changent seulement de partenaires.
+- La masse est donc conservée elle aussi :
+  - $\boldsymbol{m_{\text{réactifs}} = m_{\text{produits}}}$
+- Pour ajuster une équation, on change les chiffres devant les molécules, jamais ceux du bas.
+- Une combustion consomme du dioxygène. Sans assez d'air, elle produit un gaz mortel.
+- Image mentale : des briques. On démonte la maison, on bâtit un bateau, et il ne reste aucune brique par terre.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Vérifier qu'une équation est équilibrée | compter les atomes de chaque élément | Exercice 1 |
-| Équilibrer une équation | coefficients devant, jamais dans les formules | Exercice 2 |
-| Masse produite dans une réaction | conservation de la masse (système fermé) | Exercice 3 |
-| Quantités de matière | $m = n \times M$ + coefficients de l'équation | Exercices 4-5 |
+| Reconnaître une réaction | un corps nouveau ? | Exercice 1 |
+| Vérifier une équation | compter chaque sorte d'atome | Exercice 2 |
+| Trouver une masse | réactifs = produits | Exercice 3 |
+| Ajuster | carbone, hydrogène, puis oxygène | Exercice 4 |
+| Corriger un pH | acide pour baisser, base pour monter | Exercice 6 |
+| Prévoir l'air nécessaire | proportionnalité, puis volume | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI (dont la mole)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [YouTube — réaction chimique, conservation de la masse, 3e](https://www.youtube.com/results?search_query=r%C3%A9action+chimique+conservation+masse+3%C3%A8me+cours)
-- [YouTube — équilibrer une équation bilan](https://www.youtube.com/results?search_query=%C3%A9quilibrer+%C3%A9quation+bilan+chimie+3%C3%A8me)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Ajuster l'équation d'une réaction chimique*, ressource de physique-chimie du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra18c4phchajuster-equation-reaction-chimique1044111pdf-76509.pdf) : méthode et conservation des atomes.
+- [Ministère de l'Éducation nationale, *Pistes pour la construction d'une progression, organisation et transformations de la matière*](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4phchmatiereprogression680433pdf-78105.pdf) : place de la notion dans le cycle 4.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : équilibrer une équation chimique](https://youtu.be/HxI8g6fsdfA)
+- [Vidéo — Paul Olivier : qu'est-ce que le pH ?](https://youtu.be/hJ4y2B8ueUo)
+- [Vidéo — Les Bons Profs : acides et bases](https://youtu.be/v5BLvvsJRN0)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
