@@ -48,5 +48,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="728.0" y="210.2" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">avec hauban : −1,586 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425.0" y="288.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">hauban T = 7 289 N : flèche divisée par 3</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : déformée du bras, avec et sans hauban</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">θ2 = −1,190 mrad avec hauban, −3,55 mrad sans ; IPE 180, F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">θ<tspan font-size="12" baseline-shift="sub">2</tspan> = −1,190 mrad avec hauban, −3,55 mrad sans ; IPE 180, F = 4 905 N</text>
 </svg>
