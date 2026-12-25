@@ -34,8 +34,8 @@ Première année de BUT GMP : la ressource R2.02 « Dimensionnement des structur
 | [Cisaillement : axes, goupilles et découpage](../fil-1-bases/cisaillement.md) | 1 · Bases | BUT GMP | ressource R2.02 |
 | [Torsion des arbres circulaires](../fil-1-bases/torsion.md) | 1 · Bases | BUT GMP | ressource R3.02 |
 | [Efforts tranchants et moments fléchissants : les diagrammes d'une poutre](../fil-2-flexion/efforts-tranchants-moments-flechissants.md) | 2 · Flexion | BUT GMP | ressource R2.02 |
-| [Moments quadratiques : la forme de la section compte](../fil-2-flexion/moments-quadratiques.md) | 2 · Flexion | BUT GMP | ressource R2.02 |
-| [Contraintes normales en flexion : choisir un profilé](../fil-2-flexion/contraintes-flexion.md) | 2 · Flexion | BUT GMP | ressource R2.02 |
+| [Moments quadratiques : la forme de la section compte](../fil-2-flexion/moments-quadratiques.md) | 2 · Flexion | BUT GMP | ressource R3.02 |
+| [Contraintes normales en flexion : choisir un profilé](../fil-2-flexion/contraintes-flexion.md) | 2 · Flexion | BUT GMP | ressource R3.02 |
 
 # BAC+2
 

@@ -52,7 +52,7 @@
 <circle cx="443.3" cy="281.8" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.3" y="303.8" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Ty = 0 en x ≈ 1,732 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.7" y="134.5" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">Ty = x² − 3</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596.0" y="252.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Mfz = 3x − x³/3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="252.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Mfz = 3x − x³/3</text>
 <polygon points="120.0,80 680.0,80 680.0,44" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="60.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">6 kN/m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le maximum se décale vers la forte charge</text>

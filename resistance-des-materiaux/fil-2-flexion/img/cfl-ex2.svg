@@ -25,7 +25,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="625.8" y="210.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">+123,6 MPa</text>
 <line x1="520.0" y1="90.0" x2="520.0" y2="217.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="86.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">limite en traction 62,5</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="241.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">traction en bas : rompt</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="241.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">traction en bas : refusé</text>
 <line x1="20.0" y1="285.0" x2="740.0" y2="285.0" stroke="#e5e7eb" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">T renversé (table en bas)</text>
 <rect x="102.5" y="345.0" width="15.0" height="90.0" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
@@ -49,7 +49,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528.0" y="455.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">+49,5 MPa</text>
 <line x1="520.0" y1="380.0" x2="520.0" y2="462.0" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="376.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">limite en traction 62,5</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="486.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">traction en bas : tient</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="486.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">traction en bas : admis</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="545.0" font-size="13" fill="#1f2937" text-anchor="middle">cotes en mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="545.0" font-size="13" fill="#1f2937" text-anchor="middle">Mfz = +1,5 kN·m ; σ en MPa</text>
 </svg>

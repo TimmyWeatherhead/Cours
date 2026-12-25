@@ -23,7 +23,7 @@
 <polygon points="482.0,156.0 476.0,145.0 488.0,145.0" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="482.0" y="92.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">5 kN</text>
 <line x1="427.0" y1="90.0" x2="427.0" y2="154.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.0" y="80.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">résultante 10 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.0" y="68.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">résultante 10 kN</text>
 <line x1="130.0" y1="310.0" x2="372.0" y2="310.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="251.0" y="302.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">a</text>
 <line x1="372.0" y1="330.0" x2="482.0" y2="330.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
