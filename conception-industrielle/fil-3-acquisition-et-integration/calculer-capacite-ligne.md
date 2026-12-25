@@ -161,6 +161,10 @@ Il suffit de compter les bonnes pièces. Pour savoir où agir, on le découpe en
 | performance $p$ | $T_n/T_b$ | lenteurs, petits arrêts |
 | qualité $q$ | $T_u/T_n = N_b/N_p$ | rebuts, retouches |
 
+**À savoir.** Ici, un changement de série est une perte. Si un fournisseur le retire du temps requis, son TRS monte sans une pièce de plus. On lui demande donc où il le range.
+
+La disponibilité a aussi deux autres définitions : par les [pannes et les réparations](maintenance-moyen-neuf.md#regle-4-verifier-que-le-plan-laisse-la-machine-produire), ou par le [temps d'ouverture](../fil-1-analyse-besoin/criteres-niveaux-flexibilite.md#regle-3-classer-la-flexibilite-de-f0-a-f3). La formule choisie s'écrit au contrat.
+
 ::: demonstration Le TRS est le produit des trois taux
 
 **Données.** Les temps requis $T_r$, brut $T_b$, net $T_n$ et utile $T_u$ d'une même période, en minutes. Les trois premiers ne sont pas nuls.

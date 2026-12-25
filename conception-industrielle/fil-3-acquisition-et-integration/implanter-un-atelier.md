@@ -207,6 +207,7 @@ Le guide [ED 950 de l'INRS](https://ressources.inrs.fr/visionneuse/ED%20950/publ
 | Qui passe ? | Sens unique | Double sens |
 |---|---|---|
 | piéton seul | 0,90 m | 1,50 m |
+| personne à mobilité réduite | 1,40 m | 1,80 m, ou 1,60 m si la place manque |
 | engin de manutention | largeur la plus grande (engin ou charge) + 1 m | somme des deux largeurs + 1,40 m |
 | camion | 4 m | 6,5 m, et 7 m en virage |
 

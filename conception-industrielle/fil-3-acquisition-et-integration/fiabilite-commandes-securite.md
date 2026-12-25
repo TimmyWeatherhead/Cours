@@ -157,6 +157,8 @@ Chaque niveau correspond à une probabilité moyenne de panne dangereuse par heu
 
 Une bonne valeur ne suffit pas. Le guide de l'INRS le rappelle : un PL ne se résume pas à une $PFH_D$.
 
+**À savoir.** L'édition 2023 de la norme écrit $PFH$, sans le D, pour la même grandeur. Elle demande aussi au moins un essai de chaque fonction de sécurité, quelle que soit la catégorie ([DGUV, en allemand](https://publikationen.dguv.de/widgets/pdf/download/article/4755)). Un calcul seul ne suffit donc pas.
+
 ## Règle 4 : découper la chaîne en trois
 
 Cette règle évite d'oublier le contacteur, qui est souvent le maillon faible.

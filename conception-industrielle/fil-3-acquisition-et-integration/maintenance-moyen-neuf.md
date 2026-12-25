@@ -174,6 +174,8 @@ $$D = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}$$
 
 Le contrat doit dire si les arrêts **prévus** comptent. Sans cette phrase, le fournisseur et le client calculent deux nombres différents, tous deux de bonne foi.
 
+**À savoir.** Le même mot a deux autres définitions. L'une est la part du [temps d'ouverture](../fil-1-analyse-besoin/criteres-niveaux-flexibilite.md#regle-3-classer-la-flexibilite-de-f0-a-f3) où la machine est en état de produire. L'autre est le [premier taux du TRS](calculer-capacite-ligne.md#regle-4-calculer-le-trs-puis-ses-trois-taux), le taux de rendement synthétique. On écrit donc la formule au contrat, pas seulement le mot.
+
 **Ce que cela représente.**
 
 - **Données.** Une panne toutes les 40 h, réparée en 2 h.

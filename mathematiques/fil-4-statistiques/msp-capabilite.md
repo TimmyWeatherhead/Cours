@@ -151,6 +151,8 @@ Par exemple, $\text{IT} = 0{,}06$ mm et $\sigma = 0{,}01$ mm donnent $C_p = 0{,}
 
 Dans l'industrie, on demande souvent $C_p \geq 1{,}33$ ([cours de l'université Paul Sabatier](https://www.math.univ-toulouse.fr/~pontier/MSP.pdf), partie « Indice de capabilité Cp »). La tolérance mesure alors au moins $8\sigma$. La valeur à respecter est celle que fixe le client.
 
+Ce seuil de 1,33 vise la **production**. Pour la machine seule, essayée sur une courte durée, l'usage demande souvent 1,67 : voir [Qualifier un moyen de production](../../conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md).
+
 **Ce que cela représente.**
 
 - **Données.** Trois cloches de même centre $\mu = 25$ mm dans la même tolérance $25 \pm 0{,}05$ mm, donc $\text{IT} = 0{,}10$ mm ; seul $\sigma$ change.

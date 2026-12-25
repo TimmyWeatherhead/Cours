@@ -186,7 +186,9 @@ Le règlement européen sur la **cyberrésilience** (2024/2847) impose ces répo
 
 Une machine livrée en 2027 mérite donc une question écrite : « ce produit sera-t-il conforme, et suivi jusqu'à quand ? »
 
-**Votre entreprise aussi peut être concernée.** La directive européenne **NIS 2** impose des mesures de cybersécurité à des entreprises de nombreux secteurs, dont une partie de l'industrie. La loi française a été votée le 15 décembre 2026. Ses décrets sont attendus ([résumé d'un cabinet d'avocats](https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/)). On demande au service informatique si l'entreprise est visée.
+**Votre entreprise aussi peut être concernée.** La directive européenne **NIS 2** impose des mesures de cybersécurité à des entreprises de nombreux secteurs, dont une partie de l'industrie. En France, c'est la [loi n° 2026-1234 du 23 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332485). Sa partie cybersécurité s'applique depuis le 25 décembre 2026 ([analyse d'un cabinet d'avocats](https://www.hlc.com/fr/publications/loi-resilience-ce-que-la-transposition-de-nis2-change-pour-15-000-entites)). Le détail des mesures attend encore des décrets.
+
+On demande dès maintenant au service informatique si l'entreprise est visée.
 
 **Quand la correction n'existe plus**, on isole l'équipement : aucune connexion, sauf celle dont on ne peut pas se passer. Puis on inscrit son remplacement au budget.
 
@@ -636,7 +638,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : annexe III, points 1.1.9 et 1.2.1.
 - [Rançongiciel : que faire ? (Cybermalveillance)](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciels-ransomwares) : les premiers gestes.
 - [Règlement sur les données, *Data Act* (CNIL)](https://www.cnil.fr/fr/reglement-donnees-data-act-nouveau-cadre-europeen-pour-partage-utilisation-donnees) : objets connectés, dates d'application.
-- [Loi de transposition de NIS 2, prochaines étapes (Lexing Avocats)](https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/) : vote du 15 décembre 2026, décrets attendus.
+- [Loi n° 2026-1234 du 23 décembre 2026 sur la résilience et la cybersécurité (Légifrance)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332485) : le texte qui transpose la directive NIS 2.
+- [Loi Résilience, ce que change la transposition de NIS 2 (cabinet HLC)](https://www.hlc.com/fr/publications/loi-resilience-ce-que-la-transposition-de-nis2-change-pour-15-000-entites) : entreprises visées, application immédiate, décrets attendus.
 
 ## Vidéos et liens
 

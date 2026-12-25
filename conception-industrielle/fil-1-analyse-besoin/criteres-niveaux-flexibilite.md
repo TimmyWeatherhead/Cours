@@ -165,6 +165,8 @@ Appliquée au moyen de palettisation, la caractérisation donne le tableau suiva
 
 Deux critères du tableau sont nouveaux. La **disponibilité** est la part du temps d'ouverture pendant laquelle la machine est en état de produire. Le **niveau sonore** se mesure en décibels pondérés A, notés dB(A), au sonomètre.
 
+**À savoir.** Le mot disponibilité a deux autres définitions. L'une part des [temps de panne et de réparation](../fil-3-acquisition-et-integration/maintenance-moyen-neuf.md#regle-4-verifier-que-le-plan-laisse-la-machine-produire). L'autre est un des [trois taux du TRS](../fil-3-acquisition-et-integration/calculer-capacite-ligne.md#regle-4-calculer-le-trs-puis-ses-trois-taux), le taux de rendement synthétique. Leurs résultats diffèrent : la formule choisie s'écrit au contrat.
+
 FC5 a reçu un poids nul au tri croisé, et pourtant son critère de température de fonctionnement est classé F0. Le poids dit l'attention à donner au critère ; la flexibilité dit ce qui se négocie.
 
 ## Règle 4 : situer une offre entre le niveau et la limite
