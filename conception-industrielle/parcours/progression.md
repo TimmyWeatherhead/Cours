@@ -69,6 +69,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 20 | [Maintenance prévisionnelle](../fil-3-acquisition-et-integration/maintenance-previsionnelle.md) | BAC+4 | Prévoir une date de panne avec sa fourchette, et compter les fausses alarmes |
 | 21 | [Jumeau numérique d'une machine](../fil-3-acquisition-et-integration/jumeau-numerique.md) | BAC+5 | Construire un modèle simple, le corriger avec une mesure et repérer une dérive |
 | 22 | [Suivre la fabrication chez le fournisseur](../fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md) | BAC+4 | Placer des contrôles, mesurer un avancement prouvé et prévoir la vraie date |
+| 23 | [Documents et preuves d'une machine achetée](../fil-3-acquisition-et-integration/documents-preuves-acquisition.md) | BAC+4 | Demander les bons documents, juger une preuve et suivre un changement |
 
 # Par où commencer
 
@@ -78,6 +79,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Je reçois une demande de machine | [Réceptionner une demande](../fil-3-acquisition-et-integration/reception-demande-moyen.md) |
 | Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md), puis [Consulter les fournisseurs](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) |
 | La machine est commandée et je veux tenir la date | [Suivre la fabrication chez le fournisseur](../fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md) |
+| Le dossier de la machine est épais et je dois signer | [Documents et preuves d'une machine achetée](../fil-3-acquisition-et-integration/documents-preuves-acquisition.md) |
 | Je dois expliquer comment marche une machine | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) |
 | Je dois réduire les risques d'une fabrication | [L'AMDEC procédé](../fil-2-analyse-technique/amdec-processus-fabrication.md) |
 | Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), puis [Sécurité et marquage CE](../fil-3-acquisition-et-integration/securite-machine-marquage-ce.md) |

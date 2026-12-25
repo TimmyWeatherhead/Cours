@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un moteur change</title>
+<rect x="1" y="1" width="738" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="16.0" y="110.0" width="120.0" height="60.0" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="146.0" font-size="17.5" fill="#ea580c" text-anchor="middle" font-weight="bold">Moteur</text>
+<rect x="190.0" y="40.0" width="180.0" height="72.0" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="70.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Freinage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="94.0" font-size="16" fill="#1f2937" text-anchor="middle">calcul : 2 jours</text>
+<rect x="190.0" y="172.0" width="180.0" height="72.0" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="202.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Schéma</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="226.0" font-size="16" fill="#1f2937" text-anchor="middle">1 jour</text>
+<rect x="410.0" y="40.0" width="150.0" height="72.0" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="70.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Essai d&#x27;arrêt</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="94.0" font-size="16" fill="#1f2937" text-anchor="middle">1 jour</text>
+<rect x="410.0" y="172.0" width="150.0" height="72.0" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="202.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Notice</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="226.0" font-size="16" fill="#1f2937" text-anchor="middle">2 jours</text>
+<rect x="592.0" y="106.0" width="136.0" height="72.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="136.0" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">Autorisation</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="160.0" font-size="16" fill="#1f2937" text-anchor="middle">1 jour</text>
+<line x1="138.0" y1="128.0" x2="186.0" y2="88.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="138.0" y1="152.0" x2="186.0" y2="196.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="374.0" y1="76.0" x2="406.0" y2="76.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="374.0" y1="208.0" x2="406.0" y2="208.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="562.0" y1="90.0" x2="594.0" y2="108.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="562.0" y1="194.0" x2="594.0" y2="176.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="146.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">deux branches de 3 jours</text>
+<rect x="16.0" y="296.0" width="120.0" height="56.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="330.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">Peinture</text>
+<rect x="190.0" y="296.0" width="180.0" height="56.0" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="330.0" font-size="17.5" fill="#059669" text-anchor="middle" font-weight="bold">Fiche de nettoyage</text>
+<line x1="140.0" y1="324.0" x2="186.0" y2="324.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="330.0" font-size="17.5" fill="#059669" text-anchor="start" font-weight="bold">inchangée</text>
+</svg>

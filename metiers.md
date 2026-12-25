@@ -99,6 +99,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 - cours : [Suivre la fabrication chez le fournisseur](conception-industrielle/fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md)
+- cours : [Documents et preuves d'une machine achetée](conception-industrielle/fil-3-acquisition-et-integration/documents-preuves-acquisition.md)
 
 ## Fonction : Achats industriels
 
