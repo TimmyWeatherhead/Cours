@@ -6,296 +6,468 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, technologie, cycle-4, programmation, robotique, capteur, actionneur, boucle ouverte, boucle fermée, régulation, Grafcet]
 ordre: 9
-resume: Le programme du M221 lit les capteurs (entrées), décide (SI… ALORS… SINON, TANTQUE… FAIRE) et pilote les actionneurs (sorties). En boucle ouverte, la commande ignore le résultat ; en boucle fermée, on mesure, on calcule l'écart e = consigne − mesure et on corrige. Fil rouge : la régulation de dépression des ventouses et le temps de cycle du robot de la cellule.
+resume: Un robot ne sait rien faire tout seul. Il faut lui dire quel geste faire, quand passer au suivant, et comment savoir s'il a réussi. Ce cours apprend à découper un travail en étapes, à corriger un écart, à choisir une vitesse sûre, et à calculer si le robot ira assez vite.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [la chaîne d'information](03-chaine-information.md) · [signaux et codage](07-signaux-codage-information.md) · [objets communicants](08-objets-communicants-iot.md) · **Sert à** : [le projet technique](10-projet-technique-cdcf-maquettage.md)
+> **Fil rouge 5 (logique et algorithmique)** · **Vient de** : [la chaîne d'information](03-chaine-information.md), [signaux et codage](07-signaux-codage-information.md), [objets communicants](08-objets-communicants-iot.md) · **Sert à** : [le projet technique](10-projet-technique-cdcf-maquettage.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · programmer une nouvelle fonctionnalité d'un objet technique : séquences, conditions, boucles, capteurs et actionneurs
 
+**À la fin de ce cours, vous saurez :**
+
+- découper un travail en étapes et en conditions (exercices 1 et 4) ;
+- calculer un écart et décider s'il faut corriger (exercice 2) ;
+- transformer une distance en tours de roue (exercice 3) ;
+- programmer un robot qui suit une ligne et s'arrête à temps (exercices 5 et 6) ;
+- calculer une cadence et choisir une amélioration (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Capteurs, actionneurs, programme
+## Un geste, puis une vérification
 
-Un robot comme celui de la cellule suit toujours le même schéma : des **capteurs** (entrées) informent le **programme** (l'automate M221), qui pilote des **actionneurs** (sorties) :
+Vous versez du lait dans un verre. Vous attrapez la bouteille, vous vérifiez que vous la tenez, vous versez, vous vous arrêtez quand le verre est plein. Entre deux gestes, il y a toujours une petite vérification, si naturelle que vous l'oubliez.
 
-- **Capteurs** : fin de course (présence carton), vacuostat des ventouses, capteur inductif de palette.
-- **Actionneurs** : moteur du convoyeur, vérins des 2 axes, électrovannes d'aspiration et de soufflage.
-- **Programme** : séquence d'instructions (SI… ALORS… SINON ; TANTQUE… FAIRE ; temporisations — les mêmes structures qu'en [algorithmique, maths ch. 14](../mathematiques-3eme/14-algorithmique-programmation.md)).
+Un robot n'a pas ce réflexe. Son programme doit écrire **chaque geste** et **chaque vérification**. Les gestes sont confiés aux actionneurs, les vérifications aux capteurs. Voir [capteurs et actionneurs](../informatique-3eme/08-objets-programmables-capteurs-actionneurs.md).
 
 ::: facile
-Les **capteurs** voient (entrées).
-Le **programme** décide (traitement).
-Les **actionneurs** agissent (sorties).
-Une **boucle** répète une action.
+Un geste : le robot ferme sa pince.
+Une vérification : le capteur sent l'objet.
+Ensuite seulement, le robot lève le bras.
 :::
 
-## Boucle ouverte et boucle fermée
+## Des étapes et des passages
 
-En **boucle ouverte**, on envoie un ordre sans vérifier le résultat : « aspirer 0,8 s ». En **boucle fermée** (ou **asservissement**), on mesure le résultat, on calcule l'**écart** $e = c - m$ entre la **consigne** $c$ et la **mesure** $m$, et on corrige si $|e|$ dépasse un seuil.
+Pour un travail long, on dessine d'abord les **étapes**. À chaque instant, le robot se trouve dans une seule étape. Il en sort quand une **condition** devient vraie. En usine, ce dessin a une forme normalisée : le **Grafcet**.
 
-![Boucle ouverte : consigne -> programme M221 -> actionneur -> cellule -> carton, sans retour de mesure](img/09-boucle-ouverte.svg)
+![Les quatre étapes d'un aspirateur robot : nettoyer, contourner, rentrer, charger, avec les conditions de passage](img/robot-etapes.svg)
 
-![Boucle fermée : la mesure du vacuostat (55 000 Pa) revient au comparateur ; écart e = 60 000 - 55 000 = 5 000 Pa > seuil 2 000 Pa -> corriger](img/09-boucle-fermee.svg)
+**Sur le schéma.**
+
+- **Rectangles.** Les étapes : ce que fait le robot.
+- **Flèches.** Les conditions : ce qui le fait changer d'étape.
+- **Interprétation.** Chaque étape doit avoir une sortie. Sinon, le robot y resterait pour toujours.
 
 ::: facile
-Boucle ouverte : ordre sans vérification.
-Boucle fermée : on mesure, on calcule l'écart e = c − m.
-On corrige si |e| > seuil.
+Le robot fait 1 chose à la fois.
+Une condition le fait changer d'étape.
+On dessine d'abord, on programme ensuite.
+:::
+
+## L'écart, boussole du robot
+
+Le robot compare ce qu'on lui demande, la **consigne**, avec ce qu'il mesure, la **mesure**. La différence s'appelle l'**écart**.
+
+- Un écart nul : tout va bien.
+- Un petit écart : on le laisse, sinon le robot corrigerait sans arrêt.
+- Un grand écart : il faut corriger.
+
+C'est ainsi que l'on conduit un vélo : on ne corrige pas chaque millimètre, mais on ne laisse pas la roue partir dans le fossé.
+
+::: facile
+La consigne : ce que l'on veut.
+La mesure : ce que l'on a.
+L'écart : ce qui manque.
+Si l'écart est grand, le robot corrige.
 :::
 
 # Les formules
 
-| Grandeur | Symbole | Formule | Unité SI |
-|---|---|---|---|
-| Écart (boucle fermée) | $e$ | $e = c - m$ | unité de la grandeur |
-| Condition de correction | — | corriger si $\lvert e \rvert > seuil$ | — |
-| Temps de déplacement | $t$ | $t = \dfrac{d}{v}$ (d = v × t : [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md)) | s |
-| Temps de cycle | $T_{cycle}$ | $T_{cycle} = t_{dépl} + t_{prise} + t_{dépose}$ | s |
-| Temps d'une couche / palette | — | $t_{couche} = n \times T_{cycle}$ ; $t_{palette} = k \times t_{couche}$ | s |
-| Marge de temps | — | $marge = T_{max} - t_{palette}$ | s |
+## L'écart
 
-## Le regard du Système international
+On note $c$ la consigne, $m$ la mesure et $e$ l'écart :
 
-- Temps en secondes (unité de base) : $1\,ms = 10^{-3}\,s$. Vitesse en m/s, distance en m : $d = v t$ est homogène (m/s × s = m). Pression en Pa : $1\,bar = 10^5\,Pa$ (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Tableau d'homogénéité :
+$$e = c - m$$
 
-| Formule | Vérification | Résultat |
-|---|---|---|
-| $t = d/v$ | m / (m/s) | s ✓ |
-| $e = c - m$ | Pa − Pa | Pa ✓ |
-| $t_{couche} = n T_{cycle}$ | 1 × s | s ✓ |
+On fixe une limite $s$, le **seuil**. On corrige si l'écart dépasse $s$, dans un sens ou dans l'autre.
+
+![Une droite graduée : la consigne au centre, une zone calme de part et d'autre, et deux zones de correction](img/robot-ecart.svg)
+
+**Sur le schéma.**
+
+- **Zone verte.** L'écart est petit, on ne fait rien.
+- **Zones orange.** L'écart est trop grand, dans un sens ou dans l'autre.
+- **Interprétation.** Avec un seuil trop petit, le robot tremble. Avec un seuil trop grand, il travaille mal.
+
+## Le temps d'un trajet
+
+À la vitesse $v$, un trajet de longueur $d$ dure :
+
+$$t = \frac{d}{v}$$
+
+**Ce que cela représente.**
+
+- **Données.** Un bras parcourt $d = 1{,}2$ m à $v = 0{,}5$ m/s.
+- **Résultat.** $t = \dfrac{1{,}2}{0{,}5} = 2{,}4$ s.
+- **Interprétation.** Des mètres divisés par des mètres par seconde donnent des secondes. Aux départs et aux arrêts, un vrai robot va moins vite : la durée réelle est un peu plus longue.
+
+## Le temps d'un cycle
+
+Un **cycle** est l'ensemble des gestes qui se répètent. Sa durée est la somme des durées de ses étapes. Pour faire $n$ fois le même cycle de durée $T$, il faut $n \times T$ secondes.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Capteurs, M221<br/>(ch. 3)"] --> B["Programme : SI, TANTQUE,<br/>boucles (ch. 9)"]
-    B --> C["Validation du projet :<br/>essais, recette (ch. 10)"]
-    D["Trames réseau<br/>(ch. 8)"] --> B
+    I["Chaîne d'information<br/>chapitre 3"] --> R["Programmation et robotique<br/>ce cours"]
+    C["Objets communicants<br/>chapitre 8"] --> R
+    E["Chaîne d'énergie<br/>chapitre 2"] --> R
+    R --> P["Projet technique<br/>chapitre 10"]
 ```
 
-Le chapitre 3 posait les capteurs et l'automate ; ce chapitre écrit le programme qui les relie. Le chapitre 10 validera ce programme par des essais de recette.
+- **Avant.** Le [chapitre 2](02-chaine-energie.md) a donné des muscles au robot, et le [chapitre 3](03-chaine-information.md) lui a donné des sens.
+- **Après.** Le programme fait travailler les deux ensemble. Au [chapitre 10](10-projet-technique-cdcf-maquettage.md), on vérifie que le tout répond au besoin.
 
 # Exemple travaillé
 
-**Régulation de la dépression des ventouses et temps de cycle du robot.** La consigne de dépression est $c = 60\,000\,Pa$ (0,60 bar). Le vacuostat mesure $m = 55\,000\,Pa$ (0,55 bar). Le seuil de correction est $2\,000\,Pa$ (0,02 bar). Le robot se déplace de $d = 1{,}2\,m$ à $v = 0{,}5\,m/s$, la prise dure $0{,}8\,s$, la dépose $0{,}8\,s$. Une palette = 5 couches de 12 cartons, à finir en 10 min (600 s).
+**La situation.** Un robot attrape des cartons avec des ventouses, et les pose sur une palette. Les ventouses tiennent grâce à une dépression : on demande 60 000 pascals, avec un seuil de 2 000. Une palette compte 60 cartons, et elle doit être finie en 10 minutes.
 
-1. Calculer l'écart $e$ et dire s'il faut corriger.
-2. Calculer le temps de cycle, le temps d'une couche, d'une palette, et la marge.
+**Étape 1, écrire les étapes d'un carton.**
 
-**Étape 1, l'écart.** $e = c - m = 60\,000 - 55\,000 = 5\,000\,Pa = 0{,}05\,bar$. Comme $\lvert e \rvert = 5\,000 > 2\,000$ (seuil), **il faut corriger** : ouvrir l'électrovanne d'appoint pour augmenter la dépression.
+| Étape | Geste | On passe à la suite quand… |
+|---|---|---|
+| 1 | aller au-dessus du carton | la position est atteinte |
+| 2 | aspirer | la dépression est bonne |
+| 3 | porter le carton | la position est atteinte |
+| 4 | souffler et poser | la dépression est nulle |
 
-**Étape 2, temps de déplacement.** $t_{dépl} = d/v = 1{,}2 / 0{,}5 = 2{,}4\,s$.
+**Étape 2, vérifier la prise.** Le capteur mesure 55 000 pascals.
 
-**Étape 3, temps de cycle.** $T_{cycle} = 2{,}4 + 0{,}8 + 0{,}8 = 4{,}0\,s$ par carton.
+$$e = 60\,000 - 55\,000 = 5\,000 \text{ Pa}$$
 
-**Étape 4, couche et palette.** $t_{couche} = 12 \times 4{,}0 = 48\,s$ ; $t_{palette} = 5 \times 48 = 240\,s = 4\,min$. Marge : $600 - 240 = 360\,s$ ✓ (la cadence du chapitre 1 est tenue).
+C'est plus que 2 000 : le robot **ne lève pas** le carton. Il continue d'aspirer. À 59 000 pascals, l'écart n'est plus que de 1 000 : il peut lever.
+
+**Étape 3, calculer un cycle.** L'aller et le retour font 1,2 m en tout, à 0,5 m/s : 2,4 s. La prise dure 0,8 s, la dépose aussi.
+
+$$T = 2{,}4 + 0{,}8 + 0{,}8 = 4 \text{ s}$$
+
+**Étape 4, calculer la palette.** $60 \times 4 = 240$ s, soit 4 minutes.
+
+**Étape 5, conclure.** Il reste 6 minutes sur les 10. Cette **marge** servira aux changements de palette et aux petits incidents.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-c, m, seuil = 60000, 55000, 2000
-e = c - m
-print("ecart e = consigne - mesure =", c, "-", m, "=", e, "Pa =", fr(e / 1e5, 2), "bar")
-print("seuil =", seuil, "Pa = 0,02 bar ; |e| > seuil ?", abs(e) > seuil, "-> corriger")
-d, v = 1.2, 0.5
-t = d / v + 0.8 + 0.8
-couche = 12 * t ; palette = 5 * couche ; marge = 600 - palette
-print("temps de cycle = d/v + prise + dépose =", fr(t, 1), "s ; couche =", fr(couche, 0), "s ; palette =", fr(palette, 0), "s ; marge =", fr(marge, 0), "s")
+TARGET, LIMIT = 60000, 2000
+for pressure in (30000, 55000, 59000, 60500):
+    gap = TARGET - pressure
+    action = "lever" if abs(gap) <= LIMIT else "attendre"
+    print(f"mesure {pressure} Pa, écart {gap} Pa : {action}")
+
+cycle = 1.2 / 0.5 + 0.8 + 0.8
+print("palette :", round(60 * cycle), "s ; marge :", round(600 - 60 * cycle), "s")
 ```
-
-![Temps de cycle du robot : déplacement 2,4 s (1,2 m à 0,5 m/s), prise 0,8 s, dépose 0,8 s = 4,0 s ; 48 s par couche, 240 s par palette, marge 360 s sur 600 s](img/09-temps-cycle.svg)
-
-**Sur le graphe.**
-
-- **Barres.** Le cycle de $4{,}0\,s$ se décompose en $2{,}4 + 0{,}8 + 0{,}8$ ; les graduations lisent $0$, $2{,}4$, $3{,}2$, $4{,}0\,s$.
-- **Marge.** $240\,s$ pour une palette, soit $360\,s$ de marge sur les $600\,s$ du CdCF : le projet est tenable.
-- **Interprétation.** La boucle fermée garantit la prise du carton ; le temps de cycle garantit la cadence.
-
-**Étape 5, interpréter.** Le temps de réponse de la chaîne d'information ($0{,}020\,s$, chapitre 3) ne représente que $0{,}020/4{,}0 \times 100 = 0{,}5\,\%$ du cycle : la commande est assez rapide.
 
 # Pièges classiques
 
-> **Piège 1 — Confondre boucle ouverte et fermée.** En boucle ouverte, aucune mesure ne revient : si le carton glisse, la ventouse ne le sait pas. **Détection** : y a-t-il une flèche de retour capteur → comparateur ?
+> **Piège classique** : enchaîner les gestes sans vérifier.
+>
+> **Copie fautive.** « Aspirer 0,8 seconde, puis lever. »
+>
+> **Diagnostic.** Si une ventouse est percée, le carton reste en bas, ou tombe en route.
+>
+> **Correction.** « Aspirer **jusqu'à** la bonne dépression, puis lever. »
 
-> **Piège 2 — Inverser l'écart.** $e = c - m$ (consigne − mesure), pas l'inverse. Ici $e = 5\,000\,Pa$ positif → dépression insuffisante. **Détection** : écrire « ce qu'on veut moins ce qu'on a ».
+> **Piège n°2** : oublier les écarts négatifs.
+>
+> **Copie fautive.** « $e = -5\,000$, c'est plus petit que 2 000, donc rien à faire. »
+>
+> **Diagnostic.** La mesure dépasse la consigne de 5 000. L'écart est grand, dans l'autre sens.
+>
+> **Correction.** On compare 5 000, sans le signe, avec le seuil.
 
-> **Piège 3 — Comparer l'écart au seuil sans valeur absolue.** $e = -5\,000\,Pa$ (trop de dépression) doit aussi déclencher : on teste $\lvert e \rvert > seuil$. **Détection** : toujours la valeur absolue.
+> **Piège n°3** : mélanger les unités.
+>
+> **Copie fautive.** « Écart 0,05, seuil 2 000 : tout va bien. »
+>
+> **Diagnostic.** L'écart est en bars, le seuil en pascals.
+>
+> **Correction.** 0,05 bar vaut 5 000 pascals : il faut corriger.
 
-> **Piège 4 — Oublier de convertir le bar en Pa.** $0{,}05\,bar = 5\,000\,Pa$ ; comparer $0{,}05$ à $2\,000$ (Pa) n'a pas de sens. **Détection** : même unité des deux côtés.
+> **Piège n°4** : oublier une sortie d'étape.
+>
+> **Copie fautive.** « Étape : chercher la base. Fin quand la base est trouvée. »
+>
+> **Diagnostic.** Si la base est débranchée, le robot cherche jusqu'à vider sa batterie.
+>
+> **Correction.** On ajoute une seconde sortie : « après 5 minutes, s'arrêter et sonner ».
 
-> **Piège 5 — Compter le temps de cycle en ms.** $4{,}0\,s = 4000\,ms$ ; mélanger donne des marges fausses d'un facteur 1000. **Détection** : tout en s (unité SI).
+> **Piège n°5** : croire le robot arrêté dès qu'il voit l'obstacle.
+>
+> **Copie fautive.** « Le capteur voit à 30 cm, donc le robot s'arrête à 30 cm. »
+>
+> **Diagnostic.** Il avance encore pendant qu'il décide, puis pendant qu'il freine.
+>
+> **Correction.** On additionne ces deux distances. C'est l'exercice 6.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de lire la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 (×1) — Distance parcourue
+## Exercice 1 — Remettre dans l'ordre
 
-Le robot avance à $v = 0{,}5\,m/s$ pendant $t = 2{,}4\,s$. Calculer la distance $d = v \times t$.
+**Difficulté : 1/5**
 
-**Solution.** $d = 0{,}5 \times 2{,}4 = 1{,}2\,m$.
+**Énoncé.** Une machine à café suit ces six actions, données dans le désordre. Remettez-les dans l'ordre. Lesquelles sont des vérifications ?
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("d = v x t =", fr(0.5, 1), "m/s x 2,4 s =", fr(0.5 * 2.4, 1), "m")
-```
+- verser le café ;
+- vérifier que l'eau est chaude ;
+- chauffer l'eau ;
+- vérifier qu'une tasse est là ;
+- afficher « prêt » ;
+- vérifier que la tasse est pleine.
 
-::: demonstration
-**Données.** $v$ (m/s), $t$ (s).
-**On cherche.** $d$.
-**Raisonnement.** Mouvement uniforme : $d = v t$.
-**Conclusion.** $d = v t$ (m). Analyse d'unités : (m/s) × s = m ✓.
-:::
+**Solution**
 
-## Exercice 2 (×2) — Temps d'une palette et marge
+1. **vérifier** qu'une tasse est là ;
+2. chauffer l'eau ;
+3. **vérifier** que l'eau est chaude ;
+4. verser le café ;
+5. **vérifier** que la tasse est pleine ;
+6. afficher « prêt ».
 
-Un cycle dure $T_{cycle} = 4{,}0\,s$. Une couche = 12 cartons, une palette = 5 couches, le CdCF impose 600 s. Calculer le temps de la palette et la marge.
+On peut aussi chauffer l'eau avant de vérifier la tasse. Mais on ne verse **jamais** avant les deux premières vérifications.
 
-**Solution.** $t_{couche} = 12 \times 4{,}0 = 48\,s$ ; $t_{palette} = 5 \times 48 = 240\,s$ ; marge $= 600 - 240 = 360\,s$ ✓.
+## Exercice 2 — Corriger ou laisser ?
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-t_cycle, n, T_max = 4.0, 12, 600
-t_couche = n * t_cycle
-t_pal = 5 * t_couche
-print("couche =", int(t_couche), "s ; palette 5 couches =", int(t_pal), "s ; marge =", int(T_max - t_pal), "s sur", int(T_max), "s")
-```
+**Difficulté : 2/5**
 
-::: demonstration
-**Données.** $T_{cycle}$, $n$, $k$, $T_{max}$.
-**On cherche.** $t_{palette}$, marge.
-**Raisonnement.** $t_{couche} = n T_{cycle}$ ; $t_{palette} = k \, t_{couche}$ ; marge $= T_{max} - t_{palette}$.
-**Conclusion.** $t_{palette} = n k T_{cycle}$ ; marge $\geq 0 \iff$ CdCF tenu. Analyse d'unités : s ✓.
-:::
+**Énoncé.** La consigne est de 60 000 pascals, le seuil de 2 000. Complétez.
 
-## Exercice 3 (×2) — Table de régulation
+| Mesure (Pa) | 55 000 | 59 000 | 60 000 | 63 000 |
+|---|---|---|---|---|
+| Écart (Pa) | | | | |
+| Corriger ? | | | | |
 
-Consigne $c = 60\,000\,Pa$, seuil $2\,000\,Pa$. Pour chaque mesure $m$, calculer $e = c - m$ et dire s'il faut corriger : $m = 55\,000$ ; $m = 59\,000$ ; $m = 60\,000\,Pa$.
+**Solution**
 
-**Solution.** $e_1 = 5\,000$ → corriger ; $e_2 = 1\,000$ → $\lvert e_2 \rvert = 1\,000 < 2\,000$ → pas de correction ; $e_3 = 0$ → non.
+| Mesure (Pa) | 55 000 | 59 000 | 60 000 | 63 000 |
+|---|---|---|---|---|
+| Écart (Pa) | 5 000 | 1 000 | 0 | −3 000 |
+| Corriger ? | oui | non | non | oui |
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-for c, m in ((60000, 55000), (60000, 59000), (60000, 60000)):
-    e = c - m
-    print("consigne", c, "Pa, mesure", m, "Pa -> e =", e, "Pa ; corriger ?", abs(e) > 2000)
-```
+Dans le premier cas, il faut aspirer davantage. Dans le dernier, il faut aspirer moins : on gaspille de l'énergie.
 
-::: demonstration
-**Données.** $c$, $m$, seuil $s$.
-**On cherche.** $e$ et la décision.
-**Raisonnement.** $e = c - m$ ; correction $\iff \lvert e \rvert > s$.
-**Conclusion.** Décision binaire à partir de $\lvert c - m \rvert > s$. Analyse d'unités : Pa ✓.
-:::
+## Exercice 3 — Avancer d'un mètre
 
-## Exercice 4 (×3) — Compteur de couche
+**Difficulté : 2/5**
 
-Écrire en pseudo-code la boucle « TANTQUE compteur < 12 FAIRE … ; compteur = compteur + 1 » (boucle comptée : [maths ch. 14](../mathematiques-3eme/14-algorithmique-programmation.md)). Combien d'itérations pour atteindre 12 ?
+**Énoncé.** Les roues d'un robot ont un diamètre de 6,5 cm. À chaque tour complet, il avance de la longueur du tour de la roue. Un capteur compte 20 repères par tour.
 
-**Solution.** 12 itérations (le compteur vaut 0, 1, …, 11 en entrée de boucle, 12 à la sortie).
+1. De combien avance-t-il en un tour ?
+2. Combien de tours pour avancer d'un mètre ?
+3. Combien de repères le programme doit-il compter ?
+4. En réalité, le robot avance de 97 cm. Donnez une explication.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-n = 0
-while n < 12:
-    n += 1
-print("boucle TANTQUE : itérations =", n, "(compteur de couche)")
-```
+**Solution**
 
-::: demonstration
-**Données.** Compteur initial 0, condition $n < N$.
-**On cherche.** Le nombre d'itérations.
-**Raisonnement.** La boucle s'exécute pour $n = 0, 1, \dots, N-1$ : $N$ fois.
-**Conclusion.** $N$ itérations. Analyse d'unités : sans unité ✓.
-:::
+1. Le tour d'un cercle mesure $\pi \times D = \pi \times 6{,}5 \approx 20{,}4$ cm.
+2. $100 \div 20{,}4 \approx 4{,}9$ tours.
+3. $4{,}9 \times 20 = 98$ repères.
+4. Les roues ont un peu **glissé**, ou leur diamètre est un peu plus petit que prévu. Compter les tours ne dit pas où est vraiment le robot. Un capteur de distance le dirait mieux.
 
-## Exercice 5 (×3) — Boucle ouverte fragile
+## Exercice 4 — L'aspirateur robot
 
-En boucle ouverte, la ventouse aspire 0,8 s sans vérifier. Le carton passe de 12 kg à 15 kg (poids $P = m g$, proportionnel à la masse : [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md))). La boucle ouverte réussira-t-elle encore ? Que propose la boucle fermée ?
+**Difficulté : 3/5**
 
-**Solution.** Poids : $P = 15 \times 9{,}81 = 147{,}15\,N > 117{,}72\,N$ (12 kg). La force de préhension (240 N avec 2 ventouses, chapitre 2) tient encore, mais la marge fond : en boucle ouverte, aucune vérification. En boucle fermée, le vacuostat mesure la dépression ; si $\lvert e \rvert >$ seuil, on corrige ou on signale un défaut. **Décision** : préférer la boucle fermée pour la sécurité.
+**Énoncé.** Reprenez le schéma des étapes. La batterie est faible en dessous de 15 %, et pleine à 100 %.
 
-::: demonstration
-**Données.** Masse $m$, $g$, seuil.
-**On cherche.** La robustesse du procédé.
-**Raisonnement.** $P = m g$ ; boucle ouverte = pas de mesure ; boucle fermée = mesure + correction si $\lvert c - m \rvert > s$.
-**Conclusion.** La boucle fermée détecte la dérive. Analyse d'unités : kg × m/s² = N ✓.
-:::
+1. Le robot nettoie, et rencontre un pied de chaise. Que fait-il ? Et après ?
+2. Il nettoie, et sa batterie passe à 14 %. Que fait-il ?
+3. Les deux arrivent en même temps. Quelle condition faut-il tester en premier ?
+4. Pourquoi repartir à 100 % et non à 16 % ?
+
+**Solution**
+
+1. Il passe à l'étape **contourner**, puis revient à **nettoyer** quand la voie est libre.
+2. Il passe à l'étape **rentrer**.
+3. **L'obstacle.** Un robot qui rentre sans contourner la chaise fonce dedans. On évite d'abord, puis on teste la batterie.
+4. À 16 %, il repartirait, tomberait à 14 % en quelques minutes, et rentrerait aussitôt. C'est la même idée que les deux seuils du thermostat.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("poids 12 kg =", fr(12 * 9.81, 2), "N ; poids 15 kg =", fr(15 * 9.81, 2), "N ; 2 ventouses = 240 N")
+def next_step(step, obstacle, battery, at_base):
+    if step == "nettoyer" and obstacle:
+        return "contourner"
+    if step == "contourner" and not obstacle:
+        return "nettoyer"
+    if step == "nettoyer" and battery < 15:
+        return "rentrer"
+    if step == "rentrer" and at_base:
+        return "charger"
+    if step == "charger" and battery == 100:
+        return "nettoyer"
+    return step
+
+
+step = "nettoyer"
+for event in ((False, 60, False), (True, 14, False), (False, 14, False),
+              (False, 14, False), (False, 13, True), (False, 100, True)):
+    step = next_step(step, *event)
+    way = "obstacle" if event[0] else "voie libre"
+    print(f"{way}, batterie {event[1]} % : {step}")
 ```
 
-## Exercice 6 (×4) — Pivot SI : écarts en Pa, part de la réaction
+## Exercice 5 — Suivre une ligne
 
-Convertir l'écart $5\,000\,Pa$ en bar et le seuil $2\,000\,Pa$ en bar. Calculer en % la part du temps de réponse de la chaîne d'information ($0{,}020\,s$, chapitre 3) dans le temps de cycle ($4{,}0\,s$).
+**Difficulté : 3/5**
 
-**Solution.** $e = 5\,000\,Pa = 0{,}05\,bar$ ; seuil $= 2\,000\,Pa = 0{,}02\,bar$. Part : $0{,}020 / 4{,}0 \times 100 = 0{,}5\,\% : la commande réagit 200 fois plus vite que le cycle.
+**Énoncé.** Un robot suit une ligne noire. Il a deux capteurs dirigés vers le sol, un de chaque côté de la ligne. Chacun donne 1 quand il voit du noir.
+
+![Un robot vu de dessus : la ligne noire passe entre ses deux capteurs, puis dévie vers la gauche](img/robot-ligne.svg)
+
+1. Que signifie « gauche = 0, droite = 0 » ? Que doit faire le robot ?
+2. Le capteur gauche voit du noir. De quel côté tourner ?
+3. Complétez le tableau des quatre cas.
+4. Le robot arrive trop vite dans un virage, et perd la ligne. Que lisent ses capteurs ? Quel est le problème ?
+
+**Solution**
+
+1. La ligne passe **entre** les capteurs. Il va tout droit.
+2. **À gauche** : la ligne est partie de ce côté.
+3. Quatre cas, car $2 \times 2 = 4$ :
+
+| Gauche | Droite | Action |
+|---|---|---|
+| 0 | 0 | tout droit |
+| 1 | 0 | tourner à gauche |
+| 0 | 1 | tourner à droite |
+| 1 | 1 | croisement : s'arrêter |
+
+4. Il lit 0 et 0, comme si tout allait bien, et part **tout droit**. On peut ralentir, ou ajouter un troisième capteur au centre : il doit toujours voir la ligne.
+
+## Exercice 6 — S'arrêter à temps
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un capteur voit les obstacles à 30 cm. Le programme le lit tous les dixièmes de seconde. On a mesuré la distance de freinage :
+
+| Vitesse (m/s) | 0,5 | 0,75 | 1 |
+|---|---|---|---|
+| Freinage (cm) | 10 | 22,5 | 40 |
+
+1. Au pire, l'obstacle apparaît juste après une lecture. Quelle distance le robot parcourt-il avant la lecture suivante, à 0,5 m/s ?
+2. Calculez la distance totale d'arrêt pour chaque vitesse.
+3. Quelle vitesse choisir ?
+4. La vitesse double de 0,5 à 1 m/s. La distance de freinage double-t-elle ?
+
+**Solution**
+
+1. $0{,}5 \times 0{,}1 = 0{,}05$ m, soit **5 cm**.
+
+2. On ajoute la distance parcourue avant la lecture et le freinage :
+
+| Vitesse (m/s) | 0,5 | 0,75 | 1 |
+|---|---|---|---|
+| Avant la lecture (cm) | 5 | 7,5 | 10 |
+| Freinage (cm) | 10 | 22,5 | 40 |
+| Total (cm) | 15 | 30 | 50 |
+
+3. **0,5 m/s.** À 0,75, le robot s'arrête exactement à 30 cm : il touche l'obstacle. Au moindre retard, il le heurte.
+
+4. **Non, elle est multipliée par 4.** C'est pareil en voiture : rouler deux fois plus vite demande quatre fois plus de place pour freiner.
+
+## Exercice 7 — Un robot pour trois lignes (exercice pivot : projet technique)
+
+**Difficulté : 5/5**
+
+**Rappel.** Une part en pourcentage se calcule en divisant par le total, puis en multipliant par 100. Voir [proportionnalité et pourcentages](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md).
+
+**Énoncé.** Le robot de l'exemple met 4 s par carton, et une palette compte 60 cartons. Un client veut qu'il serve **trois lignes** à la fois. Chaque ligne demande une palette toutes les 10 minutes. Changer de palette prend 30 s, pendant lesquelles le robot attend.
+
+1. Le robot actuel suffit-il ?
+2. **Idée A.** On le fait aller à 0,8 m/s au lieu de 0,5. Calculez le nouveau cycle, puis le temps total.
+3. **Idée B.** On garde 0,8 m/s, et une pince prend **deux cartons à la fois**. Chaque cycle dure alors 0,4 s de plus. Calculez le temps total.
+4. On veut garder au moins 20 % de marge. Que conseillez-vous ?
+5. Que faut-il encore vérifier avant d'acheter ?
+
+**Solution**
+
+1. Une palette : $60 \times 4 + 30 = 270$ s. Trois palettes : $3 \times 270 = 810$ s, pour 600 s disponibles. **Non.**
+
+2. Trajet : $1{,}2 \div 0{,}8 = 1{,}5$ s. Cycle : $1{,}5 + 0{,}8 + 0{,}8 = 3{,}1$ s. Palette : $60 \times 3{,}1 + 30 = 216$ s. Trois palettes : $3 \times 216 = 648$ s. **Encore trop long.**
+
+3. Cycle : $3{,}1 + 0{,}4 = 3{,}5$ s pour deux cartons, donc 30 cycles. Palette : $30 \times 3{,}5 + 30 = 135$ s. Trois palettes : $3 \times 135 = 405$ s.
+
+4. Marge de l'idée B : $600 - 405 = 195$ s, soit $195 \div 600 = 32{,}5$ %. C'est plus que 20 % : **on conseille B**.
+
+5. Les ventouses portent-elles deux cartons ? Le bras supporte-t-il ce poids à cette vitesse ? La distance d'arrêt reste-t-elle sûre pour les personnes ? L'exercice 6 rappelle qu'elle grandit vite avec la vitesse.
+
+![Temps pour trois palettes : 810 secondes au départ, 648 avec l'idée A, 405 avec l'idée B ; la limite est de 600 secondes](img/robot-cadence.svg)
+
+**Sur le graphique.**
+
+- **Trait orange.** Les 600 secondes disponibles.
+- **Barres.** Seule la troisième passe.
+- **Interprétation.** Faire moins de voyages rapporte plus que voyager plus vite.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("ecart 5000 Pa = 0,05 bar ; seuil 2000 Pa = 0,02 bar ; part réaction = 0,020/4,0 x 100 =", fr(0.020 / 4.0 * 100, 1), "% du cycle")
+def total_time(speed, boxes_per_trip, extra=0):
+    cycle = 1.2 / speed + 0.8 + 0.8 + extra
+    return 3 * (60 / boxes_per_trip * cycle + 30)
+
+
+for name, seconds in (("départ", total_time(0.5, 1)),
+                      ("idée A", total_time(0.8, 1)),
+                      ("idée B", total_time(0.8, 2, extra=0.4))):
+    margin = f"{100 * (600 - seconds) / 600:.1f}".replace(".", ",")
+    print(f"{name} : {seconds:.0f} s, marge {margin} %")
 ```
-
-::: demonstration
-**Données.** $e$ (Pa), $T_{réaction}$, $T_{cycle}$ (s).
-**On cherche.** Conversions et pourcentage.
-**Raisonnement.** $1\,bar = 10^5\,Pa$ ; $p = 100 \, T_{réaction}/T_{cycle}$.
-**Conclusion.** $e_{bar} = e_{Pa}/10^5$ ; $p = 100 T_r/T_c$ %. Analyse d'unités : Pa/10⁵ = bar ; s/s = % ✓.
-:::
-
-## Exercice 7 (×5) — Généralisation littérale : la régulation
-
-Donner littéralement : l'écart $e = c - m$ ; la condition de correction $\lvert e \rvert > s$ ; le temps de cycle $T_{cycle} = t_{dépl} + t_{prise} + t_{dépose}$ avec $t_{dépl} = d/v$ ; la marge $T_{max} - nkT_{cycle}$. Application : retrouver l'exemple travaillé. Ouvrir vers le chapitre 10 : ces formules deviennent les essais de recette du projet.
-
-**Solution.** Formules ci-dessus. Application : $e = 5\,000\,Pa$ → corriger ; $T_{cycle} = 4{,}0\,s$ ; $t_{palette} = 240\,s$ ; marge $360\,s$. **Ouverture** : au chapitre 10, on vérifiera ces valeurs en essai réel, avec leurs marges.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-def reguler(c, m, seuil):
-    e = c - m
-    return e, abs(e) > seuil
-print("reguler(60000, 55000, 2000) -> e = 5000 Pa, corriger :", reguler(60000, 55000, 2000))
-```
-
-::: demonstration
-**Données.** $c$, $m$, $s$, $d$, $v$, $t_{prise}$, $t_{dépose}$, $n$, $k$, $T_{max}$.
-**On cherche.** Le modèle complet.
-**Raisonnement.** $e = c - m$ ; correction si $\lvert e \rvert > s$ ; $t_{dépl} = d/v$ ; $T_{cycle} = t_{dépl} + t_{prise} + t_{dépose}$ ; $t_{palette} = n k T_{cycle}$ ; marge $= T_{max} - t_{palette}$.
-**Conclusion.** Modèle de régulation et de cadence. Analyse d'unités : Pa, s ✓.
-:::
 
 # Ce qu'il faut retenir
 
-- Capteurs → **programme** (SI… ALORS… SINON ; TANTQUE… FAIRE) → actionneurs.
-- **Boucle ouverte** : pas de retour. **Boucle fermée** : $e = c - m$, correction si $\lvert e \rvert > seuil$.
-- $t = d/v$ (s) ; $T_{cycle} = t_{dépl} + t_{prise} + t_{dépose}$ ; $t_{palette} = n k T_{cycle}$ ; marge $= T_{max} - t_{palette}$.
-- Conversions : $1\,bar = 10^5\,Pa$ ; $1\,ms = 10^{-3}\,s$ ; $P = m g$ (N).
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Que faut-il écrire entre deux gestes d'un robot ?
+2. Consigne 20 degrés, mesure 23 degrés, seuil 2 degrés. Faut-il corriger ?
+3. Un bras parcourt 0,9 m à 0,3 m/s. Combien de temps met-il ?
+4. Pourquoi un robot ne s'arrête-t-il pas dès qu'il voit un obstacle ?
+5. Cette question vient du chapitre 8. Une pile de 1 000 mAh alimente un objet qui utilise 0,1 mAh par heure. Combien de temps dure-t-elle ?
+
+**Solution**
+
+1. **Une vérification.** À revoir : [Un geste, puis une vérification](#un-geste-puis-une-verification).
+2. **Oui** : l'écart est de −3 degrés, et 3 dépasse 2. À revoir : [L'écart](#l-ecart).
+3. **3 secondes.** À revoir : [Le temps d'un trajet](#le-temps-d-un-trajet).
+4. **Il avance encore** en attendant la lecture, puis en freinant. À revoir : l'exercice 6.
+5. **10 000 heures**, soit un peu plus d'un an. À revoir : [objets communicants](08-objets-communicants-iot.md).
+
+## L'essentiel
+
+- Un programme de robot alterne un geste et une vérification.
+- On dessine les étapes et les conditions de passage avant de programmer.
+- L'écart guide la correction, et le seuil évite de corriger sans arrêt :
+  - $\boldsymbol{e = c - m}$
+- La durée d'un trajet entre dans le temps de cycle :
+  - $\boldsymbol{t = \dfrac{d}{v}}$
+- La distance d'arrêt grandit beaucoup plus vite que la vitesse.
+- Image mentale : conduire un vélo. On regarde la route, on corrige un peu, et l'on freine avant le mur.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Formule | Unité | Section |
-|---|---|---|---|
-| Distance d'un mouvement | $d = v t$ | m | Ex. 1 |
-| Temps de cycle | $T_{cycle} = d/v + t_{prise} + t_{dépose}$ | s | Exemple travaillé |
-| Temps d'une palette, marge | $t = nkT_{cycle}$ ; marge $= T_{max} - t$ | s | Ex. 2 |
-| Écart d'une régulation | $e = c - m$ ; corriger si $\lvert e\rvert > s$ | Pa | Exemple, ex. 3 |
-| Nombre d'itérations | boucle TANTQUE $n < N$ → $N$ itérations | — | Ex. 4 |
-| Part de la réaction | $100 \, T_r / T_{cycle}$ | % | Ex. 6 (pivot SI) |
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Écrire un programme de robot | étapes et conditions de passage | Exercice 4 |
+| Décider de corriger | écart sans son signe, comparé au seuil | Exercice 2 |
+| Compter des tours de roue | distance ÷ (π × diamètre) | Exercice 3 |
+| Vérifier un arrêt | distance avant lecture + freinage | Exercice 6 |
+| Calculer une cadence | nombre de cycles × durée d'un cycle | Exercice 7 |
 
 # Ressources et liens
 
-- [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [Unités SI : seconde, pascal (BIPM)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Cours — boucle ouverte/fermée, régulation, Grafcet (recherche YouTube)](https://www.youtube.com/results?search_query=technologie+3eme+boucle+ouverte+boucle+ferm%C3%A9e+r%C3%A9gulation+asservissement)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : programmation d'un objet technique.
+- [Éduscol, *Algorithmique et programmation au cycle 4*](https://cache.media.eduscol.education.fr/file/Algorithmique_et_programmation/67/9/RA16_C4_MATH_algorithmique_et_programmation_N.D_551679.pdf) : séquences, conditions et boucles.
+- [Éduscol, sciences et techniques industrielles, *Corrections des asservissements*, p. 1](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/3327/3327-2-document-ressource-les-systemes-asservis-lineraires-rnr-sti.pdf) : surveiller et corriger la sortie (niveau supérieur).
+
+## Vidéos et liens
+
+- [Vidéo — Hanane Noreddine : la détection dans un robot suiveur de ligne](https://youtu.be/gAhbudE9QM4)
+- [Vidéo — CY Robotique : comment fonctionne un aspirateur robot ?](https://youtu.be/kWERhB0OZIE)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
