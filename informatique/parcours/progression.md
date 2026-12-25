@@ -83,14 +83,15 @@ Ranger les données, puis les retrouver.
 | 7 | [Index et requêtes rapides, pour trouver sans tout lire](../bases-de-donnees/index-requetes-rapides.md) | BAC+2 | Trouver une ligne sans lire toute la table |
 | 8 | [Protéger une base de données, droits, injections et journal](../bases-de-donnees/proteger-une-base.md) | BAC+2 | Donner les droits utiles et fermer la porte aux injections |
 | 9 | [Données justes et vie privée, contrôler, garder, effacer](../bases-de-donnees/qualite-donnees-vie-privee.md) | BAC+2 | Mesurer la qualité et respecter les personnes |
-| 10 | [Choisir une base NoSQL, documents, clés et colonnes larges](../bases-de-donnees/choisir-base-nosql.md) | BAC+3 | Ranger les données selon les lectures |
-| 11 | [Répartir une base sur plusieurs serveurs](../bases-de-donnees/repartir-une-base.md) | BAC+3 | Copier, découper et survivre à une panne |
-| 12 | [Entrepôt de données, faire des bilans sans ralentir le travail](../bases-de-donnees/entrepot-de-donnees.md) | BAC+3 | Construire des bilans justes et rapides |
-| 13 | [Mesures en continu, ranger, résumer et alerter](../bases-de-donnees/mesures-en-continu.md) | BAC+3 | Suivre des capteurs et régler une alerte |
-| 14 | [Recherche par le sens, comparer des vecteurs](../bases-de-donnees/recherche-par-le-sens.md) | BAC+3 | Retrouver un document sans connaître ses mots |
-| 15 | [Sauvegarder et dimensionner une base de données](../bases-de-donnees/sauvegarder-dimensionner.md) | BAC+3 | Repartir après une panne et prévoir la charge |
-| 16 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
-| 17 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 10 | [Algèbre relationnelle, transformer une requête sans changer sa réponse](../bases-de-donnees/algebre-relationnelle.md) | BAC+2 | Comprendre comment la base réécrit une requête |
+| 11 | [Choisir une base NoSQL, documents, clés et colonnes larges](../bases-de-donnees/choisir-base-nosql.md) | BAC+3 | Ranger les données selon les lectures |
+| 12 | [Répartir une base sur plusieurs serveurs](../bases-de-donnees/repartir-une-base.md) | BAC+3 | Copier, découper et survivre à une panne |
+| 13 | [Entrepôt de données, faire des bilans sans ralentir le travail](../bases-de-donnees/entrepot-de-donnees.md) | BAC+3 | Construire des bilans justes et rapides |
+| 14 | [Mesures en continu, ranger, résumer et alerter](../bases-de-donnees/mesures-en-continu.md) | BAC+3 | Suivre des capteurs et régler une alerte |
+| 15 | [Recherche par le sens, comparer des vecteurs](../bases-de-donnees/recherche-par-le-sens.md) | BAC+3 | Retrouver un document sans connaître ses mots |
+| 16 | [Sauvegarder et dimensionner une base de données](../bases-de-donnees/sauvegarder-dimensionner.md) | BAC+3 | Repartir après une panne et prévoir la charge |
+| 17 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 18 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
 
 # Développement web
 
