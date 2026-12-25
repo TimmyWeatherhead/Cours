@@ -10,7 +10,7 @@ ordre: 4
 resume: Une zone de recherche, un nom un peu étrange, et la page affiche les fiches de tout le monde. L'application n'est pas en panne, elle a obéi à un texte qu'elle n'aurait jamais dû exécuter. Ce cours montre comment fermer cette porte, donner à chacun les seuls droits utiles, et garder une trace de ce qui a changé.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md), [transactions et accès simultanés](transactions-acces-simultanes.md) · **Sert à** : [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
+> **Fil rouge Bases de données** · **Vient de** : [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md), [transactions et accès simultanés](transactions-acces-simultanes.md) · **Sert à** : [données justes et vie privée](qualite-donnees-vie-privee.md), [sauvegarder et dimensionner](sauvegarder-dimensionner.md), [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Gérer », niveau 2 « Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité » ; « AC24.02 : Assurer la sécurité des données (intégrité et confidentialité) »
 

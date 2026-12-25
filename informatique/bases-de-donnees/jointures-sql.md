@@ -10,7 +10,7 @@ ordre: 1
 resume: Une école a la liste de ses élèves et celle de ses casiers. Qui a quel casier ? Quels élèves n'en ont pas, quels casiers sont libres ? Ce cours apprend à recoller deux listes sans perdre les lignes restées seules, à prévoir le nombre de lignes de la réponse et à éviter les totaux faux.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [bases relationnelles et langage de requêtes](bases-relationnelles-sql.md), [boucles en Python](../python/boucles-python.md) · **Sert à** : [bases orientées graphe](bases-orientees-graphe.md)
+> **Fil rouge Bases de données** · **Vient de** : [bases relationnelles et langage de requêtes](bases-relationnelles-sql.md), [boucles en Python](../python/boucles-python.md) · **Sert à** : [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md), [algèbre relationnelle](algebre-relationnelle.md), [bases orientées graphe](bases-orientees-graphe.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Gérer », niveau 1 « Concevoir et mettre en place une base de données à partir d'un cahier des charges client » ; « AC14.01 : Mettre à jour et interroger une base de données relationnelle (en requêtes directes ou à travers une application) » ; ressources R1.05 « Introduction aux bases de données et SQL » (semestre 1) et R2.06 « Exploitation d'une base de données » (semestre 2)
 

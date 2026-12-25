@@ -8,7 +8,7 @@ ordre: 1
 resume: Une base relationnelle range les données dans des tables reliées par des clés. Le langage SQL les interroge, et la jointure recolle les tables au moment de la requête. C'est le point de départ avant les bases orientées graphe.
 ---
 
-> **Fil rouge (bases de données)** · **Point de départ du fil** · **Sert à** : [jointures en SQL (Structured Query Language)](jointures-sql.md) (BAC+1), [bases orientées graphe](bases-orientees-graphe.md), [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge (bases de données)** · **Point de départ du fil** · **Sert à** : [jointures en SQL (Structured Query Language)](jointures-sql.md) (BAC+1), [concevoir une base de données](concevoir-une-base.md) (BAC+1), [bases orientées graphe](bases-orientees-graphe.md), [graphes de connaissance](graphes-de-connaissance.md)
 
 > **Programme officiel** · Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · bases de données : modèle relationnel (relation, attribut, domaine, clé primaire, clé étrangère, schéma relationnel), système de gestion de bases de données, langage SQL (requêtes d'interrogation et de mise à jour)
 
@@ -171,6 +171,21 @@ SELECT DISTINCT machine_id
 FROM Intervention
 ORDER BY machine_id;
 ```
+
+## Préciser une condition
+
+Quatre écritures évitent les longues suites de `AND` et de `OR` :
+
+| Écriture | Garde les lignes où la valeur… | Exemple | Réponse |
+|---|---|---|---|
+| `BETWEEN a AND b` | est entre a et b, bornes comprises | `duree_h BETWEEN 1.5 AND 2` | 101, 102 |
+| `IN (…)` | est dans la liste | `machine_id IN (1, 2)` | 100, 103 |
+| `LIKE 'S%'` | commence par S | `nom LIKE 'S%'`, table Machine | la scie |
+| `IS NULL` | est absente | `machine_id IS NULL` | aucune ligne |
+
+Dans `LIKE`, le signe `%` remplace une suite quelconque de caractères, même vide. Le signe `_` en remplace un seul.
+
+Une case vide vaut `NULL`, c'est-à-dire « inconnu ». Ce n'est ni zéro, ni un texte vide. Le test `machine_id = NULL` ne garde aucune ligne : comparer à une valeur inconnue donne une réponse inconnue. On écrit `IS NULL`, ou `IS NOT NULL`.
 
 ## Compter et additionner
 
@@ -798,6 +813,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. La base e
 | Découper un tableau | une table par sorte d'objet, une clé étrangère par lien | Un seul tableau, exercice 4 |
 | Choisir et trier des lignes | `SELECT … FROM … WHERE … ORDER BY …` | Interroger une table |
 | Retirer les doublons | `SELECT DISTINCT …` | Interroger une table |
+| Tester une plage, une liste, un début de mot, une case vide | `BETWEEN`, `IN`, `LIKE`, `IS NULL` | Préciser une condition |
 | Compter, additionner, faire une moyenne | `COUNT(*)`, `SUM(…)`, `AVG(…)` | Compter et additionner |
 | Recoller deux tables | `JOIN B ON A.b_id = B.id` | La jointure |
 | Contrôler une jointure | autant de lignes que la table qui porte la clé étrangère | Nombre de lignes |

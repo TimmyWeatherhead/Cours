@@ -10,7 +10,7 @@ ordre: 3
 resume: Une requête répondait en un clin d'œil au début du projet. Deux ans plus tard, elle prend dix secondes, sans qu'une seule lettre ait changé. La table a grossi, et la base la lit en entier à chaque fois. Ce cours montre comment un index évite cette lecture, dans quel ordre choisir ses colonnes, et quand il vaut mieux s'en passer.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [transactions et accès simultanés](transactions-acces-simultanes.md), [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md) · **Sert à** : [bases orientées graphe](bases-orientees-graphe.md)
+> **Fil rouge Bases de données** · **Vient de** : [transactions et accès simultanés](transactions-acces-simultanes.md), [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md) · **Sert à** : [choisir une base NoSQL](choisir-base-nosql.md), [recherche par le sens](recherche-par-le-sens.md), [bases orientées graphe](bases-orientees-graphe.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Gérer », niveau 2 « Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité » ; « AC24.01 : Optimiser les modèles de données de l'entreprise »
 

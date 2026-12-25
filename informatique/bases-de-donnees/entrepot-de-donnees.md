@@ -10,7 +10,7 @@ ordre: 4
 resume: Chaque lundi à neuf heures, le bilan du directeur fige l'écran des vendeurs. Et quand le chiffre arrive, deux services en donnent deux versions. Un entrepôt de données sépare le travail du jour et les bilans, avec des définitions communes. Ce cours montre comment le construire, pourquoi il lit si vite, et comment un total peut raconter le contraire de ses détails.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md), [index et requêtes rapides](index-requetes-rapides.md) · **Sert à** : [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge Bases de données** · **Vient de** : [regrouper et comparer en langage de requêtes](sql-groupes-fenetres-vues.md), [index et requêtes rapides](index-requetes-rapides.md) · **Sert à** : [mesures en continu](mesures-en-continu.md), [graphes de connaissance](graphes-de-connaissance.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Admin.11 « Optimisation des données et des systèmes décisionnels » ; compétence « Gérer », niveau 3, « AC34.02 : Préparer et extraire les données pour l'exploitation »
 

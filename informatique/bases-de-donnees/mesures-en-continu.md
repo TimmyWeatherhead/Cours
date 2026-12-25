@@ -10,7 +10,7 @@ ordre: 5
 resume: Un capteur envoie une mesure chaque seconde. Au bout d'un an, la base est pleine et l'alerte sonne trois fois par nuit pour rien. Personne ne l'écoute plus. Ce cours montre comment ranger des millions de mesures sans saturer le disque, les résumer sans mentir, et régler une alarme qui sonne au bon moment.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [entrepôt de données](entrepot-de-donnees.md), [choisir une base NoSQL](choisir-base-nosql.md) · **Sert à** : [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge Bases de données** · **Vient de** : [entrepôt de données](entrepot-de-donnees.md), [choisir une base NoSQL](choisir-base-nosql.md) · **Sert à** : [recherche par le sens](recherche-par-le-sens.md), [graphes de connaissance](graphes-de-connaissance.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Real.10 « Nouveaux paradigmes de base de données » ; compétence « Gérer », niveau 3, « AC34.01 : Capturer et stocker des ensembles volumineux et complexes de données hétérogènes »
 

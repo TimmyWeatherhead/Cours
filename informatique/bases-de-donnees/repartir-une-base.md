@@ -10,7 +10,7 @@ ordre: 2
 resume: Le serveur tombe un vendredi soir, et toute l'entreprise s'arrête. On en achète trois. Le lundi, deux d'entre eux affichent des stocks différents. Répartir une base évite des pannes et crée des questions nouvelles. Ce cours montre comment copier ou découper les données, combien de copies interroger, et ce qui se passe quand le réseau se coupe en deux.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [choisir une base NoSQL](choisir-base-nosql.md), [transactions et accès simultanés](transactions-acces-simultanes.md) · **Sert à** : [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge Bases de données** · **Vient de** : [choisir une base NoSQL](choisir-base-nosql.md), [transactions et accès simultanés](transactions-acces-simultanes.md) · **Sert à** : [sauvegarder et dimensionner](sauvegarder-dimensionner.md), [graphes de connaissance](graphes-de-connaissance.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R6.Admin.05 « Administration des bases de données » ; compétence « Gérer », niveau 3, « AC34.04 : Mettre en production et optimiser le système de gestion de données de l'entreprise »
 

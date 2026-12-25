@@ -10,7 +10,7 @@ ordre: 1
 resume: Une équipe abandonne ses tables pour une base à la mode. Six mois plus tard, le nom d'un client est écrit de trois façons, et personne ne sait laquelle est la bonne. L'outil n'y est pour rien, c'est le modèle qui a changé. Ce cours montre ce que chaque famille de bases fait bien, ce qu'elle laisse à votre charge, et comment choisir à partir des lectures réelles.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [normaliser une base](normaliser-une-base.md), [index et requêtes rapides](index-requetes-rapides.md) · **Sert à** : [bases orientées graphe](bases-orientees-graphe.md), [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge Bases de données** · **Vient de** : [normaliser une base](normaliser-une-base.md), [index et requêtes rapides](index-requetes-rapides.md) · **Sert à** : [répartir une base](repartir-une-base.md), [mesures en continu](mesures-en-continu.md), [bases orientées graphe](bases-orientees-graphe.md), [graphes de connaissance](graphes-de-connaissance.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Real.10 « Nouveaux paradigmes de base de données » ; compétence « Gérer », niveau 3, « AC34.01 : Capturer et stocker des ensembles volumineux et complexes de données hétérogènes »
 

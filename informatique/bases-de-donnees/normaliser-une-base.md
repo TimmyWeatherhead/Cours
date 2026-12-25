@@ -10,7 +10,7 @@ ordre: 1
 resume: Un fournisseur déménage, et sa ville est écrite sur trois mille lignes. On en corrige deux mille neuf cents. Laquelle est juste ? Ce cours apprend à repérer les informations répétées, à découper une table sans rien perdre ni inventer, et à savoir quand une copie est une bonne idée.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [concevoir une base de données](concevoir-une-base.md), [jointures en langage de requêtes](jointures-sql.md) · **Sert à** : [bases orientées graphe](bases-orientees-graphe.md)
+> **Fil rouge Bases de données** · **Vient de** : [concevoir une base de données](concevoir-une-base.md), [jointures en langage de requêtes](jointures-sql.md) · **Sert à** : [transactions et accès simultanés](transactions-acces-simultanes.md), [données justes et vie privée](qualite-donnees-vie-privee.md), [bases orientées graphe](bases-orientees-graphe.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Gérer », niveau 2 « Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité » ; « AC24.01 : Optimiser les modèles de données de l'entreprise »
 
