@@ -6,350 +6,435 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, énergie, joule, watt, kWh, puissance, conservation, rendement]
 ordre: 4
-resume: L'énergie se mesure en joules (J, unité SI) ; on rencontre souvent le kWh (1 kWh = 3,6 MJ). La puissance P = E/t se mesure en watts (W). L'énergie se transforme d'une forme à l'autre (électrique → mouvement → chaleur) sans jamais se créer ni disparaître : c'est la conservation de l'énergie. À l'atelier, la cellule de palettisation consomme 1,5 kW pendant 8 h.
+resume: Un skateur lâché en haut d'une rampe file au fond, puis remonte de l'autre côté, mais jamais tout à fait aussi haut. Où est passé le reste ? Ce cours suit l'énergie à la trace, d'une forme à l'autre. Il montre aussi pourquoi rouler deux fois plus vite est quatre fois plus dangereux.
 ---
 
-> **Fil rouge 1 (linéarité) et 2 (grandeurs SI)** · **Vient de** : [masse volumique](01-constitution-matiere-masse-volumique.md), [mouvement et vitesse](02-mouvement-vitesse-referentiel.md) · **Sert à** : [circuits électriques](05-circuits-electriques-loi-ohm.md) (E = P·t, P = U·I) · [énergie, conversions, rendement (technologie)](../technologie-3eme/06-energie-sources-conversions-rendement.md) → énergie mécanique (2de)
+> **Fil rouge 1 (proportionnalité) et 2 (grandeurs et mesures)** · **Vient de** : [mouvement et vitesse](02-mouvement-vitesse-referentiel.md), [forces et poids](03-forces-poids-equilibre.md) · **Sert à** : [circuits électriques](05-circuits-electriques-loi-ohm.md), [énergie, sources et rendement](../technologie-3eme/06-energie-sources-conversions-rendement.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · l'énergie et ses conversions : formes d'énergie, transferts, conservation, puissance, unités J et kWh
 
+**À la fin de ce cours, vous saurez :**
+
+- nommer les formes d'énergie et leurs conversions (exercices 1 et 4) ;
+- relier énergie, puissance et durée (exercices 2 et 6) ;
+- calculer une énergie cinétique (exercice 3) ;
+- utiliser la conservation de l'énergie (exercices 4 et 5) ;
+- expliquer le danger de la vitesse avec des nombres (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## L'énergie se mesure en joules
+## L'énergie change de costume
 
-L'**énergie** est ce qui permet de faire fonctionner les machines, de chauffer, d'éclairer. Dans le SI, elle se mesure en **joule (J)** : $1\,\text{J} = 1\,\text{N·m} = 1\,\text{W·s}$. Les factures d'électricité utilisent le **kilowattheure (kWh)** : $1\,\text{kWh} = 3{,}6\,\text{MJ} = 3{,}6 \times 10^6\,J$.
+L'énergie est ce qu'il faut pour mettre en mouvement, soulever, chauffer ou éclairer. Elle prend plusieurs formes :
+
+| Forme | Où la trouver ? |
+|---|---|
+| cinétique | un objet qui bouge |
+| potentielle de position | un objet en hauteur |
+| chimique | un aliment, une pile, de l'essence |
+| électrique | un appareil branché |
+| lumineuse | le soleil, une lampe |
+| thermique | un objet chaud |
+| nucléaire | le noyau des atomes |
+
+Passer d'une forme à une autre s'appelle une **conversion**. Une lampe convertit de l'énergie électrique en énergie lumineuse et thermique.
 
 ::: facile
-L'énergie se mesure en **joule (J)**.
-Sur la facture : le **kWh**. 1 kWh = 3 600 000 J.
+Un vélo qui roule a de l'énergie cinétique.
+Un pot sur un balcon a de l'énergie de position.
+Un sandwich contient de l'énergie chimique.
 :::
 
-## Les formes d'énergie
+## Rien ne se perd
 
-- **énergie cinétique** (mouvement) : un carton lancé sur le tapis ;
-- **énergie potentielle de position** : un carton en hauteur sur la palette ;
-- **énergie électrique** : le courant du réseau 230 V ;
-- **énergie thermique** (chaleur) : les pertes du moteur ;
-- **énergie chimique** : dans les aliments, les batteries.
+L'énergie ne se crée pas et ne disparaît pas. C'est la **conservation de l'énergie**. Suivons un skateur :
 
-## Transferts et conservation
+![Un skateur en haut d'une rampe, puis au fond, puis de l'autre côté un peu moins haut, avec des barres qui montrent son énergie](img/joule-skate.svg)
 
-L'énergie passe d'un objet à un autre ou change de forme : c'est un **transfert**. Mais au total, elle ne se crée pas et ne disparaît pas :
+**Sur le schéma.**
 
-$$E_{re\c{c}ue\ totale} = E_{c\acute{e}d\acute{e}e\ totale}$$
+- **En haut.** Il est immobile : toute son énergie est de position (en bleu).
+- **Au fond.** Il file : elle est devenue cinétique (en orange).
+- **Interprétation.** La partie rouge est la chaleur des frottements. Les trois barres ont la **même hauteur** : rien n'a disparu.
 
-Dans la cellule de palettisation : électricité → mouvement du tapis (moteur) → chaleur (pertes). L'énergie utile est le mouvement ; le reste chauffe le moteur.
+::: facile
+En haut, il est immobile.
+En bas, il va vite.
+Les roues chauffent un peu.
+Le total reste le même.
+:::
 
-```mermaid
-flowchart LR
-    E["Énergie électrique<br/>(réseau)"] --> M["Moteur : énergie<br/>cinétique (tapis)"]
-    E --> C["Pertes thermiques<br/>(chaleur)"]
-    M --> A["Carton déplacé<br/>(travail mécanique)"]
-```
+## Énergie ou puissance ?
 
-## La puissance mesure le débit d'énergie
+La **puissance** dit à quelle vitesse l'énergie passe. Une bouilloire puissante et une petite casserole donnent la même énergie à un litre d'eau. La bouilloire le fait plus vite.
 
-La **puissance** $P$ est l'énergie transférée par seconde :
-
-$$P = \frac{E}{t}$$
-
-Unité SI : le **watt (W)**, avec $1\,\text{W} = 1\,\text{J/s}$. Une cellule qui consomme $E = P \times t$ : avec $P = 1500\,W$ pendant $t = 8\,h = 28\,800\,s$ :
-
-$$E = 1500 \times 28\,800 = 43\,200\,000\,J = 43{,}2\,MJ = 12\,kWh$$
-
-> **À retenir** : l'énergie se mesure en joules (ou kWh), la puissance en watts, et on a toujours $E = P \times t$ — la même formule de proportionnalité que [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md).
+::: facile
+L'énergie : combien il en faut.
+La puissance : à quelle vitesse elle arrive.
+Forte puissance : l'eau bout plus vite.
+:::
 
 # Les formules
 
 ## Énergie, puissance, durée
 
-$$E = P \times t \qquad P = \frac{E}{t} \qquad t = \frac{E}{P}$$
+$$E = P \times t$$
+
+| Puissance | Durée | Énergie |
+|---|---|---|
+| watts (W) | secondes (s) | joules (J) |
+| kilowatts (kW) | heures (h) | kilowattheures (kWh) |
+
+Un kilowattheure vaut 3 600 000 J. Le détail est dans le cours [énergie, sources et rendement](../technologie-3eme/06-energie-sources-conversions-rendement.md).
+
+## L'énergie cinétique
+
+Un objet de masse $m$, en kilogrammes, qui avance à la vitesse $v$, en **mètres par seconde**, possède l'énergie :
+
+$$E_c = \frac{1}{2} \times m \times v^2$$
+
+Le petit 2 veut dire que l'on multiplie la vitesse par elle-même.
 
 **Ce que cela représente.**
 
-- **Données.** La cellule de palettisation a une puissance $P = 1{,}5\,kW = 1500\,W$ et fonctionne $t = 8\,h$.
-- **Méthode.** On convertit en unités SI : $t = 8 \times 3600 = 28\,800\,s$.
-- **Résultat.**
+- **Données.** Une cycliste et son vélo pèsent ensemble 60 kg. Elle roule à 5 m/s.
+- **Résultat.** $E_c = 0{,}5 \times 60 \times 5 \times 5 = 750$ J.
+- **Interprétation.** À 10 m/s, elle aurait 3 000 J : **quatre fois plus**, et non deux.
 
-  $$E = 1500 \times 28\,800 = 4{,}32 \times 10^7\,J = 43{,}2\,MJ$$
+![Énergie cinétique d'une voiture d'une tonne selon la vitesse : la courbe monte de plus en plus vite](img/joule-vitesse.svg)
 
-  soit $E = \frac{43{,}2}{3{,}6} = 12\,kWh$.
+**Sur le graphique.**
 
-- **Interprétation.** En 8 h, la cellule consomme 12 kWh. À 0,25 €/kWh, cela coûte $12 \times 0{,}25 = 3{,}00$ €.
+- **De 50 à 100 km/h.** La vitesse double.
+- **Hauteur.** L'énergie passe d'environ 96 à 386 kilojoules.
+- **Interprétation.** La courbe n'est pas une droite : l'énergie cinétique n'est pas proportionnelle à la vitesse.
 
-![1. La chaîne des conversions : 1500 W × 28 800 s = 43,2 MJ = 12 kWh. 2. Le coût : 12 kWh × 0,25 €/kWh = 3,00 €](img/energie-cellule.svg)
+::: demonstration Doubler la vitesse multiplie l'énergie cinétique par quatre
 
-| Symbole | Signification | Unité SI | Usuel |
-|---|---|---|---|
-| $E$ | énergie | J | kWh (1 kWh = 3,6 MJ) |
-| $P$ | puissance | W | kW |
-| $t$ | durée | s | h, min |
+**Données.** Un objet de masse $m$ passe de la vitesse $v$ à la vitesse $2 \times v$.
 
-## Le regard du Système international
+**On cherche.** Le nombre par lequel son énergie cinétique est multipliée.
 
-- Unités de base : seconde (s), mètre (m), kilogramme (kg) (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Unités dérivées : $1\,\text{J} = 1\,\text{kg·m}^2\text{·s}^{-2} = 1\,\text{N·m} = 1\,\text{W·s}$ ; $1\,\text{W} = 1\,\text{J/s}$.
-- Le kWh est hors SI mais omniprésent : $1\,\text{kWh} = 10^3\,\text{W} \times 3600\,\text{s} = 3{,}6\times 10^6\,\text{J} = 3{,}6\,\text{MJ}$ (préfixes k et M : [maths ch. 3](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md)).
+**Raisonnement.** Démonstration directe : on remplace la vitesse par son double.
 
-**Tableau d'homogénéité.**
+**Étape 1, l'ancienne énergie.** Elle vaut $\frac{1}{2} \times m \times v \times v$.
 
-| Formule | Vérification |
-|---|---|
-| $E = P \times t$ | $W \times s = J$ ✓ |
-| $P = U \times I$ (ch. 5) | $V \times A = W$ ✓ |
-| conversion kWh → J | $kWh \times 3{,}6\times 10^6 = J$ ✓ |
+**Étape 2, la nouvelle.** Elle vaut $\frac{1}{2} \times m \times (2 \times v) \times (2 \times v)$.
 
-**Règle.** Convertir avant : $8\,h = 28\,800\,s$, $1{,}5\,kW = 1500\,W$. Jamais de mélange h/W dans $E = P\,t$ en unités SI ; pour avoir des kWh, on peut aussi calculer $E_{kWh} = P_{kW} \times t_h$ directement.
+**Étape 3, regrouper.** Les deux « 2 » donnent $2 \times 2 = 4$ :
+
+$$\frac{1}{2} \times m \times 4 \times v \times v = 4 \times \left(\frac{1}{2} \times m \times v \times v\right)$$
+
+**Conclusion.** L'énergie, en joules, est multipliée par 4. Si la vitesse triple, elle est multipliée par 9.
+
+**Source.** [Manon Leconte, *Conservation de l'énergie*, École normale supérieure de Lyon, 2020, « Théorème de l'énergie cinétique »](https://perso.ens-lyon.fr/manon.leconte/pedago/fichiers/LP/conserv_energie/conserv_energie_meca.pdf) : la formule de départ.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    M["Maths fil 1 :<br/>proportionnalité y = k x"] --> E["E = P × t<br/>(proportionnelle à t)"]
-    E --> C["Circuits : P = U·I,<br/>E = P·t (ch. 5)"]
-    E --> T["Technologie ch. 6 :<br/>rendements, pertes"]
-    C --> S["Signaux et ondes (ch. 6)<br/>énergie transportée"]
+    V["Vitesse<br/>chapitre 2"] --> E["Énergie<br/>ce cours"]
+    F["Poids<br/>chapitre 3"] --> E
+    E --> C["Circuits électriques<br/>chapitre 5"]
+    E --> T["Sources et coût<br/>technologie, chapitre 6"]
 ```
 
-La formule $E = P\,t$ est une **proportionnalité** (fil 1 des maths) : à puissance constante, l'énergie est proportionnelle à la durée. Le chapitre 5 applique cette formule au courant électrique ; la [technologie](../technologie-3eme/06-energie-sources-conversions-rendement.md) ajoute le rendement des conversions.
+- **Avant.** La [vitesse](02-mouvement-vitesse-referentiel.md) et le [poids](03-forces-poids-equilibre.md) permettent de calculer une énergie.
+- **Après.** Au [chapitre 5](05-circuits-electriques-loi-ohm.md), on calcule la puissance d'un appareil avec sa tension et son intensité.
 
 # Exemple travaillé
 
-**Quel coût énergétique pour une journée de palettisation ?** La cellule consomme $P = 1{,}5\,kW$ en moyenne, fonctionne $8\,h$ par jour, et le kWh est facturé 0,25 €.
+**La situation.** Une bouilloire de 2 000 W chauffe un litre d'eau en 3 minutes. L'eau a reçu 335 000 J. Où est passé le reste ? Et combien de temps faudrait-il avec un petit chauffe-eau de voyage de 500 W ?
 
-**Étape 1, calculer l'énergie en kWh.**
+**Étape 1, convertir la durée.** $3 \times 60 = 180$ s.
 
-$$E = P \times t = 1{,}5 \times 8 = 12\,kWh$$
+**Étape 2, calculer l'énergie prise à la prise.**
 
-**Étape 2, vérifier en joules.** $E = 12 \times 3{,}6\times 10^6 = 4{,}32\times 10^7\,J = 43{,}2\,MJ$ ✓ (mêmes unités converties avant).
+$$E = 2\,000 \times 180 = 360\,000 \text{ J}$$
 
-**Étape 3, calculer le coût.**
+**Étape 3, utiliser la conservation.** $360\,000 - 335\,000 = 25\,000$ J. Ils ont chauffé la bouilloire et l'air, et formé un peu de vapeur.
 
-$$C = E \times \text{prix}_{kWh} = 12 \times 0{,}25 = 3{,}00\,€$$
+**Étape 4, la petite puissance.** Si les pertes étaient les mêmes : $360\,000 \div 500 = 720$ s, soit **12 minutes**.
+
+**Étape 5, interpréter.** Quatre fois moins de puissance demande quatre fois plus de temps. En réalité, ce serait plus long encore : l'eau refroidit pendant qu'elle chauffe.
 
 ```python run
-P_kW, t_h, prix = 1.5, 8, 0.25
-E_kWh = P_kW * t_h
-print(f"E = {P_kW} kW × {t_h} h = {E_kWh} kWh = {E_kWh*3.6:.1f} MJ")
-print(f"coût = {E_kWh} × {prix} = {E_kWh*prix:.2f} €")
+energy = 2000 * 3 * 60
+print("énergie prise :", energy, "J")
+print("pertes        :", energy - 335000, "J")
+for power in (2000, 1000, 500):
+    print(power, "W :", energy // power // 60, "minutes")
 ```
-
-![1. Barre de l'énergie : 12 kWh = 43,2 MJ pour 8 h à 1,5 kW. 2. Le coût : 3,00 €](img/energie-exemple-cout.svg)
-
-**Sur le graphe.** Le panneau 1 montre la conversion kWh → MJ (× 3,6) ; le panneau 2 applique le prix au kWh : 12 × 0,25 = 3,00 €.
-
-**Étape 4, interpréter.** 220 jours de production par an coûtent $220 \times 3{,}00 = 660\,€$ d'électricité pour cette cellule — un poste à surveiller dans le [CdCF du projet](../technologie-3eme/10-projet-technique-cdcf-maquettage.md).
 
 # Pièges classiques
 
-> **Piège 1** : confondre énergie (J, kWh) et puissance (W). « La cellule consomme 1,5 kW » est une puissance ; « elle a consommé 12 kWh » est une énergie **Détection :** kW = débit, kWh = quantité.
+> **Piège classique** : dire que l'énergie est consommée.
+>
+> **Copie fautive.** « La voiture a freiné, son énergie a disparu. »
+>
+> **Diagnostic.** Touchez les freins (avec prudence !) : ils sont brûlants.
+>
+> **Correction.** L'énergie cinétique est devenue de la **chaleur**.
 
-> **Piège 2** : calculer E = P × t avec des heures et des watts. $1500\,W \times 8\,h = 12\,000$ « J » est faux : convertir $t = 28\,800\,s$ d'abord, ou utiliser $P$ en kW et $t$ en h pour avoir des kWh **Détection :** unités SI d'abord, puis conversion du résultat.
+> **Piège n°2** : croire que l'énergie cinétique double avec la vitesse.
+>
+> **Copie fautive.** « À 100 km/h, le choc est deux fois plus fort qu'à 50. »
+>
+> **Diagnostic.** Dans la formule, la vitesse est multipliée par elle-même.
+>
+> **Correction.** L'énergie est **quatre fois** plus grande.
 
-> **Piège 3** : croire que l'énergie se perd. Dans les pertes, elle devient de la **chaleur** : elle n'est pas perdue, elle est transférée (moins utile) **Détection :** écrire le bilan complet, pas seulement la partie utile.
+> **Piège n°3** : garder des km/h dans la formule.
+>
+> **Copie fautive.** « $E_c = 0{,}5 \times 1\,000 \times 50 \times 50 = 1\,250\,000$ J. »
+>
+> **Diagnostic.** 50 est en km/h.
+>
+> **Correction.** 50 km/h font 13,9 m/s. On trouve environ 96 600 J, treize fois moins.
 
-> **Piège 4** : confondre kWh et kW/h. Le kW/h n'existe pas : le kWh est un produit (kW × h) **Détection :** lire « kilowattheure » = kilowatt × heure.
+> **Piège n°4** : garder des minutes.
+>
+> **Copie fautive.** « $2\,000 \times 3 = 6\,000$ J. »
+>
+> **Diagnostic.** Avec des watts, il faut des **secondes** pour obtenir des joules.
+>
+> **Correction.** $2\,000 \times 180 = 360\,000$ J.
 
-> **Piège 5** : oublier le rendement dans un bilan. Si le moteur a un rendement de 85 %, 12 kWh électriques ne donnent pas 12 kWh mécaniques mais $12 \times 0{,}85 = 10{,}2\,kWh$ utiles **Détection :** préciser « utile » ou « absorbée » dans chaque bilan.
+> **Piège n°5** : confondre forme et source.
+>
+> **Copie fautive.** « Le pétrole est une forme d'énergie. »
+>
+> **Diagnostic.** Le pétrole est une matière que l'on trouve dans la nature.
+>
+> **Correction.** C'est une **source**. Il contient de l'énergie sous forme **chimique**.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Conversions J ↔ kWh (×1)
+## Exercice 1 — Quelle conversion ?
 
-Convertir : 1. $3{,}6\,MJ$ en kWh ; 2. $7{,}2 \times 10^6\,J$ en kWh ; 3. $5\,kWh$ en J.
+**Difficulté : 1/5**
+
+**Énoncé.** Pour chaque objet, donnez la forme d'énergie reçue et les formes fournies.
+
+1. un panneau solaire qui produit du courant ;
+2. un ventilateur ;
+3. les jambes d'une cycliste ;
+4. une bougie allumée.
 
 **Solution**
 
-1. $3{,}6\,MJ = 3{,}6\times 10^6\,J = 1\,kWh$.
-2. $7{,}2\times 10^6\,J = 2\,kWh$.
-3. $5\,kWh = 5 \times 3{,}6\times 10^6 = 1{,}8\times 10^7\,J = 18\,MJ$.
+1. Lumineuse, vers **électrique** et thermique.
+2. Électrique, vers **cinétique** (l'air bouge) et thermique.
+3. Chimique (les aliments), vers **cinétique** et thermique : on a chaud en pédalant.
+4. Chimique (la cire), vers **lumineuse** et thermique.
 
-Vérification : 1 kWh = 3,6 MJ, donc 5 kWh = 18 MJ ✓.
+De la chaleur apparaît à chaque fois.
 
-::: demonstration
+## Exercice 2 — Le temps d'un épisode
 
-**Données.** $1\,kWh = 10^3\,W \times 3600\,s$.
+**Difficulté : 2/5**
 
-**On cherche.** Le facteur entre kWh et J.
+**Énoncé.** Un téléviseur de 100 W reste allumé 50 minutes.
 
-**Raisonnement.**
+1. Convertissez la durée en secondes.
+2. Calculez l'énergie en joules.
+3. Une batterie de téléphone contient environ 54 000 J. Combien de fois pourrait-on la remplir ?
 
-$$1\,\text{kWh} = 10^3\,\text{W} \times 3600\,\text{s} = 3{,}6\times 10^6\,\text{J} = 3{,}6\,\text{MJ}$$
+**Solution**
 
-**Conclusion.** $1\,kWh = 3{,}6\times 10^6\,J$ ✓ (homogène : $W \times s = J$).
+1. $50 \times 60 = 3\,000$ s.
+2. $100 \times 3\,000 = 300\,000$ J.
+3. $300\,000 \div 54\,000 \approx 5{,}6$ : plus de **5 fois**.
 
-:::
+## Exercice 3 — Trottinette et scooter
 
-```python run
-print("3,6 MJ =", 3.6e6 / 3.6e6, "kWh")
-print("7,2e6 J =", 7.2e6 / 3.6e6, "kWh")
-print("5 kWh =", 5 * 3.6e6, "J =", 5 * 3.6, "MJ")
-```
+**Difficulté : 3/5**
 
-## Exercice 2 — Durée de fonctionnement d'une lampe (×2)
+**Énoncé.** Une trottinette et son conducteur pèsent 80 kg. Un scooter et le sien pèsent 200 kg.
 
-Une lampe de la cellule a une puissance $P = 100\,W$. Elle a consommé $E = 0{,}5\,kWh$. Pendant combien de temps a-t-elle fonctionné (en h, puis en s) ?
+1. Calculez l'énergie cinétique de la trottinette à 25 km/h. On arrondira la vitesse à 7 m/s.
+2. Même question pour le scooter à 50 km/h, soit environ 14 m/s.
+3. Combien de fois la seconde est-elle plus grande ? Combien vient de la vitesse, combien de la masse ?
 
-**Solution.** On inverse $E = P \times t$. Convertir : $E = 0{,}5 \times 3{,}6\times 10^6 = 1{,}8\times 10^6\,J$ et $P = 100\,W$.
+**Solution**
 
-$$t = \frac{E}{P} = \frac{1{,}8\times 10^6}{100} = 18\,000\,s = 5\,h$$
+1. $0{,}5 \times 80 \times 7 \times 7 = 1\,960$ J.
+2. $0{,}5 \times 200 \times 14 \times 14 = 19\,600$ J.
+3. **10 fois.** La vitesse double : on multiplie par 4. La masse passe de 80 à 200 : on multiplie par 2,5. Et $4 \times 2{,}5 = 10$.
 
-Vérification : $100\,W \times 5\,h = 0{,}1\,kW \times 5\,h = 0{,}5\,kWh$ ✓.
+## Exercice 4 — Le skateur
 
-::: demonstration
+**Difficulté : 3/5**
 
-**Données.** $E$ en J, $P$ en W.
+**Énoncé.** Un skateur part immobile du haut d'une rampe, avec 1 500 J d'énergie de position. Au fond, cette énergie de position vaut 0.
 
-**On cherche.** $t$.
+1. Au fond, son énergie cinétique est de 1 350 J. Que sont devenus les autres joules ?
+2. De l'autre côté, il perd encore 150 J en frottements. Avec quelle énergie de position s'arrête-t-il ?
+3. À 1 500 J, il était à 3 m de haut. L'énergie de position est proportionnelle à la hauteur. Jusqu'où remonte-t-il ?
+4. Que faire pour remonter aussi haut qu'au départ ?
 
-**Raisonnement.** De $E = P\,t$, on divise par $P \neq 0$ :
+**Solution**
 
-$$t = \frac{E}{P}$$
+1. $1\,500 - 1\,350 = 150$ J sont devenus de la **chaleur**.
+2. $1\,350 - 150 = 1\,200$ J.
+3. $1\,200 \div 1\,500 \times 3 = 2{,}4$ m.
+4. **Donner de l'énergie** : pousser avec les jambes. C'est l'énergie chimique des muscles qui remplace les 300 J perdus.
 
-**Conclusion.** $t = \dfrac{E}{P}$, homogène : $\dfrac{J}{W} = \dfrac{W·s}{W} = s$ ✓.
+## Exercice 5 — Le barrage
 
-:::
+**Difficulté : 3/5**
 
-```python run
-E_J, P = 0.5 * 3.6e6, 100
-t = E_J / P
-print(f"t = {E_J:.0f}/{P} = {t:.0f} s = {t/3600} h")
-```
+**Énoncé.** Dans une centrale, l'eau d'un barrage descend et fait tourner une turbine, puis un alternateur. Pour 1 000 J d'énergie de position de l'eau, la turbine reçoit 950 J, l'alternateur 860 J, et le réseau 830 J.
 
-## Exercice 3 — Puissance d'un moteur (×3)
+1. Écrivez la suite des formes d'énergie.
+2. Combien de joules sont perdus à chaque étape ?
+3. Vérifiez la conservation de l'énergie.
+4. Quel est le rendement de la centrale ?
 
-Le moteur du tapis fournit une énergie $E = 2{,}16\,MJ$ en $t = 10\,min$. Calculer sa puissance en W, puis en kW.
+**Solution**
 
-**Solution.** $E = 2{,}16\times 10^6\,J$, $t = 10 \times 60 = 600\,s$.
+1. Position, puis cinétique (l'eau, puis la turbine), puis **électrique**.
+2. $1\,000 - 950 = 50$ J dans les tuyaux, $950 - 860 = 90$ J dans la turbine, $860 - 830 = 30$ J dans l'alternateur.
+3. $830 + 50 + 90 + 30 = 1\,000$ J : le compte est bon.
+4. $830 \div 1\,000 = 0{,}83$, soit 83 %.
 
-$$P = \frac{E}{t} = \frac{2{,}16\times 10^6}{600} = 3600\,W = 3{,}6\,kW$$
+![Sur 1 000 joules au départ, 830 arrivent au réseau ; 50 sont perdus dans les tuyaux, 90 dans la turbine, 30 dans l'alternateur](img/joule-barrage.svg)
 
-Vérification : $3600\,W \times 600\,s = 2{,}16\times 10^6\,J$ ✓.
+**Sur le schéma.**
 
-::: demonstration
+- **Largeur du ruban vert.** L'énergie qui continue.
+- **Flèches rouges.** Ce qui part en chaleur.
+- **Interprétation.** Tout ce qui entre doit se retrouver quelque part.
 
-**Données.** $E$ en J, $t$ en s.
+## Exercice 6 — Escalier contre chocolat
 
-**On cherche.** $P$.
+**Difficulté : 4/5**
 
-**Raisonnement.** De $E = P\,t$, on divise par $t \neq 0$ :
+**Énoncé.** Nour pèse 50 kg. Elle monte 3 étages, soit 9 m, en 15 s. L'énergie de position gagnée est son poids multiplié par la hauteur. On prend $g = 9{,}8$ N/kg.
 
-$$P = \frac{E}{t}$$
+1. Quel est son poids ?
+2. Quelle énergie a-t-elle gagnée ?
+3. Quelle est sa puissance ?
+4. Ses muscles ont un rendement de 25 %. Quelle énergie chimique a-t-elle utilisée ?
+5. Une petite barre de chocolat apporte 500 000 J. Combien de fois doit-elle monter ces étages pour l'utiliser ?
 
-**Conclusion.** $P = \dfrac{E}{t}$, homogène : $\dfrac{J}{s} = W$ ✓.
+**Solution**
 
-:::
+1. $50 \times 9{,}8 = 490$ N.
+2. $490 \times 9 = 4\,410$ J.
+3. $4\,410 \div 15 = 294$ W : autant que trois téléviseurs.
+4. $4\,410 \div 0{,}25 = 17\,640$ J. Le reste a servi à la réchauffer.
+5. $500\,000 \div 17\,640 \approx 28$ fois ! Mais le corps utilise aussi beaucoup d'énergie au repos, pour respirer et garder sa chaleur.
 
-```python run
-E, t = 2.16e6, 600
-P = E / t
-print(f"P = {E:.0f}/{t} = {P:.0f} W = {P/1000} kW")
-```
+## Exercice 7 — Pourquoi la vitesse tue (exercice pivot : sécurité routière)
 
-![La droite E = P t avec P = 3600 W : à t = 600 s, E = 2,16 MJ](img/energie-ex3-puissance.svg)
+**Difficulté : 5/5**
 
-**Sur le graphe.** On lit $E = 2{,}16\,MJ$ pour $t = 600\,s$ ; la pente de la droite est la puissance, 3600 W.
+**Rappel.** Pour passer des km/h aux m/s, on divise par 3,6. Voir [mouvement et vitesse](02-mouvement-vitesse-referentiel.md).
 
-## Exercice 4 — Bilan de la journée de la cellule (×4, exercice pivot : cellule de palettisation)
+**Énoncé.** Une voiture de 1 000 kg freine avec une force constante de 7 000 N sur route sèche. La distance de freinage est l'énergie cinétique divisée par cette force.
 
-La cellule de palettisation fonctionne $8\,h$ à $P = 1{,}5\,kW$ (moyenne). Le rendement global de la chaîne d'énergie (moteur + transmissions, voir [technologie ch. 6](../technologie-3eme/06-energie-sources-conversions-rendement.md)) est $\eta = 0{,}80$. Le kWh est à 0,25 €.
+1. Calculez l'énergie cinétique à 50 km/h, puis à 100 km/h.
+2. Calculez les deux distances de freinage. Que remarquez-vous ?
+3. Sur route mouillée, la force est divisée par deux. Que devient la distance à 50 km/h ?
+4. Un choc à 50 km/h équivaut à une chute. L'énergie de position est le poids multiplié par la hauteur. De quelle hauteur ?
+5. Une ceinture arrête le corps en 50 cm environ. Un passager de 60 kg roule à 50 km/h. Quelle force la ceinture exerce-t-elle ? Peut-on se retenir avec les bras ?
 
-1. Énergie absorbée (kWh et MJ).
-2. Énergie utile (mécanique).
-3. Énergie perdue en chaleur.
-4. Coût de la journée ; coût annuel sur 220 jours.
+**Solution**
 
-**Solution.**
+1. À 50 km/h, $v \approx 13{,}9$ m/s, et l'énergie est d'environ **96 500 J**. À 100 km/h, $v \approx 27{,}8$ m/s, et elle est d'environ **386 000 J**.
 
-1. $E_{abs} = 1{,}5 \times 8 = 12\,kWh = 43{,}2\,MJ$.
-2. $E_{utile} = \eta \times E_{abs} = 0{,}80 \times 12 = 9{,}6\,kWh$.
-3. $E_{pertes} = 12 - 9{,}6 = 2{,}4\,kWh$ (en chaleur).
-4. Coût jour : $12 \times 0{,}25 = 3{,}00\,€$ ; coût an : $220 \times 3{,}00 = 660\,€$.
+2. $96\,500 \div 7\,000 \approx 14$ m et $386\,000 \div 7\,000 \approx 55$ m. La vitesse double, la distance **quadruple**.
 
-::: demonstration
+3. Elle double : environ **28 m**.
 
-**Données.** $E_{abs}$, rendement $\eta$ (sans unité, $0 < \eta \leq 1$).
+4. Le poids est $1\,000 \times 9{,}8 = 9\,800$ N. $96\,500 \div 9\,800 \approx 9{,}8$ m : c'est une chute du **troisième étage**.
 
-**On cherche.** $E_{utile}$ et $E_{pertes}$.
+5. Énergie du passager : $0{,}5 \times 60 \times 13{,}9 \times 13{,}9 \approx 5\,800$ J. Force : $5\,800 \div 0{,}5 = 11\,600$ N. C'est le poids d'une masse de plus d'**une tonne** : aucun bras ne peut retenir cela.
 
-**Raisonnement.** Par définition du rendement : $\eta = \dfrac{E_{utile}}{E_{abs}}$, donc $E_{utile} = \eta\,E_{abs}$. La conservation de l'énergie donne :
+![Un choc à 30, 50, 100 et 130 kilomètres par heure équivaut à une chute de 3,5 mètres, 10 mètres, 39 mètres et 67 mètres](img/joule-chute.svg)
 
-$$E_{abs} = E_{utile} + E_{pertes} \Rightarrow E_{pertes} = (1 - \eta)\,E_{abs}$$
+**Sur le schéma.**
 
-**Conclusion.** $E_{utile} = \eta\,E_{abs}$ et $E_{pertes} = (1-\eta)\,E_{abs}$ ✓ (homogène en joules).
-
-:::
-
-```python run
-P, t, eta, prix, jours = 1.5, 8, 0.80, 0.25, 220
-E_abs = P * t
-E_utile = eta * E_abs
-print(f"E_abs = {E_abs} kWh = {E_abs*3.6} MJ ; E_utile = {E_utile} kWh")
-print(f"E_pertes = {E_abs - E_utile} kWh ; coût jour = {E_abs*prix:.2f} € ; an = {E_abs*prix*jours:.0f} €")
-```
-
-![Schéma de bilan : 12 kWh absorbés → 9,6 kWh utiles (mouvement) + 2,4 kWh perdus (chaleur), rendement 0,80](img/energie-ex4-bilan.svg)
-
-**Sur le graphe.** La barre « absorbée » se sépare en « utile » (80 %) et « pertes » (20 %) : la somme redonne bien 12 kWh.
-
-## Exercice 5 — Puissance en lettres, formule générale (×5, synthèse)
-
-Un récepteur de puissance $P$ fonctionne pendant une durée $t$. Un deuxième récepteur de puissance $P' = 2P$ fonctionne pendant $t' = t/2$.
-
-1. Exprimer les énergies $E$ et $E'$ en fonction de $P$ et $t$.
-2. Montrer que $E = E'$. Que dire des puissances ?
-3. Généralisation : deux récepteurs consomment la même énergie si $P_1 t_1 = P_2 t_2$. Illustrer avec un exemple chiffré.
-
-**Solution.**
-
-1. $E = P\,t$ et $E' = P'\,t' = 2P \times \frac{t}{2} = P\,t$.
-2. $E = E' = P\,t$ : même énergie, mais le deuxième a une puissance double sur une durée moitié.
-3. Exemple : 100 W pendant 5 h = 0,5 kWh ; 500 W pendant 1 h = 0,5 kWh.
-
-::: demonstration
-
-**Théorème.** Deux récepteurs consomment la même énergie si et seulement si le produit puissance × durée est le même :
-
-$$E_1 = E_2 \iff P_1\,t_1 = P_2\,t_2$$
-
-**Démonstration.** Par définition, $E_1 = P_1 t_1$ et $E_2 = P_2 t_2$. L'égalité $E_1 = E_2$ équivaut donc à $P_1 t_1 = P_2 t_2$. **Interprétation** : puissance et durée jouent des rôles symétriques (grandeurs inversement proportionnelles à énergie fixée). **Analyse d'unités** : $W \times s = J$ des deux côtés ✓.
-
-:::
+- **Barres.** La hauteur de chute équivalente.
+- **Étages.** On compte 3 m par étage.
+- **Interprétation.** À 130 km/h, c'est une chute de plus de 20 étages.
 
 ```python run
-P, t = 100, 5
-E1 = P * t / 1000
-E2 = 2 * P * (t / 2) / 1000
-print(f"E1 = {E1} kWh ; E2 = 2P × t/2 = {E2} kWh ; égaux : {E1 == E2}")
+for kmh in (30, 50, 100, 130):
+    speed = kmh / 3.6
+    energy = 0.5 * 1000 * speed ** 2
+    text = f"{kmh} km/h : {energy / 1000:.0f} kJ, "
+    text += f"freinage {energy / 7000:.0f} m, "
+    text += f"chute de {energy / 9800:.1f} m"
+    print(text.replace(".", ","))
 ```
+
+**La leçon.** Le corps humain n'a pas changé depuis que les voitures existent. La ceinture, l'airbag et la carrosserie qui se plie servent tous à la même chose : absorber l'énergie sur une plus grande distance.
 
 # Ce qu'il faut retenir
 
-- L'**énergie** se mesure en **J** (SI) ou **kWh** : $\boldsymbol{1\,kWh = 3{,}6\,MJ = 3{,}6 \times 10^6\,J}$.
-- La **puissance** se mesure en **W** : $\boldsymbol{1\,W = 1\,J/s}$.
-- Lien fondamental (proportionnalité) :
-  - $\boldsymbol{E = P \times t}$, $\boldsymbol{P = \dfrac{E}{t}}$, $\boldsymbol{t = \dfrac{E}{P}}$
-- **Conservation de l'énergie** : $E_{re\c{c}ue} = E_{c\acute{e}d\acute{e}e}$ ; les « pertes » sont de la chaleur.
-- Rendement : $\eta = \dfrac{E_{utile}}{E_{absorb\acute{e}e}} \leq 1$.
-- Image mentale : l'énergie est de l'eau qui coule (J) ; la puissance est le débit (W).
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelle forme d'énergie possède un livre en haut d'une étagère ?
+2. Un appareil de 60 W fonctionne 10 s. Quelle énergie utilise-t-il ?
+3. Une bille de 2 kg roule à 3 m/s. Quelle est son énergie cinétique ?
+4. Un moteur reçoit 500 J et en fournit 400 utiles. Où sont les 100 autres ?
+5. Cette question vient du chapitre 3. Quel est le poids d'une masse de 5 kg sur la Terre ?
+
+**Solution**
+
+1. **De l'énergie de position.** À revoir : [L'énergie change de costume](#l-energie-change-de-costume).
+2. **600 J**, car $60 \times 10 = 600$. À revoir : [Énergie, puissance, durée](#energie-puissance-duree).
+3. **9 J**, car $0{,}5 \times 2 \times 3 \times 3 = 9$. À revoir : [L'énergie cinétique](#l-energie-cinetique).
+4. **En chaleur**, surtout. À revoir : [Rien ne se perd](#rien-ne-se-perd).
+5. **49 N**, car $5 \times 9{,}8 = 49$. À revoir : [forces et poids](03-forces-poids-equilibre.md).
+
+## L'essentiel
+
+- L'énergie change de forme, mais son total reste le même.
+- Une partie devient presque toujours de la chaleur.
+- La puissance relie l'énergie et la durée :
+  - $\boldsymbol{E = P \times t}$
+- L'énergie cinétique augmente avec la masse, et surtout avec la vitesse :
+  - $\boldsymbol{E_c = \dfrac{1}{2} \times m \times v^2}$
+- Vitesse double, énergie et distance de freinage multipliées par quatre.
+- Image mentale : le skateur sur sa rampe. Haut et lent, bas et rapide, un peu plus chaud à chaque passage.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Énergie consommée | $E = P \times t$ (unités SI d'abord) | Exemple travaillé |
-| Puissance d'un appareil | $P = \frac{E}{t}$ | Exercice 3 |
-| Durée de fonctionnement | $t = \frac{E}{P}$ | Exercice 2 |
-| Convertir kWh ↔ MJ | × 3,6 | Exercice 1 |
-| Bilan avec rendement | $E_{utile} = \eta E_{abs}$ | Exercice 4 |
+| Nommer une conversion | « quelle forme entre, quelles formes sortent ? » | Exercice 1 |
+| Calculer une énergie électrique | watts × secondes | Exercice 2 |
+| Calculer une énergie cinétique | vitesse en m/s, multipliée par elle-même | Exercice 3 |
+| Trouver des pertes | départ − arrivée | Exercice 4 |
+| Vérifier un bilan | tout ce qui sort = tout ce qui entre | Exercice 5 |
+| Calculer une distance de freinage | énergie ÷ force | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [YouTube — énergie, puissance, kWh, 3e](https://www.youtube.com/results?search_query=%C3%A9nergie+puissance+kWh+3%C3%A8me+cours)
-- [YouTube — conservation de l'énergie, transferts](https://www.youtube.com/results?search_query=conservation+%C3%A9nergie+transferts+3%C3%A8me)
-- [Énergie, conversions et rendement (technologie 3e, ch. 6)](../technologie-3eme/06-energie-sources-conversions-rendement.md)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *L'énergie et ses conversions*, ressource de physique-chimie du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4phchenergiemotond591909pdf-78144.pdf) : formes, conversions et unités.
+- [Manon Leconte, *Conservation de l'énergie*, École normale supérieure de Lyon, 2020](https://perso.ens-lyon.fr/manon.leconte/pedago/fichiers/LP/conserv_energie/conserv_energie_meca.pdf) : énergie cinétique et conservation.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : énergie cinétique et vitesse](https://youtu.be/zlyIYtWWCkg)
+- [Vidéo — Paul Olivier : énergie potentielle de pesanteur](https://youtu.be/jrgvgeOgmt8)
+- [Vidéo — Curieux 2 Savoir : conversion d'énergie](https://youtu.be/hBoGcD81Zpk)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

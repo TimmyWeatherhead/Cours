@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" width="820" height="290" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mille joules au départ</title>
+<rect x="1" y="1" width="818" height="288" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<path d="M30,50 H760 L790,108 L760,166 H570 V170 H390 V183 H210 V190 H30 Z" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<line x1="202.5" y1="192.0" x2="202.5" y2="235.0" stroke="#dc2626" stroke-width="5.600000000000001"/>
+<path d="M191,233 h23 l-11,16 Z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="228.0" y="238.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">tuyaux : 50 J</text>
+<line x1="379.7" y1="185.0" x2="379.7" y2="228.0" stroke="#dc2626" stroke-width="10.080000000000002"/>
+<path d="M366,226 h26 l-13,16 Z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.0" y="231.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">turbine : 90 J</text>
+<line x1="563.9" y1="172.4" x2="563.9" y2="215.4" stroke="#dc2626" stroke-width="3.3600000000000003"/>
+<path d="M554,213 h21 l-10,16 Z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="588.0" y="218.4" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">alternateur : 30 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="126.0" font-size="19" fill="#059669" text-anchor="middle" font-weight="bold">1 000 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="670.0" y="116.0" font-size="19" fill="#059669" text-anchor="middle" font-weight="bold">830 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">eau du barrage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="34.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">réseau électrique</text>
+</svg>
