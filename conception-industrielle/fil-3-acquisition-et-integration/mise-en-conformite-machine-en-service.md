@@ -107,6 +107,8 @@ La machine doit rester conforme aux règles de sa **mise en service**, notice co
 | de 1995 au 19 janvier 2027 | règles européennes de l'époque, avec marquage CE |
 | à partir du 20 janvier 2027 | règlement (UE) 2023/1230 |
 
+**Attention autour du 20 janvier 2027.** Pour une machine achetée, le règlement regarde la **mise sur le marché**, donc la première fourniture. Une machine fournie en décembre 2026 et démarrée en mars 2027 reste sous la directive 2006/42/CE. La mise en service ne compte que pour une machine fabriquée pour son propre usage.
+
 Un carter ajouté à un tour de 1988 ne lui donne pas droit au marquage CE. Il le rend conforme aux articles qui le concernent.
 
 Une norme parue hier ne rend pas illégale une machine d'avant-hier. Elle montre en revanche ce que l'on sait faire aujourd'hui. Pour choisir une solution, on s'en inspire.
@@ -252,7 +254,7 @@ Ensuite :
 2. **Écrire un cahier des charges**, avec les réglages, le nettoyage et la maintenance.
 3. **Refaire l'analyse des risques** autour de ce qui change.
 4. **Garder un dossier de modification** : description, schémas, risques évalués, notice complétée.
-5. **Vérifier si la modification est substantielle.** Le cours [Sécurité des machines et marquage CE](securite-machine-marquage-ce.md) donne les trois conditions. Si elles sont réunies, on devient fabricant.
+5. **Vérifier si la modification est substantielle.** Le cours [Sécurité des machines et marquage CE](securite-machine-marquage-ce.md) donne les trois conditions. Si elles sont réunies, on devient le fabricant de la machine entière. La réparation et l'entretien courants ne comptent pas.
 
 L'INRS appelle cette démarche **CADRE** : coordonner, analyser, dialoguer, réaliser, exploiter ([guide ED 6289](https://www.inrs.fr/media.html?refINRS=ED%206289)).
 
@@ -439,7 +441,7 @@ Toutes ces machines sont fixes. Donner les règles techniques de chacune.
 | a | articles R4324-1 à R4324-23 |
 | b | règles européennes de 2012, donc la directive 2006/42/CE |
 | c | les deux sont possibles : on cherche le marquage CE et les papiers |
-| d | règlement (UE) 2023/1230 |
+| d | règlement (UE) 2023/1230, car elle est fournie après le 20 janvier 2027 |
 | e | toujours les articles R4324-1 à R4324-23 |
 
 **À retenir.** On cherche la date de première mise en service à l'état neuf, pas celle de l'arrivée dans votre atelier.
@@ -645,7 +647,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 ## L'essentiel
 
 - L'employeur répond de l'état d'une machine en service.
-- La date de première mise en service donne le texte.
+- La date de première mise en service donne le texte. En 2027, pour une machine achetée, c'est la date de fourniture.
 - Un écart s'écrit avec un constat, un article et l'essai qui le soldera.
 - La note donne l'ordre. Elle n'efface aucun écart :
   - $\boldsymbol{R = G \times P}$
@@ -680,7 +682,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Équipements sûrs, même modifiés, article L4321-1 du Code du travail](https://code.travail.gouv.fr/code-du-travail/l4321-1) : obligation générale de l'employeur.
 - [Caractéristiques des protecteurs, article R4324-3 du Code du travail](https://code.travail.gouv.fr/code-du-travail/r4324-3) : solides, difficiles à neutraliser, placés à la bonne distance.
 - [Arrêt temporaire d'activité, article L4731-1 du Code du travail](https://code.travail.gouv.fr/code-du-travail/l4731-1) : danger grave et imminent.
-- [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : machines fournies à partir du 20 janvier 2027.
+- [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : machines fournies à partir du 20 janvier 2027 (articles 3, 18 et 52).
 
 ## Vidéos et liens
 

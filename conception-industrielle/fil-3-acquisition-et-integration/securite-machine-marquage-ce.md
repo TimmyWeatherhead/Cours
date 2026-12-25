@@ -114,6 +114,20 @@ La date qui compte est celle de la **mise sur le marché**, c'est-à-dire la pre
 
 Pour une commande signée en 2026 et livrée à l'été 2027, le contrat doit donc nommer le bon texte. D'autres textes européens s'ajoutent souvent, comme ceux sur la compatibilité électromagnétique.
 
+Une machine livrée en décembre 2026 et démarrée en février 2027 reste donc sous la directive. Pour une machine que l'entreprise fabrique pour son **propre usage**, il n'y a pas de vente. On regarde alors la date de **mise en service**.
+
+**Attention à la date.** La première version du règlement disait 14 janvier 2027. Un [rectificatif du 4 juillet 2023](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R1230R%2801%29) l'a remplacée par le 20 janvier.
+
+**Qui est le fabricant ?** Ce n'est pas toujours le vendeur :
+
+| Situation | Qui a les obligations |
+|---|---|
+| Une entreprise vend la machine sous son nom | elle est le fabricant |
+| Votre atelier fabrique ou assemble une machine pour son propre usage | **vous** êtes le fabricant : analyse des risques, dossier, notice, déclaration, marquage CE |
+| Vous achetez à un vendeur installé hors de l'Union européenne | celui qui fait entrer la machine est l'**importateur**, et c'est peut-être vous |
+
+L'importateur vérifie que le fabricant a fait son travail : procédure suivie, dossier établi, marquage CE posé, notice jointe. Il ajoute son nom et son adresse sur la machine. Il garde une copie de la déclaration pendant 10 ans (article 13).
+
 ## Règle 2 : écrire les exigences de sécurité du poste
 
 Cette règle évite la machine conforme en théorie et contournée dès le premier mois, parce qu'elle gêne le travail.
@@ -176,13 +190,27 @@ La déclaration accompagne la machine, ou se lit à une adresse internet indiqu�
 | Procédure suivie, organisme notifié s'il y en a un | utile si la machine est listée dans l'annexe I |
 | Date, lieu, nom, fonction, signature | une personne qui peut engager l'entreprise |
 
+**Quand faut-il un organisme notifié ?** C'est un laboratoire indépendant, désigné par un État. L'annexe I du règlement donne deux listes :
+
+| Machine | Contrôle par un organisme notifié |
+|---|---|
+| Annexe I, partie A : pont élévateur pour véhicules, sécurité confiée à un logiciel qui apprend seul | toujours |
+| Annexe I, partie B : presse à métaux ou à injecter chargée à la main, barrière lumineuse | oui, sauf si des normes harmonisées couvrent toutes les exigences et sont suivies |
+| Toutes les autres | non, le fabricant se contrôle lui-même |
+
+Une **norme harmonisée** est une norme dont la référence est publiée au Journal officiel de l'Union européenne. Pour l'intelligence artificielle, l'Union prépare d'autres exigences, applicables au plus tard le 2 août 2028 (article 8).
+
 **Le cas de la quasi-machine.** Un robot nu est une **quasi-machine** : un ensemble destiné à être incorporé dans une machine. Il arrive avec une déclaration d'**incorporation** et une notice d'assemblage, sans marquage CE au titre des machines. C'est la cellule finie, avec son préhenseur et sa clôture, qui reçoit la déclaration de conformité.
+
+Pour un robot, on cherche deux normes dans les papiers : EN ISO 10218-1 pour le robot, EN ISO 10218-2 pour la cellule. Leur édition de 2025 a remplacé celle de 2011 ([décision (UE) 2026/2015](https://eur-lex.europa.eu/eli/dec_impl/2026/2015/oj)). Cette décision vise la directive de 2006 : pour le règlement, on vérifie la liste publiée au jour de l'achat.
 
 ## Règle 5 : relire la notice comme un utilisateur
 
 Cette règle évite une notice de 300 pages où personne ne trouve comment décoincer un carton.
 
-La notice est fournie dans la langue des utilisateurs : en France, en **français**. Elle peut être numérique. L'acheteur peut alors demander, au moment de l'achat, une version papier gratuite. Huit points se contrôlent vite :
+La notice est fournie dans la langue des utilisateurs : en France, en **français**. Elle peut être numérique, à condition de pouvoir la télécharger et l'imprimer. L'acheteur peut demander une version papier gratuite, livrée sous un mois. Il doit le faire **au moment de l'achat** : on l'écrit donc dans la commande.
+
+Huit points se contrôlent vite :
 
 - l'usage prévu, et les usages interdits ;
 - le montage, les fixations, les raccordements ;
@@ -243,7 +271,9 @@ Cette règle évite la machine sûre le premier jour et bricolée le centième.
 2. elle crée un danger, ou augmente un risque ;
 3. elle oblige à changer la commande de sécurité pour ajouter une protection, ou à renforcer la stabilité ou la résistance.
 
-Celui qui la réalise devient alors **fabricant** pour la partie concernée, avec le dossier et la déclaration. On pose donc la question avant la modification, et l'on garde la réponse écrite.
+Celui qui la réalise devient alors le **fabricant de toute la machine**, avec l'analyse des risques, le dossier et la déclaration (article 18). Dans un ensemble de machines, il ne l'est que pour la machine touchée, si l'évaluation des risques montre que les autres ne changent pas.
+
+La réparation et l'entretien courants ne comptent pas, tant que la machine reste conforme. On pose donc la question avant la modification, et l'on garde la réponse écrite.
 
 ## Tableau des symboles et des termes
 
@@ -512,7 +542,7 @@ Un an après la réception, quatre changements sont demandés sur la cellule :
 
 2. Les changements **2 et 4**. Le 2 augmente l'énergie et le temps d'arrêt, et la commande de sécurité change. Le 4 crée un accès, et la nouvelle barrière modifie aussi cette commande. Les trois conditions sont réunies.
 
-3. Celui qui les réalise, avec les obligations d'un fabricant pour ce qui est modifié.
+3. Celui qui les réalise. Il devient le fabricant de la cellule entière. Il ne l'est que d'une seule machine si l'évaluation des risques prouve que les autres ne sont pas touchées. Le changement 1 est une réparation : il ne crée pas de fabricant.
 
 4. Une question obligatoire avant l'accord : « Ce changement crée-t-il un danger ou touche-t-il à la sécurité ? » Si oui, on demande un avis écrit au fabricant ou à un spécialiste.
 
@@ -585,7 +615,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - Des machines commandées ensemble forment une machine. Quelqu'un la déclare.
 - La barrière laisse à la machine le temps de s'arrêter :
   - $\boldsymbol{S = K\,(t_1 + t_2) + C}$
-- Une modification imprévue qui touche à la sécurité peut faire de vous le fabricant.
+- Fabriquer pour soi, ou faire une modification substantielle : on devient le fabricant de la machine.
 - Image mentale : le contrôle technique d'une voiture d'occasion. Le vendeur jure qu'elle freine. Vous essayez quand même la pédale avant d'emmener vos enfants.
 
 # Récapitulatif / antisèche
@@ -600,13 +630,17 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 | Reconnaître une quasi-machine | elle ne fait rien d'utile seule : déclaration d'incorporation | Règle 4 |
 | Relire une notice | en français, blocage, entretien, risques restants, bruit | Règle 5 |
 | Placer une barrière | vitesse d'approche × temps total + supplément | Règle 6 |
+| Savoir qui est le fabricant | vendeur, atelier qui construit pour lui-même, auteur d'une modification substantielle | Règles 1 et 7 |
+| Savoir s'il faut un organisme notifié | annexe I, partie A ou partie B | Règle 4 |
 | Juger une modification | imprévue, plus dangereuse, sécurité à changer : trois oui | Règle 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : définitions, obligations, annexe III (exigences et notice), annexe V (déclaration).
+- [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : définitions (article 3), obligations (articles 10, 13 et 18), procédures (article 25), annexes I, III et V.
+- [Même règlement, texte à jour au 27 juillet 2026 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02023R1230-20260727) : date corrigée, exigences à venir sur l'intelligence artificielle.
+- [Nouveau règlement machines (INRS)](https://www.inrs.fr/publications/juridique/focus-juridiques/nouveau-reglement-machines.html) : modification substantielle, réparation et entretien.
 - [NF EN ISO 12100, appréciation et réduction du risque (Organisation internationale de normalisation, ISO)](https://www.iso.org/standard/51528.html) : vocabulaire et démarche.
 - [Réussir l'acquisition d'une machine, ED 6231 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206231) : cahier des charges, analyse des risques demandée au contrat, dossier technique.
 - [Sécurité des équipements de travail, ED 6122 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206122) : distances de sécurité, valeurs de $K$ et de $C$.

@@ -200,7 +200,7 @@ On demande alors une réponse écrite.
 
 ## Règle 5 : mettre la loi avant les notes
 
-Cette règle évite d'acheter une machine qu'on n'a pas le droit de mettre en service. La machine d'AeroRive sera mise en service après le 20 janvier 2027. Elle relève donc du [règlement (UE) 2023/1230](https://eur-lex.europa.eu/eli/reg/2023/1230/oj?locale=fr) de l'Union européenne sur les machines.
+Cette règle évite d'acheter une machine qu'on n'a pas le droit de mettre en service. La machine d'AeroRive sera **mise sur le marché**, c'est-à-dire fournie pour la première fois, après le 20 janvier 2027. Elle relève donc du [règlement (UE) 2023/1230](https://eur-lex.europa.eu/eli/reg/2023/1230/oj?locale=fr) de l'Union européenne sur les machines.
 
 Le fabricant a trois tâches, dans cet ordre :
 

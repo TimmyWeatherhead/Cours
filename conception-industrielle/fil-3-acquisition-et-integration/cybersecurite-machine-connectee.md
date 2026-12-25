@@ -106,6 +106,8 @@ Le guide de l'ANSSI demande une **cartographie** : la carte des équipements et 
 
 Le règlement européen sur les machines va dans le même sens. Il s'applique à partir du 20 janvier 2027. La machine devra indiquer les logiciels dont dépend sa sécurité, et garder la trace de leurs modifications (annexe III, point 1.1.9).
 
+**À qui sont les données ?** Le règlement européen sur les données (*Data Act*) s'applique depuis le 12 septembre 2025. L'utilisateur d'une machine connectée a le droit d'accéder aux données qu'elle produit ([CNIL](https://www.cnil.fr/fr/reglement-donnees-data-act-nouveau-cadre-europeen-pour-partage-utilisation-donnees)). Le contrat dit lesquelles, sous quelle forme, et qui d'autre les reçoit.
+
 ## Règle 2 : séparer la machine du reste
 
 Cette règle évite qu'une pièce jointe ouverte à la comptabilité arrête la palettisation.
@@ -183,6 +185,8 @@ Le règlement européen sur la **cyberrésilience** (2024/2847) impose ces répo
 | 11 décembre 2027 | l'ensemble des exigences, dont une période de suivi annoncée, d'au moins 5 ans sauf usage prévu plus court |
 
 Une machine livrée en 2027 mérite donc une question écrite : « ce produit sera-t-il conforme, et suivi jusqu'à quand ? »
+
+**Votre entreprise aussi peut être concernée.** La directive européenne **NIS 2** impose des mesures de cybersécurité à des entreprises de nombreux secteurs, dont une partie de l'industrie. La loi française a été votée le 15 décembre 2026. Ses décrets sont attendus ([résumé d'un cabinet d'avocats](https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/)). On demande au service informatique si l'entreprise est visée.
 
 **Quand la correction n'existe plus**, on isole l'équipement : aucune connexion, sauf celle dont on ne peut pas se passer. Puis on inscrit son remplacement au budget.
 
@@ -631,6 +635,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Règlement (UE) 2024/2847 sur la cyberrésilience (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) : période de suivi, signalement, dates d'application.
 - [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : annexe III, points 1.1.9 et 1.2.1.
 - [Rançongiciel : que faire ? (Cybermalveillance)](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciels-ransomwares) : les premiers gestes.
+- [Règlement sur les données, *Data Act* (CNIL)](https://www.cnil.fr/fr/reglement-donnees-data-act-nouveau-cadre-europeen-pour-partage-utilisation-donnees) : objets connectés, dates d'application.
+- [Loi de transposition de NIS 2, prochaines étapes (Lexing Avocats)](https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/) : vote du 15 décembre 2026, décrets attendus.
 
 ## Vidéos et liens
 

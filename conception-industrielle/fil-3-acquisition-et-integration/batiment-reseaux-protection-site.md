@@ -243,7 +243,11 @@ Cette règle évite la fuite cachée derrière une cloison toute neuve.
 - les températures au début et à la fin ;
 - la limite acceptée, le résultat, la date et les signatures.
 
-La pression et la durée viennent de la règle applicable au réseau ou du contrat. Certaines tuyauteries relèvent de la réglementation des **équipements sous pression**. On demande à l'installateur de l'écrire.
+La pression et la durée viennent de la règle applicable au réseau ou du contrat. **Les équipements sous pression** ont leurs propres règles. Au-dessus de certains seuils, l'exploitant déclare l'équipement par internet et le fait contrôler, avant la première mise en service.
+
+Pour un réservoir de gaz, il faut réunir deux conditions : une pression de plus de 4 bar, et un produit pression × volume de plus de 10 000 bar·L. Le texte complet est en ligne ([Ineris, texte du 20 novembre 2017](https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression), articles 7 à 9). Certaines tuyauteries sont aussi concernées : l'installateur l'écrit.
+
+**Et si l'air peut exploser ?** Des poussières, un solvant ou un gaz mélangés à l'air forment une **atmosphère explosive (ATEX)**. L'employeur classe alors les emplacements en zones. Il écrit un document relatif à la protection contre les explosions, joint au document unique ([INRS](https://www.inrs.fr/risques/explosion/demarche-prevention-risques.html)). Le fournisseur doit connaître la zone avant de choisir son matériel.
 
 **La température compte.** Un gaz enfermé perd de la pression en refroidissant, sans la moindre fuite. À volume constant :
 
@@ -657,6 +661,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Déclaration préalable d'un chantier (Service-Public)](https://entreprendre.service-public.gouv.fr/vosdroits/F32295) : seuils et dates d'envoi.
 - [Travaux à proximité de réseaux, DT et DICT (Service-Public)](https://entreprendre.service-public.gouv.fr/vosdroits/F23491) : délais de réponse.
 - [Guide pratique D9A, juin 2020 (CNPP)](https://www.cnpp.com/private/cnpp/ftp/LIVRE_BLANC/guide_pratique_d9a_juin_2020.pdf) : volumes à retenir, limite de 20 cm, voies des secours.
+- [Suivi en service des équipements sous pression, texte du 20 novembre 2017 (Ineris)](https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression) : seuils, déclaration et contrôle de mise en service.
+- [Explosion, démarche de prévention (INRS)](https://www.inrs.fr/risques/explosion/demarche-prevention-risques.html) : zones et document de protection.
 
 ## Vidéos et liens
 

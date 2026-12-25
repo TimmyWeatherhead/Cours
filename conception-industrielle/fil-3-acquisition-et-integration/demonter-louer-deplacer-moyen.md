@@ -197,7 +197,7 @@ $$x_G = \frac{m_{AR}}{m_{AV} + m_{AR}}\,L$$
 
 Cette règle évite le coup de frein qui envoie six tonnes dans la cabine.
 
-Au freinage, la charge veut continuer tout droit. L'arrimage se calcule avec un effort vers l'avant de **0,8 fois** le poids. Sur les côtés et vers l'arrière, on prend 0,5 fois ([INRS, note ND 2362](https://inrs.fr/dam/inrs/CataloguePapier/HST/TI-ND-2362.pdf)).
+Au freinage, la charge veut continuer tout droit. L'arrimage se calcule avec un effort vers l'avant de **0,8 fois** le poids. Sur les côtés et vers l'arrière, on prend 0,5 fois ([guide d'arrimage de l'IRU](https://www.iru.org/sites/default/files/2016-01/fr-safe-load-securing-8th.pdf), l'union internationale des transports routiers).
 
 Trois moyens s'ajoutent : caler contre un appui, attacher directement, ou plaquer la charge avec des sangles. Un tapis antiglisse aide beaucoup. L'exercice 7 le chiffre.
 
@@ -220,6 +220,8 @@ Cette règle évite la machine louée 3 k€ par mois, plus 2 k€ de lignes que
 | Que paie-t-on au retour ? | nettoyage, usure normale, pièces manquantes et leur prix |
 
 Des conditions générales de la profession existent. Elles s'appliquent si le contrat les mentionne : demandez-les **avant** de signer.
+
+**Une location longue se voit dans les comptes.** Une entreprise qui applique les normes comptables internationales (IFRS) inscrit au bilan les locations de plus de 12 mois, sauf biens de faible valeur ([norme IFRS 16](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/)). On pose donc la question au service financier avant de signer.
 
 **La sécurité ne se loue pas à part.** Il est interdit de louer un équipement de travail non conforme ([article L4311-3](https://code.travail.gouv.fr/code-du-travail/l4311-3)). Pour du matériel d'occasion, le loueur remet un **certificat de conformité** ([article R4313-14](https://code.travail.gouv.fr/code-du-travail/r4313-14)). On demande aussi la notice et, pour un appareil de levage, le dernier rapport de vérification.
 
@@ -630,7 +632,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Louage des choses, Code civil (Légifrance)](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006136387) : états des lieux et obligations du locataire.
 - [Certificat de conformité d'un équipement d'occasion, article R4313-14 du Code du travail](https://code.travail.gouv.fr/code-du-travail/r4313-14) : vente, location, mise à disposition.
 - [Vérifications des machines (INRS)](https://www.inrs.fr/risques/utilisation-machines/verifications-initiales-periodiques.html) : mise et remise en service, appareils de levage.
-- [Note ND 2362 sur l'arrimage (INRS)](https://inrs.fr/dam/inrs/CataloguePapier/HST/TI-ND-2362.pdf) : coefficients de 0,8 et 0,5.
+- [Note ND 2362 sur l'arrimage (INRS)](https://inrs.fr/dam/inrs/CataloguePapier/HST/TI-ND-2362.pdf) : principes de l'arrimage, coefficient de 0,8 vers l'avant.
+- [Code international pour l'arrimage des charges (IRU)](https://www.iru.org/sites/default/files/2016-01/fr-safe-load-securing-8th.pdf) : 0,8 vers l'avant, 0,5 sur les côtés et vers l'arrière.
 - [Arrimage des charges sur les véhicules routiers, ED 6145 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206145) : la brochure à lire avant un vrai transport.
 
 ## Vidéos et liens

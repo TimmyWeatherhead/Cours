@@ -201,6 +201,8 @@ $$\text{pénalité} = \min(r \times s,\ q) \times P$$
 
 **Régie déguisée.** Au forfait, le prestataire dirige ses salariés. Si le client choisit les personnes et leur donne des ordres chaque jour, le contrat peut devenir un **prêt de main-d'œuvre** interdit (Code du travail, article L8241-1). Le client dit ce qu'il veut recevoir, pas qui fait quoi.
 
+**Vigilance.** Pour un contrat de 5 000 € hors taxes ou plus, le client demande au prestataire une **attestation de vigilance** de l'Urssaf. Elle prouve que ses cotisations sociales sont à jour. On la demande à la signature, puis tous les 6 mois jusqu'à la fin du contrat ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F31422)).
+
 ## Tableau des symboles et des termes
 
 | Symbole ou terme | Signification | Exemple |
@@ -684,6 +686,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Federal Acquisition Regulation, contrats à prix fixe (en anglais)](https://www.acquisition.gov/far/subpart-16.2) : le prestataire porte le risque maximal.
 - [Federal Acquisition Regulation, contrats au temps passé (en anglais)](https://www.acquisition.gov/far/16.601) : suivi par le client et plafond.
 - [Code du travail, article L8241-1, prêt de main-d'œuvre](https://code.travail.gouv.fr/code-du-travail/l8241-1)
+- [Attestation de vigilance (Service-Public)](https://entreprendre.service-public.gouv.fr/vosdroits/F31422) : seuil de 5 000 € hors taxes, validité de 6 mois.
 
 ## Vidéos et liens
 

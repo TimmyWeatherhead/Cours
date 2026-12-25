@@ -185,7 +185,7 @@ Une demande d'accès contient le nom, l'employeur, les dates, la zone, les geste
 
 | Geste | Titre à demander | Ce que dit le Code du travail |
 |---|---|---|
-| travailler sur une installation électrique ou près d'elle | habilitation électrique | l'employeur la délivre après une formation, en précisant les opérations permises ([R4544-10](https://code.travail.gouv.fr/code-du-travail/r4544-10)) |
+| travailler sur une installation électrique ou près d'elle | habilitation électrique | l'employeur la délivre après une formation, en précisant les opérations permises ; près de pièces nues sous tension, il faut aussi une attestation médicale ([R4544-10](https://code.travail.gouv.fr/code-du-travail/r4544-10), depuis le 1er octobre 2025) |
 | conduire un chariot, une nacelle, une grue | autorisation de conduite | l'employeur la délivre ; elle demande une attestation médicale valable 5 ans ([R4323-56](https://code.travail.gouv.fr/code-du-travail/r4323-56)) |
 | souder dans l'atelier | permis de feu à son nom | voir la règle 6 |
 
@@ -235,7 +235,7 @@ Le **permis de feu** est une autorisation écrite pour un travail, un lieu et de
 - la personne qui surveille **pendant**, puis **après**, avec des heures écrites ;
 - une nouvelle validation si le travail dépasse un jour ou un changement d'équipe.
 
-La durée de la surveillance après travaux est fixée par les signataires, selon le lieu. Dans ce cours, AeroRive a choisi 2 h, car des cartons sont stockés à côté. Si la détection incendie est coupée, le permis dit qui la remet en marche.
+Après les travaux, l'INRS demande une surveillance d'**au moins 2 h**. Si personne ne peut rester, on arrête de souder 2 h au moins avant la fermeture. Les signataires prévoient plus longtemps si le lieu le demande. Dans ce cours, AeroRive retient 2 h. Si la détection incendie est coupée, le permis dit qui la remet en marche.
 
 ## Règle 7 : suivre les déchets jusqu'au bout
 
@@ -662,7 +662,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Entreprises extérieures, mesures préalables à l'intervention (INRS)](https://www.inrs.fr/risques/entreprises-exterieures/mesures-prevention-prealables-intervention.html) : visite commune, information des travailleurs.
 - [Liste des travaux dangereux, arrêté du 19 mars 1993 (Légifrance)](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000179892/) : les 21 lignes.
 - [Consignations et déconsignations, ED 6109 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206109) : les quatre gestes, énergie par énergie.
-- [Le permis de feu, ED 6030 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206030) : modèle à remplir.
+- [Le permis de feu, ED 6030 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206030) : modèle à remplir, surveillance d'au moins 2 h.
 - [Démarche de prévention du risque incendie (INRS)](https://www.inrs.fr/risques/incendie-lieu-travail/demarche-prevention-risque-incendie.html) : part des travaux par points chauds.
 - [Document unique d'évaluation des risques (Service-Public)](https://entreprendre.service-public.gouv.fr/vosdroits/F35360) : mises à jour et conservation.
 - [Gestion des déchets de l'entreprise (Service-Public)](https://entreprendre.service-public.gouv.fr/vosdroits/F37825) : responsabilité, registre, Trackdéchets.
