@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le meilleur mélange</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="70.0" y1="330.0" x2="690.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="70.0" y1="261.5" x2="690.0" y2="261.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="265.5" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="70.0" y1="193.0" x2="690.0" y2="193.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="197.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="70.0" y1="124.5" x2="690.0" y2="124.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="128.5" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="70.0" y1="56.0" x2="690.0" y2="56.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="60.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="70.0" y1="330.0" x2="712.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="70.0" y1="330.0" x2="70.0" y2="36.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="718.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="44.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">variance du mélange</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="194.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0,2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="318.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0,4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0,5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="442.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0,6</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">0,8</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="384.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">K : confiance donnée à la sonde</text>
+<polyline points="70.0,56.0 76.2,61.4 82.4,66.8 88.6,72.1 94.8,77.4 101.0,82.5 107.2,87.6 113.4,92.7 119.6,97.6 125.8,102.5 132.0,107.4 138.2,112.1 144.4,116.8 150.6,121.5 156.8,126.0 163.0,130.5 169.2,134.9 175.4,139.3 181.6,143.5 187.8,147.8 194.0,151.9 200.2,156.0 206.4,160.0 212.6,163.9 218.8,167.8 225.0,171.6 231.2,175.3 237.4,179.0 243.6,182.6 249.8,186.1 256.0,189.6 262.2,193.0 268.4,196.3 274.6,199.5 280.8,202.7 287.0,205.8 293.2,208.9 299.4,211.9 305.6,214.8 311.8,217.6 318.0,220.4 324.2,223.1 330.4,225.7 336.6,228.3 342.8,230.8 349.0,233.2 355.2,235.6 361.4,237.9 367.6,240.1 373.8,242.3 380.0,244.4 386.2,246.4 392.4,248.3 398.6,250.2 404.8,252.0 411.0,253.8 417.2,255.5 423.4,257.1 429.6,258.6 435.8,260.1 442.0,261.5 448.2,262.8 454.4,264.1 460.6,265.3 466.8,266.4 473.0,267.5 479.2,268.5 485.4,269.4 491.6,270.3 497.8,271.1 504.0,271.8 510.2,272.4 516.4,273.0 522.6,273.5 528.8,274.0 535.0,274.3 541.2,274.7 547.4,274.9 553.6,275.1 559.8,275.2 566.0,275.2 572.2,275.2 578.4,275.1 584.6,274.9 590.8,274.7 597.0,274.3 603.2,274.0 609.4,273.5 615.6,273.0 621.8,272.4 628.0,271.8 634.2,271.1 640.4,270.3 646.6,269.4 652.8,268.5 659.0,267.5 665.2,266.4 671.4,265.3 677.6,264.1 683.8,262.8 690.0,261.5" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<circle cx="70.0" cy="56.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="88.0" y="78.0" font-size="17.5" fill="#2563eb" text-anchor="start" font-weight="bold">modèle seul : 4</text>
+<circle cx="690.0" cy="261.5" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="688.0" y="245.5" font-size="17.5" fill="#dc2626" text-anchor="end" font-weight="bold">sonde seule : 1</text>
+<circle cx="380.0" cy="244.4" r="7" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="388.0" y="230.4" font-size="17" fill="#6b7280" text-anchor="start" font-weight="bold">moyenne simple : 1,25</text>
+<circle cx="566.0" cy="275.2" r="8" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="305.2" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">meilleur : 0,8</text>
+</svg>

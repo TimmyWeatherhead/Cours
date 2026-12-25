@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La boucle du jumeau</title>
+<rect x="1" y="1" width="738" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="24.0" y="40.0" width="200.0" height="76.0" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="124.0" y="73.0" font-size="19" fill="#059669" text-anchor="middle" font-weight="bold">Machine réelle</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="124.0" y="98.0" font-size="16.5" fill="#1f2937" text-anchor="middle">capteurs</text>
+<rect x="24.0" y="250.0" width="200.0" height="76.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="124.0" y="283.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">Modèle</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="124.0" y="308.0" font-size="16.5" fill="#1f2937" text-anchor="middle">calcul</text>
+<rect x="290.0" y="145.0" width="170.0" height="76.0" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="178.0" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">Écart</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="203.0" font-size="16.5" fill="#1f2937" text-anchor="middle">mesure − prévision</text>
+<rect x="530.0" y="40.0" width="186.0" height="76.0" rx="10" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="623.0" y="73.0" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">Grand écart</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="623.0" y="98.0" font-size="16.5" fill="#1f2937" text-anchor="middle">alerte</text>
+<rect x="530.0" y="250.0" width="186.0" height="76.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="623.0" y="283.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">Petit écart</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="623.0" y="308.0" font-size="16.5" fill="#1f2937" text-anchor="middle">on corrige</text>
+<line x1="228.0" y1="96.0" x2="300.0" y2="140.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="96.0" font-size="16.5" fill="#059669" text-anchor="start" font-weight="bold">mesure</text>
+<line x1="228.0" y1="272.0" x2="300.0" y2="226.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="276.0" font-size="16.5" fill="#2563eb" text-anchor="start" font-weight="bold">prévision</text>
+<line x1="464.0" y1="164.0" x2="532.0" y2="120.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<line x1="464.0" y1="202.0" x2="532.0" y2="246.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<line x1="623.0" y1="330.0" x2="623.0" y2="356.0" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="623.0" y1="356.0" x2="124.0" y2="356.0" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="124.0" y1="356.0" x2="124.0" y2="330.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m2563eb)"/>
+<line x1="623.0" y1="36.0" x2="623.0" y2="16.0" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="623.0" y1="16.0" x2="124.0" y2="16.0" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="124.0" y1="16.0" x2="124.0" y2="36.0" stroke="#dc2626" stroke-width="2.4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="374.0" y="38.0" font-size="16.5" fill="#dc2626" text-anchor="middle" font-weight="bold">décision</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="374.0" y="346.0" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">nouveaux réglages</text>
+</svg>

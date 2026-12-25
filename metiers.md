@@ -291,6 +291,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Programmer un automate](conception-industrielle/fil-3-acquisition-et-integration/programmer-automate-langages.md)
 - cours : [Réseaux industriels et supervision](conception-industrielle/fil-3-acquisition-et-integration/reseaux-industriels-supervision.md)
 - cours : [Maintenance prévisionnelle](conception-industrielle/fil-3-acquisition-et-integration/maintenance-previsionnelle.md)
+- cours : [Jumeau numérique d'une machine](conception-industrielle/fil-3-acquisition-et-integration/jumeau-numerique.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Électricité

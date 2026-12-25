@@ -67,6 +67,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 18 | [Programmer un automate](../fil-3-acquisition-et-integration/programmer-automate-langages.md) | BAC+2 | Écrire un programme simple, garder un ordre en mémoire, compter des pièces et lire un capteur |
 | 19 | [Réseaux industriels et supervision](../fil-3-acquisition-et-integration/reseaux-industriels-supervision.md) | BAC+2 | Calculer l'âge d'une valeur affichée, lire une table d'échange et prévoir une coupure |
 | 20 | [Maintenance prévisionnelle](../fil-3-acquisition-et-integration/maintenance-previsionnelle.md) | BAC+4 | Prévoir une date de panne avec sa fourchette, et compter les fausses alarmes |
+| 21 | [Jumeau numérique d'une machine](../fil-3-acquisition-et-integration/jumeau-numerique.md) | BAC+5 | Construire un modèle simple, le corriger avec une mesure et repérer une dérive |
 
 # Par où commencer
 
@@ -92,6 +93,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Je dois lire ou contrôler le programme d'un automate | [Programmer un automate](../fil-3-acquisition-et-integration/programmer-automate-langages.md) |
 | Je dois relier une machine à une supervision | [Réseaux industriels et supervision](../fil-3-acquisition-et-integration/reseaux-industriels-supervision.md) |
 | Je dois prévoir une panne avant qu'elle arrive | [Maintenance prévisionnelle](../fil-3-acquisition-et-integration/maintenance-previsionnelle.md) |
+| On me propose un jumeau numérique | [Jumeau numérique d'une machine](../fil-3-acquisition-et-integration/jumeau-numerique.md) |
 | Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
 | Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 
