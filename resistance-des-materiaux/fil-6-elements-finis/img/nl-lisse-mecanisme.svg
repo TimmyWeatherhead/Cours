@@ -45,14 +45,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="377.3" font-size="12" fill="#1f2937" text-anchor="end">40</text>
 <line x1="120" y1="375.7" x2="720" y2="375.7" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="7 5"/>
 <line x1="120" y1="584.3" x2="720" y2="584.3" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="7 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="379.7" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">+M_pl</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="588.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">−M_pl</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="379.7" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">+M<tspan font-size="12" baseline-shift="sub">pl</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="588.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">−M<tspan font-size="12" baseline-shift="sub">pl</tspan></text>
 <polyline points="120,571.7 420.0,403.6 720,480.0" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
 <polyline points="120,584.3 420.0,375.7 720,480.0" fill="none" stroke="#2563eb" stroke-width="3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="86.0" y="575.7" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">−34,38</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132.0" y="604.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">−39,10</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="365.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">+39,10</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.0" y="425.6" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">28,65</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="533.3" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sous F_el = 45,84 kN</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="554.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">sous F_pl = 58,66 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="533.3" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sous F<tspan font-size="12" baseline-shift="sub">el</tspan> = 45,84 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="554.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">sous F<tspan font-size="12" baseline-shift="sub">pl</tspan> = 58,66 kN</text>
 </svg>

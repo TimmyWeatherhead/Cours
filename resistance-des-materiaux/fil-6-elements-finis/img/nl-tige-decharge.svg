@@ -57,13 +57,13 @@
 <line x1="100.0" y1="118.2" x2="291.8" y2="118.2" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="291.8" y1="118.2" x2="291.8" y2="370.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="291.8" cy="118.2" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="281.8" y="104.2" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">ε_e ≈ 1,119 ‰ ; 235 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="281.8" y="104.2" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">ε<tspan font-size="12" baseline-shift="sub">e</tspan> ≈ 1,119 ‰ ; 235 MPa</text>
 <circle cx="614.3" cy="118.2" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="614.3" y="104.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">3 ‰</text>
 <circle cx="422.4" cy="370.0" r="6" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="422.4" y="340.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">ε_p ≈ 1,881 ‰</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="422.4" y="340.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">ε<tspan font-size="12" baseline-shift="sub">p</tspan> ≈ 1,881 ‰</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="209.3" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">décharge,</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="228.6" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">pente E</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">palier R_e = 235 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">palier R<tspan font-size="12" baseline-shift="sub">e</tspan> = 235 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : tige S235 tirée à 3 ‰ puis relâchée</text>
 </svg>

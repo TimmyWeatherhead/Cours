@@ -57,9 +57,9 @@
 <line x1="541.2" y1="89.0" x2="492.4" y2="124.3" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 5"/>
 <line x1="492.4" y1="124.3" x2="492.4" y2="123.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="3 3"/>
 <circle cx="490.6" cy="124.3" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="342.6" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">θ₀ = 0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.2" y="83.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">θ₁ = 0,5</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.4" y="84.3" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">θ₂ ≈ 0,4448</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="342.6" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">0</tspan> = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.2" y="83.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">1</tspan> = 0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.4" y="84.3" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">θ<tspan font-size="12" baseline-shift="sub">2</tspan> ≈ 0,4448</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.6" y="171.4" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">θ* ≈ 0,4427</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="364.7" y="274.3" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">r(θ) = θ − 0,8 sin θ − 0,1</text>
 </svg>

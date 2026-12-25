@@ -16,7 +16,7 @@
 <line x1="710.0" y1="140.0" x2="710.0" y2="217.9" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#av)" marker-start="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="718.0" y="184.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">L θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="200.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">rotule plastique en A :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="222.0" font-size="14" fill="#dc2626" text-anchor="start">M = M<tspan font-size="10" baseline-shift="sub">pl</tspan><tspan font-size="14"> = 39,10 kN·m</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="222.0" font-size="14" fill="#dc2626" text-anchor="start">M = M<tspan font-size="12" baseline-shift="sub">pl</tspan><tspan font-size="14"> = 39,10 kN·m</tspan></text>
 <line x1="110.0" y1="154.0" x2="110.0" y2="296.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="670.0" y1="154.0" x2="670.0" y2="296.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="111.0" y1="290.0" x2="669.0" y2="290.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
