@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quatre enveloppes</title>
+<rect x="1" y="1" width="878" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="130.0" y="20.0" width="250.0" height="66.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="48.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">adaptateur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="68.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">traduit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="50.0" font-size="14" fill="#1f2937" text-anchor="start">minutes</text>
+<line x1="20.0" y1="62.0" x2="126.0" y2="62.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="380.0" y1="62.0" x2="560.0" y2="62.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="50.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">heures</text>
+<rect x="564.0" y="20.0" width="140.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="58.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">pointeuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="58.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">prise différente</text>
+<rect x="130.0" y="115.0" width="250.0" height="66.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="143.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">décorateur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="163.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">note, puis transmet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="start">stock ?</text>
+<line x1="20.0" y1="157.0" x2="126.0" y2="157.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="380.0" y1="157.0" x2="560.0" y2="157.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">stock ?</text>
+<rect x="564.0" y="115.0" width="140.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="153.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">magasin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="153.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">même prise</text>
+<rect x="130.0" y="210.0" width="250.0" height="66.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="238.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">procuration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="258.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">contrôle, puis transmet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="start">stock ?</text>
+<line x1="20.0" y1="252.0" x2="126.0" y2="252.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="380.0" y1="252.0" x2="560.0" y2="252.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">stock ?</text>
+<rect x="564.0" y="210.0" width="140.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="248.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">magasin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="248.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">même prise</text>
+<rect x="130.0" y="305.0" width="250.0" height="66.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="333.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">façade</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="353.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">enchaîne</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="335.0" font-size="14" fill="#1f2937" text-anchor="start">clore</text>
+<line x1="20.0" y1="347.0" x2="126.0" y2="347.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="380.0" y1="338.0" x2="560.0" y2="318.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<rect x="564.0" y="307.0" width="140.0" height="20.0" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="322.0" font-size="13" fill="#1f2937" text-anchor="middle">bon</text>
+<line x1="380.0" y1="338.0" x2="560.0" y2="340.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<rect x="564.0" y="329.0" width="140.0" height="20.0" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="344.0" font-size="13" fill="#1f2937" text-anchor="middle">magasin</text>
+<line x1="380.0" y1="338.0" x2="560.0" y2="362.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<rect x="564.0" y="351.0" width="140.0" height="20.0" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="366.0" font-size="13" fill="#1f2937" text-anchor="middle">avis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="343.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">plusieurs objets</text>
+</svg>

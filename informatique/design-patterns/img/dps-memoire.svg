@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mémoire avec et sans partage</title>
+<rect x="1" y="1" width="758" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="90.0" y1="265.0" x2="700.0" y2="265.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="269.0" font-size="12" fill="#374151" text-anchor="end">600</text>
+<line x1="90.0" y1="190.0" x2="700.0" y2="190.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="194.0" font-size="12" fill="#374151" text-anchor="end">1200</text>
+<line x1="90.0" y1="115.0" x2="700.0" y2="115.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="119.0" font-size="12" fill="#374151" text-anchor="end">1800</text>
+<line x1="90.0" y1="40.0" x2="700.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="44.0" font-size="12" fill="#374151" text-anchor="end">2400</text>
+<line x1="90.0" y1="340.0" x2="90.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="212.0" y1="340.0" x2="212.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="212.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="334.0" y1="340.0" x2="334.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="334.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="456.0" y1="340.0" x2="456.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="456.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="578.0" y1="340.0" x2="578.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="578.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="700.0" y1="340.0" x2="700.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="700.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="90.0" y1="340.0" x2="722.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="90.0" y1="340.0" x2="90.0" y2="20.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="728.0" y="345.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="28.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">mémoire (octets)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="395.0" y="385.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">nombre de lignes de stock</text>
+<line x1="90.0" y1="340.0" x2="700.0" y2="40.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="90.0" y1="265.0" x2="700.0" y2="205.0" stroke="#059669" stroke-width="3"/>
+<circle cx="280.6" cy="246.2" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="280.6" y1="246.2" x2="280.6" y2="340.0" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="125.0" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">sans partage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="578.0" y="243.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">avec partage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.6" y="298.8" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">environ 3,1 lignes</text>
+</svg>

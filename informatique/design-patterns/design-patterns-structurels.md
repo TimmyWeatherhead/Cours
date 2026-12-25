@@ -3,16 +3,32 @@ id: Timmy-INF-DPA-DPAT-002
 titre: "Patrons de conception structurels"
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [but-informatique, ddd, design-patterns, gof, adaptateur, decorateur, facade, composite, procuration, pont, poids-mouche]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 2
-resume: Les patrons structurels disent comment assembler des objets pour former des structures plus grandes, sans figer le code. Ce cours présente les sept patrons du Gang of Four (adaptateur, décorateur, procuration, façade, composite, pont et poids-mouche) sur la GMAO de l'atelier. Le domaine reste propre, et la pointeuse, le magasin ou les canaux d'alerte se branchent autour de lui.
+resume: Une fiche de voyage relie une prise étrangère à votre chargeur, sans modifier ni l'une ni l'autre. Les programmes ont besoin du même genre de pièces. Ce cours présente sept façons d'assembler des objets, comme des emballages ou des boîtes gigognes, pour changer une partie du logiciel sans toucher aux autres.
 ---
 
-> **Fil rouge (patrons de conception)** · **Référentiel : Erich Gamma, Richard Helm, Ralph Johnson et John Vlissides, *Design Patterns: Elements of Reusable Object-Oriented Software* (Addison-Wesley, 1994)** · **Vient de** : [Patrons de conception : principes de conception objet et patrons de création](design-patterns.md), [Héritage et polymorphisme](../python/poo-heritage-polymorphisme.md) · **Sert à** : [Patrons comportementaux](design-patterns-comportementaux.md), [Architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
->
+> **Fil rouge Patrons de conception** · **Vient de** : [principes de conception et patrons de création](design-patterns.md), [héritage et polymorphisme](../python/poo-heritage-polymorphisme.md) · **Sert à** : [patrons comportementaux](design-patterns-comportementaux.md), [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
+
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète » ; apprentissage critique « AC21.03 : Adopter de bonnes pratiques de conception et de programmation » ; ressources R3.04 « Qualité de développement » et R4.01 « Architecture logicielle » ; référentiel du métier : Gamma, Helm, Johnson et Vlissides, *Design Patterns* (1994)
 
-# Ce que la méthode représente
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître une enveloppe, et traduire un format étranger (exercices 1 et 2) ;
+- empiler deux enveloppes dans le bon ordre (exercice 3) ;
+- compter ce que le pont et le partage font gagner (exercices 4 et 5) ;
+- mesurer le gain d'un cache et son défaut (exercice 6) ;
+- calculer sur un arbre de tâches, et prouver le résultat (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+# Ce que la notion représente
 
 ## Le problème : trois logiciels qui ne parlent pas la même langue
 
@@ -26,6 +42,12 @@ Autour de lui, trois logiciels existent déjà :
 
 Si le domaine appelait ces logiciels directement, il dépendrait de leurs formats. Un changement de pointeuse obligerait à réécrire l'agrégat `WorkOrder`. Les patrons structurels évitent ce couplage.
 
+::: facile
+3 logiciels, 3 langues.
+On ajoute des traducteurs.
+Le cœur du programme garde sa langue.
+:::
+
 ## Patron de conception et patron structurel
 
 Un **patron de conception** (*design pattern*) est une solution éprouvée à un problème de conception qui revient souvent. On lui donne un nom, une intention et une structure. Le [cours précédent](design-patterns.md) a présenté le livre fondateur, publié en 1994 par Gamma, Helm, Johnson et Vlissides, surnommés le « Gang of Four » (GoF).
@@ -33,6 +55,11 @@ Un **patron de conception** (*design pattern*) est une solution éprouvée à un
 Ce livre range 23 patrons en trois familles : 5 de création, 7 de structure et 11 de comportement. On vérifie le compte : $5 + 7 + 11 = 23$.
 
 Un **patron structurel** décrit comment assembler des classes et des objets pour former une structure plus grande. Il garde cette structure souple : on peut changer une pièce sans toucher aux autres.
+
+::: facile
+Créer, c'est fabriquer les briques.
+Structurer, c'est les assembler.
+:::
 
 ## Interface, enveloppe et délégation
 
@@ -72,6 +99,11 @@ classDiagram
 - **Losange blanc.** L'enveloppe contient l'objet enveloppé et lui délègue l'appel.
 - **Interprétation.** Le client ne voit pas la différence entre l'objet nu et l'objet enveloppé : c'est la forme du décorateur et de la procuration.
 
+::: facile
+L'enveloppe est un emballage.
+Elle reçoit l'appel, puis le passe à l'objet.
+:::
+
 ## Les sept patrons en un tableau
 
 | Patron (nom du GoF) | Intention | Dans la GMAO |
@@ -84,11 +116,31 @@ classDiagram
 | Pont (*Bridge*) | séparer deux axes qui varient chacun de leur côté | messages × canaux d'alerte |
 | Poids-mouche (*Flyweight*) | partager l'état commun de nombreux objets | un seul `PartType` pour des centaines de lignes de stock |
 
+Quatre de ces patrons enveloppent. Voici ce qui les distingue.
+
+![Quatre enveloppes : l'adaptateur change la forme de la prise, le décorateur garde la prise et ajoute un journal, la procuration garde la prise et contrôle l'accès, la façade offre une prise pour trois objets](img/dps-enveloppes.svg)
+
+**Sur le schéma.**
+
+- **Prise différente.** L'adaptateur : la forme d'entrée et la forme de sortie ne sont pas les mêmes.
+- **Même prise.** Le décorateur ajoute, la procuration contrôle.
+- **Plusieurs objets.** La façade cache trois services derrière une porte.
+- **Interprétation.** Deux questions suffisent : « la prise change-t-elle ? » et « combien d'objets derrière ? ».
+
+> **À retenir** : ces patrons changent ce qui entoure un objet, jamais l'objet lui-même.
+
+::: facile
+Traduire : adaptateur.
+Ajouter : décorateur.
+Garder la porte : procuration.
+Regrouper : façade.
+:::
+
 # Les règles et les outils
 
 Chaque programme de cette partie est autonome. Les classes du domaine (`Duration`, `WorkOrder`) n'importent rien de l'infrastructure ; seules les enveloppes connaissent les logiciels extérieurs.
 
-## Règle 1 — L'adaptateur traduit une interface étrangère vers le port du domaine
+## Règle 1 : traduire vers le port du domaine
 
 Le domaine définit le **port** dont il a besoin : `TimeSource`, qui rend des `Duration`. La pointeuse ne le connaît pas. L'**adaptateur** contient la pointeuse et traduit chaque ligne exportée en durée.
 
@@ -155,7 +207,12 @@ print("Durées traduites :", [d.minutes for d in durations], "min")
 print("Total :", sum(d.minutes for d in durations), "min")
 ```
 
-## Règle 2 — Décorateur et procuration gardent l'interface ; l'intention les distingue
+::: facile
+La pointeuse dit « 1,5 heure ».
+L'adaptateur dit « 90 minutes ».
+:::
+
+## Règle 2 : envelopper sans changer l'interface
 
 Le logiciel du magasin répond lentement, et le chef d'atelier veut un journal des lectures de stock. On ne touche pas au logiciel : on l'enveloppe, deux fois, avec la même interface `StockLevels`.
 
@@ -226,7 +283,12 @@ Le magasin a 12 joints, dont 4 réservés : $12 - 4 = 8$ joints disponibles. Le 
 
 L'**ordre d'empilement** compte. Avec le cache dehors et le journal dedans, le journal ne verrait plus qu'une lecture sur trois.
 
-## Règle 3 — La façade offre une porte simple à un sous-système
+::: facile
+Le journal note la question, puis la transmet.
+Le cache répond s'il connaît déjà la réponse.
+:::
+
+## Règle 3 : offrir une seule porte
 
 Clore un bon demande quatre opérations : charger le bon, le clore, rendre au magasin les pièces non utilisées, prévenir le chef d'atelier. La tablette ne doit pas les enchaîner elle-même. Une **façade** offre une seule méthode, `close_order`, qui fait tout dans le bon ordre.
 
@@ -288,7 +350,12 @@ print(outbox[0])
 print("Pièces rendues au magasin :", returned)
 ```
 
-## Règle 4 — Le composite traite une feuille et un groupe de la même façon
+::: facile
+1 seul bouton : « clore ».
+Derrière, 4 choses se font dans l'ordre.
+:::
+
+## Règle 4 : traiter pareil une feuille et un groupe
 
 La révision de `PRESSE-03` se découpe en tâches. Une tâche simple, une **feuille**, a une durée. Un **groupe** contient des tâches, simples ou groupées. Le patron **composite** donne aux deux la même méthode `duration()` : le client ne teste jamais le type.
 
@@ -350,7 +417,47 @@ for task in (hydraulics, revision):
 print("Reste au budget :", BUDGET_MINUTES - revision.duration(), "min")
 ```
 
-## Règle 5 — Le pont sépare deux axes qui varient
+![Arbre de la révision : la racine vaut 360 min, somme du circuit hydraulique, 240 min, et du contrôle, 120 min ; le circuit est la somme de 90 et 150 min](img/dps-arbre.svg)
+
+**Sur le schéma.**
+
+- **Feuilles vertes.** Elles connaissent leur durée.
+- **Groupes bleus.** Ils additionnent les réponses de leurs enfants.
+- **Interprétation.** Le total de la racine, 360 min, est aussi la somme directe des trois feuilles.
+
+::: demonstration La durée d'un groupe est la somme de ses feuilles
+
+**Données.** Une feuille a sa propre durée. La durée d'un groupe est la somme des durées de ses enfants. Notons $S(x)$ la somme des feuilles contenues dans $x$.
+
+**On cherche.** Une preuve que $D(x) = S(x)$ pour tout élément $x$, quelle que soit la profondeur de l'arbre.
+
+**Raisonnement.** Démonstration par récurrence sur la construction de l'arbre : les feuilles d'abord, puis les groupes.
+
+:::: calcul Des feuilles vers la racine
+- [4] **Feuille.** Elle ne contient qu'elle-même, donc $D(x) = S(x)$.
+- [3] **Groupe.** Soit $G$ un groupe d'enfants $e_1, \dots, e_n$, qui vérifient déjà la propriété :
+
+  $$D(G) = D(e_1) + \dots + D(e_n) = S(e_1) + \dots + S(e_n)$$
+
+- [4] Chaque feuille de $G$ se trouve dans un enfant, et un seul. La somme de droite compte donc chaque feuille une fois.
+- [1] La propriété passe des enfants au groupe :
+
+  $$D(G) = S(G)$$
+
+::::
+
+**Conclusion.** La durée totale ne dépend que des feuilles, pas de la façon de les grouper (même unité que les feuilles, ici la min).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT (Massachusetts Institute of Technology), 2018, p. 221](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : « Principle of Structural Induction ».
+
+:::
+
+::: facile
+Un carton pèse ce que pèse son contenu.
+Même s'il contient d'autres cartons.
+:::
+
+## Règle 5 : séparer deux axes qui varient
 
 La GMAO envoie deux sortes de messages, l'avis de clôture et l'alerte de budget, sur trois canaux : e-mail, SMS, tablette. Avec l'héritage seul, il faudrait une sous-classe par couple : $2 \times 3 = 6$ classes. Le **pont** sépare les deux axes : le message contient un canal et lui délègue l'envoi.
 
@@ -406,7 +513,44 @@ print(f"Couples possibles : {pairs} ; "
       f"classes écrites : {len(MESSAGES) + len(CHANNELS)}")
 ```
 
-## Règle 6 — Le poids-mouche partage l'état commun immuable
+**Le pont est-il toujours plus court ?** Oui, dès que chaque axe a au moins deux valeurs.
+
+::: demonstration Le pont ne demande jamais plus de classes
+
+**Données.** $m$ messages et $n$ canaux, avec $m \geq 2$ et $n \geq 2$. Sans pont, une classe par couple, soit $m\,n$ classes. Avec un pont, $m + n$ classes.
+
+**On cherche.** Une preuve de $m + n \leq m\,n$.
+
+**Raisonnement.** Démonstration directe : on part d'un produit de deux facteurs au moins égaux à 1.
+
+:::: calcul Développer un produit
+- [3] Comme $m - 1 \geq 1$ et $n - 1 \geq 1$, leur produit vérifie :
+
+  $$(m - 1)(n - 1) \geq 1$$
+
+- [4] On développe :
+
+  $$m\,n - m - n + 1 \geq 1$$
+
+- [1] On retranche 1, puis on ajoute $m + n$ aux deux membres :
+
+  $$m\,n \geq m + n$$
+
+::::
+
+**Conclusion.** Le pont est au moins aussi économe dès deux messages et deux canaux (sans unité).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018, p. 657](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : « Product Rule », pour le nombre de couples.
+
+:::
+
+::: facile
+D'un côté, ce que l'on dit.
+De l'autre, comment on l'envoie.
+On branche l'un sur l'autre.
+:::
+
+## Règle 6 : partager l'état commun et le figer
 
 Le magasin a 300 lignes de stock, mais seulement trois types de pièces : joint, roulement, filtre. Le libellé et le prix sont les mêmes pour toutes les lignes d'un type : c'est l'**état intrinsèque**, partagé. L'emplacement et la quantité changent d'une ligne à l'autre : c'est l'**état extrinsèque**, propre à chaque ligne.
 
@@ -463,6 +607,11 @@ print(f"{len(lines)} lignes de stock, {shared} objets PartType")
 
 Sans le poids-mouche, chaque ligne porterait sa propre copie : 300 objets `PartType` au lieu de 3. Le gain se mesure en objets, $300 - 3 = 297$ de moins ; il compte quand les lignes se comptent par milliers.
 
+::: facile
+300 boîtes, 3 modèles d'étiquettes.
+On colle un renvoi vers l'étiquette commune.
+:::
+
 # Le lien dans le fil rouge
 
 ```mermaid
@@ -492,19 +641,19 @@ L'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
 
 Le 7 décembre 2026, le chef d'atelier suit le bon `WO-2026-014` de `PRESSE-03`, budget $B = 480$ min.
 
-**Étape 1 — Lire la pointeuse.** L'adaptateur reçoit « 1,5 », « 2,5 » et « 2 » heures. Il applique $d = h \times 60$ à chaque ligne :
+**Étape 1, lire la pointeuse.** L'adaptateur reçoit « 1,5 », « 2,5 » et « 2 » heures. Il applique $d = h \times 60$ à chaque ligne :
 
 $$1{,}5 \times 60 = 90 \qquad 2{,}5 \times 60 = 150 \qquad 2 \times 60 = 120$$
 
-**Étape 2 — Noter les interventions.** Le service d'application transmet chaque durée à la racine `WorkOrder`, qui vérifie le budget. Elle accepte les trois durées :
+**Étape 2, noter les interventions.** Le service d'application transmet chaque durée à la racine `WorkOrder`, qui vérifie le budget. Elle accepte les trois durées :
 
 $$T = 90 + 150 + 120 = 360 \leq 480$$
 
-**Étape 3 — Refuser le dépassement.** Plus tard, la pointeuse envoie « 3 » heures. L'adaptateur traduit sans juger : $3 \times 60 = 180$ min. C'est la racine `WorkOrder`, gardienne du budget, qui refuse la demande, car $360 + 180 = 540 > 480$.
+**Étape 3, refuser le dépassement.** Plus tard, la pointeuse envoie « 3 » heures. L'adaptateur traduit sans juger : $3 \times 60 = 180$ min. C'est la racine `WorkOrder`, gardienne du budget, qui refuse la demande, car $360 + 180 = 540 > 480$.
 
-**Étape 4 — Vérifier le stock.** Avant la clôture, la tablette lit trois fois le stock de joints. Le décorateur note les trois lectures ; la procuration n'appelle le magasin qu'une fois et rend $12 - 4 = 8$ joints disponibles.
+**Étape 4, vérifier le stock.** Avant la clôture, la tablette lit trois fois le stock de joints. Le décorateur note les trois lectures ; la procuration n'appelle le magasin qu'une fois et rend $12 - 4 = 8$ joints disponibles.
 
-**Étape 5 — Clore.** La tablette appelle `close_order` sur la façade. Le bon publie `WorkOrderClosed` avec 360 min. L'avis de clôture part par SMS, grâce au pont.
+**Étape 5, clore.** La tablette appelle `close_order` sur la façade. Le bon publie `WorkOrderClosed` avec 360 min. L'avis de clôture part par SMS, grâce au pont.
 
 **Ce que cela représente.**
 
@@ -520,86 +669,67 @@ $$T = 90 + 150 + 120 = 360 \leq 480$$
 
 # Pièges classiques
 
-> **Piège classique** : mettre une règle métier dans l'adaptateur. On ajoute à `TimeClockAdapter` un test « refuser au-delà de 480 min ».
->
-> La règle existe alors deux fois. Le jour où le budget passe à 600 min, une seule copie change, et la pointeuse refuse ce que le domaine accepte.
->
-> Moyen de détection : un adaptateur ne contient que des conversions de format ; toute comparaison au budget vit dans `WorkOrder`.
+> **Piège classique** : mettre une règle du métier dans l'adaptateur. **Copie fautive :** « la pointeuse refuse au-delà de 480 min. » **Diagnostic :** la règle existe deux fois. Le jour où le budget change, une seule copie est corrigée. **Correction :** l'adaptateur convertit ; toute comparaison au budget vit dans `WorkOrder`.
 
-> **Piège n°2** : convertir avec un nombre à virgule flottante tronqué. L'ancien adaptateur de paiement de ce cours calculait `int(montant_euros * 100)`.
->
-> Or `0.29 * 100` vaut `28.999999999999996` en virgule flottante, et `int` tronque : 0,29 € devenait 28 centimes.
->
-> Moyen de détection : lire les nombres décimaux avec `Decimal`, puis vérifier que le résultat est entier, comme `to_duration` à la règle 1.
+> **Piège n°2** : tronquer un nombre à virgule. **Copie fautive :** « `int(0.29 * 100)` donne 29 centimes. » **Diagnostic :** l'ordinateur calcule `28.999999999999996`, et `int` rend 28. **Correction :** lire le nombre avec `Decimal`, puis vérifier que le résultat est entier (règle 1).
 
-> **Piège n°3** : confondre les patrons qui se ressemblent. Décorateur et procuration ont la même structure ; adaptateur et façade enveloppent tous deux.
->
-> Le nom choisi trompe alors le lecteur sur l'intention du code.
->
-> Moyen de détection : demander « l'interface change-t-elle ? » (adaptateur : oui ; décorateur, procuration : non) et « combien d'objets derrière ? » (façade : plusieurs).
+> **Piège n°3** : confondre les enveloppes. **Copie fautive :** « c'est un décorateur, puisqu'il enveloppe. » **Diagnostic :** les quatre enveloppent. **Correction :** l'interface change : adaptateur. Elle reste : décorateur s'il ajoute, procuration s'il contrôle. Plusieurs objets derrière : façade.
 
-> **Piège n°4** : partager un poids-mouche modifiable. Un développeur écrit `line.part_type.unit_price_cents = 0` pour solder une seule ligne de joints.
->
-> Les 100 lignes de joints passent toutes à 0 €, car elles partagent le même objet.
->
-> Moyen de détection : tout poids-mouche est un `@dataclass(frozen=True)` ; une affectation lève alors `FrozenInstanceError`.
+> **Piège n°4** : partager un objet modifiable. **Copie fautive :** « `line.part_type.unit_price_cents = 0` pour solder une ligne. » **Diagnostic :** les 100 lignes de joints passent à 0 €. **Correction :** un poids-mouche est toujours figé, avec `@dataclass(frozen=True)`.
+
+> **Piège n°5** : faire confiance à un cache pour toujours. **Copie fautive :** « le stock est en mémoire, plus besoin du magasin. » **Diagnostic :** le stock a changé depuis (exercice 6). **Correction :** donner une durée de vie à la réponse, et interroger le magasin avant de réserver.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de regarder la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Adapter la pointeuse
+## Exercice 1 — Les enveloppes de la vie courante
 
-La pointeuse exporte, pour le bon `WO-2026-014`, quatre lignes : « 1,5 », « 2,5 », « 2 » et « 0,01 » heure. Le domaine attend des `Duration` en minutes entières.
+**Difficulté : 1/5**
 
-1. Traduisez chaque ligne en minutes avec $d = h \times 60$.
-2. Dites quelles lignes l'adaptateur accepte, et pourquoi.
-3. Donnez le total des lignes acceptées et le reste sur le budget de 480 min.
+**Énoncé.** Associez chaque situation à un patron : adaptateur, décorateur, procuration, façade, composite.
+
+1. Une fiche de voyage permet de brancher un rasoir français au Royaume-Uni.
+2. À l'hôtel, un seul appel à l'accueil réserve le taxi, le restaurant et le réveil.
+3. Un carton de déménagement contient des livres et d'autres cartons. On demande son poids.
+4. À l'entrée d'une salle, un gardien vérifie le badge avant d'ouvrir la même porte.
+5. On ajoute une sonnette à un vélo. Il se conduit comme avant.
 
 **Solution**
 
-Les trois premières lignes donnent 90, 150 et 120 min. La dernière donne $0{,}01 \times 60 = 0{,}6$ min, qui n'est pas un nombre entier de minutes : l'adaptateur la refuse et la signale.
+| Situation | Patron | Indice |
+|---|---|---|
+| 1. La fiche de voyage | adaptateur | la forme de la prise change |
+| 2. L'accueil de l'hôtel | façade | une porte, plusieurs services derrière |
+| 3. Le carton | composite | un carton peut contenir des cartons |
+| 4. Le gardien | procuration | même porte, mais l'accès est contrôlé |
+| 5. La sonnette | décorateur | même vélo, un service en plus |
 
-Le total accepté vaut 360 min, et il reste 120 min sur le budget. Le refus de « 0,01 » est une erreur de **format**, pas une règle du budget : il a sa place dans l'adaptateur.
+## Exercice 2 — Adapter la pointeuse
 
-::: demonstration
+**Difficulté : 2/5**
 
-**Données.** Heures $h_1 = 1{,}5$ ; $h_2 = 2{,}5$ ; $h_3 = 2$ ; $h_4 = 0{,}01$ ; budget $B = 480$ min.
+**Énoncé.** La pointeuse exporte quatre lignes : « 1,5 », « 2,5 », « 2 » et « 0,01 » heure. Le domaine attend un nombre entier de minutes. Le budget du bon est de 480 min.
 
-**On cherche.** Les durées $d_i$, les lignes acceptées, le total $T$ et le reste $B - T$.
+1. Traduisez chaque ligne en minutes.
+2. Quelles lignes l'adaptateur accepte-t-il ?
+3. Donnez le total accepté et le reste.
+4. Pourquoi l'adaptateur a-t-il le droit de refuser une ligne, alors qu'il ne doit contenir aucune règle du métier ?
 
-**Raisonnement.** Démonstration directe : on applique la conversion à chaque ligne, puis le critère d'entier de la règle 1.
+**Solution**
 
-**Étape 1, conversion.** Une heure vaut 60 minutes, donc $d_i = h_i \times 60$.
+:::: calcul Conversion, total et reste
+- [3] Avec $h$ en heures et $d$ en minutes, $d = 60\,h$. Une ligne est acceptée si $d$ est entier.
+- [2] On obtient $60 \times 1{,}5 = 90$ ; $60 \times 2{,}5 = 150$ ; $60 \times 2 = 120$ ; $60 \times 0{,}01 = 0{,}6$.
+- [4] Les trois premières durées sont entières. La quatrième ne l'est pas : elle est refusée.
+- [2] Le total vaut $90 + 150 + 120 = 360$ min.
+- [1] Le reste vaut :
 
-:::: calcul Conversion des quatre lignes
-- [3] Première ligne : $d_1 = 1{,}5 \times 60 = 90$ min.
-- [4] On décompose : $1{,}5 \times 60 = 1 \times 60 + 0{,}5 \times 60 = 60 + 30 = 90$.
-- [3] Deuxième ligne : $d_2 = 2{,}5 \times 60 = 150$ min.
-- [4] On décompose : $2{,}5 \times 60 = 2 \times 60 + 0{,}5 \times 60 = 120 + 30 = 150$.
-- [3] Troisième ligne : $d_3 = 2 \times 60 = 120$ min.
-- [3] Quatrième ligne : $d_4 = 0{,}01 \times 60 = 0{,}6$ min.
-- [4] Or $0 < 0{,}6 < 1$ : $d_4$ n'est pas un entier, donc l'adaptateur lève une erreur de format.
-- [2] Lignes acceptées : $d_1 = 90$, $d_2 = 150$, $d_3 = 120$ min.
-- [1] Résultat : trois lignes acceptées, une refusée.
-
-::::
-
-**Étape 2, total et reste.** On additionne les durées acceptées, puis on retranche du budget.
-
-:::: calcul Total et reste
-- [3] Somme des durées acceptées : $T = d_1 + d_2 + d_3$.
-- [4] Application numérique : $T = 90 + 150 + 120 = 240 + 120 = 360$ min.
-- [4] Contrôle de l'invariant : $360 \leq 480$, donc la racine accepte les trois ajouts.
-- [1] Résultat :
-
-  $$B - T = 480 - 360 = 120 \text{ min}$$
+  $$R = B - T = 480 - 360 = 120 \text{ min}$$
 
 ::::
 
-**Conclusion.** L'adaptateur traduit 90, 150 et 120 min et refuse 0,01 h ; le total est de 360 min, et il reste 120 min sur le budget.
-
-:::
+**Le droit de refuser.** Une durée de 0,6 min ne peut pas s'écrire dans la langue du domaine. C'est un problème de **format**, donc de traduction. Dépasser 480 min serait une affaire de **règle** : le domaine s'en charge.
 
 ```python run
 from dataclasses import dataclass
@@ -633,75 +763,109 @@ total = sum(d.minutes for d in accepted)
 print("Acceptées :", [d.minutes for d in accepted], "min")
 print(f"Total {total} min ; reste {BUDGET_MINUTES - total} min")
 ```
+## Exercice 3 — Quel paquet autour de l'autre ?
 
-## Exercice 2 — Combien de classes sans pont ?
+**Difficulté : 2/5**
 
-La GMAO doit envoyer trois messages (avis de clôture, alerte de budget, rappel de révision) sur quatre canaux (e-mail, SMS, tablette, imprimante de l'atelier).
+**Énoncé.** La tablette lit le stock cinq fois : joint, joint, roulement, joint, roulement. On dispose du journal (décorateur) et du cache (procuration) de la règle 2.
 
-1. Comptez les classes à écrire avec une sous-classe par couple, puis avec un pont.
-2. Démontrez que, pour $m \geq 2$ messages et $n \geq 2$ canaux, le pont ne demande jamais plus de classes : $m + n \leq m \times n$.
-3. On ajoute un cinquième canal. Combien de classes nouvelles dans chaque solution ?
+1. **Montage A** : le journal est dehors, le cache dedans. Combien de lignes de journal ? Combien d'appels au magasin ?
+2. **Montage B** : le cache est dehors, le journal dedans. Mêmes questions.
+3. Le chef veut savoir quelles pièces les techniciens consultent le plus. Quel montage choisir ?
+4. Généralisez pour $L$ lectures de $k$ pièces différentes.
 
 **Solution**
 
-Sans pont, il faut $3 \times 4 = 12$ sous-classes ; avec un pont, $3 + 4 = 7$ classes. Un cinquième canal coûte 3 nouvelles sous-classes sans pont, une par message, et 1 seule classe avec le pont.
+:::: calcul Lignes de journal et appels au magasin
+- [3] Le cache ne laisse passer que la première lecture de chaque pièce, soit $k$ lectures sur $L$.
+- [4] Montage A : le journal voit tout, donc $J_A = L$. Montage B : il ne voit que ce que le cache laisse passer, donc $J_B = k$.
+- [2] Ici $L = 5$ et $k = 2$ : cinq lignes avec A, deux lignes avec B.
+- [1] Dans les deux montages, le nombre d'appels au magasin est le même :
 
-L'inégalité $m + n \leq m \times n$ vient d'un produit de deux facteurs au moins égaux à 1.
-
-::: demonstration
-
-**Données.** $m = 3$ messages, $n = 4$ canaux ; dans le cas général, $m \geq 2$ et $n \geq 2$ entiers.
-
-**On cherche.** Les deux comptes, une preuve de $m + n \leq m \times n$, puis le coût d'un canal de plus.
-
-**Raisonnement.** Démonstration directe : on part d'un produit positif connu et on le développe jusqu'à l'inégalité cherchée.
-
-**Étape 1, les comptes.** Une sous-classe par couple (message, canal) donne $m \times n$ classes ; le pont écrit chaque axe une fois, soit $m + n$ classes.
-
-:::: calcul Comptes pour 3 messages et 4 canaux
-- [3] Sans pont, une classe par couple : $m \times n = 3 \times 4 = 12$.
-- [3] Avec le pont, chaque axe une fois : $m + n = 3 + 4 = 7$.
-- [4] Écart entre les deux solutions : $12 - 7 = 5$ classes de moins.
-- [1] Résultat : 12 classes sans pont, 7 avec.
+  $$M = k = 2$$
 
 ::::
 
-**Étape 2, le cas général.** On part de $m \geq 2$ et $n \geq 2$ et on développe un produit.
+![Deux montages : à gauche le journal dehors voit cinq lectures et le magasin deux ; à droite le cache dehors ne laisse que deux lectures au journal et au magasin](img/dps-ordre.svg)
 
-:::: calcul Preuve de m + n ≤ m × n
-- [3] On retranche 1 aux deux hypothèses : $m - 1 \geq 1$ et $n - 1 \geq 1$.
-- [4] Le produit de deux nombres au moins égaux à 1 est au moins égal à 1 :
+**Sur le schéma.**
 
-  $$(m - 1)(n - 1) \geq 1$$
+- **Montage A.** Cinq flèches arrivent au journal, deux au magasin.
+- **Montage B.** Le cache arrête trois lectures avant le journal.
+- **Interprétation.** Chaque enveloppe ne voit que ce que l'enveloppe du dehors lui transmet.
 
-- [3] On développe le membre de gauche par double distributivité :
+**Le choix.** Le montage A : il note toutes les consultations. Le montage B servirait à surveiller la charge du magasin.
 
-  $$mn - m - n + 1 \geq 1$$
+```python run
+READS = ("joint", "joint", "roulement", "joint", "roulement")
 
-- [4] On retranche 1 aux deux membres :
 
-  $$mn - m - n \geq 0$$
+def with_log(inner, journal):
+    def read(part):
+        journal.append(part)
+        return inner(part)
+    return read
 
-- [4] On ajoute $m + n$ aux deux membres ; le sens de l'inégalité ne change pas.
-- [1] Résultat :
 
-  $$m + n \leq m \times n$$
+def with_cache(inner):
+    memory = {}
+
+    def read(part):
+        if part not in memory:
+            memory[part] = inner(part)
+        return memory[part]
+    return read
+
+
+def run(log_outside):
+    calls, journal = [], []
+
+    def warehouse(part):
+        calls.append(part)
+        return 8
+
+    if log_outside:
+        read = with_log(with_cache(warehouse), journal)
+    else:
+        read = with_cache(with_log(warehouse, journal))
+    for part in READS:
+        read(part)
+    return len(journal), len(calls)
+
+
+for label, log_outside in (("A", True), ("B", False)):
+    lines, calls = run(log_outside)
+    print(f"Montage {label} : {lines} lignes de journal, "
+          f"{calls} appels au magasin")
+```
+
+## Exercice 4 — Combien de classes sans pont ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** La GMAO envoie trois messages (avis de clôture, alerte de budget, rappel de révision) sur quatre canaux (e-mail, SMS, tablette, imprimante).
+
+1. Comptez les classes à écrire avec une sous-classe par couple, puis avec un pont.
+2. On ajoute un cinquième canal. Combien de classes nouvelles dans chaque solution ?
+3. Avec un seul message et quatre canaux, le pont fait-il gagner des classes ?
+
+**Solution**
+
+:::: calcul Nombre de classes
+- [3] Pour $m$ messages et $n$ canaux :
+
+  $$C_1 = m\,n \qquad C_2 = m + n$$
+
+- [2] Ici $C_1 = 3 \times 4 = 12$ classes sans pont, et $C_2 = 3 + 4 = 7$ avec.
+- [4] Un canal de plus ajoute $m = 3$ classes sans pont : une par message. Avec le pont, il en ajoute une seule.
+- [2] Avec un seul message, $C_1 = 1 \times 4 = 4$ et $C_2 = 1 + 4 = 5$ : le pont coûte une classe de plus.
+- [1] Pour trois messages et quatre canaux, le gain est :
+
+  $$C_1 - C_2 = 12 - 7 = 5 \text{ classes}$$
 
 ::::
 
-**Étape 3, un canal de plus.** On passe de $n = 4$ à $n = 5$.
-
-:::: calcul Coût d'un cinquième canal
-- [3] Sans pont : $3 \times 5 - 3 \times 4 = 15 - 12 = 3$ nouvelles classes.
-- [4] Ce nombre vaut $m = 3$ : il faut une sous-classe par message existant.
-- [3] Avec le pont : $(3 + 5) - (3 + 4) = 8 - 7 = 1$ nouvelle classe.
-- [1] Résultat : 3 classes sans pont, 1 avec.
-
-::::
-
-**Conclusion.** Il faut 12 classes sans pont et 7 avec ; pour $m \geq 2$ et $n \geq 2$, $m + n \leq m \times n$. Un cinquième canal coûte 3 classes sans pont et 1 seule avec.
-
-:::
+**Un seul message.** Il n'y a qu'un axe qui varie : le pont ne sert à rien. La règle 5 demande au moins deux messages et deux canaux.
 
 ```python run
 from itertools import product
@@ -731,64 +895,170 @@ holds = all(m + n <= m * n
             for m in range(2, MAX_SIZE) for n in range(2, MAX_SIZE))
 print("m + n <= m × n pour 2 <= m, n < 20 :", "oui" if holds else "non")
 ```
+## Exercice 5 — La mémoire du magasin
 
-## Exercice 3 — La gamme de révision dans le bon (exercice pivot : composite et invariant du budget)
+**Difficulté : 3/5**
 
-Le bon `WO-2026-014` reçoit la gamme de révision de la règle 4 : groupe « Circuit hydraulique » (vidange 90 min, joints 150 min) et tâche « Contrôle de sécurité » (120 min). On propose ensuite d'ajouter un groupe « Graissage » : axes 60 min, glissières 120 min.
+**Énoncé.** Le magasin a $N$ lignes de stock et $k = 3$ types de pièces. La fiche d'un type (libellé, prix, photo) occupe $a = 200$ octets. L'emplacement et la quantité d'une ligne occupent $b = 40$ octets. Un renvoi vers une fiche occupe $r = 8$ octets.
 
-1. Démontrez que la durée d'un groupe, quelle que soit sa profondeur, est la somme des durées de ses feuilles.
-2. Calculez la durée de la révision, puis celle du graissage.
-3. La racine `WorkOrder` accepte-t-elle le graissage ? Écrivez trois tests.
+1. Exprimez la mémoire $M_1$ si chaque ligne recopie la fiche, puis $M_2$ avec un poids-mouche.
+2. Calculez pour $N = 300$. Par combien la mémoire est-elle divisée ?
+3. À partir de combien de lignes le poids-mouche est-il rentable ?
 
 **Solution**
 
-La révision dure 360 min et le graissage 180 min. La racine compare $360 + 180 = 540$ min au budget de 480 min : elle refuse le graissage, et le bon reste à 360 min.
+:::: calcul Mémoire avec et sans partage
+- [3] Sans partage, chaque ligne porte tout. Avec partage, elle porte un renvoi, et les $k$ fiches existent une fois :
 
-La racine n'a pas besoin de savoir si elle reçoit une tâche simple ou un groupe : elle appelle `duration()`, comme le composite le permet.
+  $$M_1 = N\,(a + b) \qquad M_2 = N\,(b + r) + k\,a$$
+
+- [2] Pour $N = 300$ : $M_1 = 300 \times 240 = 72\,000$ octets et $M_2 = 300 \times 48 + 600 = 15\,000$ octets.
+- [2] La mémoire est divisée par $72\,000 / 15\,000 = 4{,}8$.
+- [4] Le partage est rentable si $M_2 < M_1$. On retire $N\,b$ des deux côtés : $N\,r + k\,a < N\,a$.
+- [1] On isole $N$, avec $a > r$ :
+
+  $$N > \frac{k\,a}{a - r} = \frac{600}{192} \approx 3{,}1$$
+
+::::
+
+![Mémoire selon le nombre de lignes : la droite sans partage part de zéro et monte vite, la droite avec partage part de 600 octets et monte lentement ; elles se croisent entre trois et quatre lignes](img/dps-memoire.svg)
+
+**Sur le graphe.**
+
+- **Droite rouge.** Sans partage : 240 octets de plus par ligne.
+- **Droite verte.** Avec partage : 600 octets au départ, puis 48 par ligne.
+- **Interprétation.** Le partage gagne dès la quatrième ligne, et l'écart grandit ensuite.
+
+```python run
+TYPES, SHEET, PLACE, LINK = 3, 200, 40, 8
+
+
+def without_sharing(lines):
+    return lines * (SHEET + PLACE)
+
+
+def with_sharing(lines):
+    return lines * (PLACE + LINK) + TYPES * SHEET
+
+
+for lines in (3, 4, 300):
+    print(f"{lines} lignes : {without_sharing(lines)} octets sans "
+          f"partage, {with_sharing(lines)} avec")
+ratio = without_sharing(300) / with_sharing(300)
+print(f"Mémoire divisée par {ratio:.1f}".replace(".", ","))
+```
+
+## Exercice 6 — Le cache qui ment
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une lecture au magasin dure $t_m = 800$ ms ; dans le cache, $t_c = 2$ ms. On note $p$ la proportion de lectures servies par le cache.
+
+1. Exprimez la durée moyenne $\bar t$ d'une lecture.
+2. Le chef veut 100 ms au plus en moyenne. Quelle proportion $p$ faut-il ?
+3. À 8 h, le cache range « 8 joints ». À 9 h, un technicien en prend 5. À 10 h, la tablette demande s'il en reste 4. Que répond-elle ? Qui a tort ?
+4. On jette chaque valeur du cache après 10 min. La tablette lit la même pièce une fois par minute. Le vœu du chef est-il respecté ? De combien de temps la réponse peut-elle être en retard ?
+
+**Solution**
+
+:::: calcul Durée moyenne et proportion minimale
+- [3] Une part $p$ des lectures dure $t_c$, le reste dure $t_m$ :
+
+  $$\bar t = p\,t_c + (1 - p)\,t_m$$
+
+- [4] On développe : $\bar t = t_m - p\,(t_m - t_c)$. Avec la limite $t_\ell$, la condition $\bar t \leq t_\ell$ donne $p\,(t_m - t_c) \geq t_m - t_\ell$.
+- [1] Comme $t_m > t_c$, on divise sans changer le sens :
+
+  $$p \geq \frac{t_m - t_\ell}{t_m - t_c} = \frac{700}{798} \approx 0{,}877$$
+
+::::
+
+**À 10 h.** La tablette répond « oui, il en reste 8 ». Il en reste 3. Le magasin a raison ; le cache a gardé une vieille réponse.
+
+:::: calcul Avec une durée de vie de 10 minutes
+- [3] Sur 10 lectures, une par minute, la première va au magasin et les 9 suivantes au cache, donc $p = 9 / 10$.
+- [2] La durée moyenne vaut $\bar t = 0{,}9 \times 2 + 0{,}1 \times 800 = 81{,}8$ ms.
+- [4] On compare : $0{,}9 \geq 0{,}877$, et $81{,}8 \leq 100$. Les deux tests sont d'accord.
+- [1] Le vœu du chef est respecté :
+
+  $$\bar t = 81{,}8 \text{ ms}$$
+
+::::
+
+**Le prix à payer.** Une réponse peut avoir jusqu'à 10 min de retard. Pour une consultation, c'est acceptable. Pour réserver une pièce, on interroge le magasin directement.
+
+```python run
+SLOW_MS, FAST_MS, LIMIT_MS = 800, 2, 100
+LIFETIME_MIN, READS = 10, 600
+
+needed = (SLOW_MS - LIMIT_MS) / (SLOW_MS - FAST_MS)
+stored_at, total = None, 0
+for minute in range(READS):
+    if stored_at is None or minute - stored_at >= LIFETIME_MIN:
+        stored_at, cost = minute, SLOW_MS
+    else:
+        cost = FAST_MS
+    total += cost
+
+print(f"Proportion minimale : {needed:.3f}".replace(".", ","))
+print(f"Durée moyenne mesurée : {total / READS:.1f} ms".replace(".", ","))
+```
+
+## Exercice 7 — La gamme de révision dans le bon (exercice pivot : composite et invariant du budget)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le bon `WO-2026-014` a un budget de 480 min. On lui ajoute la révision : un groupe « Circuit hydraulique » (vidange 90 min, joints 150 min) et une tâche « Contrôle de sécurité » (120 min). On propose ensuite un groupe « Graissage » : axes 60 min, glissières 120 min.
+
+**Rappel.** La racine de l'[agrégat](../conception-logicielle/entites-objets-valeurs-agregats.md) compare le nouveau total au budget avant d'accepter.
+
+1. Calculez la durée de la révision, puis celle du graissage.
+2. La racine accepte-t-elle le graissage entier ? Peut-on ajouter seulement une de ses deux tâches ?
+3. On déplace « Joints » du circuit hydraulique vers la racine de la révision. La durée totale change-t-elle ?
+4. Par erreur, un groupe est rangé dans lui-même, avec une tâche de 60 min. Démontrez qu'il ne peut pas avoir de durée. Que ferait le programme ?
+5. Écrivez trois tests.
+
+**Solution**
+
+:::: calcul Durées et décision de la racine
+- [3] La durée d'un groupe est la somme de ses feuilles (règle 4). Un ajout est accepté si $T + D \leq B$.
+- [2] Révision : $90 + 150 + 120 = 360$ min, acceptée car $360 \leq 480$.
+- [2] Graissage : $60 + 120 = 180$ min. Or $360 + 180 = 540 > 480$ : refusé.
+- [4] Une tâche seule : $360 + 60 = 420 \leq 480$ pour les axes, et $360 + 120 = 480 \leq 480$ pour les glissières. Chacune passe, mais pas les deux.
+- [1] Après la révision, il reste :
+
+  $$R = 480 - 360 = 120 \text{ min}$$
+
+::::
+
+3. **Non.** Les feuilles sont les mêmes, donc leur somme aussi. On peut ranger les tâches autrement sans refaire le calcul.
+4. **La preuve.** On suppose que cette durée existe.
 
 ::: demonstration
 
-**Données.** Budget $B = 480$ min ; feuilles de 90, 150 et 120 min dans la révision ; feuilles de 60 et 120 min dans le graissage.
+**Données.** Un groupe $G$ contient une tâche de durée $a = 60$ min et le groupe $G$ lui-même.
 
-**On cherche.** Une preuve que $D(G)$ est la somme des feuilles de $G$, puis $D(\text{révision})$, $D(\text{graissage})$ et la décision de la racine.
+**On cherche.** Une preuve qu'aucun nombre ne peut être la durée de $G$.
 
-**Raisonnement.** Démonstration par récurrence sur la profondeur $k$ de l'arbre, avec la propriété $P(k)$ : « pour tout arbre de profondeur au plus $k$, $D$ vaut la somme des durées de ses feuilles ».
+**Raisonnement.** Démonstration par l'absurde : supposons que $D(G)$ existe.
 
-**Étape 1, initialisation.** Un arbre de profondeur 0 est une feuille seule. Sa durée est la sienne, qui est la somme de ses feuilles, réduite à elle-même. Donc $P(0)$ est vraie.
+:::: calcul Une durée impossible
+- [3] La durée d'un groupe est la somme de celles de ses enfants :
 
-**Étape 2, hérédité.** Supposons que $P(k)$ est vraie. Soit $G$ un groupe de profondeur $k + 1$, d'enfants $e_1, \dots, e_n$ ; chaque enfant est de profondeur au plus $k$.
+  $$D(G) = a + D(G)$$
 
-:::: calcul Hérédité
-- [3] Par définition du composite (règle 4) :
+- [4] On retranche $D(G)$ des deux côtés : $0 = a$.
+- [1] Or $a = 60$. C'est une contradiction :
 
-  $$D(G) = D(e_1) + \dots + D(e_n)$$
-
-- [3] Par hypothèse de récurrence, chaque $D(e_i)$ est la somme $S_i$ des feuilles de $e_i$.
-- [4] Les feuilles de $G$ sont exactement les feuilles de ses enfants, chacune comptée une fois, car un arbre ne partage aucun nœud.
-- [4] On remplace chaque $D(e_i)$ par $S_i$ dans la définition.
-- [1] Résultat : $D(G) = S_1 + \dots + S_n$, la somme des feuilles de $G$ ; donc $P(k + 1)$ est vraie.
+  $$0 = 60$$
 
 ::::
 
-**Étape 3, conclusion de la récurrence.** $P(0)$ est vraie, et $P(k)$ entraîne $P(k + 1)$. Alors $P(k)$ est vraie pour tout entier $k \geq 0$.
-
-**Étape 4, application numérique.** On additionne les feuilles, puis on applique l'invariant de la racine.
-
-:::: calcul Durées et décision de la racine
-- [3] Révision, somme des feuilles : $D(\text{révision}) = 90 + 150 + 120$.
-- [4] On calcule de gauche à droite : $90 + 150 = 240$, puis $240 + 120 = 360$ min.
-- [3] Graissage, somme des feuilles : $D(\text{graissage}) = 60 + 120 = 180$ min.
-- [3] Nouveau total si on l'ajoute : $T + D(\text{graissage}) = 360 + 180 = 540$ min.
-- [4] On compare au budget : $540 > 480$, donc la racine refuse ; le total reste 360 min.
-- [1] Résultat :
-
-  $$T = 360 \text{ min}, \quad B - T = 480 - 360 = 120 \text{ min}$$
-
-::::
-
-**Conclusion.** Par récurrence, la durée d'un groupe est la somme de ses feuilles. La révision dure 360 min et le graissage 180 min ; la racine refuse le graissage, car $540 > 480$, et il reste 120 min.
+**Conclusion.** Le groupe $G$ n'a pas de durée, en min ou dans une autre unité.
 
 :::
+
+**Le programme.** Il appellerait `duration()` sans fin, jusqu'à l'erreur `RecursionError`. Des groupes figés, créés à partir d'enfants qui existent déjà, rendent cette erreur impossible.
 
 ```python run
 from dataclasses import dataclass
@@ -873,47 +1143,77 @@ print(f"{len(TESTS)} tests réussis")
 total = make_order().total_minutes
 print(f"Total {total} min ; reste {BUDGET_MINUTES - total} min")
 ```
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min, révision de trois feuilles, graissage de deux feuilles.
+- **Méthode.** On additionne les feuilles, puis on teste $T + D \leq B$.
+- **Résultat.** $T = 360$ min ; le graissage donnerait $540 > 480$ min, il est refusé.
+- **Interprétation.** La racine appelle `duration()` sans savoir si elle reçoit une tâche ou un groupe.
 
 # Ce qu'il faut retenir
 
-- Un patron structurel dit comment assembler des objets ; il repose sur la composition et sur une interface commune, écrite avec `typing.Protocol`.
+## Cinq questions pour vérifier
 
-- L'adaptateur change l'interface : il traduit un logiciel étranger vers le port du domaine, sans règle métier.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Le décorateur et la procuration gardent l'interface : le premier ajoute un comportement, la seconde contrôle l'accès.
+1. Une balance donne des livres anglaises, le programme attend des kilogrammes. Quel patron ?
+2. Une enveloppe garde la même interface et vérifie un mot de passe avant de transmettre. Quel patron ?
+3. Un dossier contient un fichier de 5 Mo (mégaoctets) et un dossier de deux fichiers de 2 Mo. Quelle est sa taille ?
+4. Un éditeur a 5 formes et 4 couleurs. Combien de classes sans pont, puis avec un pont ?
+5. Un développeur modifie le prix dans une fiche partagée par 100 lignes.
+   - **Question a.** Combien de lignes changent ?
+   - **Question b.** Comment l'empêcher ?
 
-- La façade donne une seule porte à plusieurs objets ; elle orchestre, elle ne décide pas.
+**Solution**
 
-- Le composite traite feuilles et groupes de la même façon :
+1. **Un adaptateur.** À revoir : [Traduire vers le port du domaine](#regle-1-traduire-vers-le-port-du-domaine).
+2. **Une procuration.** Elle contrôle l'accès. À revoir : [Envelopper sans changer l'interface](#regle-2-envelopper-sans-changer-l-interface).
+3. **Neuf mégaoctets, car $5 + 2 + 2 = 9$.** À revoir : [Une feuille ou un groupe](#regle-4-traiter-pareil-une-feuille-et-un-groupe).
+4. **Vingt, puis neuf.** À revoir : [Séparer deux axes](#regle-5-separer-deux-axes-qui-varient).
+5. **La fiche est commune.** À revoir : [Partager l'état commun](#regle-6-partager-l-etat-commun-et-le-figer).
+   - **Réponse a.** Les 100 lignes.
+   - **Réponse b.** Figer la fiche, avec `@dataclass(frozen=True)`.
 
-  - $\boldsymbol{D(G) = \sum D(e_i)}$, ici $\boldsymbol{90 + 150 + 120 = 360}$ min
+## L'essentiel
 
-- Le pont remplace $m \times n$ sous-classes par $m + n$ classes ; le poids-mouche partage un état commun, obligatoirement immuable.
+- Un patron structurel assemble des objets autour d'une interface commune.
+- L'adaptateur change l'interface. Le décorateur la garde et ajoute un service. La procuration la garde et contrôle l'accès.
+- La façade offre une porte pour plusieurs objets ; elle ne décide rien.
+- Composite : une feuille et un groupe répondent à la même question. La durée d'un groupe est la somme de ses feuilles :
+  - $\boldsymbol{D(G) = \sum D(e_i)}$
+- Pont : deux axes séparés s'additionnent au lieu de se multiplier :
+  - $\boldsymbol{m + n \leq m\,n}$ dès que $m \geq 2$ et $n \geq 2$
+- Poids-mouche : on partage ce qui est commun, à condition de le figer.
+- Image mentale : des emballages. L'un change la prise, l'autre ajoute une sonnette, le troisième garde la porte.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Patron | Section |
 |---|---|---|
-| Brancher un logiciel au format étranger | adaptateur | Règle 1, exercice 1 |
-| Ajouter un journal sans toucher au magasin | décorateur | Règle 2 |
-| Éviter des appels lents répétés | procuration de cache | Règle 2 |
+| Brancher un logiciel au format étranger | adaptateur | Règle 1, exercice 2 |
+| Ajouter un journal sans toucher au magasin | décorateur | Règle 2, exercice 3 |
+| Éviter des appels lents répétés | procuration de cache | Règle 2, exercice 6 |
 | Clore un bon en un seul appel | façade | Règle 3 |
-| Calculer la durée d'une gamme en sous-tâches | composite | Règle 4, exercice 3 |
-| Croiser messages et canaux sans tout multiplier | pont | Règle 5, exercice 2 |
-| Partager le libellé et le prix d'une pièce | poids-mouche | Règle 6 |
-| Distinguer décorateur et procuration | regarder l'intention | Règle 2, piège 3 |
-| Lire « 1,5 » h sans erreur d'arrondi | `Decimal`, puis contrôle d'entier | Piège 2 |
+| Calculer la durée d'une gamme en sous-tâches | composite | Règle 4, exercice 7 |
+| Croiser messages et canaux sans tout multiplier | pont | Règle 5, exercice 4 |
+| Partager le libellé et le prix d'une pièce | poids-mouche | Règle 6, exercice 5 |
+| Distinguer les enveloppes | l'interface change-t-elle ? | Piège n°3 |
+| Lire « 1,5 » h sans erreur d'arrondi | `Decimal`, puis contrôle d'entier | Piège n°2 |
 
 # Ressources et liens
 
-- [Refactoring.Guru : les patrons de conception structurels (en français)](https://refactoring.guru/fr/design-patterns/structural-patterns)
-- [Refactoring.Guru : Adaptateur](https://refactoring.guru/fr/design-patterns/adapter)
-- [Refactoring.Guru : Décorateur](https://refactoring.guru/fr/design-patterns/decorator)
-- [Refactoring.Guru : Procuration](https://refactoring.guru/fr/design-patterns/proxy)
-- [Refactoring.Guru : Composite](https://refactoring.guru/fr/design-patterns/composite)
-- [Refactoring.Guru : Pont](https://refactoring.guru/fr/design-patterns/bridge)
+## Sources du cours
+
+- [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : p. 221 pour la preuve sur un arbre, p. 657 pour le nombre de couples.
 - [Gamma, Helm, Johnson et Vlissides, *Design Patterns* (InformIT, Addison-Wesley)](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610)
+- [PEP 318 : les décorateurs de fonctions et de méthodes](https://peps.python.org/pep-0318/)
+
+## Vidéos et liens
+
+- [Vidéo — Aziz Daaïf : le composite, dossiers et fichiers, pas à pas](https://youtu.be/g3IrmpgWhsk)
+- [Vidéo — Le développeur fou : la façade, une interface simple](https://youtu.be/sr9TppgLF7M)
+- [Refactoring.Guru : les patrons de conception structurels (en français)](https://refactoring.guru/fr/design-patterns/structural-patterns)
+- [Refactoring.Guru : Adaptateur](https://refactoring.guru/fr/design-patterns/adapter) ; [Décorateur](https://refactoring.guru/fr/design-patterns/decorator) ; [Procuration](https://refactoring.guru/fr/design-patterns/proxy) ; [Composite](https://refactoring.guru/fr/design-patterns/composite) ; [Pont](https://refactoring.guru/fr/design-patterns/bridge)
 - [Documentation Python : `typing`, protocoles](https://docs.python.org/fr/3/library/typing.html)
 - [Documentation Python : `decimal`, arithmétique décimale](https://docs.python.org/fr/3/library/decimal.html)
-- [PEP 318 : les décorateurs de fonctions et de méthodes](https://peps.python.org/pep-0318/)
 - [PEP 544 : les protocoles, sous-typage structurel](https://peps.python.org/pep-0544/)
