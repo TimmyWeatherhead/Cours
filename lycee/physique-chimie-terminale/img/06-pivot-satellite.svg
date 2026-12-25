@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 540" width="660" height="540" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Combien de satellites pour rester en liaison ?</title>
+<rect x="1" y="1" width="658" height="538" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Combien de satellites pour rester en liaison ?</text>
+<rect x="14.0" y="50.0" width="632.0" height="300.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. La partie visible de l&#x27;orbite</text>
+<clipPath id="c"><rect x="16" y="78" width="628" height="270"/></clipPath><g clip-path="url(#c)">
+<circle cx="330" cy="430" r="250" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="330" cy="430" r="265.6961230576048" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M240.0 180.0 L242.9 179.0 L245.8 178.0 L248.7 177.0 L251.6 176.1 L254.6 175.2 L257.5 174.4 L260.5 173.6 L263.4 172.8 L266.4 172.0 L269.4 171.3 L272.3 170.6 L275.3 170.0 L278.3 169.4 L281.3 168.8 L284.3 168.3 L287.4 167.7 L290.4 167.3 L293.4 166.8 L296.4 166.4 L299.5 166.1 L302.5 165.7 L305.6 165.4 L308.6 165.2 L311.7 164.9 L314.7 164.7 L317.8 164.6 L320.8 164.5 L323.9 164.4 L326.9 164.3 L330.0 164.3 L333.1 164.3 L336.1 164.4 L339.2 164.5 L342.2 164.6 L345.3 164.7 L348.3 164.9 L351.4 165.2 L354.4 165.4 L357.5 165.7 L360.5 166.1 L363.6 166.4 L366.6 166.8 L369.6 167.3 L372.6 167.7 L375.7 168.3 L378.7 168.8 L381.7 169.4 L384.7 170.0 L387.7 170.6 L390.6 171.3 L393.6 172.0 L396.6 172.8 L399.5 173.6 L402.5 174.4 L405.4 175.2 L408.4 176.1 L411.3 177.0 L414.2 178.0 L417.1 179.0 L420.0 180.0" fill="none" stroke="#dc2626" stroke-width="4.5" stroke-linejoin="round" />
+</g>
+<line x1="60.0" y1="180.0" x2="600.0" y2="180.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="330.0" cy="180.0" r="6" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="204.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cellule</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="604.0" y="172.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">horizon</text>
+<circle cx="420.0" cy="180.0" r="8" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="240.0" cy="180.0" r="8" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="330.0" y1="346.0" x2="330.0" y2="212.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="362.4" y1="340.0" x2="417.0" y2="188.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">θ = 0,345 rad</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="136.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">visible pendant 10 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="148.0" font-size="13" fill="#374151" text-anchor="start"></text>
+<rect x="14.0" y="364.0" width="632.0" height="120.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="388.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le bilan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">cos θ = 6 371 / 6 771 ; un passage dure 2 × r × θ / v = 609 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="440.0" font-size="14" fill="#374151" text-anchor="middle">part de l&#x27;orbite visible : θ / π = 11 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="466.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">π / θ = 9,1 : il faut 10 satellites</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="504.0" font-size="14" fill="#374151" text-anchor="middle">Autre choix : un seul satellite géostationnaire, à 35 800 km.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="524.0" font-size="14" fill="#374151" text-anchor="middle">Dessin : les hauteurs respectent l&#x27;échelle.</text>
+</svg>

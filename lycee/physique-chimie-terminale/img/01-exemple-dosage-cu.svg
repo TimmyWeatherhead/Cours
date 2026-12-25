@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Doser le bain de cuivre à 810 nm</title>
+<rect x="1" y="1" width="658" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Doser le bain de cuivre à 810 nm</text>
+<rect x="14.0" y="50.0" width="300.0" height="240.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le spectre d&#x27;absorption</text>
+<line x1="62.0" y1="246.0" x2="236.0" y2="246.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="53.0" y="250.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="62.0" y1="192.4" x2="236.0" y2="192.4" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="53.0" y="196.4" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="62.0" y1="138.8" x2="236.0" y2="138.8" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="53.0" y="142.8" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<line x1="62.0" y1="246.0" x2="258.0" y2="246.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="62.0" y1="246.0" x2="62.0" y2="92.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="264.0" y="251.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">λ (nm)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="72.0" y="100.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">A</text>
+<path d="M62.0 246.0 L63.7 246.0 L65.5 246.0 L67.2 246.0 L69.0 246.0 L70.7 246.0 L72.4 246.0 L74.2 246.0 L75.9 246.0 L77.7 246.0 L79.4 246.0 L81.1 245.9 L82.9 245.9 L84.6 245.9 L86.4 245.9 L88.1 245.9 L89.8 245.8 L91.6 245.8 L93.3 245.8 L95.1 245.7 L96.8 245.6 L98.5 245.6 L100.3 245.5 L102.0 245.3 L103.8 245.2 L105.5 245.0 L107.2 244.8 L109.0 244.6 L110.7 244.3 L112.5 244.0 L114.2 243.6 L115.9 243.2 L117.7 242.7 L119.4 242.2 L121.2 241.5 L122.9 240.8 L124.6 239.9 L126.4 239.0 L128.1 237.9 L129.9 236.7 L131.6 235.4 L133.3 233.9 L135.1 232.2 L136.8 230.4 L138.6 228.4 L140.3 226.2 L142.0 223.8 L143.8 221.3 L145.5 218.5 L147.3 215.5 L149.0 212.3 L150.7 209.0 L152.5 205.4 L154.2 201.6 L156.0 197.7 L157.7 193.6 L159.4 189.3 L161.2 184.9 L162.9 180.4 L164.7 175.9 L166.4 171.3 L168.1 166.6 L169.9 162.0 L171.6 157.4 L173.4 152.9 L175.1 148.5 L176.8 144.2 L178.6 140.2 L180.3 136.4 L182.1 132.8 L183.8 129.6 L185.5 126.6 L187.3 124.1 L189.0 121.9 L190.8 120.1 L192.5 118.8 L194.2 117.9 L196.0 117.4 L197.7 117.4 L199.5 117.9 L201.2 118.8 L202.9 120.1 L204.7 121.9 L206.4 124.1 L208.2 126.6 L209.9 129.6 L211.6 132.8 L213.4 136.4 L215.1 140.2 L216.9 144.2 L218.6 148.5 L220.3 152.9 L222.1 157.4 L223.8 162.0 L225.6 166.6 L227.3 171.3 L229.0 175.9 L230.8 180.4 L232.5 184.9 L234.3 189.3 L236.0 193.6" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" />
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="264.0" font-size="13" fill="#374151" text-anchor="middle">500</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="149.0" y="264.0" font-size="13" fill="#374151" text-anchor="middle">700</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="236.0" y="264.0" font-size="13" fill="#374151" text-anchor="middle">900</text>
+<circle cx="196.8" cy="117.4" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="184.8" y="119.4" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">A = 0,480</text>
+<line x1="196.8" y1="117.4" x2="196.8" y2="246.0" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.8" y="236.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">810 nm</text>
+<rect x="326.0" y="50.0" width="320.0" height="240.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="486.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. La droite d&#x27;étalonnage</text>
+<line x1="380.0" y1="246.0" x2="548.0" y2="246.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="371.0" y="250.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="380.0" y1="201.3" x2="548.0" y2="201.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="371.0" y="205.3" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="380.0" y1="156.7" x2="548.0" y2="156.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="371.0" y="160.7" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<line x1="380.0" y1="112.0" x2="548.0" y2="112.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="371.0" y="116.0" font-size="12" fill="#374151" text-anchor="end">0,6</text>
+<line x1="380.0" y1="246.0" x2="380.0" y2="251.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="266.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="447.2" y1="246.0" x2="447.2" y2="251.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="447.2" y="266.0" font-size="12" fill="#374151" text-anchor="middle">0,02</text>
+<line x1="514.4" y1="246.0" x2="514.4" y2="251.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="514.4" y="266.0" font-size="12" fill="#374151" text-anchor="middle">0,04</text>
+<line x1="380.0" y1="246.0" x2="570.0" y2="246.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="380.0" y1="246.0" x2="380.0" y2="92.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="576.0" y="251.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">c (mol/L)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="100.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">A</text>
+<line x1="380.0" y1="246.0" x2="548.0" y2="112.0" stroke="#059669" stroke-width="2.6"/>
+<line x1="514.4" y1="246.0" x2="514.4" y2="138.8" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="380.0" y1="138.8" x2="514.4" y2="138.8" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="514.4" cy="138.8" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="506.4" y="128.8" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">(0,0400 ; 0,480)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="324.0" font-size="14" fill="#374151" text-anchor="middle">c = 0,480 / 12,0 = 0,0400 mol/L dans la cuve</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">Bain dilué 10 fois : C = 10 × 0,0400 = 0,400 mol/L</text>
+</svg>

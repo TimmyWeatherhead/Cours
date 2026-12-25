@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Synthèse de l&#x27;éthanoate d&#x27;éthyle</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Synthèse de l&#x27;éthanoate d&#x27;éthyle</text>
+<rect x="14.0" y="54.0" width="310.0" height="270.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le bilan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="106.0" font-size="14" fill="#374151" text-anchor="middle">CH₃COOH + C₂H₅OH</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="134.0" font-size="14" fill="#374151" text-anchor="middle">⇌ CH₃COOC₂H₅ + H₂O</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="162.0" font-size="14" fill="#374151" text-anchor="middle">acide : 0,50 mol</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="190.0" font-size="14" fill="#374151" text-anchor="middle">éthanol : 0,50 mol</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="218.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">ester : 0,50 mol au maximum</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="246.0" font-size="14" fill="#374151" text-anchor="middle">m max = 0,50 × 88,10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="274.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">m max = 44,05 g</text>
+<rect x="338.0" y="54.0" width="308.0" height="270.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les masses comparées</text>
+<line x1="370.0" y1="290.0" x2="626.0" y2="290.0" stroke="#1f2937" stroke-width="1.6"/>
+<rect x="400.0" y="114.0" width="80.0" height="176.0" rx="3" fill="#cbd5e1" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="106.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">44,05 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="310.0" font-size="14" fill="#374151" text-anchor="middle">maximum</text>
+<rect x="520.0" y="184.5" width="80.0" height="105.5" rx="3" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="176.5" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">26,4 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="310.0" font-size="14" fill="#374151" text-anchor="middle">obtenu</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">rendement = 26,4 / 44,05 = 59,9 %, soit environ 60 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">économie d&#x27;atomes = 88,10 / (60,05 + 46,07) = 83,0 %</text>
+</svg>

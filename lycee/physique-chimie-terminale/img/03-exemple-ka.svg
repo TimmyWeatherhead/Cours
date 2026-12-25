@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L&#x27;acide éthanoïque réagit très peu avec l&#x27;eau</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;acide éthanoïque réagit très peu avec l&#x27;eau</text>
+<rect x="14.0" y="50.0" width="632.0" height="220.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Tableau d&#x27;avancement (en mol/L)</text>
+<line x1="30.0" y1="128.0" x2="630.0" y2="128.0" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">CH₃COOH</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">CH₃COO⁻</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">H₃O⁺</text>
+<line x1="30.0" y1="172.0" x2="630.0" y2="172.0" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="160.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">au début</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="160.0" font-size="15" fill="#2563eb" text-anchor="middle">0,10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="160.0" font-size="15" fill="#2563eb" text-anchor="middle">0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="160.0" font-size="15" fill="#2563eb" text-anchor="middle">≈ 0</text>
+<line x1="30.0" y1="216.0" x2="630.0" y2="216.0" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="204.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">à la fin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="204.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">0,0987</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="204.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">0,00126</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="204.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">0,00126</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="250.0" font-size="14" fill="#374151" text-anchor="middle">Kₐ = 0,00126² / 0,0987 = 1,6 × 10⁻⁵, soit pKₐ = 4,8</text>
+<rect x="14.0" y="284.0" width="632.0" height="100.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="308.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. L&#x27;échelle de pH</text>
+<line x1="60.0" y1="346.0" x2="600.0" y2="346.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="60.0" y1="341.0" x2="60.0" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="370.0" font-size="13" fill="#374151" text-anchor="middle">0</text>
+<line x1="137.1" y1="341.0" x2="137.1" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="137.1" y="370.0" font-size="13" fill="#374151" text-anchor="middle">2</text>
+<line x1="214.3" y1="341.0" x2="214.3" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="214.3" y="370.0" font-size="13" fill="#374151" text-anchor="middle">4</text>
+<line x1="291.4" y1="341.0" x2="291.4" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="291.4" y="370.0" font-size="13" fill="#374151" text-anchor="middle">6</text>
+<line x1="368.6" y1="341.0" x2="368.6" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="368.6" y="370.0" font-size="13" fill="#374151" text-anchor="middle">8</text>
+<line x1="445.7" y1="341.0" x2="445.7" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.7" y="370.0" font-size="13" fill="#374151" text-anchor="middle">10</text>
+<line x1="522.9" y1="341.0" x2="522.9" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="522.9" y="370.0" font-size="13" fill="#374151" text-anchor="middle">12</text>
+<line x1="600.0" y1="341.0" x2="600.0" y2="351.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="370.0" font-size="13" fill="#374151" text-anchor="middle">14</text>
+<circle cx="171.9" cy="346.0" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="183.9" y="332.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">pH = 2,9</text>
+<circle cx="245.1" cy="346.0" r="6" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="259.1" y="332.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">pKₐ = 4,8</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">taux d&#x27;avancement final = 0,00126 / 0,10 = 1,3 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">L&#x27;acide éthanoïque est un acide faible.</text>
+</svg>

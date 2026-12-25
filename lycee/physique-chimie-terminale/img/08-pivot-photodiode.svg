@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" width="660" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La barrière lumineuse compte les caisses</title>
+<rect x="1" y="1" width="658" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La barrière lumineuse compte les caisses</text>
+<rect x="14.0" y="50.0" width="632.0" height="180.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le montage</text>
+<rect x="50.0" y="104.0" width="100.0" height="56.0" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="128.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">LED</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="148.0" font-size="14" fill="#1f2937" text-anchor="middle">880 nm</text>
+<rect x="510.0" y="104.0" width="110.0" height="56.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="138.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">photodiode</text>
+<line x1="152.0" y1="132.0" x2="286.0" y2="132.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#mdc2626)"/>
+<rect x="292.0" y="96.0" width="74.0" height="70.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="329.0" y="136.0" font-size="13" fill="#1f2937" text-anchor="middle">caisse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="430.0" y="136.0" font-size="14" fill="#374151" text-anchor="middle">faisceau coupé</text>
+<rect x="190.0" y="170.0" width="290.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="208.1" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="244.4" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="280.6" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="316.9" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="353.1" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="389.4" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="425.6" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="461.9" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="216.0" font-size="14" fill="#374151" text-anchor="middle">convoyeur</text>
+<rect x="14.0" y="244.0" width="308.0" height="170.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="268.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Un photon suffit-il ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="296.0" font-size="14" fill="#374151" text-anchor="middle">E = h × c / λ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="324.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">E = 1,41 eV</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="352.0" font-size="14" fill="#374151" text-anchor="middle">il faut au moins 1,0 eV</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="380.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">oui : un électron est libéré</text>
+<rect x="338.0" y="244.0" width="308.0" height="170.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="268.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Combien de photons ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="296.0" font-size="14" fill="#374151" text-anchor="middle">puissance : 0,10 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="324.0" font-size="14" fill="#374151" text-anchor="middle">0,10 / (2,26 × 10⁻¹⁹)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="352.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">4,4 × 10¹⁷ par seconde</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="380.0" font-size="14" fill="#374151" text-anchor="middle">énergie en excès : 0,41 eV</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="434.0" font-size="14" fill="#374151" text-anchor="middle">Faisceau reçu : courant. Faisceau coupé : pas de courant.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="454.0" font-size="14" fill="#374151" text-anchor="middle">L&#x27;automate M221 compte une caisse à chaque coupure.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 520" width="660" height="520" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La lumière : un spectre et des photons</title>
+<rect x="1" y="1" width="658" height="518" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La lumière : un spectre et des photons</text>
+<rect x="14.0" y="50.0" width="632.0" height="170.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le spectre électromagnétique</text>
+<rect x="26.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="69.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">radio</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="69.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">&gt; 1 m</text>
+<rect x="113.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="156.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">micro-ondes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="156.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">1 mm à 1 m</text>
+<rect x="200.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#fecaca" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="243.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">infrarouge</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="243.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">0,8 µm à 1 mm</text>
+<rect x="287.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#fef08a" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">visible</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">400 à 800 nm</text>
+<rect x="374.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#ddd6fe" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="417.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">ultraviolet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="417.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">10 à 400 nm</text>
+<rect x="461.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#fbcfe8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="504.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">rayons X</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="504.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">0,01 à 10 nm</text>
+<rect x="548.0" y="98.0" width="87.0" height="42.0" rx="0" fill="#fca5a5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="591.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">gamma</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="591.0" y="158.0" font-size="12" fill="#374151" text-anchor="middle">&lt; 0,01 nm</text>
+<line x1="30.0" y1="184.0" x2="626.0" y2="184.0" stroke="#dc2626" stroke-width="2.4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="206.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">fréquence et énergie de plus en plus grandes</text>
+<rect x="14.0" y="234.0" width="308.0" height="220.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="258.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le photon</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="290.0" font-size="14" fill="#374151" text-anchor="middle">un paquet d&#x27;énergie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E = h × ν = h × c / λ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">h = 6,626 × 10⁻³⁴ J·s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="386.0" font-size="14" fill="#374151" text-anchor="middle">lumière verte (500 nm) :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="418.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">3,97 × 10⁻¹⁹ J = 2,48 eV</text>
+<rect x="338.0" y="234.0" width="308.0" height="220.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="258.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Les niveaux d&#x27;un atome</text>
+<line x1="380.0" y1="280.0" x2="540.0" y2="280.0" stroke="#7c3aed" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="285.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">E₃</text>
+<line x1="380.0" y1="350.0" x2="540.0" y2="350.0" stroke="#7c3aed" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="355.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">E₂</text>
+<line x1="380.0" y1="420.0" x2="540.0" y2="420.0" stroke="#7c3aed" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="425.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">E₁</text>
+<line x1="440.0" y1="284.0" x2="440.0" y2="344.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#mdc2626)"/>
+<path d="M452 316 q8 -12 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="576.0" y="320.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">photon</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="484.0" font-size="14" fill="#374151" text-anchor="middle">photon émis : h × ν = E₃ − E₂</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="504.0" font-size="14" fill="#374151" text-anchor="middle">Les niveaux sont fixes : l&#x27;atome n&#x27;émet que certaines raies.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" width="660" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Fabriquer le solvant de nettoyage des ventouses</title>
+<rect x="1" y="1" width="658" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Fabriquer le solvant de nettoyage des ventouses</text>
+<rect x="14.0" y="50.0" width="300.0" height="350.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le montage à reflux</text>
+<rect x="130.0" y="86.0" width="44.0" height="116.0" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<rect x="143.0" y="86.0" width="18.0" height="116.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="204.0" y1="186.0" x2="176.0" y2="186.0" stroke="#2563eb" stroke-width="2" marker-end="url(#m2563eb)"/>
+<line x1="176.0" y1="102.0" x2="204.0" y2="102.0" stroke="#2563eb" stroke-width="2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="190.0" font-size="13" fill="#374151" text-anchor="start">eau froide</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="106.0" font-size="13" fill="#374151" text-anchor="start">sortie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="42.0" y="140.0" font-size="14" fill="#374151" text-anchor="start">réfrigérant</text>
+<path d="M143.0 202.0 L143.0 226.0" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" />
+<path d="M161.0 202.0 L161.0 226.0" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" />
+<circle cx="152" cy="268" r="44" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<path d="M108 268 A44 44 0 0 0 196 268 Z" fill="#fed7aa"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="262.0" font-size="13" fill="#1f2937" text-anchor="middle">mélange</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="middle">+ acide</text>
+<rect x="92.0" y="318.0" width="120.0" height="22.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="334.0" font-size="13" fill="#1f2937" text-anchor="middle">chauffage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="366.0" font-size="14" fill="#374151" text-anchor="middle">0,80 mol d&#x27;acide éthanoïque</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="386.0" font-size="14" fill="#374151" text-anchor="middle">1,0 mol d&#x27;éthanol</text>
+<rect x="328.0" y="50.0" width="318.0" height="350.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le bilan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="102.0" font-size="14" fill="#374151" text-anchor="middle">limitant : l&#x27;acide, 0,80 mol</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="130.0" font-size="14" fill="#374151" text-anchor="middle">m max = 0,80 × 88,10 = 70,48 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="158.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">m obtenue = 56,4 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="186.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">rendement = 80,0 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="214.0" font-size="14" fill="#374151" text-anchor="middle">économie d&#x27;atomes : 83,0 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="242.0" font-size="14" fill="#374151" text-anchor="middle">déchets : 14,1 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="270.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">E = 14,1 / 56,4 = 0,25</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="298.0" font-size="14" fill="#374151" text-anchor="middle">exigé : rendement ≥ 75 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="326.0" font-size="14" fill="#374151" text-anchor="middle">et E ≤ 0,30</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="487.0" y="354.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">synthèse conforme</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="434.0" font-size="14" fill="#374151" text-anchor="middle">L&#x27;eau est éliminée pendant la réaction :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="454.0" font-size="14" fill="#374151" text-anchor="middle">sans cela, le rendement plafonnerait vers 73 %.</text>
+</svg>

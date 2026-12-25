@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le bilan de la cellule sur 8 heures</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le bilan de la cellule sur 8 heures</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="74.0" font-size="14" fill="#374151" text-anchor="start">en mégajoules</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="114.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">convoyeur</text>
+<rect x="134.0" y="88.0" width="64.3" height="40.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.4"/>
+<rect x="198.3" y="88.0" width="21.5" height="40.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="166.1" y="113.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1,04</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="227.7" y="113.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">0,35</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="174.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">robot</text>
+<rect x="134.0" y="148.0" width="214.3" height="40.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.4"/>
+<rect x="348.3" y="148.0" width="142.8" height="40.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="241.1" y="173.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3,46</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="419.7" y="173.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2,30</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="234.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">automate</text>
+<rect x="134.0" y="208.0" width="0.1" height="40.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.4"/>
+<rect x="134.0" y="208.0" width="17.9" height="40.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="159.9" y="233.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">0,29</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="294.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">cellule</text>
+<rect x="134.0" y="268.0" width="278.6" height="40.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.4"/>
+<rect x="412.6" y="268.0" width="182.2" height="40.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="273.3" y="293.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4,49</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="503.6" y="293.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2,94</text>
+<rect x="150.0" y="336.0" width="18.0" height="18.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="176.0" y="350.0" font-size="14" fill="#374151" text-anchor="start">énergie utile</text>
+<rect x="330.0" y="336.0" width="18.0" height="18.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="356.0" y="350.0" font-size="14" fill="#374151" text-anchor="start">pertes en chaleur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">rendement = 4,49 / 7,43 = 60,5 %, au lieu des 70 % exigés</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">Non conforme : 2,94 MJ partent en chaleur chaque jour.</text>
+</svg>

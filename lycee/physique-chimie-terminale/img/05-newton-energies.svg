@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les forces sur la caisse et ses énergies</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les forces sur la caisse et ses énergies</text>
+<rect x="14.0" y="50.0" width="340.0" height="320.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="184.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Les forces (caisse de 12 kg)</text>
+<line x1="40.0" y1="260.0" x2="330.0" y2="260.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="150.0" y="204.0" width="72.0" height="56.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<circle cx="186.0" cy="232.0" r="4" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="186.0" y1="232.0" x2="186.0" y2="336.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="196.0" y="326.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">poids P = 118 N</text>
+<line x1="186.0" y1="232.0" x2="186.0" y2="128.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="196.0" y="120.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">réaction du tapis R</text>
+<line x1="222.0" y1="232.0" x2="300.0" y2="232.0" stroke="#ea580c" stroke-width="3" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="220.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">traction T</text>
+<line x1="150.0" y1="232.0" x2="96.0" y2="232.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="220.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">frottement f</text>
+<rect x="368.0" y="50.0" width="278.0" height="320.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Les énergies</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">mouvement : ½ × m × v²</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="146.0" font-size="14" fill="#374151" text-anchor="middle">½ × 12 × 0,50²</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="182.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">= 1,5 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="218.0" font-size="14" fill="#374151" text-anchor="middle">hauteur : m × g × h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="254.0" font-size="14" fill="#374151" text-anchor="middle">(origine à choisir)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="290.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">mécanique : leur somme</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="326.0" font-size="14" fill="#374151" text-anchor="middle">constante sans frottement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">Deuxième loi de Newton : P + R + T + f = m × a (en vecteurs)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">Ici P et R se compensent : la caisse reste sur le tapis.</text>
+</svg>
