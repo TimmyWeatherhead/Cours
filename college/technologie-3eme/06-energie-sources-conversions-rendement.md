@@ -6,311 +6,471 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, technologie, cycle-4, énergie, kWh, MJ, rendement, pertes, conversion, coût]
 ordre: 6
-resume: L'énergie se mesure en joules (SI) ; on utilise souvent le kWh (1 kWh = 3,6 MJ). Toute conversion a un rendement η = E_utile/E_absorbée ≤ 1 ; les pertes se dissipent en chaleur. On calcule l'énergie d'une journée E = P × t et son coût. Fil rouge : la cellule de palettisation, 1,5 kW pendant 8 h.
+resume: Une box Internet allumée toute l'année, une douche trop longue, un moteur qui tourne à vide. Combien cela coûte-t-il, et que peut-on y changer ? Ce cours apprend à compter l'énergie en kilowattheures, à suivre ce qui se perd, à comparer des sources, et à trouver l'économie la plus efficace.
 ---
 
-> **Fil rouge 1 (linéarité & proportionnalité) et 2 (grandeurs SI)** · **Vient de** : [la chaîne d'énergie](02-chaine-energie.md) · **Sert à** : [objets communicants et IoT](08-objets-communicants-iot.md) (consommation des objets connectés) · [projet technique](10-projet-technique-cdcf-maquettage.md) (bilan énergétique du CdCF)
+> **Fil rouge 1 (proportionnalité) et 2 (grandeurs et mesures)** · **Vient de** : [la chaîne d'énergie](02-chaine-energie.md) · **Sert à** : [objets communicants](08-objets-communicants-iot.md), [projet technique](10-projet-technique-cdcf-maquettage.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · formes et conversions d'énergie, efficacité énergétique, choix d'une source d'énergie
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer une énergie en kilowattheures, et la convertir (exercices 1 et 2) ;
+- calculer un coût, même pour un petit appareil toujours allumé (exercices 3 et 4) ;
+- comparer des sources d'énergie (exercice 5) ;
+- vérifier qu'un panneau solaire suffit (exercice 6) ;
+- choisir entre un meilleur moteur et un meilleur réglage (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## L'énergie se mesure, se convertit, se perd
+## Le robinet et le seau
 
-L'**énergie** est ce qui permet de faire fonctionner la cellule : l'électricité du réseau est convertie en mouvement par le moteur, en dépression par le compresseur. Une partie se perd toujours en chaleur : c'est la **conservation de l'énergie** :
+Un robinet coule plus ou moins fort : c'est la **puissance**, en watts. L'eau s'accumule dans un seau : c'est l'**énergie**, en wattheures. Un petit filet d'eau qui coule toute la nuit remplit plus de seaux qu'un gros jet de dix secondes.
 
-$$E_{absorbée} = E_{utile} + E_{pertes}$$
+De même, une petite box allumée toute l'année peut utiliser plus d'énergie qu'un four puissant allumé une heure par semaine.
 
-Le **rendement** mesure la part utile :
+![Un filet d'eau pendant longtemps remplit un grand seau ; un gros jet pendant un instant remplit un petit seau](img/source-seaux.svg)
 
-$$\eta = \frac{E_{utile}}{E_{absorbée}} \leq 1$$
+**Sur le schéma.**
+
+- **Largeur du jet.** La puissance.
+- **Niveau du seau.** L'énergie.
+- **Interprétation.** Pour connaître l'énergie, il faut deux informations : la puissance **et** la durée.
 
 ::: facile
-L'énergie se mesure en **joules (J)** dans le SI (Système international).
-On utilise souvent le **kWh** : 1 kWh = 3,6 MJ (mégajoules).
-Une conversion perd toujours un peu d'énergie.
-Le **rendement** η = utile / absorbé est ≤ 1.
+La puissance : le robinet coule fort, ou non.
+L'énergie : l'eau dans le seau.
+Il faut aussi regarder la durée.
 :::
 
-## Sources d'énergie
+## D'où vient l'énergie ?
 
-La cellule est alimentée par le **réseau électrique** (mix de sources : nucléaire, renouvelables, fossiles selon les pays) et par un **compresseur** (électricité → air comprimé). Les sources se classent en **renouvelables** (soleil, vent, eau) et **non renouvelables** (charbon, pétrole, gaz, nucléaire). Le choix d'une source se fait sur le coût, le rendement et l'empreinte carbone.
+Une source est **renouvelable** si la nature la reconstitue vite : le soleil, le vent, l'eau des rivières, le bois quand on replante. Elle est **non renouvelable** si elle met des millions d'années à se former, ou ne se reforme pas : le pétrole, le gaz, le charbon, l'uranium.
+
+Ce n'est pas la seule question à se poser :
+
+| Source | Renouvelable ? | Rejette du CO₂ en marchant ? | Disponible quand on veut ? |
+|---|---|---|---|
+| soleil | oui | non | non : la nuit, rien |
+| vent | oui | non | non : il faut du vent |
+| eau d'un barrage | oui | non | oui, s'il a plu |
+| uranium | non | non | oui |
+| gaz | non | oui | oui |
+| charbon | non | oui, beaucoup | oui |
 
 ::: facile
-Le réseau électrique alimente la cellule en 230 V.
-Le compresseur fournit l'air comprimé (6 bar).
-Toute conversion a un rendement η ≤ 1.
+Le soleil et le vent reviennent toujours.
+Le pétrole et le gaz s'épuisent.
+Brûler du gaz rejette du CO₂, un gaz qui réchauffe la Terre.
+:::
+
+## Convertir, c'est en perdre un peu
+
+Une centrale, un chargeur, un moteur : à chaque conversion, une partie de l'énergie devient de la chaleur. L'énergie totale ne change pas, mais la part utile diminue. Moins il y a de conversions, moins on perd.
+
+::: facile
+Le chargeur du téléphone est tiède.
+Cette chaleur vient de la prise.
+On la paie, mais elle est perdue.
 :::
 
 # Les formules
 
-| Grandeur | Symbole | Formule | Unité |
-|---|---|---|---|
-| Énergie | $E$ | $E = P \times t$ — proportionnalité [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md) | J (SI), kWh, MJ |
-| Puissance | $P$ | $P = \dfrac{E}{t}$ | W (SI) |
-| Rendement | $\eta$ | $\eta = \dfrac{E_{utile}}{E_{absorbée}}$ | sans unité |
-| Pertes | $E_p$ | $E_p = E_{absorbée} - E_{utile}$ | J, kWh |
-| Rendement d'une chaîne | $\eta_{tot}$ | $\eta_{tot} = \eta_1 \times \eta_2 \times \dots$ | sans unité |
-| Coût | $C$ | $C = E_{kWh} \times \text{prix}_{kWh}$ | EUR |
+## L'énergie
 
-## Le regard du Système international
+Une puissance $P$ pendant une durée $t$ donne l'énergie :
 
-- Le joule (J) est l'unité SI de l'énergie : $1\,J = 1\,W \times 1\,s = 1\,N·m$ (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Le wattheure (Wh) et le kWh sont des unités usuelles hors SI mais omniprésentes : $1\,kWh = 1000\,W \times 3600\,s = 3{,}6 \times 10^6\,J = 3{,}6\,MJ$ (puissances de 10 et préfixes k/M : [chapitre maths 3](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md)). Donc $1\,MJ = 0{,}2778\,kWh$ (valeur approchée).
-- Conversions à faire avant le calcul : $8\,h = 28\,800\,s$ ; $1{,}5\,kW = 1500\,W$.
-- Tableau d'homogénéité :
+$$E = P \times t$$
 
-| Formule | Vérification | Résultat |
+| Si la puissance est en… | et la durée en… | l'énergie est en… |
 |---|---|---|
-| $E = P t$ | W × s = J/s × s | J ✓ |
-| $E_{kWh} = P_{kW} \times t_h$ | kW × h | kWh ✓ |
-| $\eta = E_u/E_a$ | J / J | sans unité ✓ |
-| $C = E_{kWh} \times p$ | kWh × EUR/kWh | EUR ✓ |
+| watts (W) | secondes (s) | joules (J) |
+| watts (W) | heures (h) | wattheures (Wh) |
+| kilowatts (kW) | heures (h) | kilowattheures (kWh) |
+
+**Ce que cela représente.**
+
+- **Données.** Un radiateur de 2 kW allumé 3 heures.
+- **Résultat.** $E = 2 \times 3 = 6$ kWh.
+- **Interprétation.** C'est l'unité de la facture. On se trompe souvent en gardant des watts : 2 000 W font 2 kW.
+
+## Du kilowattheure au joule
+
+$$1 \text{ kWh} = 3\,600\,000 \text{ J} = 3{,}6 \text{ MJ}$$
+
+Un mégajoule (MJ) vaut un million de joules.
+
+::: demonstration Un kilowattheure vaut 3,6 mégajoules
+
+**Données.** Une puissance de 1 kW, soit 1 000 watts, pendant 1 heure. Un watt fournit un joule par seconde.
+
+**On cherche.** Cette énergie en joules.
+
+**Raisonnement.** Démonstration directe : on convertit la durée, puis on multiplie.
+
+**Étape 1, la durée.** Une heure compte 60 minutes de 60 secondes : $60 \times 60 = 3\,600$ s.
+
+**Étape 2, l'énergie.** À raison de 1 000 joules par seconde : $1\,000 \times 3\,600 = 3\,600\,000$ J.
+
+**Étape 3, le préfixe.** Méga veut dire un million : $3\,600\,000 \text{ J} = 3{,}6$ MJ.
+
+**Conclusion.** Un kilowattheure vaut 3,6 MJ. Le joule est une toute petite unité, c'est pourquoi la facture utilise le kilowattheure.
+
+**Source.** [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : le watt est un joule par seconde ; une heure vaut 3 600 secondes.
+
+:::
+
+## Le rendement d'une chaîne
+
+Le rendement est l'énergie utile divisée par l'énergie absorbée. Quand plusieurs étages se suivent, on **multiplie** leurs rendements :
+
+$$\eta = \eta_1 \times \eta_2 \times \eta_3$$
+
+Chaque étage ne reçoit que ce que le précédent lui laisse. Voir [la chaîne d'énergie](02-chaine-energie.md).
+
+## Le coût
+
+Le coût est l'énergie en kWh multipliée par le prix d'un kWh. Dans ce cours, on prend un prix de 0,25 € : c'est un exemple, il change avec le contrat.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Chaîne d'énergie<br/>P, W, η (ch. 2)"] --> B["Bilan énergétique<br/>E = P t, kWh, pertes (ch. 6)"]
-    B --> C["Coût et empreinte<br/>d'un objet connecté (ch. 8)"]
-    B --> D["Bilan énergétique<br/>du CdCF (ch. 10)"]
+    P["Proportionnalité<br/>mathématiques"] --> E["Énergie et sources<br/>ce cours"]
+    C["Chaîne d'énergie<br/>chapitre 2"] --> E
+    E --> O["Objets communicants<br/>chapitre 8"]
+    E --> T["Projet technique<br/>chapitre 10"]
 ```
 
-Le chapitre 2 donnait la puissance instantanée (W) ; ce chapitre la « met à l'échelle du temps » : énergie = puissance × durée. C'est le fil 1 (proportionnalité) appliqué à l'énergie.
+- **Avant.** Le [chapitre 2](02-chaine-energie.md) calculait une puissance, à un instant donné.
+- **Après.** Ici, le temps entre en jeu. Au [chapitre 8](08-objets-communicants-iot.md), un objet sur pile économise chaque milliampère. Au [chapitre 10](10-projet-technique-cdcf-maquettage.md), le coût devient un critère du projet.
 
 # Exemple travaillé
 
-**Bilan énergétique d'une journée de la cellule.** La cellule absorbe $P = 1{,}5\,kW$ en fonctionnement, $8\,h$ par jour. La chaîne a trois étages de rendement : moteur $\eta_1 = 0{,}75$, transmission $\eta_2 = 0{,}90$, préhension $\eta_3 = 0{,}95$. Le kWh coûte $0{,}25\,EUR$. Calculer l'énergie absorbée en kWh, MJ et J, le rendement global, l'énergie utile, les pertes, et le coût journalier et annuel (220 jours).
+**La situation.** Une machine absorbe 1,5 kW, 8 heures par jour. L'énergie traverse trois étages : le moteur (rendement 0,75), la transmission (0,9) et la pince (0,95). L'usine travaille 220 jours par an, et paie 0,25 € le kWh.
 
-**Étape 1, énergie absorbée en kWh.** $E = P \times t$ avec $P$ en kW et $t$ en h :
+**Étape 1, l'énergie d'une journée.** $E = 1{,}5 \times 8 = 12$ kWh.
 
-$$E_{abs} = 1{,}5 \times 8 = 12\,kWh$$
+**Étape 2, le rendement total.**
 
-**Étape 2, conversions.** Chemin kWh → MJ : $E = 12 \times 3{,}6 = 43{,}2\,MJ$. Chemin SI direct : $P = 1500\,W$, $t = 8 \times 3600 = 28\,800\,s$, donc
+$$\eta = 0{,}75 \times 0{,}9 \times 0{,}95 \approx 0{,}641$$
 
-$$E = 1500 \times 28\,800 = 43\,200\,000\,J = 43{,}2\,MJ \;✓$$
+**Étape 3, la part utile.** $12 \times 0{,}641 \approx 7{,}7$ kWh. Le reste, 4,3 kWh, chauffe l'atelier.
 
-**Étape 3, rendement global.** Les étages sont en cascade, leurs rendements se multiplient :
+![Douze kilowattheures entrent ; il en reste 9 après le moteur, 8,1 après la transmission et 7,7 après la pince](img/source-cascade.svg)
 
-$$\eta = 0{,}75 \times 0{,}90 \times 0{,}95 = 0{,}64125 \approx 0{,}641 \text{ (valeur approchée, soit } 64{,}1\,\%)$$
+**Sur le graphique.**
 
-![Rendement d'une chaîne en cascade : 0,75 x 0,90 x 0,95 = 0,641, soit 64,1 %](img/06-rendements-chaine.svg)
+- **Barres vertes.** L'énergie qui reste.
+- **Parties rouges.** Ce que chaque étage perd.
+- **Interprétation.** Le moteur perd 3 kWh, la pince 0,4. Améliorer la pince ne servirait presque à rien.
 
-**Étape 4, utile et pertes.**
+**Étape 4, le coût.** $12 \times 0{,}25 = 3$ € par jour, et $3 \times 220 = 660$ € par an.
 
-$$E_{utile} = 12 \times 0{,}64125 = 7{,}695\,kWh \approx 7{,}7\,kWh\ \text{(valeur approchée)}$$
-
-$$E_{pertes} = 12 - 7{,}695 = 4{,}305\,kWh \approx 4{,}3\,kWh\ \text{(valeur approchée)}$$
-
-Contrôle : $7{,}695 + 4{,}305 = 12$ ✓ (conservation de l'énergie).
+**Étape 5, conclure.** On paie les 12 kWh, y compris ceux qui chauffent l'atelier. Les pertes coûtent environ $4{,}3 \times 0{,}25 \times 220 \approx 237$ € par an.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-P_kW, t_h = 1.5, 8.0
-E_kWh = P_kW * t_h
-E_MJ = E_kWh * 3.6
-E_J = P_kW * 1000 * t_h * 3600
-eta = 0.75 * 0.90 * 0.95
-print("E abs =", fr(P_kW, 1), "kW x", fr(t_h, 0), "h =", fr(E_kWh, 1), "kWh =", fr(E_MJ, 1), "MJ =", format(int(E_J), ",d").replace(",", " "), "J")
-print("eta = 0,75 x 0,90 x 0,95 =", fr(eta, 3), "; E utile =", fr(E_kWh * eta, 3), "kWh ; pertes =", fr(E_kWh * (1 - eta), 3), "kWh")
-print("cout =", fr(E_kWh * 0.25, 2), "EUR/jour ; an =", fr(E_kWh * 0.25 * 220, 0), "EUR")
+energy = 1.5 * 8
+print(f"entrée : {energy:.1f} kWh".replace(".", ","))
+for name, efficiency in (("moteur", 0.75), ("transmission", 0.9),
+                         ("pince", 0.95)):
+    energy = energy * efficiency
+    print(f"après {name} : {energy:.1f} kWh".replace(".", ","))
+print("coût par an :", round(1.5 * 8 * 0.25 * 220), "€")
 ```
-
-![Bilan d'une journée : 12 kWh absorbés (43,2 MJ) se répartissent en 4,3 kWh de pertes et 7,7 kWh utiles (rendement global 0,641 ; contrôle 12 = 7,695 + 4,305)](img/06-bilan-energie.svg)
-
-![Conversions : 12 kWh = 43,2 MJ = 43 200 000 J (1 kWh = 3,6 MJ = 3 600 000 J)](img/06-conversions-kwh-mj-j.svg)
-
-**Sur le graphe.**
-
-- **Flèche haute.** Les pertes (chaleur du moteur, des frottements) : $4{,}3\,kWh$, soit environ $36\,\%$ de l'absorbé (pourcentage d'un tout : [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md)).
-- **Flèche basse.** L'utile : $7{,}7\,kWh$ de mouvement des cartons.
-- **Interprétation.** Le rendement global $0{,}641$ est le produit des trois étages.
-
-**Étape 5, coût.** $C = 12 \times 0{,}25 = 3{,}00\,EUR/jour$, soit $3{,}00 \times 220 = 660\,EUR/an$. C'est un critère du CdCF (chapitre 10).
 
 # Pièges classiques
 
-> **Piège 1 — Multiplier des kW par des secondes.** $E = P \times t$ exige des unités cohérentes : kW avec h donne des kWh ; W avec s donne des J. $1{,}5\,kW \times 28\,800\,s = 43\,200\,kJ = 43{,}2\,MJ = 12\,kWh$ : kW × s donne des kJ, pas des J (d'où le facteur 1000 avec les joules). **Détection** : convertir d'abord ($1{,}5\,kW = 1500\,W$).
+> **Piège classique** : confondre puissance et énergie.
+>
+> **Copie fautive.** « Le four consomme 2 kW par heure. »
+>
+> **Diagnostic.** 2 kW est déjà un débit. « Par heure » n'a pas sa place ici.
+>
+> **Correction.** Le four a une puissance de 2 kW. En une heure, il utilise 2 **kWh**.
 
-> **Piège 2 — Additionner les rendements.** $\eta_{tot} = 0{,}75 + 0{,}90 + 0{,}95$ serait absurde (> 1) : les rendements en cascade se **multiplient**. **Détection** : un rendement total est toujours ≤ chaque rendement.
+> **Piège n°2** : garder des watts avec des heures.
+>
+> **Copie fautive.** « $2\,000 \times 3 = 6\,000$ kWh. »
+>
+> **Diagnostic.** Des watts et des heures donnent des wattheures.
+>
+> **Correction.** 6 000 Wh, soit 6 kWh.
 
-> **Piège 3 — Oublier le facteur 3,6.** 1 kWh n'est pas 1 MJ : c'est 3,6 MJ. **Détection** : 1 kWh = 1000 W × 3600 s.
+> **Piège n°3** : additionner les rendements.
+>
+> **Copie fautive.** « $0{,}75 + 0{,}9 + 0{,}95 = 2{,}6$. »
+>
+> **Diagnostic.** Une machine qui donnerait 2,6 fois ce qu'elle reçoit n'existe pas.
+>
+> **Correction.** On multiplie. Le résultat est plus petit que le plus petit des trois.
 
-> **Piège 4 — Inverser utile et absorbé dans η.** $\eta = E_{utile}/E_{absorbée}$ ; écrire l'inverse donne un nombre > 1, impossible. **Détection** : η ≤ 1 toujours.
+> **Piège n°4** : croire que « renouvelable » veut dire « sans aucun effet ».
+>
+> **Copie fautive.** « Un panneau solaire ne pollue pas du tout. »
+>
+> **Diagnostic.** Il faut l'extraire de matières premières, le fabriquer, le transporter, puis le recycler.
+>
+> **Correction.** Il ne rejette pas de CO₂ **quand il marche**. On compare des vies entières.
 
-> **Piège 5 — Confondre énergie et puissance.** La facture facture des kWh (énergie), pas des kW (puissance). **Détection** : kW = débit, kWh = quantité.
+> **Piège n°5** : négliger les petites puissances.
+>
+> **Copie fautive.** « 10 watts, ce n'est rien. »
+>
+> **Diagnostic.** Une année compte 8 760 heures.
+>
+> **Correction.** $0{,}01 \times 8\,760 = 87{,}6$ kWh, soit environ 22 €.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de lire la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 (×1) — Énergie d'un appareil
+## Exercice 1 — Quelques appareils
 
-Un appareil de $P = 2{,}5\,kW$ fonctionne $t = 4\,h$. Calculer $E$ en kWh puis en MJ.
+**Difficulté : 1/5**
 
-**Solution.** $E = 2{,}5 \times 4 = 10\,kWh = 10 \times 3{,}6 = 36\,MJ$.
+**Énoncé.** Calculez l'énergie en kWh.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-E = 2.5 * 4
-print("E = P x t =", fr(2.5, 1), "kW x 4 h =", fr(E, 1), "kWh =", fr(E * 3.6, 0), "MJ")
-```
+1. Un radiateur de 2,5 kW pendant 4 heures.
+2. Une lampe de 10 W pendant 5 heures.
+3. Un sèche-cheveux de 1 800 W pendant 10 minutes.
 
-::: demonstration
-**Données.** $P$ (kW), $t$ (h).
-**On cherche.** $E$.
-**Raisonnement.** $E = P t$ ; conversion $1\,kWh = 3{,}6\,MJ$.
-**Conclusion.** $E = P t$ (kWh) $= 3{,}6 \, P t$ (MJ). Analyse d'unités : kW × h = kWh ; kWh × 3,6 MJ/kWh = MJ ✓.
-:::
+**Solution**
 
-## Exercice 2 (×2) — Conversions kWh ↔ MJ
+1. $2{,}5 \times 4 = 10$ kWh.
+2. $0{,}01 \times 5 = 0{,}05$ kWh.
+3. 10 minutes font $10 \div 60 = \dfrac{1}{6}$ d'heure. $1{,}8 \div 6 = 0{,}3$ kWh.
 
-Convertir $5\,kWh$ en MJ, et $72\,MJ$ en kWh.
+Le sèche-cheveux utilise en 10 minutes autant que la lampe en 30 heures.
 
-**Solution.** $5 \times 3{,}6 = 18\,MJ$ ; $72 / 3{,}6 = 20\,kWh$.
+## Exercice 2 — Changer d'unité
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("5 kWh =", fr(5 * 3.6, 0), "MJ ; 72 MJ =", fr(72 / 3.6, 0), "kWh")
-```
+**Difficulté : 2/5**
 
-::: demonstration
-**Données.** Une énergie en kWh ou en MJ.
-**On cherche.** L'autre unité.
-**Raisonnement.** $1\,kWh = 3{,}6 \times 10^6\,J = 3{,}6\,MJ$ ; donc $E_{MJ} = 3{,}6 \, E_{kWh}$ et $E_{kWh} = E_{MJ}/3{,}6$.
-**Conclusion.** Facteur 3,6 entre kWh et MJ. Analyse d'unités : 1 kWh = 10³ W × 3600 s = 3,6×10⁶ J = 3,6 MJ ✓ (et 1 MJ = 0,2778 kWh, valeur approchée).
-:::
+**Énoncé.**
 
-## Exercice 3 (×2) — Rendement d'un chargeur
+1. Convertissez 5 kWh en mégajoules.
+2. Convertissez 72 MJ en kilowattheures.
+3. Une barre de céréales apporte 0,5 MJ. Combien de temps ferait-elle briller une lampe de 10 W ?
 
-Un chargeur a un rendement $\eta = 0{,}80$ et fournit $E_{utile} = 8\,kWh$. Calculer l'énergie absorbée et les pertes.
+**Solution**
 
-**Solution.** $E_{abs} = E_{utile}/\eta = 8/0{,}80 = 10\,kWh$ ; pertes $= 10 - 8 = 2\,kWh$.
+1. $5 \times 3{,}6 = 18$ MJ.
+2. $72 \div 3{,}6 = 20$ kWh.
+3. $0{,}5 \text{ MJ} = 500\,000$ J. $500\,000 \div 10 = 50\,000$ secondes, soit presque **14 heures**.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-Eu, eta = 8.0, 0.80
-Ea = Eu / eta
-print("E abs = E utile / eta =", fr(Ea, 1), "kWh ; pertes =", fr(Ea - Eu, 1), "kWh")
-```
+## Exercice 3 — Le chargeur
 
-::: demonstration
-**Données.** $E_u$, $\eta$.
-**On cherche.** $E_a$, $E_p$.
-**Raisonnement.** $\eta = E_u/E_a$ donc $E_a = E_u/\eta$ ; conservation : $E_p = E_a - E_u$.
-**Conclusion.** $E_a = E_u/\eta$, $E_p = E_u(1/\eta - 1)$. Analyse d'unités : kWh/kWh = sans unité ✓.
-:::
+**Difficulté : 2/5**
 
-## Exercice 4 (×3) — Rendement d'une chaîne de trois étages
+**Énoncé.** Un chargeur de voiture électrique a un rendement de 0,8. La batterie reçoit 8 kWh.
 
-Une chaîne a $\eta_1 = 0{,}75$, $\eta_2 = 0{,}90$, $\eta_3 = 0{,}95$ et absorbe $E_a = 12\,kWh$. Calculer le rendement global, l'utile et les pertes.
+1. Combien d'énergie a-t-il pris au réseau ?
+2. Combien en a-t-il perdu ?
+3. Combien coûte cette recharge, à 0,25 € le kWh ?
 
-**Solution.** $\eta_{tot} = 0{,}75 \times 0{,}90 \times 0{,}95 = 0{,}64125 \approx 64{,}1\,\%$ (valeur approchée). $E_u = 12 \times 0{,}64125 = 7{,}695\,kWh$ ; $E_p = 12 - 7{,}695 = 4{,}305\,kWh$.
+**Solution**
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-eta = 0.75 * 0.90 * 0.95
-Ea = 12.0
-print("eta total =", fr(eta, 5), "=", fr(eta * 100, 1), "% ; E utile =", fr(Ea * eta, 3), "kWh ; pertes =", fr(Ea * (1 - eta), 3), "kWh")
-```
+1. $8 \div 0{,}8 = 10$ kWh.
+2. $10 - 8 = 2$ kWh.
+3. $10 \times 0{,}25 = 2{,}50$ €. On paie aussi les pertes.
 
-::: demonstration
-**Données.** $\eta_i$, $E_a$.
-**On cherche.** $\eta_{tot}$, $E_u$, $E_p$.
-**Raisonnement.** En cascade, $E_{u,i} = \eta_i E_{a,i}$ ; le produit télescope : $E_u = (\prod \eta_i) E_a$.
-**Conclusion.** $\eta_{tot} = \prod \eta_i$, $E_u = \eta_{tot} E_a$, $E_p = (1 - \eta_{tot}) E_a$. Analyse d'unités : produit de nombres sans unité ✓.
-:::
+## Exercice 4 — Toujours allumé
 
-## Exercice 5 (×3) — Coût annuel de la cellule
+**Difficulté : 3/5**
 
-La cellule consomme $12\,kWh/jour$, le kWh coûte $0{,}25\,EUR$, l'usine tourne $220$ jours/an. Calculer le coût journalier et annuel.
+**Énoncé.** Une famille possède :
 
-**Solution.** $C_{jour} = 12 \times 0{,}25 = 3{,}00\,EUR$ ; $C_{an} = 3{,}00 \times 220 = 660\,EUR/an$.
+- une box de 10 W, allumée toute l'année (8 760 heures) ;
+- un four de 2 000 W, utilisé 1 heure par semaine (52 heures) ;
+- une console qui reste en veille à 1 W, sauf 500 heures de jeu à 150 W.
+
+1. Calculez l'énergie annuelle de chaque appareil.
+2. Classez-les. Est-ce surprenant ?
+3. On éteint la box de 23 h à 7 h. Combien économise-t-on, à 0,25 € le kWh ?
+
+**Solution**
+
+1. **Box :** $0{,}01 \times 8\,760 = 87{,}6$ kWh. **Four :** $2 \times 52 = 104$ kWh. **Console :** $0{,}15 \times 500 = 75$ kWh en jeu, plus $0{,}001 \times 8\,260 \approx 8{,}3$ kWh en veille, soit 83,3 kWh.
+
+2. Four, box, console. La box, 200 fois moins puissante que le four, utilise presque autant d'énergie : elle ne s'arrête **jamais**.
+
+3. Elle est éteinte 8 heures sur 24, donc un tiers du temps. $87{,}6 \div 3 = 29{,}2$ kWh, soit $29{,}2 \times 0{,}25 = 7{,}30$ € par an.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("cout jour = 12 kWh x 0,25 EUR/kWh =", fr(12 * 0.25, 2), "EUR ; an (220 j) =", fr(12 * 0.25 * 220, 0), "EUR")
+devices = {"box": [(10, 8760)], "four": [(2000, 52)],
+           "console": [(150, 500), (1, 8260)]}
+for name, uses in devices.items():
+    energy = sum(power * hours for power, hours in uses) / 1000
+    text = f"{name} : {energy:.1f} kWh, {energy * 0.25:.2f} €"
+    print(text.replace(".", ","))
 ```
 
-::: demonstration
-**Données.** $E_{kWh}$, prix $p$ (EUR/kWh), $N$ jours.
-**On cherche.** Les coûts.
-**Raisonnement.** $C = E_{kWh} \times p$ par jour, puis × $N$.
-**Conclusion.** $C_{an} = N \, p \, E_{kWh}$. Analyse d'unités : j × EUR/kWh × kWh = EUR ✓.
-:::
+## Exercice 5 — Quelle source choisir ?
 
-## Exercice 6 (×4) — Pivot SI : puissance moyenne du tapis (lien ch. 1 et 2)
+**Difficulté : 3/5**
 
-Le tapis exerce $P_{inst} = 36\,W$ pendant $2{,}0\,s$ pour déplacer un carton de $W = 72\,J$, à la cadence $c = 0{,}1\,carton/s$ (chapitre 1). Calculer la puissance moyenne du tapis par deux chemins : $P_{moy} = W \times c$ et $P_{moy} = P_{inst} \times \dfrac{t_{marche}}{t_{cycle}}$ avec $t_{cycle} = 10\,s$.
+**Énoncé.** Servez-vous du tableau des sources.
 
-**Solution.** Chemin 1 : $P_{moy} = 72 \times 0{,}1 = 7{,}2\,W$. Chemin 2 : $P_{moy} = 36 \times \dfrac{2{,}0}{10{,}0} = 36 \times 0{,}2 = 7{,}2\,W$ ✓. Le tapis ne tourne que 20 % du temps : sa puissance moyenne est bien inférieure à sa puissance instantanée.
+1. Quelles sources rejettent du CO₂ en marchant ?
+2. « L'uranium ne rejette pas de CO₂ dans la centrale, donc il est renouvelable. » Où est l'erreur ?
+3. Une île n'a que des panneaux solaires. Que lui manque-t-il pour éclairer ses rues la nuit ?
+4. Pour un refuge de montagne isolé, proposez une solution et un secours.
+
+**Solution**
+
+1. Le **gaz** et le **charbon**.
+2. Ce sont deux questions différentes. Renouvelable veut dire « qui se reconstitue vite ». L'uranium ne se reconstitue pas, il est **non renouvelable**.
+3. Un moyen de **stocker** l'énergie du jour, comme des batteries, ou une seconde source.
+4. Par exemple, des panneaux solaires avec des batteries, et un petit groupe électrogène en secours. S'il y a un torrent, une petite turbine marche aussi la nuit.
+
+## Exercice 6 — Le portail solaire
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un portail fonctionne avec un petit panneau solaire de 20 W et une batterie. En hiver, le panneau donne en moyenne l'équivalent de 3 heures à pleine puissance par jour. Le portail s'ouvre et se ferme 10 fois par jour. Chaque aller-retour demande 200 W pendant 30 secondes. Le reste du temps, l'électronique prend 5 W.
+
+1. Quelle énergie le panneau fournit-il par jour ?
+2. Quelle énergie les dix mouvements utilisent-ils ?
+3. Quelle énergie l'électronique utilise-t-elle en 24 heures ?
+4. Le panneau suffit-il ? Que faut-il améliorer ?
+5. Avec une électronique de 1,5 W, refaites le bilan. Quelle énergie la batterie doit-elle garder pour 3 jours sans soleil ?
+
+**Solution**
+
+1. $20 \times 3 = 60$ Wh.
+
+2. 30 secondes font $30 \div 3\,600$ heure. Un mouvement : $200 \times 30 \div 3\,600 \approx 1{,}67$ Wh. Dix mouvements : **16,7 Wh**.
+
+3. $5 \times 24 = 120$ Wh.
+
+4. **Non** : il faut 136,7 Wh, et l'on n'en a que 60. Il faut améliorer **l'électronique**, toujours allumée : elle vide la batterie sept fois plus que le moteur.
+
+5. $1{,}5 \times 24 = 36$ Wh, plus 16,7 : **52,7 Wh** par jour. C'est moins que 60, le panneau suffit de peu. Pour 3 jours : $3 \times 52{,}7 \approx 158$ Wh.
+
+![Énergie par jour : 60 wattheures fournis ; 136,7 utilisés au départ, 52,7 avec une électronique plus sobre](img/source-portail.svg)
+
+**Sur le graphique.**
+
+- **Parties bleues.** L'électronique. **Parties oranges.** Le moteur.
+- **Trait vert.** Ce que le panneau fournit.
+- **Interprétation.** Le moteur n'a pas changé. Seule la partie toujours allumée a diminué.
+
+## Exercice 7 — Le meilleur investissement (exercice pivot : conception)
+
+**Difficulté : 5/5**
+
+**Rappel.** Pour trouver ce qui est absorbé, on divise ce qui est utile par le rendement. Voir [la chaîne d'énergie](02-chaine-energie.md).
+
+**Énoncé.** Un tapis demande 1 500 W utiles, 4 000 heures par an. Le kWh coûte 0,20 €. Deux moteurs sont possibles :
+
+| Moteur | Rendement | Prix |
+|---|---|---|
+| A | 0,70 | 180 € |
+| B | 0,85 | 260 € |
+
+De plus, on a remarqué que le tapis tourne à vide 30 % du temps.
+
+1. Pour chaque moteur, calculez l'énergie et le coût d'une année.
+2. En combien de temps le moteur B rembourse-t-il ses 80 € de plus ?
+3. Avec un détecteur à 60 €, le tapis s'arrête quand il est vide. Quel est le coût annuel avec le moteur A ?
+4. On n'a que 80 € à dépenser. Le moteur A est déjà en place : on peut le revendre 180 € pour acheter B, ou acheter le détecteur. Que choisir ?
+5. Et si l'on fait les deux ?
+
+**Solution**
+
+1. **A :** $1{,}5 \div 0{,}7 \times 4\,000 \approx 8\,571$ kWh, soit **1 714 €**. **B :** $1{,}5 \div 0{,}85 \times 4\,000 \approx 7\,059$ kWh, soit **1 412 €**.
+
+2. B économise $1\,714 - 1\,412 = 302$ € par an. $80 \div 302 \approx 0{,}26$ an : **environ 3 mois**.
+
+3. Il tourne 70 % du temps : $1\,714 \times 0{,}7 = 1\,200$ €.
+
+4. Le détecteur économise $1\,714 - 1\,200 = 514$ € par an, le moteur B 302 €. On choisit **le détecteur** : il coûte moins, et rapporte plus.
+
+5. $1\,412 \times 0{,}7 \approx 988$ €. Les deux économies ne s'additionnent pas tout à fait : un tapis à l'arrêt ne profite pas d'un bon moteur.
+
+![Coût annuel : 1 714 euros au départ, 1 412 avec le moteur B, 1 200 avec le détecteur, 988 avec les deux](img/source-couts.svg)
+
+**Sur le graphique.**
+
+- **Barre rouge.** La situation de départ.
+- **Barre bleue la plus courte.** Le détecteur seul.
+- **Interprétation.** Arrêter ce qui ne sert pas rapporte plus que d'améliorer ce qui tourne.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-W, c = 72, 0.1
-print("P moyenne = W x c =", fr(W * c, 1), "W ; chemin 2 : P inst x duree/periode =", fr(36 * 2.0 / 10.0, 1), "W")
+def yearly_cost(efficiency, share=1.0):
+    return 1.5 / efficiency * 4000 * share * 0.20
+
+
+print("moteur A              :", round(yearly_cost(0.70)), "€")
+print("moteur B              :", round(yearly_cost(0.85)), "€")
+print("moteur A et détecteur :", round(yearly_cost(0.70, 0.7)), "€")
+print("moteur B et détecteur :", round(yearly_cost(0.85, 0.7)), "€")
 ```
 
-::: demonstration
-**Données.** $W$ (J par carton), $c$ (carton/s) ; ou $P_{inst}$, $t_{marche}$, $t_{cycle}$.
-**On cherche.** $P_{moy}$.
-**Raisonnement.** $P_{moy} = W c$ (énergie × cadence) ; et $W = P_{inst} t_{marche}$, $c = 1/t_{cycle}$ ; donc $P_{moy} = P_{inst} t_{marche}/t_{cycle}$.
-**Conclusion.** $P_{moy} = W c = P_{inst} \dfrac{t_{marche}}{t_{cycle}}$. Analyse d'unités : J × s⁻¹ = W ; W × s/s = W ✓.
-:::
-
-## Exercice 7 (×5) — Généralisation littérale : le bilan énergétique
-
-Une machine absorbe $E_a$ avec un rendement $\eta$, fonctionne $t$ heures à la puissance $P$. Donner littéralement : $E_a$, $E_u$, $E_p$, et le coût $C$ si le kWh coûte $p$. Application : retrouver l'exemple travaillé ($P = 1{,}5\,kW$, $t = 8\,h$, $\eta = 0{,}64125$, $p = 0{,}25\,EUR/kWh$). Ouvrir vers le chapitre 10 : ce bilan entrera dans le CdCF (critère « coût de fonctionnement ≤ … »).
-
-**Solution.** $E_a = P t$ ; $E_u = \eta P t$ ; $E_p = (1-\eta) P t$ ; $C = p \, P_{kW} \, t$. Application : $E_a = 12\,kWh$, $E_u = 7{,}695\,kWh$, $E_p = 4{,}305\,kWh$, $C = 3{,}00\,EUR/jour$ : on retrouve l'exemple. **Ouverture** : au chapitre 10, on exigera par exemple « coût < 4 EUR/jour » avec sa marge.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-def bilan(P, t, eta):
-    Ea = P * t
-    return Ea, Ea * eta, Ea * (1 - eta)
-print("bilan(1,5 kW, 8 h, 0,641) : abs, utile, pertes =", [fr(x, 3) for x in bilan(1.5, 8, 0.64125)], "kWh")
-```
-
-::: demonstration
-**Données.** $P$, $t$, $\eta$, $p$.
-**On cherche.** Le bilan complet.
-**Raisonnement.** $E_a = P t$ ; $\eta = E_u/E_a$ ; $E_a = E_u + E_p$ ; $C = p E_{kWh}$.
-**Conclusion.** $E_u = \eta P t$, $E_p = (1-\eta) P t$, $C = p P_{kW} t$. Analyse d'unités : W × s = J ; EUR/kWh × kWh = EUR ✓.
-:::
+**La leçon.** L'énergie la moins chère, et la moins polluante, est celle que l'on n'utilise pas.
 
 # Ce qu'il faut retenir
 
-- $E = P \times t$ : J (SI) = W × s ; kWh = kW × h ; **1 kWh = 3,6 MJ = 3 600 000 J**.
-- $\eta = E_{utile}/E_{absorbée} \leq 1$ ; chaîne en cascade : $\eta_{tot} = \prod \eta_i$ ; pertes $= E_a - E_u$.
-- Coût : $C = E_{kWh} \times p_{kWh}$ (EUR).
-- Puissance moyenne : $P_{moy} = W \times c = P_{inst} \times t_{marche}/t_{cycle}$.
-- Toujours des unités cohérentes : kW+h → kWh ; W+s → J.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Un aspirateur de 800 W marche 30 minutes. Quelle énergie utilise-t-il ?
+2. Combien de mégajoules y a-t-il dans 10 kWh ?
+3. Deux étages ont des rendements de 0,5 et 0,8. Quel est le rendement total ?
+4. Citez une source renouvelable qui n'est pas toujours disponible.
+5. Cette question vient du chapitre 2. Quelle fonction assure un interrupteur ?
+
+**Solution**
+
+1. **0,4 kWh**, car $0{,}8 \times 0{,}5 = 0{,}4$. À revoir : [L'énergie](#l-energie).
+2. **36 MJ.** À revoir : [Du kilowattheure au joule](#du-kilowattheure-au-joule).
+3. **0,4**, car $0{,}5 \times 0{,}8 = 0{,}4$. À revoir : [Le rendement d'une chaîne](#le-rendement-d-une-chaine).
+4. **Le soleil** ou **le vent**. À revoir : [D'où vient l'énergie ?](#d-ou-vient-l-energie).
+5. **Distribuer.** À revoir : [la chaîne d'énergie](02-chaine-energie.md).
+
+## L'essentiel
+
+- La puissance est un débit, l'énergie est une quantité :
+  - $\boldsymbol{E = P \times t}$
+- Des kilowatts et des heures donnent des kilowattheures, l'unité de la facture :
+  - $\boldsymbol{1 \text{ kWh} = 3{,}6 \text{ MJ}}$
+- Les rendements d'une chaîne se multiplient.
+- « Renouvelable », « sans CO₂ » et « toujours disponible » sont trois questions différentes.
+- Pour économiser, on arrête d'abord ce qui ne sert pas.
+- Image mentale : le robinet et le seau. Un filet d'eau oublié finit par remplir une baignoire.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Formule | Unité | Section |
-|---|---|---|---|
-| Énergie d'un appareil | $E = P t$ | kWh ou J | Exemple, ex. 1 |
-| Conversion kWh ↔ MJ | × 3,6 ou ÷ 3,6 | — | Ex. 2 |
-| Rendement d'un étage | $\eta = E_u/E_a$ | — | Ex. 3 |
-| Rendement d'une chaîne | $\eta_{tot} = \prod \eta_i$ | — | Exemple, ex. 4 |
-| Coût | $C = E_{kWh} \times p$ | EUR | Ex. 5 |
-| Puissance moyenne | $P_{moy} = W c$ | W | Ex. 6 (pivot SI) |
-| Bilan complet | $E_u = \eta P t$, $E_p = (1-\eta)P t$ | kWh | Ex. 7 |
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Calculer une énergie | kW × heures | Exercice 1 |
+| Passer de kWh à MJ | multiplier par 3,6 | Exercice 2 |
+| Trouver l'énergie absorbée | utile ÷ rendement | Exercice 3 |
+| Calculer un coût | kWh × prix | Exercice 4 |
+| Comparer des sources | renouvelable, CO₂, disponibilité | Exercice 5 |
+| Vérifier une installation solaire | énergie fournie ≥ énergie utilisée | Exercice 6 |
+| Choisir une amélioration | économie par an ÷ prix | Exercice 7 |
 
 # Ressources et liens
 
-- [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [Unités SI : joule, watt (BIPM)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [RTE — mix électrique et kWh (données publiques)](https://www.rte-france.com/)
-- [Cours de technologie — énergie, rendement (recherche YouTube)](https://www.youtube.com/results?search_query=technologie+3eme+%C3%A9nergie+kWh+rendement+pertes)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : énergie, conversions et choix d'une source.
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : joule, watt et heure.
+- [Delphine Chareyron, Hélène Horsin Molinaro et Bernard Multon, *Comment définir le rendement d'un convertisseur d'énergie ?*, École normale supérieure Paris-Saclay, Éduscol, 2021](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/12858/12858-les-chiffres-de-lenergie-comment-definir-le-rendement-dun-convertisseur-denergie-ensps.pdf) : le rendement.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : l'énergie électrique, calculs et unités](https://youtu.be/whcfTtK7SWM)
+- [Vidéo — Paul Olivier : sources d'énergie renouvelables et non renouvelables](https://youtu.be/mv4OjeDs39c)
+- [RTE, données sur l'électricité en France](https://www.rte-france.com/)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
