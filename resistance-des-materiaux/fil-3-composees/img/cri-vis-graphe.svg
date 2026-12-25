@@ -54,5 +54,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693.4" y="113.5" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">Tresca : 16,72 F0</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693.4" y="154.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">von Mises : 15,64 F0</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la précharge maximale au serrage</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">vis M12, M_t proportionnel à F0 (45 N·m à 35 kN) ; trait vertical : F0 = 35 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">vis M12, M<tspan font-size="12" baseline-shift="sub">t</tspan> proportionnel à F0 (45 N·m à 35 kN) ; trait vertical : F0 = 35 kN</text>
 </svg>

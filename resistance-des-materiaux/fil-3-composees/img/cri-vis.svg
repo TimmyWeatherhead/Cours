@@ -28,17 +28,18 @@
 <line x1="310.0" y1="200.0" x2="310.0" y2="159.0" stroke="#dc2626" stroke-width="3"/>
 <polygon points="310.0,150.0 305.0,159.0 315.0,159.0" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="230.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F0 = 35 kN</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="270.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">M_t = 45 N·m dans le filetage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="270.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">M<tspan font-size="12" baseline-shift="sub">t</tspan> = 45 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="288.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">dans le filetage</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">section résistante</text>
 <circle cx="700" cy="220" r="46.6" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
 <line x1="653.4" y1="284.6" x2="746.6" y2="284.6" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="304.6" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">d_s = 10,36 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="324.6" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">S_rés = 84,3 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="304.6" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">d<tspan font-size="12" baseline-shift="sub">s</tspan> = 10,36 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="324.6" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">S<tspan font-size="12" baseline-shift="sub">rés</tspan> = 84,3 mm²</text>
 <line x1="746.6" y1="220.0" x2="746.6" y2="242.0" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
 <line x1="700.0" y1="266.6" x2="678.0" y2="266.6" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
 <line x1="653.4" y1="220.0" x2="653.4" y2="198.0" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
 <line x1="700.0" y1="173.4" x2="722.0" y2="173.4" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="776.6" y="190.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">τ max</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="756.0" y="236.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">τ max</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="224.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">σ</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="start">coupe (schéma) ; section à l&#x27;échelle 9 px par mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="start">coupe schématique</text>
 </svg>

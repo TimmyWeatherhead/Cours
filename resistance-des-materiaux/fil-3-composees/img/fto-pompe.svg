@@ -39,7 +39,7 @@
 <line x1="107.0" y1="100.0" x2="113.0" y2="100.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="104.0" font-size="12" fill="#374151" text-anchor="end">90</text>
 <line x1="110.0" y1="133.7" x2="700.0" y2="133.7" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="697.0" y="126.5" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">R_pe = 78,3 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="697.0" y="126.5" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">pe</tspan> = 78,3 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : on compare σéq, pas σ seule</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">arbre de pompe Ø 30 mm, M_f = 120 N·m, M_t = 150 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">arbre de pompe Ø 30 mm, M<tspan font-size="12" baseline-shift="sub">f</tspan> = 120 N·m, M<tspan font-size="12" baseline-shift="sub">t</tspan> = 150 N·m</text>
 </svg>

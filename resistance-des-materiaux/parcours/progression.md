@@ -45,8 +45,8 @@ Deuxième année de BUT : R3.02 et R4.02 « Dimensionnement des Structures » aj
 |---|---|---|---|
 | [Déformée et flèche d'une poutre](../fil-2-flexion/deformee-fleche.md) | 2 · Flexion | BUT GMP | ressource R3.02 |
 | [Cisaillement en flexion : la formule de Jourawski](../fil-2-flexion/cisaillement-flexion.md) | 2 · Flexion | BUT GMP | ressource R3.02 |
-| [Flexion composée et flexion déviée](../fil-3-composees/flexion-traction-deviee.md) | 3 · Composées | BUT GMP | ressource R4.02 |
-| [Flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) | 3 · Composées | BUT GMP | ressource R4.02 |
+| [Flexion composée et flexion déviée](../fil-3-composees/flexion-traction-deviee.md) | 3 · Composées | BUT GMP | ressource R3.02 |
+| [Flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) | 3 · Composées | BUT GMP | ressource R3.02 |
 | [Treillis plans : calculer les efforts dans les barres](../fil-4-stabilite-energie/treillis-plans.md) | 4 · Stabilité, énergie | BUT GMP | ressource R4.02 |
 
 # BAC+3

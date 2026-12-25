@@ -4,19 +4,33 @@ titre: État de contrainte plan et cercle de Mohr
 niveau: avance
 classe: BAC+3
 tags: [licence, état de contrainte, tenseur des contraintes, contraintes principales, cercle de Mohr, valeurs propres, cisaillement maximal, arbre]
+metiers: [Conception mécanique et calcul]
 ordre: 3
-resume: En un point d'une pièce, la contrainte dépend de la facette que l'on regarde. Le tenseur des contraintes, une matrice symétrique, donne le vecteur contrainte sur toute facette. En état plan, σ et τ varient avec l'angle double 2θ et décrivent un cercle, le cercle de Mohr. Ses bouts sur l'axe sont les contraintes principales, les valeurs propres du tenseur ; son rayon est le cisaillement maximal. Application au point le plus sollicité de l'arbre du treuil.
+resume: En un point d'une pièce, la contrainte change selon la coupe que l'on regarde. Ce cours montre comment trois nombres suffisent pour connaître toutes les coupes d'un état plan. Un simple cercle donne alors la plus grande traction, la plus grande compression et le plus grand glissement. On l'applique à l'arbre d'un treuil, à une soudure et à un arbre d'hélice.
 ---
 
-> **Fil rouge 3 (sollicitations composées et critères)** · **Vient de** : [flexion et torsion des arbres](flexion-torsion-arbres.md), [torsion](../fil-1-bases/torsion.md), [cisaillement](../fil-1-bases/cisaillement.md) · outil maths : [algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) (valeurs propres d'une matrice symétrique) · **Sert à** : [critères de Tresca et de von Mises](criteres-tresca-von-mises.md), élasticité en trois dimensions (fil 6)
+> **Fil rouge 3 (sollicitations composées et critères)** · **Vient de** : [flexion et torsion des arbres](flexion-torsion-arbres.md), [torsion](../fil-1-bases/torsion.md), [cisaillement](../fil-1-bases/cisaillement.md) · outil mathématique : [algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) (valeurs propres d'une matrice symétrique) · **Sert à** : [critères de Tresca et de von Mises](criteres-tresca-von-mises.md), [élasticité en trois dimensions](../fil-6-elements-finis/elasticite-3d.md)
 
-> **Programme officiel** · Licence Mécanique, fiche nationale RNCP38977 (France compétences) · bloc BC06 « Utiliser des concepts théoriques pour résoudre des problèmes d'ingénierie mécanique en industrie ou en bureau d'études » (compétence « Utiliser les notions de champ de force, déplacement, vitesse, déformation et contrainte » : vecteur contrainte, tenseur des contraintes, contraintes principales, cercle de Mohr) ; repère : ressource R5.02 « Dimensionnement des Structures » du programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)
+> **Programme officiel** · Licence Mécanique, fiche nationale RNCP38977 (France compétences) · bloc BC06 « Utiliser des concepts théoriques pour résoudre des problèmes d'ingénierie mécanique en industrie ou en bureau d'études » (compétence « Utiliser les notions de champ de force, déplacement, vitesse, déformation et contrainte » : vecteur contrainte, tenseur des contraintes, contraintes principales, cercle de Mohr) ; repère : ressource R4.02 « Dimensionnement des Structures », point « Caractériser et interpréter un état de contraintes et de déformation 1D, 2D, 3D local et valider la tenue mécanique », du programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022)
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer les contraintes sur une coupe inclinée (exercices 2, 4 et 6) ;
+- tracer le cercle de Mohr et lire les contraintes principales (exercices 1, 3 et 5) ;
+- trouver le cisaillement maximal, sans oublier la troisième contrainte principale (exercices 4 et 6) ;
+- repérer le point le plus chargé d'un arbre poussé, fléchi et tordu (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Une contrainte dépend de la facette
 
-Prenez le point A le plus sollicité de l'arbre du treuil : la flexion y tire la matière le long de l'axe, la torsion la fait glisser autour de l'axe. Le [cours de flexion et torsion](flexion-torsion-arbres.md) a donné ces deux valeurs, $\sigma$ et $\tau$, sur la section droite.
+Prenez le point A le plus sollicité de l'arbre du treuil. La flexion y tire la matière le long de l'axe ; la torsion la fait glisser autour de l'axe. Le [cours de flexion et torsion](flexion-torsion-arbres.md) a donné ces deux valeurs, $\sigma$ et $\tau$, sur la section droite.
 
 Mais on peut couper la matière en A par n'importe quel plan. Chaque plan de coupe, ou **facette**, porte une contrainte différente : plus de traction sur l'une, plus de glissement sur une autre. L'**état de contrainte** en A est la donnée de toutes ces contraintes à la fois.
 
@@ -46,7 +60,7 @@ flowchart TB
     G --> H
 ```
 
-> **À retenir** : en un point, la contrainte **dépend de la facette** ; le **tenseur des contraintes** les donne toutes, et ses **valeurs propres** sont les contraintes principales, sur des facettes sans glissement.
+> **À retenir** : en un point, la contrainte **dépend de la facette**. Le **tenseur des contraintes** les donne toutes. Ses **valeurs propres** sont les contraintes principales, sur des facettes sans glissement.
 
 ::: facile
 3 nombres décrivent l'état plan en A.
@@ -58,9 +72,9 @@ Elles portent la plus grande et la plus petite traction.
 
 ## Un cercle pour tout voir
 
-Quand la facette tourne d'un angle $\theta$, le couple $(\sigma\,;\,\tau)$ de sa contrainte décrit un cercle dans un plan gradué en $\sigma$ et en $\tau$ : le **cercle de Mohr** (Otto Mohr, 1882).
+Quand la facette tourne d'un angle $\theta$, le couple $(\sigma\,;\,\tau)$ de sa contrainte décrit un cercle dans un plan gradué en $\sigma$ et en $\tau$. C'est le **cercle de Mohr**, du nom de l'ingénieur allemand Otto Mohr.
 
-On y lit d'un coup d'œil les contraintes principales, aux deux bouts horizontaux, et le cisaillement maximal, égal au rayon. L'angle y est **doublé** : une facette qui tourne de 30° fait tourner son point de 60° sur le cercle, en sens inverse avec la convention de ce cours.
+On y lit d'un coup d'œil les contraintes principales, aux deux bouts horizontaux, et le cisaillement maximal, égal au rayon. L'angle y est **doublé** : une facette qui tourne de 30° fait tourner son point de 60°. Avec la convention de ce cours, il tourne en sens inverse.
 
 ::: facile
 La facette tourne.
@@ -104,13 +118,13 @@ $$\overline{\overline{\sigma}} = \begin{pmatrix} \sigma_x & \tau_{xy} \\ \tau_{x
 
 ![Élément plan en M : à gauche, le carré de côtés parallèles à x et y porte σx sur les faces x, σy sur les faces y et τxy sur les quatre faces, flèches dans le sens positif ; à droite, le coin coupé par la facette de normale n tournée de θ depuis x (sens trigonométrique), qui porte σ selon n et τ selon t](img/moh-element.svg)
 
-::: demonstration
+::: demonstration Le vecteur contrainte sur une facette
 
-**Données.** Un petit coin de matière en M, d'épaisseur $e$ : une face de normale $-\vec{x}$, une face de normale $-\vec{y}$, et la facette inclinée de longueur $ds$, de normale $\vec{n} = (\cos\theta\,;\,\sin\theta)$ ; état plan $\sigma_x$, $\sigma_y$, $\tau_{xy}$.
+**Données.** Un petit coin de matière en M, d'épaisseur $e$. Il a une face de normale $-\vec{x}$, une face de normale $-\vec{y}$ et la facette inclinée de longueur $ds$, de normale $\vec{n} = (\cos\theta\,;\,\sin\theta)$ ; état plan $\sigma_x$, $\sigma_y$, $\tau_{xy}$.
 
 **On cherche.** Le vecteur contrainte $\vec{T}$ sur la facette inclinée.
 
-**Raisonnement.** Démonstration directe : on écrit le principe fondamental de la statique (somme des forces nulle) pour le coin, de taille assez petite pour que les contraintes y soient constantes.
+**Raisonnement.** Démonstration directe : on écrit le principe fondamental de la statique (somme des forces nulle) pour le coin. Il est assez petit pour que les contraintes y soient constantes.
 
 :::: calcul Vecteur contrainte sur la facette inclinée (théorème de Cauchy en plan)
 - [3] Le coin est un triangle rectangle : sa face $x$ mesure $ds \cos\theta$ et sa face $y$ mesure $ds \sin\theta$, côtés de l'angle droit.
@@ -142,6 +156,8 @@ $$\overline{\overline{\sigma}} = \begin{pmatrix} \sigma_x & \tau_{xy} \\ \tau_{x
 
 **Conclusion.** Sur la facette de normale $\vec{n}$, $\vec{T} = \overline{\overline{\sigma}}\,\vec{n}$, en MPa.
 
+**Source.** [Frédéric Golay, *Résistance des matériaux*, université de Toulon, « Notion de vecteur-contrainte et tenseur des contraintes », p. 11-12](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) pour le résultat ; l'équilibre du coin est écrit pour ce cours.
+
 :::
 
 ## La contrainte sur une facette tournée de θ
@@ -162,7 +178,7 @@ $$\tau = -\frac{\sigma_x - \sigma_y}{2}\sin 2\theta + \tau_{xy}\cos 2\theta$$
 - **Résultat.** $\sigma = 20 + 20 + 25{,}98 \approx 66{,}0$ MPa et $\tau = -40 \sin 60° + 30 \cos 60° \approx -19{,}6$ MPa.
 - **Interprétation.** Cette facette est plus tirée que la facette $x$ (66,0 MPa contre 60 MPa) et le glissement y est négatif : il agit dans le sens de $-\vec{t}$.
 
-::: demonstration
+::: demonstration Les formules en angle double
 
 **Données.** Tenseur plan $\overline{\overline{\sigma}}$ ; $\vec{n} = (\cos\theta\,;\,\sin\theta)$ ; $\vec{t} = (-\sin\theta\,;\,\cos\theta)$.
 
@@ -196,7 +212,9 @@ $$\tau = -\frac{\sigma_x - \sigma_y}{2}\sin 2\theta + \tau_{xy}\cos 2\theta$$
 
 ::::
 
-**Conclusion.** Les fonctions $\sigma(\theta)$ et $\tau(\theta)$ ne dépendent que de $2\theta$ : elles sont périodiques de période 180°, en MPa.
+**Conclusion.** Les fonctions $\sigma(\theta)$ et $\tau(\theta)$ ne dépendent que de $2\theta$ : leurs valeurs, en MPa, se répètent tous les 180°.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, université de Toulon, « Contrainte normale et contrainte tangentielle », p. 18](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) pour la projection ; le passage à l'angle double est détaillé pour ce cours.
 
 :::
 
@@ -220,9 +238,9 @@ $$\tan 2\theta_p = \frac{2\,\tau_{xy}}{\sigma_x - \sigma_y}$$
 - **Résultat.** $\sigma_{\text{I}} = 20 + 50 = 70$ MPa, $\sigma_{\text{II}} = 20 - 50 = -30$ MPa ; $\tan 2\theta_p = 60/80 = 0{,}75$, $2\theta_p \approx 36{,}9°$, $\theta_p \approx 18{,}4°$.
 - **Interprétation.** La plus grande traction, 70 MPa, dépasse $\sigma_x = 60$ MPa : elle agit sur une facette tournée de 18,4°.
 
-On choisit pour $2\theta_p$ l'angle qui a le signe de $\tau_{xy}$ et dont le cosinus a le signe de $\sigma_x - \sigma_y$ (fonction atan2 des calculatrices) : il donne la direction de $\sigma_{\text{I}}$, et non celle de $\sigma_{\text{II}}$.
+Deux angles ont cette tangente. On prend pour $2\theta_p$ celui qui a le signe de $\tau_{xy}$ et dont le cosinus a le signe de $\sigma_x - \sigma_y$ (fonction atan2 de l'ordinateur). Il donne la direction de $\sigma_{\text{I}}$, et non celle de $\sigma_{\text{II}}$.
 
-::: demonstration
+::: demonstration Les contraintes principales
 
 **Données.** Tenseur plan symétrique $\overline{\overline{\sigma}}$.
 
@@ -250,7 +268,12 @@ On choisit pour $2\theta_p$ l'angle qui a le signe de $\tau_{xy}$ et dont le cos
 
   $$-\frac{\sigma_x - \sigma_y}{2}\sin 2\theta_p + \tau_{xy}\cos 2\theta_p = 0$$
 
-- [4] Si $\cos 2\theta_p \ne 0$ et $\sigma_x \ne \sigma_y$, on divise par $\cos 2\theta_p$, puis on isole la tangente.
+- [4] Si $\sigma_x \ne \sigma_y$, alors $\cos 2\theta_p \ne 0$ : on divise par $\cos 2\theta_p$, puis on isole la tangente. Si $\sigma_x = \sigma_y$ et $\tau_{xy} \ne 0$, il reste $\cos 2\theta_p = 0$, soit $\theta_p = \pm 45°$.
+- [4] Deux angles conviennent, à 180° l'un de l'autre pour $2\theta_p$. On garde celui où $\cos 2\theta_p = (\sigma_x - \sigma_y)/(2R)$ et $\sin 2\theta_p = \tau_{xy}/R$. La formule de $\sigma(\theta)$ y donne :
+
+  $$\sigma = \frac{\sigma_x + \sigma_y}{2} + \frac{1}{R}\left[\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2\right] = \frac{\sigma_x + \sigma_y}{2} + R$$
+
+- [4] C'est bien la direction de $\sigma_{\text{I}}$ ; l'autre angle donne $\sigma_{\text{II}}$.
 - [1] Résultat :
 
   $$\sigma_{\text{I, II}} = \frac{\sigma_x + \sigma_y}{2} \pm R \qquad \tan 2\theta_p = \frac{2\,\tau_{xy}}{\sigma_x - \sigma_y}$$
@@ -258,6 +281,8 @@ On choisit pour $2\theta_p$ l'angle qui a le signe de $\tau_{xy}$ et dont le cos
 ::::
 
 **Conclusion.** Les contraintes principales sont $\sigma_{\text{I, II}} = (\sigma_x + \sigma_y)/2 \pm R$, en MPa, sur deux facettes perpendiculaires repérées par $\tan 2\theta_p = 2\tau_{xy}/(\sigma_x - \sigma_y)$.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, université de Toulon, « Directions principales, contraintes principales », p. 18](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) pour les valeurs propres ; le cas plan est calculé pour ce cours.
 
 :::
 
@@ -287,9 +312,9 @@ D'autres manuels portent $\tau$ vers le bas, ou le comptent sur $-\vec{t}$ : le 
 - **Résultat.** $X(60\,;\,30)$ et $Y(-20\,;\,-30)$ sont diamétralement opposés ; le cercle a pour centre $(20\,;\,0)$ et pour rayon $R = 50$ MPa.
 - **Interprétation.** Deux facettes perpendiculaires (90°) donnent deux points opposés (180°) : c'est l'angle doublé.
 
-![Cercle de Mohr exact de l'état σx = 60 MPa, σy = −20 MPa, τxy = 30 MPa (même échelle sur σ et τ, τ vers le haut) : centre C (20 ; 0), rayon 50 MPa, point X (60 ; 30) de la facette x, point Y (−20 ; −30) de la facette y ; contraintes principales σI = 70 MPa et σII = −30 MPa ; angle 2θp = 36,9° de CX à CP1, sens horaire ; facette θ = 30° : point M (66 ; −19,6) à 60° de X, sens horaire](img/moh-cercle.svg)
+![Cercle de Mohr exact de l'état σx = 60 MPa, σy = −20 MPa, τxy = 30 MPa (même échelle sur σ et τ, τ vers le haut) : centre C (20 ; 0), rayon 50 MPa, point X (60 ; 30) de la facette x, point Y (−20 ; −30) de la facette y ; contraintes principales σI = 70 MPa et σII = −30 MPa ; angle 2θp = 36,9° du point X au point P1, sens horaire ; facette θ = 30° : point M (66 ; −19,6) à 60° de X, sens horaire](img/moh-cercle.svg)
 
-::: demonstration
+::: demonstration Le cercle et son sens de parcours
 
 **Données.** Les fonctions $\sigma(\theta)$ et $\tau(\theta)$ du paragraphe précédent ; $a = (\sigma_x - \sigma_y)/2$, $b = \tau_{xy}$, donc $R^2 = a^2 + b^2$.
 
@@ -313,23 +338,59 @@ D'autres manuels portent $\tau$ vers le bas, ou le comptent sur $-\vec{t}$ : le 
   $$\begin{pmatrix} \sigma - C \\ \tau \end{pmatrix} = \begin{pmatrix} \cos 2\theta & \sin 2\theta \\ -\sin 2\theta & \cos 2\theta \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix}$$
 
 - [4] Une rotation d'angle $-2\theta$, avec $\theta > 0$, tourne dans le sens horaire quand l'axe $\tau$ est vers le haut.
-- [1] Résultat : le point est sur le cercle de centre $(C\,;\,0)$ et de rayon $R$, et il part de $X(\sigma_x\,;\,\tau_{xy})$ en tournant de $2\theta$ dans le sens horaire.
+- [1] Résultat : le point est sur le cercle de centre $(C\,;\,0)$ et de rayon $R$. Il part de $X(\sigma_x\,;\,\tau_{xy})$ en tournant de $2\theta$ dans le sens horaire.
 
 ::::
 
-**Conclusion.** Le lieu des points $(\sigma\,;\,\tau)$ est le cercle de centre $(C\,;\,0)$ et de rayon $R$, en MPa ; la facette $\theta$ est à l'angle $2\theta$ de $X$, dans le sens horaire.
+**Conclusion.** Le lieu des points $(\sigma\,;\,\tau)$ est le cercle de centre $(C\,;\,0)$ et de rayon $R$, en MPa. La facette $\theta$ est à l'angle $2\theta$ de $X$, dans le sens horaire.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, université de Toulon, « Cercles de Mohr », p. 19-20](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) : même convention, le point tourne d'un angle double dans le sens opposé.
 
 :::
 
 ## Le cisaillement maximal
 
-Sur le cercle, $|\tau|$ est le plus grand en haut et en bas : $|\tau| = R$, à 90° des points principaux sur le cercle, donc sur les facettes à 45° des directions principales. Ces facettes portent aussi la contrainte normale $C$.
+Sur le cercle, $|\tau|$ est le plus grand en haut et en bas : $|\tau| = R$. Ces points sont à 90° des points principaux sur le cercle, donc sur les facettes à 45° des directions principales. Ces facettes portent aussi la contrainte normale $C$.
 
 $$\tau_{\max,\,\text{plan}} = R = \frac{\sigma_{\text{I}} - \sigma_{\text{II}}}{2}$$
 
 En un point de la surface, la 3e contrainte principale est nulle. On range les trois valeurs $\sigma_{\text{I}}$, $\sigma_{\text{II}}$ et 0 dans l'ordre $\sigma_1 \ge \sigma_2 \ge \sigma_3$ ; on trace un cercle sur chaque paire. Le plus grand cercle donne le **cisaillement maximal** en tout point :
 
 $$\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2}$$
+
+::: demonstration Le plus grand des trois cercles
+
+**Données.** Les trois contraintes principales $\sigma_1 \ge \sigma_2 \ge \sigma_3$, en MPa. Dans le repère principal, une facette quelconque a pour normale $\vec{n} = (n_1\,;\,n_2\,;\,n_3)$, avec $n_1^2 + n_2^2 + n_3^2 = 1$.
+
+**On cherche.** La plus grande valeur de $|\tau|$ sur toutes les facettes.
+
+**Raisonnement.** Démonstration directe : on montre que tous les points $(\sigma\,;\,\tau)$ sont dans le cercle construit sur $\sigma_1$ et $\sigma_3$, puis qu'une facette atteint son sommet.
+
+:::: calcul Tous les points sont dans le grand cercle
+- [3] Le tenseur est diagonal : $\vec{T} = (\sigma_1 n_1\,;\,\sigma_2 n_2\,;\,\sigma_3 n_3)$. On en tire la contrainte normale et la norme de $\vec{T}$ :
+
+  $$\sigma = \sigma_1 n_1^2 + \sigma_2 n_2^2 + \sigma_3 n_3^2 \qquad \sigma^2 + \tau^2 = \sigma_1^2 n_1^2 + \sigma_2^2 n_2^2 + \sigma_3^2 n_3^2$$
+
+- [4] On forme $\sigma^2 + \tau^2 - (\sigma_1 + \sigma_3)\,\sigma + \sigma_1\sigma_3$, en écrivant $\sigma_1\sigma_3 = \sigma_1\sigma_3\,(n_1^2 + n_2^2 + n_3^2)$. Chaque $n_i^2$ est multiplié par $(\sigma_i - \sigma_1)(\sigma_i - \sigma_3)$, nul pour $i = 1$ et $i = 3$ :
+
+  $$\sigma^2 + \tau^2 - (\sigma_1 + \sigma_3)\,\sigma + \sigma_1\sigma_3 = (\sigma_2 - \sigma_1)(\sigma_2 - \sigma_3)\,n_2^2$$
+
+- [4] Le membre de droite est négatif ou nul, car $\sigma_3 \le \sigma_2 \le \sigma_1$. On complète le carré à gauche :
+
+  $$\left(\sigma - \frac{\sigma_1 + \sigma_3}{2}\right)^2 + \tau^2 \le \left(\frac{\sigma_1 - \sigma_3}{2}\right)^2$$
+
+- [4] Donc $|\tau| \le (\sigma_1 - \sigma_3)/2$ sur toute facette. L'égalité est atteinte pour $n_2 = 0$ et $n_1^2 = n_3^2 = 1/2$ : la facette à 45° entre les directions 1 et 3.
+- [1] Résultat :
+
+  $$\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2}$$
+
+::::
+
+**Conclusion.** Le cisaillement maximal, en MPa, est le rayon du plus grand des trois cercles.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, université de Toulon, « Cercles de Mohr », p. 19-20](https://freddy.univ-tln.fr/en/Doc/RDM.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -374,7 +435,9 @@ Les [critères de Tresca et de von Mises](criteres-tresca-von-mises.md) partent 
 
 # Exemple travaillé
 
-**Au point A le plus sollicité de l'arbre du tambour du treuil ($d = 45$ mm, diamètre retenu dans le cours de flexion et torsion des arbres), écrire le tenseur des contraintes, tracer le cercle de Mohr, puis trouver les contraintes principales, leurs directions et le cisaillement maximal.**
+**Au point A le plus sollicité de l'arbre du tambour du treuil ($d = 45$ mm), écrire le tenseur des contraintes et tracer le cercle de Mohr. Trouver ensuite les contraintes principales, leurs directions et le cisaillement maximal.**
+
+Le diamètre de 45 mm est celui retenu dans le cours de [flexion et torsion des arbres](flexion-torsion-arbres.md).
 
 ![Arbre du tambour du treuil, d = 45 mm, sur deux paliers distants de 300 mm, tambour au milieu : le câble tire F = 4 905 N vers le bas, le réducteur, à gauche, donne M_t = 490,5 N·m ; au point A, en bas de la section juste à gauche du milieu, côté réducteur (fibre tendue), l'élément de surface porte σx = 41,1 MPa et τxy = 27,4 MPa, flèches dans le sens réel](img/moh-treuil.svg)
 
@@ -390,7 +453,9 @@ $$\sigma_x = \frac{32\,M_f}{\pi d^3} = \frac{32 \times 367\,875}{\pi \times 45^3
 
 $$\tau_{xy} = \frac{16\,M_t}{\pi d^3} = \frac{16 \times 490\,500}{\pi \times 45^3} \approx 27{,}4 \text{ MPa}$$
 
-**Étape 3, le tenseur.** On travaille dans le **repère local** de A : $\vec{x}$ le long de l'axe, $\vec{y}$ tangent au cercle de la section (sens choisi pour que $\tau_{xy} > 0$), $\vec{z}$ normal à la surface libre. Rien ne tire selon $\vec{y}$ ni selon $\vec{z}$ :
+L'effort tranchant de flexion n'ajoute rien ici : sa contrainte est nulle en haut et en bas de la section.
+
+**Étape 3, le tenseur.** On travaille dans le **repère local** de A. $\vec{x}$ est le long de l'axe et $\vec{z}$ est normal à la surface libre. $\vec{y}$ est tangent au cercle de la section, dans le sens qui donne $\tau_{xy} > 0$. Rien ne tire selon $\vec{y}$ ni selon $\vec{z}$ :
 
 $$\overline{\overline{\sigma}}_A = \begin{pmatrix} 41{,}1 & 27{,}4 \\ 27{,}4 & 0 \end{pmatrix} \text{ MPa}$$
 
@@ -414,7 +479,7 @@ D'où $2\theta_p \approx 53{,}1°$ et $\theta_p \approx 26{,}6°$ : $\sigma_{\te
 
 $$\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2} = \frac{54{,}8 + 13{,}7}{2} \approx 34{,}3 \text{ MPa}$$
 
-![Cercle de Mohr exact du point A de l'arbre du treuil (d = 45 mm) : X (41,1 ; 27,4), Y (0 ; −27,4), centre C (20,6 ; 0), rayon R = 34,3 MPa ; σI = 54,8 MPa, σII = −13,7 MPa ; 2θp = 53,1° de CX à CP1, sens horaire ; τ max = 34,3 MPa en haut et en bas du cercle ; à droite, l'élément tourné de θp = 26,6° ne porte que σI (traction) et |σII| = 13,7 MPa (compression), flèches dans le sens réel](img/moh-cercle-ex.svg)
+![Cercle de Mohr exact du point A de l'arbre du treuil (d = 45 mm) : X (41,1 ; 27,4), Y (0 ; −27,4), centre C (20,6 ; 0), rayon R = 34,3 MPa ; σI = 54,8 MPa, σII = −13,7 MPa ; 2θp = 53,1° du point X au point P1, sens horaire ; τ max = 34,3 MPa en haut et en bas du cercle ; à droite, l'élément tourné de θp = 26,6° ne porte que σI (traction) et |σII| = 13,7 MPa (compression), flèches dans le sens réel](img/moh-cercle-ex.svg)
 
 **Sur le graphe.**
 
@@ -424,13 +489,19 @@ $$\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2} = \frac{54{,}8 + 13{,}7}{2} \appro
 - **Élément de droite.** Tourné de 26,6°, il ne glisse plus : traction de 54,8 MPa, compression de 13,7 MPa.
 - **Interprétation.** La plus grande traction, 54,8 MPa, dépasse de 33 % la flexion seule (41,1 MPa) : la torsion ne s'ajoute pas « à part ».
 
+**Limite de ce calcul.** L'arbre tourne : un point de sa surface passe en bas, puis en haut. Sa contrainte de flexion change de signe à chaque tour. Le calcul fait ici est statique. La tenue aux cycles se vérifie dans le cours sur la [fatigue](../fil-5-fatigue/fatigue-wohler.md).
+
 # Pièges classiques
 
-> **Piège classique** : oublier que l'angle est doublé, ou tourner dans le mauvais sens. Une facette tournée de $\theta$ correspond à $2\theta$ sur le cercle ; avec la convention de ce cours ($\tau$ vers le haut, $\vec{t}$ = $\vec{n}$ tourné de +90°), le point tourne dans le **sens horaire**. Annoncez toujours votre convention avant de tracer.
+> **Piège classique** : oublier de doubler l'angle. **Copie fautive :** « exercice 6 : la facette est à 60°, je tourne de 60° sur le cercle ». **Diagnostic :** les formules contiennent $2\theta$, pas $\theta$. **Correction :** le point tourne de 120°, dans le sens horaire avec la convention de ce cours.
 
-> **Piège n°2** : placer le point de la facette $y$ en $(\sigma_y\,;\,+\tau_{xy})$. Sur la facette $y$, $\vec{t} = -\vec{x}$, donc son point est $Y(\sigma_y\,;\,-\tau_{xy})$, à l'opposé de $X$. Avec $+\tau_{xy}$, le segment XY ne passe plus par le centre et le cercle est faux.
+> **Piège n°2** : placer le point de la facette $y$ du mauvais côté. **Copie fautive :** « exercice 1 : $X(80\,;\,40)$ et $Y(20\,;\,40)$ ». **Diagnostic :** sur la facette $y$, $\vec{t} = -\vec{x}$, donc le signe change. **Correction :** $Y(20\,;\,-40)$, à l'opposé de $X$.
 
-> **Piège n°3** : prendre le rayon du cercle du plan pour le cisaillement maximal quand $\sigma_{\text{I}}$ et $\sigma_{\text{II}}$ ont le même signe. La 3e contrainte principale, 0 à la surface, compte : rangez $\sigma_1 \ge \sigma_2 \ge \sigma_3$ et prenez $\tau_{\max} = (\sigma_1 - \sigma_3)/2$.
+> **Piège n°3** : oublier la troisième contrainte principale. **Copie fautive :** « exercice 4 : $\tau_{\max} = R = 25$ MPa ». **Diagnostic :** 100 et 50 MPa ont le même signe, et la troisième vaut 0. **Correction :** $\tau_{\max} = (100 - 0)/2 = 50$ MPa, le double.
+
+> **Piège n°4** : confondre les deux directions principales. **Copie fautive :** « exercice 5 : $\arctan(-60/100) \approx -31°$, donc $\sigma_{\text{I}}$ est à $-31°$ ». **Diagnostic :** cet angle est $2\theta_p$. **Correction :** $\theta_p \approx -15{,}5°$ ; on contrôle en calculant $\sigma(\theta_p)$, qui doit donner 48,3 MPa.
+
+> **Piège n°5** : ajouter $\sigma$ et $\tau$. **Copie fautive :** « arbre du treuil : $41{,}1 + 27{,}4 = 68{,}5$ MPa de traction ». **Diagnostic :** ces deux contraintes n'ont pas la même direction. **Correction :** on passe par le cercle : $20{,}6 + 34{,}3 \approx 54{,}8$ MPa.
 
 # Exercices corrigés
 
@@ -463,10 +534,14 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 :::: calcul Cercle de Mohr d'un état plan
 - [3] Centre et rayon :
 
-  $$C = \frac{\sigma_x + \sigma_y}{2} = 50 \text{ MPa} \qquad R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{30^2 + 40^2} = 50 \text{ MPa}$$
+  $$C = \frac{\sigma_x + \sigma_y}{2} \qquad R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$
+
+- [2] Application numérique :
+
+  $$C = \frac{80 + 20}{2} = 50 \text{ MPa} \qquad R = \sqrt{30^2 + 40^2} = 50 \text{ MPa}$$
 
 - [4] Contraintes principales : $\sigma_{\text{I}} = C + R = 100$ MPa et $\sigma_{\text{II}} = C - R = 0$ MPa.
-- [4] Angle : $\tan 2\theta_p = 2 \times 40/(80 - 20) \approx 1{,}333$ ; $\tau_{xy} > 0$ et $\sigma_x - \sigma_y > 0$, donc $2\theta_p \approx 53{,}1°$ et $\theta_p \approx 26{,}6°$.
+- [2] Angle, avec $\tan 2\theta_p = 2\tau_{xy}/(\sigma_x - \sigma_y)$ : $\tan 2\theta_p = 80/60 \approx 1{,}333$ ; $\tau_{xy} > 0$ et $\sigma_x - \sigma_y > 0$, donc $2\theta_p \approx 53{,}1°$ et $\theta_p \approx 26{,}6°$.
 - [4] Contrôle par la trace : $100 + 0 = 80 + 20$.
 - [1] Résultat :
 
@@ -474,7 +549,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::::
 
-**Conclusion.** Le cercle a pour centre 50 MPa et pour rayon 50 MPa ; $\sigma_{\text{I}} = 100$ MPa sur la facette tournée de 26,6°, $\sigma_{\text{II}} = 0$ : vu dans ses directions principales, ce point est en traction simple. Le cisaillement maximal dans le plan vaut 50 MPa.
+**Conclusion.** Le cercle a pour centre 50 MPa et pour rayon 50 MPa. $\sigma_{\text{I}} = 100$ MPa sur la facette tournée de 26,6°, et $\sigma_{\text{II}} = 0$ : vu dans ses directions principales, ce point est en traction simple. Le cisaillement maximal dans le plan vaut 50 MPa.
 
 :::
 
@@ -487,7 +562,8 @@ TAU_XY = 40.0    # MPa
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
 
 
 centre = (SIGMA_X + SIGMA_Y) / 2
@@ -538,19 +614,19 @@ Une éprouvette d'acier S235 est tirée jusqu'à sa limite élastique : $\sigma_
   $$\sigma(\theta) = \frac{\sigma_x}{2}\left(1 + \cos 2\theta\right) \qquad \tau(\theta) = -\frac{\sigma_x}{2}\sin 2\theta$$
 
 - [4] Formule de l'angle double, $1 + \cos 2\theta = 2\cos^2\theta$ : donc $\sigma(\theta) = \sigma_x\cos^2\theta$.
+- [3] On dérive la fonction $\tau(\theta)$ ; la dérivée de $\sin 2\theta$ est $2\cos 2\theta$ :
+
+  $$\tau'(\theta) = -\sigma_x \cos 2\theta$$
+
+- [4] $\tau'(\theta) = 0$ pour $\cos 2\theta = 0$, soit $2\theta = 90°$ ou $270°$ ; alors $\sin 2\theta = \pm 1$, les valeurs extrêmes du sinus : $|\tau|_{\max} = \sigma_x/2$.
 - [2] À 30° : $\cos^2 30° = 0{,}75$ et $\sin 60° \approx 0{,}866$ :
 
   $$\sigma = 235 \times 0{,}75 \approx 176{,}3 \text{ MPa} \qquad \tau = -117{,}5 \times 0{,}866 \approx -101{,}8 \text{ MPa}$$
 
 - [2] À 45° : $\cos^2 45° = 0{,}5$ et $\sin 90° = 1$, d'où $\sigma = 117{,}5$ MPa et $\tau = -117{,}5$ MPa.
-- [3] On dérive la fonction $\tau(\theta)$ ; la dérivée de $\sin 2\theta$ est $2\cos 2\theta$ :
-
-  $$\tau'(\theta) = -\sigma_x \cos 2\theta$$
-
-- [4] $\tau'(\theta) = 0$ pour $\cos 2\theta = 0$, soit $2\theta = 90°$ ou $270°$ ; alors $\sin 2\theta = \pm 1$, les valeurs extrêmes du sinus.
 - [1] Résultat :
 
-  $$|\tau|_{\max} = \frac{\sigma_x}{2} = 117{,}5 \text{ MPa} \quad \text{pour} \quad \theta = 45° \text{ ou } 135°$$
+  $$|\tau|_{\max} = 117{,}5 \text{ MPa} \quad \text{pour} \quad \theta = 45° \text{ ou } 135°$$
 
 ::::
 
@@ -566,6 +642,11 @@ FACET_ANGLES = (30, 45)  # degrees
 MAX_SLIP_ANGLE = 45      # degrees, where sin 2θ = 1
 
 
+def fr(value, digits=1):
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
+
+
 def stresses_on_facet(theta_deg):
     """Normal and shear stress on the facet θ, in simple tension."""
     two_theta = math.radians(2 * theta_deg)
@@ -576,9 +657,9 @@ def stresses_on_facet(theta_deg):
 
 for angle in FACET_ANGLES:
     sigma, tau = stresses_on_facet(angle)
-    print(f"theta = {angle}° : sigma = {sigma:.2f} MPa, tau = {tau:.1f} MPa")
+    print(f"θ = {angle}° : σ = {fr(sigma, 2)} MPa, τ = {fr(tau)} MPa")
 tau_max = SIGMA_X / 2
-print(f"glissement maximal = {tau_max:.1f} MPa à {MAX_SLIP_ANGLE}°")
+print(f"glissement maximal = {fr(tau_max)} MPa à {MAX_SLIP_ANGLE}°")
 ```
 
 ![Traction simple σ = 235 MPa, graphes exacts en fonction de l'angle θ de la facette, de 0 à 180° : σn = σ cos²θ (violet) et τ = −(σ/2) sin 2θ (rouge) ; en θ = 30°, σn = 176,3 MPa et τ = −101,8 MPa ; en θ = 45°, σn = 117,5 MPa et τ = −117,5 MPa, le plus grand glissement](img/moh-graphe-ex1.svg)
@@ -617,7 +698,11 @@ L'arbre moteur du palan, de 12 mm, transmet 9,88 N·m (cours de [torsion](../fil
 :::: calcul Valeurs propres du cisaillement pur
 - [3] Contrainte de torsion à la surface :
 
-  $$\tau_{xy} = \frac{16\,M_t}{\pi d^3} = \frac{16 \times 9\,879}{\pi \times 12^3} \approx 29{,}1 \text{ MPa}$$
+  $$\tau_{xy} = \frac{16\,M_t}{\pi d^3}$$
+
+- [2] Application numérique :
+
+  $$\tau_{xy} = \frac{16 \times 9\,879}{\pi \times 12^3} \approx 29{,}1 \text{ MPa}$$
 
 - [3] Le déterminant de $\overline{\overline{\sigma}} - \lambda I$ est nul :
 
@@ -644,6 +729,12 @@ DIAMETER = 12.0   # mm
 SIGMA_X = 0.0     # MPa, no normal stress at the surface
 SIGMA_Y = 0.0     # MPa
 
+
+def fr(value, digits=1):
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
+
+
 tau_xy = 16 * TORQUE / (math.pi * DIAMETER ** 3)
 centre = (SIGMA_X + SIGMA_Y) / 2
 half_difference = (SIGMA_X - SIGMA_Y) / 2
@@ -651,9 +742,9 @@ radius = math.hypot(half_difference, tau_xy)
 sigma_i = centre + radius
 sigma_ii = centre - radius
 theta_p = math.degrees(math.atan2(tau_xy, half_difference)) / 2
-print(f"tau_xy = {tau_xy:.1f} MPa")
-print(f"sigma I = {sigma_i:.1f} MPa, sigma II = {sigma_ii:.1f} MPa")
-print(f"direction de sigma I : {theta_p:.0f}° de l'axe")
+print(f"τxy = {fr(tau_xy)} MPa")
+print(f"σI = {fr(sigma_i)} MPa, σII = {fr(sigma_ii)} MPa")
+print(f"direction de σI : {fr(theta_p, 0)}° de l'axe")
 ```
 
 ![Cisaillement pur de l'arbre moteur (τxy = 29,1 MPa, σx = σy = 0) : cercle de Mohr exact centré à l'origine, rayon 29,1 MPa, X (0 ; 29,1) et Y (0 ; −29,1), σI = 29,1 MPa et σII = −29,1 MPa, 2θp = 90° sens horaire ; à droite, l'élément tourné de 45° est tiré à 29,1 MPa et comprimé à 29,1 MPa, flèches dans le sens réel](img/moh-cercle-ex2.svg)
@@ -669,18 +760,18 @@ print(f"direction de sigma I : {theta_p:.0f}° de l'axe")
 
 **Difficulté : 3/5**
 
-**Énoncé.** Un tube de diamètre $D = 500$ mm et d'épaisseur $e = 5$ mm est fabriqué en enroulant une tôle en hélice : la soudure fait 55° avec l'axe $\vec{x}$ du tube.
+**Énoncé.** Un tube de diamètre $D = 500$ mm et d'épaisseur $e = 5$ mm est fabriqué en enroulant une tôle en hélice. La soudure fait 55° avec l'axe $\vec{x}$ du tube.
 
-Sous la pression $p = 2$ MPa, les formules des réservoirs à paroi mince donnent, dans la paroi, $\sigma_x = p\,D/(4e) = 50$ MPa le long de l'axe et $\sigma_y = p\,D/(2e) = 100$ MPa sur le tour, sans cisaillement : $\tau_{xy} = 0$.
+Sous la pression $p = 2$ MPa, les formules des réservoirs à paroi mince donnent $\sigma_x = p\,D/(4e) = 50$ MPa le long de l'axe et $\sigma_y = p\,D/(2e) = 100$ MPa sur le tour. Il n'y a pas de cisaillement : $\tau_{xy} = 0$.
 
 La normale à la facette de la soudure fait $\theta = 55° + 90° = 145°$ avec $\vec{x}$. On admet pour la soudure 80 MPa en traction et 30 MPa en cisaillement.
 
-1. Calculer $C$ et $R$, puis $\sigma$ et $\tau$ sur la facette de la soudure. La soudure tient-elle ?
+1. Calculer $C$ et $R$, puis $\sigma$ et $\tau$ sur la facette de la soudure. La soudure est-elle admise ?
 2. La surface intérieure est libre de cisaillement et l'on néglige la pression devant 100 MPa : la troisième contrainte principale vaut 0. Calculer le cisaillement maximal dans le plan, puis en tout point.
 
 **Solution**
 
-1. **Soudure.** $C = 75$ MPa et $R = 25$ MPa ; $2\theta = 290°$, d'où $\sigma \approx 66{,}4$ MPa et $\tau \approx -23{,}5$ MPa. Sous 80 et 30 MPa : la soudure tient.
+1. **Soudure.** $C = 75$ MPa et $R = 25$ MPa ; $2\theta = 290°$, d'où $\sigma \approx 66{,}4$ MPa et $\tau \approx -23{,}5$ MPa. C'est moins que 80 et 30 MPa : la soudure est admise.
 2. **Cisaillement.** Dans le plan, $\tau_{\max,\,\text{plan}} = R = 25$ MPa ; avec $\sigma_1 = 100$, $\sigma_2 = 50$ et $\sigma_3 = 0$, $\tau_{\max} = (100 - 0)/2 = 50$ MPa, le double.
 
 ::: demonstration
@@ -692,24 +783,28 @@ La normale à la facette de la soudure fait $\theta = 55° + 90° = 145°$ avec 
 **Raisonnement.** Démonstration directe : on applique les formules de la facette tournée, puis on range les trois contraintes principales pour tracer les trois cercles.
 
 :::: calcul Contraintes sur la soudure en hélice
-- [3] Centre et demi-différence :
+- [3] Avec $\tau_{xy} = 0$, les formules de la facette se réduisent à :
+
+  $$\sigma = C + \frac{\sigma_x - \sigma_y}{2}\cos 2\theta \qquad \tau = -\frac{\sigma_x - \sigma_y}{2}\sin 2\theta$$
+
+- [2] Centre et demi-différence :
 
   $$C = \frac{50 + 100}{2} = 75 \text{ MPa} \qquad \frac{\sigma_x - \sigma_y}{2} = -25 \text{ MPa}$$
 
 - [4] Avec $\tau_{xy} = 0$, $R = 25$ MPa et les directions $x$ et $y$ sont principales : $\sigma_{\text{I}} = 100$ MPa, $\sigma_{\text{II}} = 50$ MPa.
-- [3] Facette de la soudure, $2\theta = 290°$ :
+- [2] Facette de la soudure, $2\theta = 290°$ :
 
   $$\sigma = 75 - 25\cos 290° \approx 75 - 8{,}55 \approx 66{,}45 \text{ MPa} \qquad \tau = 25\sin 290° \approx -23{,}49 \text{ MPa}$$
 
-- [4] $66{,}45 \leq 80$ MPa et $|\tau| = 23{,}49 \leq 30$ MPa : la soudure tient.
+- [4] $66{,}45 \leq 80$ MPa et $|\tau| = 23{,}49 \leq 30$ MPa : la soudure est admise.
 - [4] Trois contraintes principales rangées : $\sigma_1 = 100$, $\sigma_2 = 50$, $\sigma_3 = 0$ MPa ; le plus grand cercle est celui de $(\sigma_1, \sigma_3)$.
-- [1] Résultat :
+- [1] Résultat, avec $\tau_{\max} = (100 - 0)/2$ :
 
-  $$\sigma \approx 66{,}4 \text{ MPa} \qquad \tau \approx -23{,}5 \text{ MPa} \qquad \tau_{\max} = \frac{\sigma_1 - \sigma_3}{2} = 50 \text{ MPa}$$
+  $$\sigma \approx 66{,}4 \text{ MPa} \qquad \tau \approx -23{,}5 \text{ MPa} \qquad \tau_{\max} = 50 \text{ MPa}$$
 
 ::::
 
-**Conclusion.** La soudure porte $\sigma \approx 66{,}4$ MPa et $\tau \approx -23{,}5$ MPa : elle tient. Le cisaillement maximal vaut 25 MPa dans le plan de la paroi, mais 50 MPa en tout, sur des facettes inclinées à 45° dans l'épaisseur.
+**Conclusion.** La soudure porte $\sigma \approx 66{,}4$ MPa et $\tau \approx -23{,}5$ MPa : elle est admise. Le cisaillement maximal vaut 25 MPa dans le plan de la paroi, mais 50 MPa en tout, sur des facettes inclinées à 45° dans l'épaisseur.
 
 :::
 
@@ -719,13 +814,14 @@ import math
 PRESSURE = 2.0       # MPa
 DIAMETER = 500.0     # mm
 THICKNESS = 5.0      # mm
-NORMAL_DEG = 145.0   # angle de la normale à la soudure
+NORMAL_DEG = 145.0   # angle of the weld normal
 WELD_TENSION = 80.0  # MPa
 WELD_SHEAR = 30.0    # MPa
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
 
 
 sigma_x = PRESSURE * DIAMETER / (4 * THICKNESS)
@@ -735,11 +831,14 @@ half = (sigma_x - sigma_y) / 2
 two_theta = math.radians(2 * NORMAL_DEG)
 sigma = centre + half * math.cos(two_theta)
 tau = -half * math.sin(two_theta)
-print(f"σx = {fr(sigma_x)} MPa, σy = {fr(sigma_y)} MPa, C = {fr(centre)} MPa, R = {fr(abs(half))} MPa")
+print(f"σx = {fr(sigma_x)} MPa, σy = {fr(sigma_y)} MPa")
+print(f"C = {fr(centre)} MPa, R = {fr(abs(half))} MPa")
 print(f"soudure : σ = {fr(sigma, 1)} MPa, τ = {fr(tau, 1)} MPa")
-print("tient" if sigma <= WELD_TENSION and abs(tau) <= WELD_SHEAR else "ne tient pas")
+accepted = sigma <= WELD_TENSION and abs(tau) <= WELD_SHEAR
+print("soudure admise" if accepted else "soudure refusée")
 principal = sorted((sigma_x, sigma_y, 0.0), reverse=True)
-print(f"τ max plan = {fr(abs(half))} MPa, τ max = {fr((principal[0] - principal[2]) / 2)} MPa")
+tau_max = (principal[0] - principal[2]) / 2
+print(f"τ max plan = {fr(abs(half))} MPa, τ max = {fr(tau_max)} MPa")
 ```
 
 ![Exercice 4 : les trois cercles de Mohr exacts de la paroi du tube (même échelle sur σ et τ, τ vers le haut) : σ1 = 100, σ2 = 50, σ3 = 0 MPa ; cercle du plan de la paroi de centre 75 et de rayon 25 (bleu) ; grand cercle (σ1, σ3) de centre 50 et de rayon 50 (gris) ; point W de la soudure (66,4 ; −23,5) à 290° de X, sens horaire ; τmax = 50 MPa en haut du grand cercle](img/moh-soudure.svg)
@@ -778,16 +877,21 @@ La colle résiste mal à l'arrachement : on veut que le joint ne soit jamais ten
 **Raisonnement.** Démonstration directe : on écrit $\sigma(\theta)$ sous la forme $C + R\cos(2\theta - 2\theta_p)$, on résout l'inéquation sur le cosinus, puis on lit le point $P_2$ du cercle.
 
 :::: calcul Orientation d'un joint collé
-- [3] Centre, demi-différence et rayon :
+- [3] Centre, demi-différence et rayon, en symboles :
 
-  $$C = \frac{40 - 60}{2} = -10 \text{ MPa} \qquad a = \frac{40 + 60}{2} = 50 \text{ MPa} \qquad R = \sqrt{50^2 + 30^2} \approx 58{,}31 \text{ MPa}$$
+  $$C = \frac{\sigma_x + \sigma_y}{2} \qquad a = \frac{\sigma_x - \sigma_y}{2} \qquad R = \sqrt{a^2 + \tau_{xy}^2}$$
 
-- [4] $\tau_{xy} < 0$ et $a > 0$ : $2\theta_p$ est négatif, $2\theta_p = -\arctan(60/100) \approx -30{,}96°$ ; $\sigma_{\text{I}} = C + R \approx 48{,}31$ MPa et $\sigma_{\text{II}} = C - R \approx -68{,}31$ MPa.
 - [3] Avec $a = R\cos 2\theta_p$ et $\tau_{xy} = R\sin 2\theta_p$, la formule d'addition du cosinus donne :
 
   $$\sigma(\theta) = C + a\cos 2\theta + \tau_{xy}\sin 2\theta = C + R\cos\left(2\theta - 2\theta_p\right)$$
 
-- [4] $\sigma \leq 0$ si et seulement si $\cos(2\theta - 2\theta_p) \leq -C/R \approx 0{,}171\,5$, soit $2\theta - 2\theta_p$ entre $80{,}13°$ et $360° - 80{,}13°$.
+- [4] La condition $\sigma \leq 0$ devient $\cos(2\theta - 2\theta_p) \leq -C/R$.
+- [2] Application numérique :
+
+  $$C = \frac{40 - 60}{2} = -10 \text{ MPa} \qquad a = \frac{40 + 60}{2} = 50 \text{ MPa} \qquad R = \sqrt{50^2 + 30^2} \approx 58{,}31 \text{ MPa}$$
+
+- [4] $\tau_{xy} < 0$ et $a > 0$ : $2\theta_p$ est négatif, $2\theta_p = -\arctan(60/100) \approx -30{,}96°$ ; $\sigma_{\text{I}} = C + R \approx 48{,}31$ MPa et $\sigma_{\text{II}} = C - R \approx -68{,}31$ MPa.
+- [4] $-C/R \approx 0{,}171\,5$ : $2\theta - 2\theta_p$ est entre $80{,}13°$ et $360° - 80{,}13°$.
 - [4] On ajoute $2\theta_p \approx -30{,}96°$ et on divise par 2 : $\theta$ entre $24{,}58°$ et $124{,}46°$. Aux bornes, $|\tau| = R\sin 80{,}13° \approx 57{,}45$ MPa.
 - [4] Au milieu de l'intervalle, $2\theta - 2\theta_p = 180°$ : $\theta = \theta_p + 90° \approx 74{,}52°$, $\sigma = C - R = \sigma_{\text{II}}$ et $\tau = 0$.
 - [1] Résultat :
@@ -809,13 +913,15 @@ TAU_XY = -30.0    # MPa
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
 
 
 def stresses(theta_deg):
     two = math.radians(2 * theta_deg)
     half = (SIGMA_X - SIGMA_Y) / 2
-    sigma = (SIGMA_X + SIGMA_Y) / 2 + half * math.cos(two) + TAU_XY * math.sin(two)
+    middle = (SIGMA_X + SIGMA_Y) / 2
+    sigma = middle + half * math.cos(two) + TAU_XY * math.sin(two)
     tau = -half * math.sin(two) + TAU_XY * math.cos(two)
     return sigma, tau
 
@@ -823,16 +929,19 @@ def stresses(theta_deg):
 centre = (SIGMA_X + SIGMA_Y) / 2
 radius = math.hypot((SIGMA_X - SIGMA_Y) / 2, TAU_XY)
 theta_p = math.degrees(math.atan2(2 * TAU_XY, SIGMA_X - SIGMA_Y)) / 2
-print(f"C = {fr(centre)} MPa, R = {fr(radius, 2)} MPa, θp = {fr(theta_p, 2)}°")
-print(f"σI = {fr(centre + radius, 2)} MPa, σII = {fr(centre - radius, 2)} MPa")
+print(f"C = {fr(centre)} MPa, R = {fr(radius, 2)} MPa")
+print(f"θp = {fr(theta_p, 2)}°")
+print(f"σI = {fr(centre + radius, 2)} MPa")
+print(f"σII = {fr(centre - radius, 2)} MPa")
 half_width = math.degrees(math.acos(-centre / radius))
 low = (2 * theta_p + half_width) / 2
 high = (2 * theta_p - half_width) / 2 + 180
 print(f"joint non tendu de {fr(low, 2)}° à {fr(high, 2)}°")
-print(f"aux bornes : σ = {fr(abs(stresses(low)[0]), 2)} MPa, |τ| = {fr(abs(stresses(low)[1]), 2)} MPa")
+sigma, tau = stresses(low)
+print(f"aux bornes : σ = {fr(abs(sigma), 2)}, |τ| = {fr(abs(tau), 2)} MPa")
 best = theta_p + 90
 sigma, tau = stresses(best)
-print(f"θ = {fr(best, 2)}° : σ = {fr(sigma, 2)} MPa, τ = {fr(abs(tau), 2)} MPa")
+print(f"θ = {fr(best, 2)}° : σ = {fr(sigma, 2)}, |τ| = {fr(abs(tau), 2)} MPa")
 ```
 
 ![Exercice 5 : cercle de Mohr exact de l'état σx = 40, σy = −60, τxy = −30 MPa (même échelle sur σ et τ, τ vers le haut) : centre C (−10 ; 0), rayon 58,31 MPa ; X (40 ; −30) ; σI = 48,31 et σII = −68,31 MPa ; arc rouge épais des facettes tendues (σ > 0), arc bleu des facettes non tendues ; points Z1 et Z2 où le cercle coupe l'axe τ (σ = 0, |τ| = 57,45 MPa), pour θ = 24,58° et 124,46° ; point P2 choisi pour θ = 74,52°](img/moh-joint.svg)
@@ -873,21 +982,25 @@ Au contrôle, on découvre au point A de l'arbre du treuil un petit défaut allo
 **Raisonnement.** Démonstration directe : le cercle de Mohr donne les contraintes principales, puis les formules en $2\theta$ donnent la facette du défaut.
 
 :::: calcul Contraintes principales et facette du défaut
-- [3] Centre et rayon du cercle du plan $(\vec{x}, \vec{y})$ :
+- [3] Centre et rayon du cercle du plan $(\vec{x}, \vec{y})$, avec $\sigma_y = 0$ :
+
+  $$C = \frac{\sigma_x}{2} \qquad R = \sqrt{\left(\frac{\sigma_x}{2}\right)^2 + \tau_{xy}^2}$$
+
+- [2] Application numérique :
 
   $$C = \frac{41{,}12}{2} = 20{,}56 \text{ MPa} \qquad R = \sqrt{20{,}56^2 + 27{,}41^2} \approx 34{,}27 \text{ MPa}$$
 
 - [4] $\sigma_{\text{I}} = C + R \approx 54{,}83$ MPa et $\sigma_{\text{II}} = C - R \approx -13{,}71$ MPa ; avec 0, on range dans l'ordre décroissant.
-- [2] Cisaillement maximal, sur le plus grand cercle :
+- [2] Cisaillement maximal, sur le plus grand cercle, moitié de l'écart entre $\sigma_1$ et $\sigma_3$ :
 
-  $$\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2} = \frac{54{,}83 + 13{,}71}{2} \approx 34{,}27 \text{ MPa}$$
+  $$\tau_{\max} = \frac{54{,}83 + 13{,}71}{2} \approx 34{,}27 \text{ MPa}$$
 
-- [3] Facette du défaut : $2\theta = 120°$, avec $\cos 120° = -0{,}5$ et $\sin 120° \approx 0{,}866$, dans la fonction $\sigma(\theta)$ :
+- [2] Facette du défaut : $2\theta = 120°$, avec $\cos 120° = -0{,}5$ et $\sin 120° \approx 0{,}866$, dans la fonction $\sigma(\theta)$ :
 
   $$\sigma = 20{,}56 + 20{,}56 \times (-0{,}5) + 27{,}41 \times 0{,}866$$
 
 - [4] On calcule les trois termes : $20{,}56 - 10{,}28 + 23{,}74 \approx 34{,}0$ MPa.
-- [3] Dans la fonction $\tau(\theta)$ :
+- [2] Dans la fonction $\tau(\theta)$ :
 
   $$\tau = -20{,}56 \times 0{,}866 + 27{,}41 \times (-0{,}5)$$
 
@@ -915,6 +1028,12 @@ TAU_XY = 27.41    # MPa, torsion at A
 SIGMA_Z = 0.0     # MPa, free surface: third principal stress
 THETA_DEFECT = 60.0  # degrees, normal of the defect facet
 
+
+def fr(value, digits=1):
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
+
+
 centre = (SIGMA_X + SIGMA_Y) / 2
 half_difference = (SIGMA_X - SIGMA_Y) / 2
 radius = math.hypot(half_difference, TAU_XY)
@@ -926,11 +1045,11 @@ sigma_d = (centre + half_difference * math.cos(two_theta)
            + TAU_XY * math.sin(two_theta))
 tau_d = -half_difference * math.sin(two_theta) + TAU_XY * math.cos(two_theta)
 theta_p = math.degrees(math.atan2(TAU_XY, half_difference)) / 2
-print(f"sigma1 = {sigma_1:.1f} MPa, sigma2 = {sigma_2:.0f},"
-      f" sigma3 = {sigma_3:.1f} MPa")
-print(f"tau max = {tau_max:.1f} MPa")
-print(f"défaut : sigma = {sigma_d:.1f} MPa, tau = {tau_d:.1f} MPa")
-print(f"direction de sigma1 : {theta_p:.1f}° de l'axe")
+print(f"σ1 = {fr(sigma_1)} MPa, σ2 = {fr(sigma_2, 0)},"
+      f" σ3 = {fr(sigma_3)} MPa")
+print(f"τ max = {fr(tau_max)} MPa")
+print(f"défaut : σ = {fr(sigma_d)} MPa, τ = {fr(tau_d)} MPa")
+print(f"direction de σ1 : {fr(theta_p)}° de l'axe")
 ```
 
 ![Les trois cercles de Mohr exacts du point A : σ1 = 54,8 MPa, σ2 = 0, σ3 = −13,7 MPa ; le grand cercle (σ1, σ3), de centre 20,6 et de rayon 34,3 MPa, est celui du plan (x, y) ; X (41,1 ; 27,4) ; facette du défaut θ = 60° : point D (34 ; −31,5), à 120° de X, sens horaire ; τ max absolu = 34,3 MPa](img/moh-cercles-ex3.svg)
@@ -938,7 +1057,7 @@ print(f"direction de sigma1 : {theta_p:.1f}° de l'axe")
 **Sur le graphe.**
 
 - **Grand cercle bleu.** C'est le cercle du plan $(\vec{x}, \vec{y})$, de $\sigma_3 = -13{,}7$ à $\sigma_1 = 54{,}8$ MPa : il contient les deux autres.
-- **Cercles vert et orange.** Les facettes inclinées sur $\vec{z}$ : le vert (de 0 à $\sigma_1$) contient la direction de $\sigma_3$, l'orange (de $\sigma_3$ à 0) celle de $\sigma_1$. Leurs glissements restent plus petits.
+- **Cercles vert et orange.** Ce sont les facettes inclinées sur $\vec{z}$. Le vert (de 0 à $\sigma_1$) contient la direction de $\sigma_3$, l'orange (de $\sigma_3$ à 0) celle de $\sigma_1$. Leurs glissements restent plus petits.
 - **Point rouge D.** À 120° de X dans le sens horaire, pour une facette tournée de 60° : $\sigma \approx 34{,}0$ MPa, $\tau \approx -31{,}5$ MPa.
 - **Interprétation.** Le défaut est ouvert à 62 % de $\sigma_1$ et cisaillé presque au maximum : il faut le faire expertiser.
 
@@ -950,7 +1069,11 @@ print(f"direction de sigma1 : {theta_p:.1f}° de l'axe")
 
 **Énoncé.** L'arbre d'hélice d'un bateau de travail est plein, en acier S235.
 
-Au droit du palier arrière, la section la plus chargée porte trois efforts : la poussée de l'hélice, qui comprime l'arbre, $N = -12$ kN ; le poids de l'hélice en porte-à-faux, qui donne $M_f = 150$ N·m, tendant le haut de l'arbre et comprimant le bas ; le couple du moteur, $M_t = 600$ N·m.
+Au droit du palier arrière, la section la plus chargée porte trois efforts :
+
+- la poussée de l'hélice, qui comprime l'arbre : $N = -12$ kN ;
+- le poids de l'hélice en porte-à-faux, qui tend le haut de l'arbre et comprime le bas : $M_f = 150$ N·m ;
+- le couple du moteur : $M_t = 600$ N·m.
 
 On compare le cisaillement maximal à la résistance pratique au glissement du S235 avec $s = 3$, $R_{pg} \approx 39{,}2$ MPa.
 
@@ -972,7 +1095,7 @@ On repère par $x$ l'axe de l'arbre et par $y$ la direction tangente à la surfa
 2. **Cercles.** En $H$ : $C \approx 7{,}16$, $R \approx 48{,}28$ MPa. En $A$ : $C \approx -16{,}71$, $R \approx 50{,}59$ MPa, $\sigma_{\text{I}} \approx 33{,}88$ et $\sigma_{\text{II}} \approx -67{,}30$ MPa. Les deux contraintes sont de signes contraires, donc $\tau_{\max} = R$ : le point critique est $A$, la fibre où compression et flexion s'ajoutent.
 3. **Diamètre.** En $A$, $50{,}59 > 39{,}2$ MPa : 40 mm ne convient pas. Avec 45 mm : $\sigma_x \approx -24{,}31$ MPa, $\tau_{xy} \approx 33{,}53$ MPa et $\tau_{\max} \approx 35{,}67$ MPa, sous $R_{pg}$.
 
-**Décision : on retient l'arbre de 45 mm ; le point critique est le bas de l'arbre au palier arrière, où la poussée et la flexion compriment ensemble ; il y travaille à 35,67 MPa de cisaillement pour 39,2 MPa admissibles.**
+**Décision : on retient l'arbre de 45 mm. Le point critique est le bas de l'arbre au palier arrière ; il y travaille à 35,67 MPa de cisaillement pour 39,2 MPa admissibles. Ce calcul est statique : l'arbre tourne, il reste à le vérifier en fatigue.**
 
 ::: demonstration
 
@@ -980,18 +1103,27 @@ On repère par $x$ l'axe de l'arbre et par $y$ la direction tangente à la surfa
 
 **On cherche.** $\sigma_x$ et $\tau_{xy}$ en $H$ et en $A$, les cercles de Mohr, $\tau_{\max}$ au point critique pour les deux diamètres.
 
-**Raisonnement.** Démonstration directe : la superposition donne $\sigma_x$ et $\tau_{xy}$ en chaque point ; le cercle de Mohr donne les contraintes principales ; avec 0 comme troisième contrainte principale, on range les trois valeurs pour trouver $\tau_{\max}$.
+**Raisonnement.** Démonstration directe : la superposition donne $\sigma_x$ et $\tau_{xy}$ en chaque point, et le cercle de Mohr les contraintes principales. Avec 0 comme troisième contrainte principale, on range les trois valeurs pour trouver $\tau_{\max}$.
 
 :::: calcul Point critique de l'arbre d'hélice
-- [3] Pour $d = 40$ mm, $S = \pi d^2/4 \approx 1\,256{,}6$ mm² et $W_{el} = \pi d^3/32 \approx 6\,283{,}2$ mm³ :
+- [3] Aux points $H$ (signe $+$) et $A$ (signe $-$), les contraintes s'écrivent :
+
+  $$\sigma_x = \frac{N}{S} \pm \frac{M_f}{W_{el}} \qquad \tau_{xy} = \frac{16\,M_t}{\pi d^3}$$
+
+- [3] En chaque point, avec $\sigma_y = 0$ :
+
+  $$C = \frac{\sigma_x}{2} \qquad R = \sqrt{\left(\frac{\sigma_x}{2}\right)^2 + \tau_{xy}^2}$$
+
+- [4] L'effort tranchant, dû au poids de l'hélice, donne une contrainte nulle en haut et en bas de la section.
+- [2] Pour $d = 40$ mm, $S = \pi d^2/4 \approx 1\,256{,}6$ mm² et $W_{el} = \pi d^3/32 \approx 6\,283{,}2$ mm³ :
 
   $$\frac{N}{S} \approx \frac{-12\,000}{1\,256{,}6} \approx -9{,}55 \text{ MPa} \qquad \frac{M_f}{W_{el}} \approx \frac{150\,000}{6\,283{,}2} \approx 23{,}87 \text{ MPa}$$
 
 - [4] En $H$, la flexion tend : $\sigma_x \approx -9{,}55 + 23{,}87 \approx 14{,}32$ MPa. En $A$, elle comprime : $\sigma_x \approx -9{,}55 - 23{,}87 \approx -33{,}42$ MPa.
 - [4] Torsion : $\tau_{xy} = 16 \times 600\,000/(\pi \times 40^3) \approx 47{,}75$ MPa.
-- [3] Au point $A$, avec $\sigma_y = 0$ :
+- [2] Au point $A$ :
 
-  $$C = \frac{\sigma_x}{2} \approx -16{,}71 \text{ MPa} \qquad R = \sqrt{\left(\frac{\sigma_x}{2}\right)^2 + \tau_{xy}^2} \approx \sqrt{16{,}71^2 + 47{,}75^2} \approx 50{,}59 \text{ MPa}$$
+  $$C \approx -16{,}71 \text{ MPa} \qquad R \approx \sqrt{16{,}71^2 + 47{,}75^2} \approx 50{,}59 \text{ MPa}$$
 
 - [4] $\sigma_{\text{I}} = C + R \approx 33{,}88$ MPa et $\sigma_{\text{II}} = C - R \approx -67{,}30$ MPa ; rangées avec 0 : $\sigma_1 \approx 33{,}88$, $\sigma_2 = 0$, $\sigma_3 \approx -67{,}30$, donc $\tau_{\max} = (\sigma_1 - \sigma_3)/2 = R \approx 50{,}59$ MPa.
 - [4] Au point $H$, de même : $C \approx 7{,}16$ MPa et $R = \sqrt{7{,}16^2 + 47{,}75^2} \approx 48{,}28$ MPa, plus petit : $A$ est critique.
@@ -1014,12 +1146,13 @@ import math
 THRUST = -12_000.0      # N, compression
 BENDING = 150_000.0     # N·mm
 TORQUE = 600_000.0      # N·mm
-SHEAR_LIMIT = 117.5 / 3  # MPa, Rpg du S235 avec s = 3
+SHEAR_LIMIT = 117.5 / 3  # MPa, S235 steel, safety factor 3
 DIAMETERS = (40.0, 45.0)  # mm
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:.{digits}f}"
+    return text.replace(".", ",").replace("-", "−")
 
 
 def mohr(sigma_x, tau_xy):
@@ -1037,8 +1170,10 @@ for d in DIAMETERS:
     for name, sign in (("H, haut", 1), ("A, bas", -1)):
         sigma_x = THRUST / area + sign * BENDING / modulus
         centre, radius, tau_max = mohr(sigma_x, tau)
-        print(f"d = {fr(d)} mm, {name} : σx = {fr(sigma_x, 2)} MPa, τxy = {fr(tau, 2)} MPa, "
-              f"C = {fr(centre, 2)}, R = {fr(radius, 2)}, τmax = {fr(tau_max, 2)} MPa")
+        print(f"d = {fr(d)} mm, {name} (contraintes en MPa) :")
+        print(f"  σx = {fr(sigma_x, 2)}, τxy = {fr(tau, 2)}")
+        print(f"  C = {fr(centre, 2)}, R = {fr(radius, 2)},"
+              f" τmax = {fr(tau_max, 2)}")
 ```
 
 ![Exercice 7 : cercles de Mohr exacts du point A, en bas de l'arbre d'hélice (même échelle sur σ et τ, τ vers le haut) : pour d = 40 mm (rouge), centre −16,71 et rayon 50,59 MPa, X (−33,42 ; 47,75) ; pour d = 45 mm (bleu), centre −12,16 et rayon 35,67 MPa, X (−24,31 ; 33,53) ; droites τ = ±39,2 MPa (R_pg) en tirets : le cercle de 40 mm les dépasse, celui de 45 mm reste entre elles](img/moh-helice-cercles.svg)
@@ -1050,6 +1185,26 @@ for d in DIAMETERS:
 - **Interprétation.** Le cercle passe de part et d'autre de l'origine : son rayon est le cisaillement maximal, que l'on compare directement à $R_{pg}$.
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Une facette tourne de 20° dans le sens trigonométrique. De combien tourne son point sur le cercle, et dans quel sens ?
+2. Un état plan a pour centre 10 MPa et pour rayon 50 MPa. Quelles sont ses deux contraintes principales ?
+3. Une paroi porte 120 MPa sur le tour et 60 MPa en long, sans glissement. La troisième contrainte principale vaut 0. Quel est le cisaillement maximal ?
+4. Une tige est tirée à 200 MPa, sans autre effort. Quel est le plus grand glissement, et sur quelle coupe ?
+5. Cette question vient du cours sur la flexion et la torsion des arbres. En quels points de la section d'un arbre plein la contrainte de torsion est-elle la plus forte ?
+
+**Solution**
+
+1. **40°, dans le sens horaire**, avec la convention de ce cours. À revoir : [Le cercle de Mohr](#le-cercle-de-mohr).
+2. **60 MPa et −40 MPa.** On ajoute, puis on retranche le rayon. À revoir : [Les contraintes principales](#les-contraintes-principales-les-valeurs-propres-du-tenseur).
+3. **60 MPa.** On prend la moitié de l'écart entre 120 et 0, pas entre 120 et 60. À revoir : [Le cisaillement maximal](#le-cisaillement-maximal).
+4. **100 MPa, sur les coupes à 45° de l'axe.** Le cercle va de 0 à 200 MPa. À revoir : [La contrainte sur une facette tournée de θ](#la-contrainte-sur-une-facette-tournee-de).
+5. **Sur tout le tour**, à la surface. La flexion désigne ensuite les deux points les plus chargés. À revoir : [flexion et torsion des arbres](flexion-torsion-arbres.md#le-point-le-plus-sollicite).
+
+## L'essentiel
 
 - En un point, la contrainte dépend de la facette ; le tenseur des contraintes, symétrique, les donne toutes :
   - $\boldsymbol{\vec{T} = \overline{\overline{\sigma}}\,\vec{n} = \sigma\,\vec{n} + \tau\,\vec{t}}$
@@ -1063,7 +1218,8 @@ for d in DIAMETERS:
 - Cercle de Mohr : $X(\sigma_x\,;\,\tau_{xy})$ et $Y(\sigma_y\,;\,-\tau_{xy})$ opposés ; facette $+\theta$, point $2\theta$ dans le sens horaire ($\tau$ vers le haut).
 - Le cisaillement maximal se lit sur le plus grand des trois cercles :
   - $\boldsymbol{\tau_{\max} = \frac{\sigma_1 - \sigma_3}{2}}$
-- Arbre du treuil de 45 mm : contraintes principales 54,8 MPa et −13,7 MPa, à 26,6° de l'axe ; cisaillement maximal 34,3 MPa.
+- La troisième contrainte principale compte, même quand elle vaut 0.
+- Image mentale : la facette tourne, son point fait le tour du cercle deux fois plus vite.
 
 # Récapitulatif / antisèche
 
@@ -1083,9 +1239,14 @@ for d in DIAMETERS:
 
 # Ressources et liens
 
-- [YouTube — cercle de Mohr, cours de RDM](https://www.youtube.com/results?search_query=cercle+de+mohr+contraintes+cours+rdm)
-- [YouTube — contraintes principales et directions principales](https://www.youtube.com/results?search_query=contraintes+principales+directions+principales+tenseur)
-- [YouTube — état de contrainte plan, changement de repère](https://www.youtube.com/results?search_query=%C3%A9tat+de+contrainte+plan+changement+de+rep%C3%A8re)
-- [Bibm@th — valeurs propres et matrices symétriques](https://www.bibmath.net/index.php)
-- [France compétences — fiche RNCP38977, licence Mécanique](https://www.francecompetences.fr/recherche/rncp/38977/)
+## Sources du cours
+
+- [Frédéric Golay, *Résistance des matériaux*, université de Toulon (PDF)](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) : vecteur contrainte (p. 11-12), contraintes principales (p. 18), cercles de Mohr (p. 19-20).
+- [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017 (PDF)](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) : contraintes principales et cisaillement maximal d'un arbre fléchi et tordu (p. 48).
+- [France compétences — fiche RNCP38977, licence Mécanique](https://www.francecompetences.fr/recherche/rncp/38977/) : compétences de la licence.
+
+## Vidéos et liens
+
+- [Vidéo — François Louvet : étude des contraintes, cercle de Mohr (1/4)](https://www.youtube.com/watch?v=wjiRhYYs30s)
+- [Vidéo — François Bastianelli : les cercles de Mohr](https://www.youtube.com/watch?v=zLxrZwKstfg)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

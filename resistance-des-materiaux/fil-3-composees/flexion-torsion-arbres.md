@@ -3,14 +3,28 @@ id: Timmy-RDM-CMP-FTOR-001
 titre: Flexion et torsion des arbres
 niveau: avance
 classe: BAC+2
-tags: [but-gmp, R4.02, flexion, torsion, arbre, sollicitation composée, moment idéal, Tresca, von Mises, dimensionnement]
+tags: [but-gmp, R3.02, flexion, torsion, arbre, sollicitation composée, moment idéal, Tresca, von Mises, dimensionnement]
+metiers: [Conception mécanique et calcul]
 ordre: 2
-resume: Un arbre de transmission est à la fois fléchi et tordu. Au point le plus sollicité de la surface, la contrainte normale σ = 32 Mf/(π d³) et la contrainte tangentielle τ = 16 Mt/(π d³) se combinent en une contrainte équivalente 32 Mi/(π d³), avec le moment idéal Mi = √(Mf² + Mt²) (Tresca) ou √(Mf² + 0,75 Mt²) (von Mises). La condition 32 Mi/(π d³) ≤ Rpe donne le diamètre.
+resume: Un arbre de transmission est tordu par le couple qu'il transmet et plié par les forces des courroies, des engrenages ou du câble. Ce cours montre où ces deux effets se cumulent, comment les réunir en un seul moment, puis comment en tirer le diamètre. On corrige ainsi l'arbre d'un treuil, trop fin quand on ne regarde que la torsion.
 ---
 
-> **Fil rouge 3 (sollicitations composées et critères)** · **Vient de** : [torsion des arbres](../fil-1-bases/torsion.md), [contraintes normales en flexion](../fil-2-flexion/contraintes-flexion.md), [efforts tranchants et moments fléchissants](../fil-2-flexion/efforts-tranchants-moments-flechissants.md) · **Sert à** : [état de contrainte et cercle de Mohr](etat-contrainte-cercle-mohr.md), [critères de Tresca et de von Mises](criteres-tresca-von-mises.md), fatigue des arbres (fil 5)
+> **Fil rouge 3 (sollicitations composées et critères)** · **Vient de** : [torsion des arbres](../fil-1-bases/torsion.md), [contraintes normales en flexion](../fil-2-flexion/contraintes-flexion.md), [efforts tranchants et moments fléchissants](../fil-2-flexion/efforts-tranchants-moments-flechissants.md) · **Sert à** : [état de contrainte et cercle de Mohr](etat-contrainte-cercle-mohr.md), [critères de Tresca et de von Mises](criteres-tresca-von-mises.md), [fatigue des arbres](../fil-5-fatigue/fatigue-wohler.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R4.02 « Dimensionnement des Structures » (sollicitations composées : flexion et torsion des arbres, contrainte équivalente, dimensionnement d'un arbre) ; repère : fiche F213 « RDM » du PPN du DUT GMP 2010
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R3.02 « Dimensionnement des Structures », point « Dimensionner en sollicitations composées »
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer les contraintes de flexion et de torsion au point le plus chargé (exercices 1 et 2) ;
+- composer deux moments fléchissants et trouver la section la plus chargée (exercices 3 et 5) ;
+- choisir un diamètre avec Tresca ou von Mises (exercices 3 à 6) ;
+- dire si la résistance ou la rigidité fixe le diamètre (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -61,7 +75,7 @@ En ce point, la matière porte à la fois $\sigma$ et $\tau$. On ne peut pas com
 
 Pour un arbre circulaire plein, la contrainte équivalente s'écrit comme une contrainte de flexion, avec un moment fictif : le **moment idéal de flexion** $M_i$. Les critères de Tresca et de von Mises donnent deux expressions de $M_i$.
 
-> **À retenir** : on vérifie un arbre fléchi et tordu au **point le plus sollicité de la surface**, avec la condition **32 Mi/(π d³) ≤ Rpe**, où le moment idéal Mi combine Mf et Mt selon le critère choisi.
+> **À retenir** : on vérifie un arbre fléchi et tordu au **point le plus sollicité de la surface**. La condition est **32 Mi/(π d³) ≤ Rpe**. Le moment idéal Mi combine Mf et Mt selon le critère choisi.
 
 ::: facile
 En ce point, il y a σ et τ.
@@ -80,6 +94,38 @@ Une section circulaire est la même dans toutes les directions : tous ses diamè
 
 $$M_f = \sqrt{M_{fy}^2 + M_{fz}^2}$$
 
+::: demonstration Un seul moment pour deux plans de flexion
+
+**Données.** Une section circulaire de moment quadratique $I$ autour de tous ses diamètres. Les moments $M_{fy}$ et $M_{fz}$ sont portés par $\vec{y}$ et $\vec{z}$.
+
+**On cherche.** La plus grande contrainte de flexion sur le contour, de rayon $\rho$.
+
+**Raisonnement.** Démonstration directe : on écrit la contrainte de la flexion déviée au point repéré par l'angle $\varphi$, puis on cherche son maximum.
+
+:::: calcul Maximum de la contrainte sur le contour circulaire
+- [3] La [flexion déviée](flexion-traction-deviee.md) donne, avec $I_{Gy} = I_{Gz} = I$ :
+
+  $$\sigma = \frac{-M_{fz}\,y + M_{fy}\,z}{I}$$
+
+- [4] Le contour est décrit par $y = \rho\cos\varphi$ et $z = \rho\sin\varphi$.
+- [4] On pose $M_f = \sqrt{M_{fy}^2 + M_{fz}^2}$, supposé non nul. Il existe un angle $\varphi_0$ tel que $-M_{fz} = M_f\cos\varphi_0$ et $M_{fy} = M_f\sin\varphi_0$, car la somme des carrés des deux rapports vaut 1.
+- [3] La formule $\cos\varphi_0\cos\varphi + \sin\varphi_0\sin\varphi = \cos(\varphi - \varphi_0)$ donne :
+
+  $$\sigma = \frac{M_f\,\rho}{I}\cos(\varphi - \varphi_0)$$
+
+- [4] Le cosinus varie entre $-1$ et $1$ : le maximum est atteint en $\varphi = \varphi_0$, et l'opposé au point diamétralement opposé.
+- [1] Résultat :
+
+  $$\sigma_{\max} = \frac{M_f\,\rho}{I} \qquad M_f = \sqrt{M_{fy}^2 + M_{fz}^2}$$
+
+::::
+
+**Conclusion.** Tout se passe comme si un seul moment $M_f$, en N·m, fléchissait l'arbre. Ce résultat vaut pour un disque ou une couronne, pas pour un profilé.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « La flexion torsion : définition », p. 48](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Une section où $M_{fy} = 210$ N·m et $M_{fz} = 54$ N·m (exercice 3).
@@ -96,6 +142,14 @@ L'axe neutre de la section porte le vecteur $\vec{M}_f$. Les points les plus sol
 Le cours des [contraintes en flexion](../fil-2-flexion/contraintes-flexion.md) donne la contrainte normale maximale $\sigma_{\max} = M_f\,v / I_{Gz}$, où $v$ est la distance de la fibre la plus éloignée à l'axe neutre. Pour un arbre plein de diamètre $d$ :
 
 $$\sigma = \frac{32\,M_f}{\pi d^3}$$
+
+::: demonstration La contrainte de flexion d'un arbre plein
+
+**Données.** Un arbre plein de diamètre $d$, soumis au moment fléchissant $M_f$.
+
+**On cherche.** La contrainte normale maximale $\sigma$.
+
+**Raisonnement.** Démonstration directe : on remplace la distance $v$ et le moment quadratique par leurs valeurs pour un disque.
 
 :::: calcul Contrainte normale maximale d'un arbre plein
 - [3] On part de la contrainte maximale en flexion, avec le module de flexion $W_{el} = I_{Gz}/v$ :
@@ -115,6 +169,12 @@ $$\sigma = \frac{32\,M_f}{\pi d^3}$$
 
 ::::
 
+**Conclusion.** La contrainte, en MPa, est inversement proportionnelle au cube du diamètre.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « La flexion torsion : champ des contraintes », p. 48](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Arbre du tambour, $M_f = 367\,875$ N·mm, $d = 40$ mm.
@@ -128,6 +188,32 @@ La torsion donne, sur toute la surface de l'arbre plein, la contrainte tangentie
 
 $$\tau = \frac{16\,M_t}{\pi d^3}$$
 
+::: demonstration La contrainte de torsion d'un arbre plein
+
+**Données.** Un arbre plein de diamètre $d$, soumis au moment de torsion $M_t$. À la distance $\rho$ de l'axe, $\tau = M_t\,\rho/I_0$, avec $I_0 = \pi d^4/32$.
+
+**On cherche.** La contrainte tangentielle maximale.
+
+**Raisonnement.** Démonstration directe : $\tau$ croît avec $\rho$, on prend donc sa valeur à la surface.
+
+:::: calcul Contrainte tangentielle à la surface
+- [3] À la surface, $\rho = d/2$ :
+
+  $$\tau = M_t \times \frac{d}{2} \times \frac{32}{\pi d^4}$$
+
+- [4] On simplifie $32/2 = 16$ et $d/d^4 = 1/d^3$.
+- [1] Résultat :
+
+  $$\tau = \frac{16\,M_t}{\pi d^3}$$
+
+::::
+
+**Conclusion.** La contrainte, en MPa, est la même en tout point de la surface.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « La torsion », p. 37-38](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Arbre du tambour, $M_t = 490\,500$ N·mm, $d = 40$ mm.
@@ -137,7 +223,7 @@ $$\tau = \frac{16\,M_t}{\pi d^3}$$
 
 ## La contrainte équivalente et le moment idéal
 
-En $A$, la matière porte $\sigma$ suivant l'axe de l'arbre et $\tau$ dans le plan de la section. Le cours des [critères de Tresca et de von Mises](criteres-tresca-von-mises.md), en BAC+3, démontre que cet état de contrainte équivaut à une traction simple ; on admet ici sa valeur :
+En $A$, la matière porte $\sigma$ suivant l'axe de l'arbre et $\tau$ dans le plan de la section. Un critère remplace ces deux contraintes par une traction simple aussi dangereuse. Sa valeur est démontrée dans le cours sur les [critères de Tresca et de von Mises](criteres-tresca-von-mises.md#les-deux-criteres-dans-le-cas-et) :
 
 $$\sigma_{\text{éq}} = \sqrt{\sigma^2 + 4\,\tau^2} \qquad \sigma_{\text{éq}} = \sqrt{\sigma^2 + 3\,\tau^2}$$
 
@@ -148,6 +234,14 @@ $$\sigma_{\text{éq}} = \frac{32\,M_i}{\pi d^3}$$
 Le moment idéal dépend du critère, Tresca à gauche, von Mises à droite :
 
 $$M_i = \sqrt{M_f^2 + M_t^2} \qquad M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2}$$
+
+::: demonstration Le moment idéal
+
+**Données.** Un arbre plein de diamètre $d$, avec $\sigma = 32\,M_f/(\pi d^3)$ et $\tau = 16\,M_t/(\pi d^3)$ au même point.
+
+**On cherche.** Le moment $M_i$ tel que $\sigma_{\text{éq}} = 32\,M_i/(\pi d^3)$, pour chaque critère.
+
+**Raisonnement.** Démonstration directe : on remplace $\sigma$ et $\tau$ dans la contrainte équivalente, puis on met le facteur commun devant la racine.
 
 :::: calcul Du couple (σ, τ) au moment idéal
 - [3] On écrit $\tau$ avec le même dénominateur que $\sigma$ : $16 = 32/2$, donc :
@@ -171,6 +265,12 @@ $$M_i = \sqrt{M_f^2 + M_t^2} \qquad M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2}$$
 
 ::::
 
+**Conclusion.** Le moment idéal, en N·m, est le moment de flexion seule qui donnerait la même contrainte équivalente.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « La flexion torsion : champ des contraintes », p. 48](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) pour $\sqrt{\sigma^2 + 3\,\tau^2}$ et pour la contrainte tangentielle maximale $\frac{1}{2}\sqrt{\sigma^2 + 4\,\tau^2}$.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Arbre du tambour : $M_f = 367{,}9$ N·m et $M_t = 490{,}5$ N·m.
@@ -188,6 +288,14 @@ On isole $d$ dans cette inégalité :
 
 $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 
+::: demonstration Le diamètre minimal
+
+**Données.** La condition $32\,M_i/(\pi d^3) \leq R_{pe}$, avec $M_i$ et $R_{pe}$ positifs.
+
+**On cherche.** Le plus petit diamètre $d$ admis.
+
+**Raisonnement.** Démonstration directe : on isole $d$ en gardant le sens de l'inégalité.
+
 :::: calcul Isoler le diamètre dans la condition de résistance
 - [3] On multiplie les deux membres par $d^3$, positif : le sens de l'inégalité ne change pas.
 
@@ -204,6 +312,12 @@ $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 
 ::::
 
+**Conclusion.** Le diamètre, en mm si $M_i$ est en N·mm et $R_{pe}$ en MPa, croît comme la racine cubique du moment idéal.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « Critère de Von-Mises », p. 40](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) pour la condition de résistance ; le diamètre en est déduit pour ce cours.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** $M_i = 613\,125$ N·mm (Tresca) et $R_{pe} \approx 78{,}33$ MPa.
@@ -211,11 +325,21 @@ $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 - **Résultat.** $d \geq 43{,}0$ mm ; on choisit le diamètre usuel $d = 45$ mm.
 - **Interprétation.** La torsion seule demandait 40 mm en résistance : la flexion ajoute ici 5 mm au diamètre.
 
+**Limite.** Ces formules valent pour un arbre lisse. Une rainure de clavette ou un changement de diamètre augmente localement la contrainte : c'est l'objet du cours sur les [concentrations de contraintes](../fil-5-fatigue/concentrations-contraintes.md). Un arbre qui tourne se vérifie aussi en [fatigue](../fil-5-fatigue/fatigue-wohler.md).
+
 ## Approfondissement : l'arbre creux
 
 Pour un arbre creux de diamètre extérieur $D$ et de diamètre intérieur $d = k\,D$, les points les plus sollicités sont sur la surface extérieure. On remplace $\pi d^4$ par $\pi D^4 (1 - k^4)$ dans les moments quadratiques ; la même démarche donne :
 
 $$\sigma_{\text{éq}} = \frac{32\,M_i}{\pi D^3 \left(1 - k^4\right)}$$
+
+::: demonstration La contrainte équivalente d'un arbre creux
+
+**Données.** Une couronne de diamètre extérieur $D$ et de diamètre intérieur $d = k\,D$, avec $0 \leq k < 1$.
+
+**On cherche.** La contrainte équivalente à la surface extérieure.
+
+**Raisonnement.** Démonstration directe : on calcule les moments quadratiques de la couronne, puis on reprend le calcul de l'arbre plein.
 
 :::: calcul Contrainte équivalente d'un arbre creux
 - [3] Le moment quadratique de la couronne est celui du disque plein moins celui du trou :
@@ -233,6 +357,12 @@ $$\sigma_{\text{éq}} = \frac{32\,M_i}{\pi D^3 \left(1 - k^4\right)}$$
   $$\sigma_{\text{éq}} = \frac{32\,M_i}{\pi D^3 \left(1 - k^4\right)}$$
 
 ::::
+
+**Conclusion.** La contrainte, en MPa, est celle d'un arbre plein de diamètre $D$, divisée par $1 - k^4$.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « La torsion », p. 37-38](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) pour la contrainte de torsion ; le cas de l'arbre creux en est déduit pour ce cours.
+
+:::
 
 **Ce que cela représente.**
 
@@ -273,9 +403,9 @@ Ce cours réunit trois cours déjà vus :
 
 Ce cours sert ensuite à trois cours :
 
-- l'état de contrainte au point $A$ de l'arbre de 45 mm ($\sigma = 41{,}1$ MPa, $\tau = 27{,}4$ MPa) est le point de départ du cours sur l'[état de contrainte et le cercle de Mohr](etat-contrainte-cercle-mohr.md) ;
+- le cours sur l'[état de contrainte et le cercle de Mohr](etat-contrainte-cercle-mohr.md) part du point $A$ de l'arbre de 45 mm : $\sigma = 41{,}1$ MPa et $\tau = 27{,}4$ MPa ;
 - le cours sur les [critères de Tresca et de von Mises](criteres-tresca-von-mises.md) justifie les deux contraintes équivalentes ;
-- dans le fil 5, la fatigue reprend cet arbre : il tourne, et chaque point de sa surface passe de la traction à la compression à chaque tour.
+- la [fatigue](../fil-5-fatigue/fatigue-wohler.md) reprend cet arbre : il tourne, et chaque point de sa surface passe de la traction à la compression à chaque tour.
 
 # Exemple travaillé
 
@@ -315,7 +445,7 @@ $$M_i = \sqrt{M_f^2 + M_t^2} = \sqrt{367\,875^2 + 490\,500^2} = 613\,125 \text{ 
 
 $$\sigma_{\text{éq}} = \frac{32 \times 613\,125}{\pi \times 40^3} \approx 97{,}6 \text{ MPa}$$
 
-Elle dépasse $R_{pe} \approx 78{,}3$ MPa : **l'arbre de 40 mm ne convient pas**. La torsion seule lui laissait pourtant une marge : $\tau = 39{,}0$ MPa sous $R_{pg} \approx 39{,}2$ MPa.
+Elle dépasse $R_{pe} \approx 78{,}3$ MPa : **l'arbre de 40 mm est refusé**. La torsion seule lui laissait pourtant une marge : $\tau = 39{,}0$ MPa sous $R_{pg} \approx 39{,}2$ MPa.
 
 ![Arbre du tambour : modèle de poutre et diagrammes exacts en fonction de x de 0 à 300 mm ; paliers O (x = 0) et B (x = 300 mm), F = 4 905 N vers le bas en C (x = 150 mm), réactions F/2 = 2 452,5 N vers le haut ; M_fz(x) est un triangle de 0 en O à 367,9 N·m en C puis 0 en B ; M_t vaut 490,5 N·m de O à C (côté réducteur) et 0 de C à B ; section la plus sollicitée : juste à gauche de C](img/fto-diagrammes.svg)
 
@@ -328,11 +458,15 @@ Elle dépasse $R_{pe} \approx 78{,}3$ MPa : **l'arbre de 40 mm ne convient pas**
 
 # Pièges classiques
 
-> **Piège classique** : vérifier séparément $\sigma \leq R_{pe}$ et $\tau \leq R_{pg}$. Dans l'exemple, $58{,}5 < 78{,}3$ MPa et $39{,}0 < 39{,}2$ MPa : on croirait l'arbre de 40 mm bon. Les deux contraintes agissent au même point : seule la contrainte équivalente, 97,6 MPa, dit la vérité.
+> **Piège classique** : vérifier $\sigma$ et $\tau$ chacune de son côté. **Copie fautive :** « exemple travaillé : 58,5 MPa sous 78,3 MPa et 39,0 MPa sous 39,2 MPa, donc l'arbre de 40 mm convient ». **Diagnostic :** les deux contraintes agissent au même point. **Correction :** on calcule la contrainte équivalente : 97,6 MPa, l'arbre est refusé.
 
-> **Piège n°2** : additionner $M_{fy}$ et $M_{fz}$ comme des nombres. Ce sont les composantes d'un vecteur : $M_f = \sqrt{M_{fy}^2 + M_{fz}^2}$. Pour 210 et 54 N·m, la somme donne 264 N·m au lieu de 216,8 N·m. Et l'on prend les deux composantes dans la même section.
+> **Piège n°2** : additionner $M_{fy}$ et $M_{fz}$ comme des nombres. **Copie fautive :** « exercice 3 : $210 + 54 = 264$ N·m ». **Diagnostic :** ce sont les deux composantes d'un vecteur. **Correction :** on prend la racine de la somme des carrés, dans la même section : 216,8 N·m.
 
-> **Piège n°3** : prendre $M_f$ et $M_t$ maximaux dans deux sections différentes. On cherche la section où leur combinaison $M_i$ est la plus grande ; si $M_t$ s'arrête avant le maximum de $M_f$, on calcule $M_i$ dans chaque section candidate et l'on garde le plus grand.
+> **Piège n°3** : associer des maxima pris dans deux sections différentes. **Copie fautive :** « exercice 3 : 126 et 210 N·m au plus, donc $M_f = 244{,}9$ N·m ». **Diagnostic :** le premier maximum est en C, le second en D. **Correction :** on calcule $M_f$ en C, puis en D, et l'on garde le plus grand : 216,8 N·m.
+
+> **Piège n°4** : soustraire les tensions d'une courroie pour la flexion. **Copie fautive :** « exercice 4 : $F = 1\,500 - 500 = 1\,000$ N ». **Diagnostic :** les deux brins tirent l'arbre du même côté. **Correction :** la flexion prend la somme, 2 000 N ; seul le couple prend la différence.
+
+> **Piège n°5** : s'arrêter à la résistance. **Copie fautive :** « exercice 7 : 41,7 mm suffisent, je prends 45 mm ». **Diagnostic :** la limite de torsion par mètre n'est pas vérifiée. **Correction :** la rigidité demande 58,1 mm : on retient 60 mm.
 
 # Exercices corrigés
 
@@ -345,13 +479,13 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 **Énoncé.** L'arbre plein d'une pompe, de diamètre $d = 30$ mm, porte dans sa section la plus chargée un moment fléchissant $M_f = 120$ N·m et un moment de torsion $M_t = 150$ N·m. Acier S235 avec $s = 3$, soit $R_{pe} \approx 78{,}3$ MPa.
 
 1. Calculer $\sigma$ et $\tau$ au point le plus sollicité.
-2. Calculer le moment idéal de Tresca et la contrainte équivalente. L'arbre résiste-t-il ?
+2. Calculer le moment idéal de Tresca et la contrainte équivalente. L'arbre est-il admis ?
 3. Même question avec le critère de von Mises.
 
 **Solution**
 
 1. **Contraintes.** $\sigma = 32\,M_f/(\pi d^3) \approx 45{,}3$ MPa et $\tau = 16\,M_t/(\pi d^3) \approx 28{,}3$ MPa.
-2. **Tresca.** $M_i = \sqrt{120^2 + 150^2} \approx 192{,}1$ N·m et $\sigma_{\text{éq}} \approx 72{,}5$ MPa $\leq R_{pe}$ : l'arbre résiste.
+2. **Tresca.** $M_i = \sqrt{120^2 + 150^2} \approx 192{,}1$ N·m et $\sigma_{\text{éq}} \approx 72{,}5$ MPa $\leq R_{pe}$ : l'arbre est admis.
 3. **Von Mises.** $M_i = \sqrt{120^2 + 0{,}75 \times 150^2} \approx 176{,}8$ N·m et $\sigma_{\text{éq}} \approx 66{,}7$ MPa.
 
 ::: demonstration
@@ -363,20 +497,25 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 **Raisonnement.** Démonstration directe : on applique les formules du cours au point le plus sollicité, puis la condition $32\,M_i/(\pi d^3) \leq R_{pe}$.
 
 :::: calcul Arbre de pompe fléchi et tordu
-- [3] Contrainte normale de flexion :
+- [3] Contraintes de flexion et de torsion :
 
-  $$\sigma = \frac{32\,M_f}{\pi d^3} = \frac{32 \times 120\,000}{\pi \times 30^3} \approx 45{,}27 \text{ MPa}$$
+  $$\sigma = \frac{32\,M_f}{\pi d^3} \qquad \tau = \frac{16\,M_t}{\pi d^3}$$
 
-- [4] Contrainte tangentielle de torsion : $\tau = 16 \times 150\,000/(\pi \times 27\,000) \approx 28{,}29$ MPa.
-- [4] Tresca : $M_i = \sqrt{120\,000^2 + 150\,000^2} \approx 192\,094$ N·mm, d'où $\sigma_{\text{éq}} = 32 \times 192\,094/(\pi \times 27\,000) \approx 72{,}47$ MPa.
-- [4] Von Mises : $M_i = \sqrt{120\,000^2 + 0{,}75 \times 150\,000^2} \approx 176\,847$ N·mm, d'où $\sigma_{\text{éq}} \approx 66{,}72$ MPa.
+- [3] Moment idéal, Tresca puis von Mises, et contrainte équivalente :
+
+  $$M_i = \sqrt{M_f^2 + M_t^2} \qquad M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2} \qquad \sigma_{\text{éq}} = \frac{32\,M_i}{\pi d^3}$$
+
+- [2] $\sigma = 32 \times 120\,000/(\pi \times 27\,000) \approx 45{,}27$ MPa et $\tau = 16 \times 150\,000/(\pi \times 27\,000) \approx 28{,}29$ MPa.
+- [2] Tresca : $M_i = \sqrt{120\,000^2 + 150\,000^2} \approx 192\,094$ N·mm, d'où $\sigma_{\text{éq}} \approx 72{,}47$ MPa.
+- [2] Von Mises : $M_i = \sqrt{120\,000^2 + 0{,}75 \times 150\,000^2} \approx 176\,847$ N·mm, d'où $\sigma_{\text{éq}} \approx 66{,}72$ MPa.
+- [4] Contrôle par les contraintes : $\sqrt{45{,}27^2 + 4 \times 28{,}29^2} \approx 72{,}5$ MPa, la même valeur.
 - [1] Résultat :
 
   $$\sigma_{\text{éq}} \approx 72{,}5 \text{ MPa (Tresca)} \qquad \sigma_{\text{éq}} \approx 66{,}7 \text{ MPa (von Mises)}$$
 
 ::::
 
-**Conclusion.** $\sigma \approx 45{,}3$ MPa et $\tau \approx 28{,}3$ MPa ; avec Tresca, $\sigma_{\text{éq}} \approx 72{,}5$ MPa, sous $R_{pe} \approx 78{,}3$ MPa : l'arbre résiste. Von Mises donne 66,7 MPa, un peu moins.
+**Conclusion.** $\sigma \approx 45{,}3$ MPa et $\tau \approx 28{,}3$ MPa ; avec Tresca, $\sigma_{\text{éq}} \approx 72{,}5$ MPa, sous $R_{pe} \approx 78{,}3$ MPa : l'arbre est admis. Von Mises donne 66,7 MPa, un peu moins.
 
 :::
 
@@ -386,12 +525,13 @@ import math
 DIAMETER = 30.0          # mm
 BENDING = 120_000.0      # N·mm
 TORSION = 150_000.0      # N·mm
-ALLOWED = 235 / 3        # MPa, S235 avec s = 3
+ALLOWED = 235 / 3        # MPa, S235 steel, safety factor 3
 VON_MISES_FACTOR = 0.75
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 factor = 32 / (math.pi * DIAMETER ** 3)
@@ -400,8 +540,9 @@ tau = factor * TORSION / 2
 tresca = math.hypot(BENDING, TORSION)
 von_mises = math.sqrt(BENDING ** 2 + VON_MISES_FACTOR * TORSION ** 2)
 print(f"σ = {fr(sigma, 1)} MPa, τ = {fr(tau, 1)} MPa")
-print(f"Tresca : Mi = {fr(tresca / 1000, 1)} N·m, σéq = {fr(factor * tresca, 1)} MPa")
-print(f"von Mises : Mi = {fr(von_mises / 1000, 1)} N·m, σéq = {fr(factor * von_mises, 1)} MPa")
+for name, ideal in (("Tresca", tresca), ("von Mises", von_mises)):
+    print(f"{name} : Mi = {fr(ideal / 1000, 1)} N·m,"
+          f" σéq = {fr(factor * ideal, 1)} MPa")
 print(f"Rpe = {fr(ALLOWED, 1)} MPa")
 ```
 
@@ -470,22 +611,28 @@ On reprend l'arbre de 40 mm de l'exemple, dans la section juste à gauche de C :
 ```python run
 import math
 
-FORCE = 4905.0           # N, poids de la charge
-SPAN = 300.0             # mm, entre les paliers
-RADIUS = 100.0           # mm, rayon du tambour
+FORCE = 4905.0           # N, weight of the load
+SPAN = 300.0             # mm, between the bearings
+RADIUS = 100.0           # mm, drum radius
 DIAMETER = 40.0          # mm
-RPE = 235 / 3            # MPa, S235 avec s = 3
-ANGLES = (0, 45, 90, 135, 180)   # degrés, depuis le haut de la section
+RPE = 235 / 3            # MPa, S235 steel, safety factor 3
+ANGLES = (0, 45, 90, 135, 180)   # degrees, from the top of the section
 
-bending = FORCE * SPAN / 4               # N.mm, juste à gauche de C
+
+def fr(value, digits=0):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
+
+bending = FORCE * SPAN / 4               # N.mm, just left of C
 torque = FORCE * RADIUS                  # N.mm
 sigma_max = 32 * bending / (math.pi * DIAMETER ** 3)
 tau = 16 * torque / (math.pi * DIAMETER ** 3)
 for beta in ANGLES:
     sigma_beta = -sigma_max * math.cos(math.radians(beta))
     sigma_tresca = math.sqrt(sigma_beta ** 2 + 4 * tau ** 2)
-    print(f"beta = {beta} ° : sigma éq = {sigma_tresca:.1f} MPa")
-print(f"Rpe = {RPE:.1f} MPa")
+    print(f"β = {beta}° : σéq = {fr(sigma_tresca, 1)} MPa")
+print(f"Rpe = {fr(RPE, 1)} MPa")
 ```
 
 ![Arbre du tambour de diamètre 40 mm, section juste à gauche de C : contrainte équivalente en un point de la surface repéré par l'angle β depuis le haut de la section (β = 180° : point A, en bas), graphes exacts pour β de 0 à 180° ; Tresca √(σ² + 4τ²) : 97,6 MPa en β = 0 et 78,1 MPa en β = 90° ; von Mises √(σ² + 3τ²) : 89,4 MPa en β = 0 et 67,6 MPa en β = 90° ; Rpe = 78,3 MPa](img/fto-graphe-ex1.svg)
@@ -524,30 +671,26 @@ L'arbre intermédiaire d'un réducteur repose sur deux paliers O ($x = 0$) et B 
 **Raisonnement.** Démonstration directe : on traite chaque plan comme une poutre sur deux appuis, on compose les deux moments dans chaque section, puis on applique la condition de von Mises.
 
 :::: calcul Moments dans les deux plans et diamètre
-- [3] Plan $(\vec{x}, \vec{y})$ : le PFS en moment en B, puis en O, donne les réactions dues à $F_1$, vers le haut :
+- [3] On note $x_C$ et $x_D$ les abscisses de C et D. Plan $(\vec{x}, \vec{y})$ : le PFS en moment en B, puis en O, donne les réactions dues à $F_1$, vers le haut :
 
-  $$Y_O = \frac{F_1 \times 140}{200} = 2\,100 \text{ N} \qquad Y_B = \frac{F_1 \times 60}{200} = 900 \text{ N}$$
+  $$Y_O = \frac{F_1\,(\ell - x_C)}{\ell} \qquad Y_B = \frac{F_1\,x_C}{\ell}$$
 
-- [4] Par la gauche, $M_{fz}(x) = Y_O\,x$ sur $[0\,;\,60]$ ; par la droite, $M_{fz}(x) = Y_B\,(200 - x)$ sur $[60\,;\,200]$. Deux fonctions affines : le maximum est en C.
-- [2] $M_{fz}(C) = 2\,100 \times 60 = 126\,000$ N·mm et $M_{fz}(D) = 900 \times 60 = 54\,000$ N·mm.
-- [3] Plan $(\vec{x}, \vec{z})$ : de même pour $F_2$, les paliers donnent $1\,500$ N en O et $3\,500$ N en B, opposés à $F_2$.
-- [4] $M_{fy}(x)$ vaut $1\,500\,x$ sur $[0\,;\,140]$ et $3\,500\,(200 - x)$ sur $[140\,;\,200]$, maximal en D.
-- [2] $M_{fy}(C) = 1\,500 \times 60 = 90\,000$ N·mm et $M_{fy}(D) = 3\,500 \times 60 = 210\,000$ N·mm.
-- [3] On compose les deux moments dans chaque section :
+- [4] Par la gauche, $M_{fz}(x) = Y_O\,x$ jusqu'en C. Par la droite, $M_{fz}(x) = Y_B\,(\ell - x)$ après C. Ces deux fonctions affines ont leur maximum en C.
+- [3] Plan $(\vec{x}, \vec{z})$ : de même pour $F_2$, avec des réactions opposées à $F_2$ :
 
-  $$M_f(C) = \sqrt{90\,000^2 + 126\,000^2} \approx 154\,842 \text{ N·mm}$$
+  $$Z_O = \frac{F_2\,(\ell - x_D)}{\ell} \qquad Z_B = \frac{F_2\,x_D}{\ell}$$
 
-- [3] Et en D :
+- [4] $M_{fy}(x)$ vaut $Z_O\,x$ jusqu'en D, puis $Z_B\,(\ell - x)$ après D : son maximum est en D.
+- [4] Entre deux points de charge, $M_{fy}$ et $M_{fz}$ sont des fonctions affines de $x$. Donc $M_f^2 = M_{fy}^2 + M_{fz}^2$ est un polynôme du second degré, de coefficient de $x^2$ positif ou nul.
+- [4] Sa parabole est tournée vers le haut : sur un intervalle, son maximum est à un bout. Le maximum de $M_f$ est donc en C ou en D.
+- [3] Moment idéal de von Mises, puis diamètre :
 
-  $$M_f(D) = \sqrt{210\,000^2 + 54\,000^2} \approx 216\,832 \text{ N·mm}$$
+  $$M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2} \qquad d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 
-- [4] Entre deux points de charge, $M_{fy}$ et $M_{fz}$ sont des fonctions affines de $x$ : $M_f(x)^2 = M_{fy}(x)^2 + M_{fz}(x)^2$ est un polynôme du second degré de coefficient de $x^2$ positif (ou nul).
-- [4] Sa parabole est tournée vers le haut : sur un intervalle, son maximum est à un bout. Le maximum de $M_f$ est donc en C ou en D : c'est D.
-- [3] Moment idéal de von Mises en D, où $M_t = 150\,000$ N·mm :
-
-  $$M_i = \sqrt{216\,832^2 + 0{,}75 \times 150\,000^2} \approx 252\,767 \text{ N·mm}$$
-
-- [4] Condition de résistance, isolée comme dans « Les formules » : $d \geq \sqrt[3]{32\,M_i/(\pi R_{pe})}$.
+- [2] Réactions : $Y_O = 3\,000 \times 140/200 = 2\,100$ N et $Y_B = 900$ N ; $Z_O = 5\,000 \times 60/200 = 1\,500$ N et $Z_B = 3\,500$ N.
+- [2] En C : $M_{fz} = 2\,100 \times 60 = 126\,000$ N·mm et $M_{fy} = 1\,500 \times 60 = 90\,000$ N·mm, d'où $M_f \approx 154\,842$ N·mm.
+- [2] En D : $M_{fz} = 900 \times 60 = 54\,000$ N·mm et $M_{fy} = 3\,500 \times 60 = 210\,000$ N·mm, d'où $M_f \approx 216\,832$ N·mm. C'est la section la plus sollicitée.
+- [2] $M_i = \sqrt{216\,832^2 + 0{,}75 \times 150\,000^2} \approx 252\,767$ N·mm.
 - [1] Résultat :
 
   $$d \geq \sqrt[3]{\frac{32 \times 252\,767}{\pi \times 78{,}33}} \approx 32{,}0 \text{ mm}$$
@@ -561,16 +704,22 @@ L'arbre intermédiaire d'un réducteur repose sur deux paliers O ($x = 0$) et B 
 ```python run
 import math
 
-SPAN = 200.0             # mm, de O à B
-X_C, X_D = 60.0, 140.0   # mm, roue et pignon
+SPAN = 200.0             # mm, from O to B
+X_C, X_D = 60.0, 140.0   # mm, wheel and pinion
 F1, F2 = 3000.0, 5000.0  # N
-TORQUE = 150_000.0       # N.mm, entre C et D
-RPE = 235 / 3            # MPa, S235 avec s = 3
-VON_MISES_FACTOR = 0.75  # Mi = √(Mf² + 0,75 Mt²)
+TORQUE = 150_000.0       # N.mm, between C and D
+RPE = 235 / 3            # MPa, S235 steel, safety factor 3
+VON_MISES_FACTOR = 0.75  # Mi = √(Mf² + 0.75 Mt²)
 
-reaction_o_y = F1 * (SPAN - X_C) / SPAN  # N, plan (x, y)
+
+def fr(value, digits=0):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
+
+reaction_o_y = F1 * (SPAN - X_C) / SPAN  # N, plane (x, y)
 reaction_b_y = F1 * X_C / SPAN
-reaction_o_z = F2 * (SPAN - X_D) / SPAN  # N, plan (x, z)
+reaction_o_z = F2 * (SPAN - X_D) / SPAN  # N, plane (x, z)
 reaction_b_z = F2 * X_D / SPAN
 mfz_c = reaction_o_y * X_C               # N.mm
 mfz_d = reaction_b_y * (SPAN - X_D)
@@ -578,12 +727,12 @@ mfy_c = reaction_o_z * X_C
 mfy_d = reaction_b_z * (SPAN - X_D)
 mf_c = math.hypot(mfy_c, mfz_c)
 mf_d = math.hypot(mfy_d, mfz_d)
-print(f"C : Mfz = {mfz_c / 1000:.0f}, Mfy = {mfy_c / 1000:.0f} N·m")
-print(f"D : Mfz = {mfz_d / 1000:.0f}, Mfy = {mfy_d / 1000:.0f} N·m")
-print(f"Mf : C = {mf_c / 1000:.1f} N·m, D = {mf_d / 1000:.1f} N·m")
+print(f"C : Mfz = {fr(mfz_c / 1000)}, Mfy = {fr(mfy_c / 1000)} N·m")
+print(f"D : Mfz = {fr(mfz_d / 1000)}, Mfy = {fr(mfy_d / 1000)} N·m")
+print(f"Mf : C = {fr(mf_c / 1000, 1)} N·m, D = {fr(mf_d / 1000, 1)} N·m")
 ideal_moment = math.sqrt(mf_d ** 2 + VON_MISES_FACTOR * TORQUE ** 2)
 d_min = (32 * ideal_moment / (math.pi * RPE)) ** (1 / 3)
-print(f"Mi = {ideal_moment / 1000:.1f} N·m, d mini = {d_min:.1f} mm")
+print(f"Mi = {fr(ideal_moment / 1000, 1)} N·m, d min = {fr(d_min, 1)} mm")
 ```
 
 ![Arbre intermédiaire, graphes exacts en fonction de x de 0 à 200 mm : M_fz(x) (plan vertical) vaut 126 N·m en C et 54 N·m en D ; M_fy(x) (plan horizontal) vaut 90 N·m en C et 210 N·m en D ; le moment résultant M_f = √(M_fy² + M_fz²) vaut 154,8 N·m en C et 216,8 N·m en D, son maximum](img/fto-graphe-ex2.svg)
@@ -622,16 +771,20 @@ print(f"Mi = {ideal_moment / 1000:.1f} N·m, d mini = {d_min:.1f} mm")
 :::: calcul Arbre moteur avec poulie en porte-à-faux
 - [3] Ramenées sur l'axe, les deux tensions donnent une force et un couple :
 
-  $$F = T_1 + T_2 = 2\,000 \text{ N} \qquad M_t = (T_1 - T_2)\,r = 1\,000 \times 80 = 80\,000 \text{ N·mm}$$
+  $$F = T_1 + T_2 \qquad M_t = (T_1 - T_2)\,r$$
 
-- [4] Au roulement, à la distance $a$ de la poulie : $M_f = F\,a = 2\,000 \times 60 = 120\,000$ N·mm, et le couple passe jusqu'au moteur.
-- [4] Tresca : $M_i = \sqrt{120\,000^2 + 80\,000^2} \approx 144\,222$ N·mm.
-- [3] Diamètre minimal :
+- [3] Au roulement, à la distance $a$ de la poulie, puis moment idéal de Tresca :
 
-  $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}} = \sqrt[3]{\frac{32 \times 144\,222}{\pi \times 78{,}33}} \approx 26{,}6 \text{ mm}$$
+  $$M_f = F\,a \qquad M_i = \sqrt{M_f^2 + M_t^2} \qquad d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 
-- [4] Pour $d = 28$ mm : $\sigma_{\text{éq}} = 32 \times 144\,222/(\pi \times 28^3) \approx 66{,}9$ MPa, sous $R_{pe}$.
-- [4] Moment idéal admissible : $R_{pe}\,\pi d^3/32 \approx 168\,819$ N·mm, donc $M_f \leq \sqrt{168\,819^2 - 80\,000^2} \approx 148\,655$ N·mm et $a \leq 148\,655/2\,000 \approx 74{,}3$ mm.
+- [3] Pour un diamètre donné, on note $M_{i,\max} = R_{pe}\,\pi d^3/32$. On élève $\sqrt{F^2 a^2 + M_t^2} \leq M_{i,\max}$ au carré, les deux membres étant positifs, puis on isole $a$ :
+
+  $$a \leq \frac{\sqrt{M_{i,\max}^2 - M_t^2}}{F}$$
+
+- [2] $F = 2\,000$ N, $M_t = 1\,000 \times 80 = 80\,000$ N·mm et $M_f = 2\,000 \times 60 = 120\,000$ N·mm.
+- [2] $M_i = \sqrt{120\,000^2 + 80\,000^2} \approx 144\,222$ N·mm, d'où $d \geq 26{,}6$ mm.
+- [4] Contrôle pour $d = 28$ mm : $\sigma_{\text{éq}} = 32 \times 144\,222/(\pi \times 28^3) \approx 66{,}9$ MPa, sous $R_{pe}$.
+- [2] Moment idéal admissible : $M_{i,\max} \approx 168\,819$ N·mm, donc $M_f \leq 148\,655$ N·mm.
 - [1] Résultat :
 
   $$d_{\min} \approx 26{,}6 \text{ mm} \qquad a_{\max} \approx 74{,}3 \text{ mm pour } d = 28 \text{ mm}$$
@@ -645,16 +798,17 @@ print(f"Mi = {ideal_moment / 1000:.1f} N·m, d mini = {d_min:.1f} mm")
 ```python run
 import math
 
-RADIUS = 80.0            # mm, rayon de la poulie
-OVERHANG = 60.0          # mm, de la poulie au roulement
-TIGHT = 1500.0           # N, brin tendu
-SLACK = 500.0            # N, brin mou
-SHAFT = 28.0             # mm, bout d'arbre du catalogue
+RADIUS = 80.0            # mm, pulley radius
+OVERHANG = 60.0          # mm, from the pulley to the bearing
+TIGHT = 1500.0           # N, tight side
+SLACK = 500.0            # N, slack side
+SHAFT = 28.0             # mm, catalogue shaft end
 ALLOWED = 235 / 3        # MPa
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 force = TIGHT + SLACK
@@ -665,7 +819,8 @@ d_min = (32 * ideal / (math.pi * ALLOWED)) ** (1 / 3)
 stress = 32 * ideal / (math.pi * SHAFT ** 3)
 ideal_max = ALLOWED * math.pi * SHAFT ** 3 / 32
 overhang_max = math.sqrt(ideal_max ** 2 - torsion ** 2) / force
-print(f"Mt = {fr(torsion / 1000)} N·m, Mf = {fr(bending / 1000)} N·m, Mi = {fr(ideal / 1000, 1)} N·m")
+print(f"Mt = {fr(torsion / 1000)} N·m, Mf = {fr(bending / 1000)} N·m")
+print(f"Mi = {fr(ideal / 1000, 1)} N·m")
 print(f"d min = {fr(d_min, 1)} mm ; avec 28 mm, σéq = {fr(stress, 1)} MPa")
 print(f"porte-à-faux maximal : {fr(overhang_max, 1)} mm")
 ```
@@ -683,7 +838,7 @@ print(f"porte-à-faux maximal : {fr(overhang_max, 1)} mm")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un arbre plein reçoit $M_t = 200$ N·m d'un accouplement, à gauche du palier $O$, et le transmet à une roue dentée de diamètre primitif $d_p = 100$ mm, montée au milieu $C$ des paliers $O$ et $B$, distants de $\ell = 240$ mm.
+**Énoncé.** Un arbre plein reçoit $M_t = 200$ N·m d'un accouplement, à gauche du palier $O$. Il le transmet à une roue dentée de diamètre primitif $d_p = 100$ mm. La roue est montée au milieu $C$ des paliers $O$ et $B$, distants de $\ell = 240$ mm.
 
 Sur la roue, l'engrènement donne une force tangentielle $F_t$, vers le bas (suivant $-\vec{y}$), et une force radiale $F_r = F_t \tan 20°$, horizontale (suivant $\vec{z}$), car l'angle de pression vaut 20°. Acier S235 avec $s = 3$.
 
@@ -712,15 +867,20 @@ Sur la roue, l'engrènement donne une force tangentielle $F_t$, vers le bas (sui
 :::: calcul Arbre de pignon fléchi dans deux plans et tordu
 - [3] Le couple est transmis par $F_t$ au rayon primitif $d_p/2$ :
 
-  $$F_t = \frac{2\,M_t}{d_p} = \frac{2 \times 200\,000}{100} = 4\,000 \text{ N} \qquad F_r = F_t \tan 20° \approx 1\,455{,}9 \text{ N}$$
+  $$F_t = \frac{2\,M_t}{d_p} \qquad F_r = F_t \tan 20°$$
 
-- [4] Charge au milieu d'une poutre sur deux appuis : le moment maximal vaut $F\,\ell/4$. Donc $M_{fz} = 4\,000 \times 60 = 240\,000$ N·mm et $M_{fy} = 1\,455{,}9 \times 60 \approx 87\,353$ N·mm.
-- [3] Les deux moments sont portés par des axes perpendiculaires :
+- [3] Une charge au milieu d'une poutre sur deux appuis donne un moment maximal $F\,\ell/4$ :
 
-  $$M_f = \sqrt{M_{fy}^2 + M_{fz}^2} = \sqrt{87\,353^2 + 240\,000^2} \approx 255\,403 \text{ N·mm}$$
+  $$M_{fz} = \frac{F_t\,\ell}{4} \qquad M_{fy} = \frac{F_r\,\ell}{4} \qquad M_f = \sqrt{M_{fy}^2 + M_{fz}^2}$$
 
-- [4] Tresca : $M_i = \sqrt{255\,403^2 + 200\,000^2} \approx 324\,393$ N·mm, d'où $d \geq (32 \times 324\,393/(\pi \times 78{,}33))^{1/3} \approx 34{,}8$ mm.
-- [4] Von Mises : $M_i = \sqrt{255\,403^2 + 0{,}75 \times 200\,000^2} \approx 308\,594$ N·mm, d'où $d \geq 34{,}2$ mm.
+- [3] Moment idéal de chaque critère, puis diamètre :
+
+  $$M_i = \sqrt{M_f^2 + M_t^2} \qquad M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2} \qquad d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
+
+- [2] $F_t = 2 \times 200\,000/100 = 4\,000$ N et $F_r \approx 1\,455{,}9$ N.
+- [2] $M_{fz} = 4\,000 \times 60 = 240\,000$ N·mm et $M_{fy} \approx 87\,353$ N·mm, d'où $M_f \approx 255\,403$ N·mm.
+- [2] Tresca : $M_i = \sqrt{255\,403^2 + 200\,000^2} \approx 324\,393$ N·mm, d'où $d \geq 34{,}8$ mm.
+- [2] Von Mises : $M_i = \sqrt{255\,403^2 + 0{,}75 \times 200\,000^2} \approx 308\,594$ N·mm, d'où $d \geq 34{,}2$ mm.
 - [4] Pour $d = 35$ mm : $32 \times 324\,393/(\pi \times 35^3) \approx 77{,}1$ MPa et $32 \times 308\,594/(\pi \times 35^3) \approx 73{,}3$ MPa.
 - [4] Sans $F_r$ : $M_i = \sqrt{240\,000^2 + 200\,000^2} \approx 312\,410$ N·mm, soit 3,7 % de moins.
 - [1] Résultat :
@@ -740,15 +900,16 @@ import math
 
 TORQUE = 200_000.0       # N·mm
 PITCH_DIAMETER = 100.0   # mm
-PRESSURE_ANGLE = 20.0    # degrés
-SPAN = 240.0             # mm, entre les paliers
-SHAFT = 35.0             # mm, diamètre choisi
+PRESSURE_ANGLE = 20.0    # degrees
+SPAN = 240.0             # mm, between the bearings
+SHAFT = 35.0             # mm, chosen diameter
 ALLOWED = 235 / 3        # MPa
 VON_MISES_FACTOR = 0.75
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 def d_min(ideal):
@@ -763,11 +924,13 @@ m_f = math.hypot(m_y, m_z)
 tresca = math.hypot(m_f, TORQUE)
 von_mises = math.sqrt(m_f ** 2 + VON_MISES_FACTOR * TORQUE ** 2)
 print(f"Ft = {fr(tangential)} N, Fr = {fr(radial, 1)} N")
-print(f"Mfz = {fr(m_z / 1000)} N·m, Mfy = {fr(m_y / 1000, 2)} N·m, Mf = {fr(m_f / 1000, 1)} N·m")
+print(f"Mfz = {fr(m_z / 1000)} N·m, Mfy = {fr(m_y / 1000, 2)} N·m")
+print(f"Mf = {fr(m_f / 1000, 1)} N·m")
 for name, ideal in (("Tresca", tresca), ("von Mises", von_mises)):
     stress = 32 * ideal / (math.pi * SHAFT ** 3)
-    print(f"{name} : Mi = {fr(ideal / 1000, 1)} N·m, d min = {fr(d_min(ideal), 1)} mm, "
-          f"σéq (35 mm) = {fr(stress, 1)} MPa")
+    print(f"{name} : Mi = {fr(ideal / 1000, 1)} N·m,"
+          f" d min = {fr(d_min(ideal), 1)} mm")
+    print(f"   avec 35 mm : σéq = {fr(stress, 1)} MPa")
 without_radial = math.hypot(m_z, TORQUE)
 print(f"sans Fr : Mi = {fr(without_radial / 1000, 1)} N·m, "
       f"{fr(100 * (1 - without_radial / tresca), 1)} % de moins")
@@ -811,33 +974,22 @@ On dimensionne l'arbre plein du tambour du treuil : $F = 4\,905$ N, $r = 100$ mm
 :::: calcul Diamètre de l'arbre du tambour
 - [3] Section juste à gauche de C, d'après l'exemple travaillé :
 
-  $$M_f = \frac{F\,\ell}{4} = 367\,875 \text{ N·mm} \qquad M_t = F\,r = 490\,500 \text{ N·mm}$$
+  $$M_f = \frac{F\,\ell}{4} \qquad M_t = F\,r$$
 
-- [3] Moment idéal de Tresca :
+- [3] Moments idéaux de Tresca et de von Mises :
 
-  $$M_i = \sqrt{367\,875^2 + 490\,500^2} = 613\,125 \text{ N·mm}$$
+  $$M_i = \sqrt{M_f^2 + M_t^2} \qquad M_i = \sqrt{M_f^2 + 0{,}75\,M_t^2}$$
 
-- [4] Contre-calcul : $M_f = 0{,}75\,M_t$, donc $M_i = M_t\sqrt{0{,}75^2 + 1} = 1{,}25\,M_t = 1{,}25 \times 490\,500 = 613\,125$ N·mm.
-- [3] Moment idéal de von Mises :
+- [3] On isole $d$ dans $32\,M_i/(\pi d^3) \leq R_{pe}$ : on multiplie par $d^3$ et on divise par $\pi R_{pe}$, positifs, puis on prend la racine cubique, croissante :
 
-  $$M_i = \sqrt{367\,875^2 + 0{,}75 \times 490\,500^2} \approx 561\,938 \text{ N·mm}$$
+  $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}}$$
 
-- [4] Résistance pratique : $R_{pe} = 235/3 \approx 78{,}33$ MPa ; on garde la valeur non arrondie dans les calculs.
-- [4] On isole $d$ dans $32\,M_i/(\pi d^3) \leq R_{pe}$ : on multiplie par $d^3$, on divise par $\pi R_{pe}$, positifs, puis on prend la racine cubique, croissante.
-- [2] Tresca, puis von Mises :
-
-  $$d \geq \sqrt[3]{\frac{32 \times 613\,125}{\pi \times 78{,}33}} \approx 43{,}0 \text{ mm} \qquad d \geq \sqrt[3]{\frac{32 \times 561\,938}{\pi \times 78{,}33}} \approx 41{,}8 \text{ mm}$$
-
-- [4] Le diamètre usuel juste au-dessus de 43,0 mm est 45 mm, qui convient aux deux critères.
-- [3] Contraintes au point $A$ pour $d = 45$ mm, avec les formules de la flexion et de la torsion :
-
-  $$\sigma = \frac{32 \times 367\,875}{\pi \times 45^3} \approx 41{,}1 \text{ MPa} \qquad \tau = \frac{16 \times 490\,500}{\pi \times 45^3} \approx 27{,}4 \text{ MPa}$$
-
-- [4] Contrôle par la contrainte équivalente de Tresca : $\sqrt{41{,}12^2 + 4 \times 27{,}41^2} \approx 68{,}5$ MPa, la même valeur que par le moment idéal.
-- [3] Vérification avec Tresca, puis von Mises :
-
-  $$\sigma_{\text{éq}} = \frac{32 \times 613\,125}{\pi \times 45^3} \approx 68{,}5 \text{ MPa} \qquad \sigma_{\text{éq}} = \frac{32 \times 561\,938}{\pi \times 45^3} \approx 62{,}8 \text{ MPa}$$
-
+- [2] $M_f = 367\,875$ N·mm et $M_t = 490\,500$ N·mm. Tresca donne $M_i = 613\,125$ N·mm, von Mises $M_i \approx 561\,938$ N·mm.
+- [4] Contre-calcul : $M_f = 0{,}75\,M_t$, donc $\sqrt{0{,}75^2 + 1} = 1{,}25$ et $M_i = 1{,}25 \times 490\,500 = 613\,125$ N·mm.
+- [2] Diamètres, avec $R_{pe} = 235/3 \approx 78{,}33$ MPa : 43,0 mm (Tresca) et 41,8 mm (von Mises). Le diamètre usuel juste au-dessus est 45 mm.
+- [2] Au point $A$, pour $d = 45$ mm : $\sigma = 32 \times 367\,875/(\pi \times 45^3) \approx 41{,}1$ MPa et $\tau = 16 \times 490\,500/(\pi \times 45^3) \approx 27{,}4$ MPa.
+- [2] Contraintes équivalentes : $32 \times 613\,125/(\pi \times 45^3) \approx 68{,}5$ MPa (Tresca) et 62,8 MPa (von Mises).
+- [4] Contrôle : $\sqrt{41{,}12^2 + 4 \times 27{,}41^2} \approx 68{,}5$ MPa, la même valeur que par le moment idéal.
 - [1] Résultat :
 
   $$d = 45 \text{ mm} \qquad \sigma_{\text{éq}} \approx 68{,}5 \text{ MPa} \leq R_{pe} \approx 78{,}3 \text{ MPa}$$
@@ -851,14 +1003,20 @@ On dimensionne l'arbre plein du tambour du treuil : $F = 4\,905$ N, $r = 100$ mm
 ```python run
 import math
 
-FORCE = 4905.0           # N, poids de la charge
-RADIUS = 100.0           # mm, rayon du tambour
-SPAN = 300.0             # mm, entre les paliers
-RPE = 235 / 3            # MPa, S235 avec s = 3
-CHOSEN_DIAMETER = 45     # mm, diamètre usuel retenu
-VON_MISES_FACTOR = 0.75  # Mi = √(Mf² + 0,75 Mt²)
+FORCE = 4905.0           # N, weight of the load
+RADIUS = 100.0           # mm, drum radius
+SPAN = 300.0             # mm, between the bearings
+RPE = 235 / 3            # MPa, S235 steel, safety factor 3
+CHOSEN_DIAMETER = 45     # mm, chosen standard diameter
+VON_MISES_FACTOR = 0.75  # Mi = √(Mf² + 0.75 Mt²)
 
-bending = FORCE * SPAN / 4               # N.mm, juste à gauche de C
+
+def fr(value, digits=0):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
+
+bending = FORCE * SPAN / 4               # N.mm, just left of C
 torque = FORCE * RADIUS                  # N.mm
 ideal_moments = {
     "Tresca": math.sqrt(bending ** 2 + torque ** 2),
@@ -866,15 +1024,15 @@ ideal_moments = {
 }
 sigma_a = 32 * bending / (math.pi * CHOSEN_DIAMETER ** 3)
 tau_a = 16 * torque / (math.pi * CHOSEN_DIAMETER ** 3)
-print(f"Point A ({CHOSEN_DIAMETER} mm) : sigma = {sigma_a:.1f} MPa,"
-      f" tau = {tau_a:.1f} MPa")
+print(f"point A ({CHOSEN_DIAMETER} mm) : σ = {fr(sigma_a, 1)} MPa,"
+      f" τ = {fr(tau_a, 1)} MPa")
 for name, ideal_moment in ideal_moments.items():
     d_min = (32 * ideal_moment / (math.pi * RPE)) ** (1 / 3)
     sigma_eq = 32 * ideal_moment / (math.pi * CHOSEN_DIAMETER ** 3)
-    print(f"{name} : Mi = {ideal_moment / 1000:.1f} N·m,"
-          f" d mini = {d_min:.1f} mm,")
-    print(f"  sigma éq ({CHOSEN_DIAMETER} mm) = {sigma_eq:.1f} MPa")
-print(f"Rpe = {RPE:.1f} MPa")
+    print(f"{name} : Mi = {fr(ideal_moment / 1000, 1)} N·m,"
+          f" d min = {fr(d_min, 1)} mm")
+    print(f"   avec {CHOSEN_DIAMETER} mm : σéq = {fr(sigma_eq, 1)} MPa")
+print(f"Rpe = {fr(RPE, 1)} MPa")
 ```
 
 ![Arbre du tambour, graphes exacts de la contrainte équivalente 32 Mi/(π d³) en fonction du diamètre d de 35 à 60 mm : Tresca (Mi = 613,1 N·m) coupe Rpe = 78,3 MPa en d = 43,0 mm ; von Mises (Mi = 561,9 N·m) la coupe en d = 41,8 mm ; pour d = 45 mm, 68,5 MPa (Tresca) et 62,8 MPa (von Mises)](img/fto-graphe-ex3.svg)
@@ -886,7 +1044,7 @@ print(f"Rpe = {RPE:.1f} MPa")
 - **Points orange.** À 45 mm, 68,5 MPa et 62,8 MPa : les deux critères acceptent l'arbre.
 - **Interprétation.** Les deux critères ne diffèrent que de 1,2 mm ; le diamètre usuel absorbe l'écart.
 
-**Décision : on retient un arbre plein de 45 mm ($\sigma \approx 41{,}1$ MPa et $\tau \approx 27{,}4$ MPa au point A), vérifié avec le critère de Tresca, le plus prudent ($\sigma_{\text{éq}} \approx 68{,}5$ MPa pour $R_{pe} \approx 78{,}3$ MPa). Si le cahier des charges impose aussi la rigidité de torsion du cours de torsion, c'est elle qui fixe le diamètre (65 mm).**
+**Décision : on retient un arbre plein de 45 mm, vérifié avec le critère de Tresca, le plus prudent : $\sigma_{\text{éq}} \approx 68{,}5$ MPa pour $R_{pe} \approx 78{,}3$ MPa. Si le cahier des charges impose aussi la rigidité de torsion du cours de torsion, c'est elle qui fixe le diamètre (65 mm).**
 
 ## Exercice 7 — L'arbre du convoyeur (exercice pivot : dimensionner en résistance et en rigidité à partir de la puissance)
 
@@ -896,7 +1054,7 @@ print(f"Rpe = {RPE:.1f} MPa")
 
 Il est plein, en acier S235 ($G = 80\,800$ MPa), sur deux paliers $O$ et $B$ distants de $\ell = 400$ mm. Le couple arrive par un accouplement, à gauche de $O$.
 
-Au milieu $C$, un pignon de chaîne de rayon primitif $r = 100$ mm tire la chaîne du convoyeur ; on néglige la tension du brin mou, si bien que le brin tendu tire avec $F = M_t/r$, vers le bas.
+Au milieu $C$, un pignon de chaîne de rayon primitif $r = 100$ mm tire la chaîne du convoyeur. On néglige la tension du brin mou : le brin tendu tire avec $F = M_t/r$, vers le bas.
 
 Le bureau d'études impose $s = 3$ (critère de Tresca) et un angle de torsion unitaire limité à $\theta_{\lim} = 0{,}25$ °/m.
 
@@ -916,7 +1074,7 @@ Le bureau d'études impose $s = 3$ (critère de Tresca) et un angle de torsion u
 2. **Flexion.** $F = M_t/r \approx 3\,939$ N ; $M_f = F\,\ell/4 \approx 393{,}9$ N·m en $C$, égal à $M_t$ car $\ell/4 = r$ ; Tresca : $M_i = \sqrt{2}\,M_t \approx 557{,}1$ N·m.
 3. **Diamètres.** Résistance : $d \geq 41{,}7$ mm. Rigidité : $d \geq 58{,}1$ mm. La rigidité l'emporte : on retient $d = 60$ mm, avec $\sigma_{\text{éq}} \approx 26{,}3$ MPa et $\theta \approx 0{,}220$ °/m.
 
-**Décision : on retient l'arbre plein de 60 mm ; la rigidité en torsion, et non la résistance, fixe le diamètre : un arbre de 45 mm résisterait (62,3 MPa) mais se tordrait de 0,694 °/m, presque trois fois la limite.**
+**Décision : on retient l'arbre plein de 60 mm. La rigidité en torsion, et non la résistance, fixe le diamètre. Un arbre de 45 mm serait admis en résistance (62,3 MPa) mais se tordrait de 0,694 °/m, presque trois fois la limite.**
 
 ::: demonstration
 
@@ -924,23 +1082,25 @@ Le bureau d'études impose $s = 3$ (critère de Tresca) et un angle de torsion u
 
 **On cherche.** $M_t$, $M_f$, $M_i$, puis les diamètres minimaux en résistance et en rigidité.
 
-**Raisonnement.** Démonstration directe : la puissance et la vitesse donnent le couple ; le couple donne la force de la chaîne et le moment fléchissant ; on écrit les deux conditions, on isole $d$ dans chacune, puis on garde la plus grande valeur.
+**Raisonnement.** Démonstration directe : la puissance et la vitesse donnent le couple. Le couple donne la force de la chaîne et le moment fléchissant. On écrit les deux conditions, on isole $d$ dans chacune, puis on garde la plus grande valeur.
 
 :::: calcul Arbre de convoyeur en résistance et en rigidité
-- [3] La puissance reçue par l'arbre et le couple :
+- [3] Puissance reçue par l'arbre, vitesse et couple :
 
-  $$P = \eta\,P_{\text{moteur}} = 4\,950 \text{ W} \qquad M_t = \frac{P}{\omega} = \frac{4\,950}{2\pi \times 120/60} \approx 393{,}9 \text{ N·m}$$
+  $$P = \eta\,P_{\text{moteur}} \qquad \omega = \frac{2\pi N}{60} \qquad M_t = \frac{P}{\omega}$$
 
-- [4] La chaîne : $F = M_t/r = 393\,908/100 \approx 3\,939$ N ; au milieu de $OB$, $M_f = F\,\ell/4 = 3\,939 \times 100 \approx 393\,908$ N·mm.
-- [4] Tresca, avec $M_f = M_t$ : $M_i = \sqrt{M_t^2 + M_t^2} = \sqrt{2}\,M_t \approx 557\,071$ N·mm.
-- [3] Résistance :
+- [3] Force de la chaîne, flexion au milieu, puis moment idéal de Tresca :
 
-  $$d \geq \sqrt[3]{\frac{32\,M_i}{\pi R_{pe}}} = \sqrt[3]{\frac{32 \times 557\,071}{\pi \times 78{,}33}} \approx 41{,}7 \text{ mm}$$
+  $$F = \frac{M_t}{r} \qquad M_f = \frac{F\,\ell}{4} \qquad M_i = \sqrt{M_f^2 + M_t^2}$$
 
-- [3] Rigidité : $M_t/(G\,\pi d^4/32) \leq \theta_{\lim}$ ; on multiplie par $d^4 > 0$, on divise par $G\,\pi\,\theta_{\lim}/32 > 0$, puis la racine quatrième, croissante, garde le sens :
+- [3] Résistance : $d \geq \sqrt[3]{32\,M_i/(\pi R_{pe})}$. Rigidité : $M_t/(G\,\pi d^4/32) \leq \theta_{\lim}$. On multiplie par $d^4 > 0$, on divise par $G\,\pi\,\theta_{\lim}/32 > 0$, puis on prend la racine quatrième, croissante :
 
-  $$d \geq \sqrt[4]{\frac{32\,M_t}{\pi\,G\,\theta_{\lim}}} = \sqrt[4]{\frac{32 \times 393\,908}{\pi \times 80\,800 \times 4{,}363 \times 10^{-6}}} \approx 58{,}1 \text{ mm}$$
+  $$d \geq \sqrt[4]{\frac{32\,M_t}{\pi\,G\,\theta_{\lim}}}$$
 
+- [2] $P = 4\,950$ W et $\omega \approx 12{,}57$ rad/s, d'où $M_t \approx 393\,908$ N·mm.
+- [2] $F = 393\,908/100 \approx 3\,939$ N et $M_f = F \times 400/4 \approx 393\,908$ N·mm, égal à $M_t$. Donc $M_i = \sqrt{2}\,M_t \approx 557\,071$ N·mm.
+- [2] Résistance : $\sqrt[3]{32 \times 557\,071/(\pi \times 78{,}33)} \approx 41{,}7$ mm.
+- [2] Rigidité : $\sqrt[4]{32 \times 393\,908/(\pi \times 80\,800 \times 4{,}363 \times 10^{-6})} \approx 58{,}1$ mm.
 - [4] Parmi 45, 50, 55 et 60 mm, seul 60 mm dépasse 58,1 mm : $\sigma_{\text{éq}} = 32 \times 557\,071/(\pi \times 60^3) \approx 26{,}3$ MPa et $\theta \approx 0{,}220$ °/m.
 - [1] Résultat :
 
@@ -958,18 +1118,19 @@ La résistance demande 41,7 mm, la rigidité 58,1 mm : on retient 60 mm, qui tra
 import math
 
 MOTOR_POWER = 5500.0     # W
-EFFICIENCY = 0.9         # rendement du réducteur
-SPEED_RPM = 120.0        # tr/min
-SPAN = 400.0             # mm, entre les paliers
+EFFICIENCY = 0.9         # gearbox efficiency
+SPEED_RPM = 120.0        # rev/min
+SPAN = 400.0             # mm, between the bearings
 SPROCKET_RADIUS = 100.0  # mm
 SHEAR_MODULUS = 80_800.0  # MPa
-ALLOWED = 235 / 3        # MPa, S235 avec s = 3
+ALLOWED = 235 / 3        # MPa, S235 steel, safety factor 3
 TWIST_LIMIT_DEG_PER_M = 0.25
 CANDIDATES = (45.0, 50.0, 55.0, 60.0)   # mm
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 power = EFFICIENCY * MOTOR_POWER
@@ -980,13 +1141,17 @@ bending = force * SPAN / 4
 ideal = math.hypot(bending, torque)
 twist_limit = math.radians(TWIST_LIMIT_DEG_PER_M) / 1000   # rad/mm
 d_strength = (32 * ideal / (math.pi * ALLOWED)) ** (1 / 3)
-d_stiffness = (32 * torque / (math.pi * SHEAR_MODULUS * twist_limit)) ** 0.25
-print(f"P = {fr(power)} W, ω = {fr(omega, 2)} rad/s, Mt = {fr(torque / 1000, 1)} N·m")
-print(f"F = {fr(force)} N, Mf = {fr(bending / 1000, 1)} N·m, Mi = {fr(ideal / 1000, 1)} N·m")
-print(f"résistance : d ≥ {fr(d_strength, 1)} mm ; rigidité : d ≥ {fr(d_stiffness, 1)} mm")
+stiffness = math.pi * SHEAR_MODULUS * twist_limit
+d_stiffness = (32 * torque / stiffness) ** 0.25
+print(f"P = {fr(power)} W, ω = {fr(omega, 2)} rad/s")
+print(f"F = {fr(force)} N, Mt = {fr(torque / 1000, 1)} N·m")
+print(f"Mf = {fr(bending / 1000, 1)} N·m, Mi = {fr(ideal / 1000, 1)} N·m")
+print(f"résistance : d ≥ {fr(d_strength, 1)} mm")
+print(f"rigidité : d ≥ {fr(d_stiffness, 1)} mm")
 for d in CANDIDATES:
     stress = 32 * ideal / (math.pi * d ** 3)
-    twist = math.degrees(torque / (SHEAR_MODULUS * math.pi * d ** 4 / 32)) * 1000
+    polar = math.pi * d ** 4 / 32
+    twist = math.degrees(torque / (SHEAR_MODULUS * polar)) * 1000
     print(f"d = {fr(d)} mm : σéq = {fr(stress, 1)} MPa, θ = {fr(twist, 3)} °/m")
 ```
 
@@ -999,6 +1164,26 @@ for d in CANDIDATES:
 - **Interprétation.** Pour un arbre lent qui transmet un gros couple, on vérifie toujours la rigidité : c'est elle qui fixe le diamètre.
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Dans une section d'un arbre, le moment fléchissant vaut 30 N·m dans le plan vertical et 40 N·m dans le plan horizontal. Que vaut le moment résultant ?
+2. Un arbre porte 60 N·m en flexion et 80 N·m en torsion. Que vaut son moment idéal selon Tresca ?
+3. À la surface d'un arbre, la flexion donne 60 MPa et la torsion 40 MPa. La limite est 78 MPa. L'arbre est-il admis selon Tresca ?
+4. On double le diamètre d'un arbre sans changer les moments. Par combien la contrainte équivalente est-elle divisée ?
+5. Cette question vient du cours de torsion. Où la contrainte de torsion est-elle la plus grande dans un arbre plein ? Où est-elle nulle ?
+
+**Solution**
+
+1. **50 N·m.** On prend la racine de la somme des carrés. À revoir : [Le moment fléchissant résultant](#le-moment-flechissant-resultant).
+2. **100 N·m.** La racine de 60² + 80². À revoir : [La contrainte équivalente et le moment idéal](#la-contrainte-equivalente-et-le-moment-ideal).
+3. **Non.** La contrainte équivalente vaut 100 MPa. Prises une à une, 60 et 40 MPa semblaient acceptables. À revoir : [Une seule contrainte pour comparer](#une-seule-contrainte-pour-comparer).
+4. **Par 8.** Le diamètre est au cube. À revoir : [La condition de résistance et le diamètre](#la-condition-de-resistance-et-le-diametre).
+5. **À la surface ; sur l'axe.** Elle croît avec la distance à l'axe. À revoir : [torsion des arbres](../fil-1-bases/torsion.md#la-contrainte-maximale).
+
+## L'essentiel
 
 - Un arbre de transmission est fléchi et tordu : on le vérifie dans la section où la combinaison de $M_f$ et $M_t$ est la plus grande.
 - Moment fléchissant résultant d'une section circulaire :
@@ -1014,6 +1199,7 @@ for d in CANDIDATES:
   - $\boldsymbol{d \geq \sqrt[3]{32\,M_i / (\pi R_{pe})}}$
 - Ne jamais vérifier $\sigma$ et $\tau$ séparément : seule la contrainte équivalente compte.
 - Tresca est plus prudent que von Mises ; les deux coïncident en flexion seule.
+- Image mentale : un arbre que l'on essore pendant qu'on le plie ; la matière souffre le plus à la surface, là où la flexion tire.
 
 # Récapitulatif / antisèche
 
@@ -1033,7 +1219,12 @@ for d in CANDIDATES:
 
 # Ressources et liens
 
-- [YouTube — flexion et torsion combinées d'un arbre, cours de RDM](https://www.youtube.com/results?search_query=flexion+torsion+arbre+moment+id%C3%A9al+rdm)
-- [YouTube — dimensionnement d'un arbre de transmission, Tresca et von Mises](https://www.youtube.com/results?search_query=dimensionnement+arbre+flexion+torsion+tresca+von+mises)
-- [Bibm@th — racines et puissances](https://www.bibmath.net/index.php)
+## Sources du cours
+
+- [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017 (PDF)](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) : torsion (p. 37 et 38), critère de von Mises (p. 40), flexion et torsion d'une section circulaire (p. 48).
+- [Frédéric Golay, *Résistance des matériaux*, université de Toulon (PDF)](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) : critères de Tresca et de von Mises (p. 24), torsion (p. 38 à 40).
+
+## Vidéos et liens
+
+- [Vidéo — Frederic Bruyere : sollicitations composées, critères de Tresca et de von Mises](https://www.youtube.com/watch?v=Qoqd68eZBBA)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

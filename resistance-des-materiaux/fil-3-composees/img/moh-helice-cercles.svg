@@ -24,11 +24,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="451.0" y="349.0" font-size="12" fill="#374151" text-anchor="end">−25</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="451.0" y="199.0" font-size="12" fill="#374151" text-anchor="end">25</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="451.0" y="124.0" font-size="12" fill="#374151" text-anchor="end">50</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le cercle du point A et la limite R_pg</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le cercle du point A et la limite R<tspan font-size="12" baseline-shift="sub">pg</tspan></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="480.0" font-size="13" fill="#374151" text-anchor="middle">point A : C = −16,71, R = 50,59 MPa (40 mm) ; C = −12,16, R = 35,67 MPa (45 mm)</text>
 <line x1="217.0" y1="152.5" x2="607.0" y2="152.5" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="7 5"/>
 <line x1="217.0" y1="387.5" x2="607.0" y2="387.5" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="7 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="144.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">R_pg = 39,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="144.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">pg</tspan> = 39,2</text>
 <circle cx="406.9" cy="270.0" r="151.8" fill="#dc2626" fill-opacity="0.0" stroke="#dc2626" stroke-width="3"/>
 <circle cx="420.5" cy="270.0" r="107.0" fill="#2563eb" fill-opacity="0.0" stroke="#2563eb" stroke-width="3"/>
 <circle cx="356.7" cy="126.8" r="6" fill="#dc2626"/>

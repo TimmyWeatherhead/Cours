@@ -56,5 +56,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="251.6" y="114.4" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">von Mises : σ² + 3 τ² = 235²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.8" y="262.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Tresca : σ² + 4 τ² = 235²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le point P entre les deux critères</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">S235, f_y / γM0 = 235 MPa ; σx,Ed = 180 MPa, τEd = 80 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">S235, f<tspan font-size="12" baseline-shift="sub">y</tspan> / γM0 = 235 MPa ; σx,Ed = 180 MPa, τEd = 80 MPa</text>
 </svg>
