@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux sens du mot intervention</title>
+<rect x="1" y="1" width="838" height="308" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="320.0" y="20.0" width="200.0" height="46.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="48.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">« intervention »</text>
+<line x1="360.0" y1="66.0" x2="230.0" y2="108.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="480.0" y1="66.0" x2="610.0" y2="108.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="40.0" y="112.0" width="360.0" height="180.0" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="440.0" y="112.0" width="360.0" height="180.0" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="138.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Maintenance</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="138.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">Planification</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">une réparation faite</text>
+<rect x="130.0" y="186.0" width="180.0" height="34.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="208.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">90 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="250.0" font-size="13" fill="#1f2937" text-anchor="middle">Combien de temps a-t-elle pris ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="272.0" font-size="13" fill="#6b7280" text-anchor="middle">classe Intervention</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">un créneau réservé</text>
+<rect x="500.0" y="186.0" width="240.0" height="34.0" rx="0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="530.0" y="186.0" width="100.0" height="34.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="580.0" y="208.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">8 h - 10 h 30</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="250.0" font-size="13" fill="#1f2937" text-anchor="middle">La place est-elle libre ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="272.0" font-size="13" fill="#6b7280" text-anchor="middle">classe Booking</text>
+</svg>

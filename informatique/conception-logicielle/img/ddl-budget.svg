@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Total du modèle unique et total de la Maintenance comparés au budget</title>
+<rect x="1" y="1" width="838" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="170.0" y1="50.0" x2="170.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="290.0" y1="50.0" x2="290.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">120</text>
+<line x1="410.0" y1="50.0" x2="410.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">240</text>
+<line x1="530.0" y1="50.0" x2="530.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">360</text>
+<line x1="650.0" y1="50.0" x2="650.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">480</text>
+<line x1="770.0" y1="50.0" x2="770.0" y2="245.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="770.0" y="264.0" font-size="12" fill="#374151" text-anchor="middle">600</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="288.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">minutes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="155.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">modèle unique</text>
+<rect x="170.0" y="70.0" width="90.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="215.0" y="98.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">90</text>
+<rect x="260.0" y="70.0" width="150.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="98.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">150</text>
+<rect x="410.0" y="70.0" width="120.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="98.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">120</text>
+<rect x="530.0" y="70.0" width="180.0" height="44.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="588.0" y="98.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">créneau 180</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="718.0" y="97.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">540</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="155.0" y="187.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">Maintenance</text>
+<rect x="170.0" y="160.0" width="90.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="215.0" y="188.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">90</text>
+<rect x="260.0" y="160.0" width="150.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="188.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">150</text>
+<rect x="410.0" y="160.0" width="120.0" height="44.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="188.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">120</text>
+<rect x="530.0" y="160.0" width="120.0" height="44.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="188.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">reste 120</text>
+<line x1="650.0" y1="40.0" x2="650.0" y2="245.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="30.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">budget : 480 min</text>
+</svg>

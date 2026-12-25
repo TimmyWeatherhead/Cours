@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" width="840" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Dix liens deux à deux, ou cinq liens vers un langage commun</title>
+<rect x="1" y="1" width="838" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="319.4" y1="144.5" x2="210.0" y2="65.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="277.6" y1="273.0" x2="210.0" y2="65.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="277.6" y1="273.0" x2="319.4" y2="144.5" stroke="#dc2626" stroke-width="2"/>
+<line x1="142.4" y1="273.0" x2="210.0" y2="65.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="142.4" y1="273.0" x2="319.4" y2="144.5" stroke="#dc2626" stroke-width="2"/>
+<line x1="142.4" y1="273.0" x2="277.6" y2="273.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="100.6" y1="144.5" x2="210.0" y2="65.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="100.6" y1="144.5" x2="319.4" y2="144.5" stroke="#dc2626" stroke-width="2"/>
+<line x1="100.6" y1="144.5" x2="277.6" y2="273.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="100.6" y1="144.5" x2="142.4" y2="273.0" stroke="#dc2626" stroke-width="2"/>
+<circle cx="210.0" cy="65.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="70.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="319.4" cy="144.5" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="319.4" y="149.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="277.6" cy="273.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="277.6" y="278.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="142.4" cy="273.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="142.4" y="278.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="100.6" cy="144.5" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.6" y="149.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">E</text>
+<line x1="630.0" y1="180.0" x2="630.0" y2="65.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="630.0" y1="180.0" x2="739.4" y2="144.5" stroke="#059669" stroke-width="2.5"/>
+<line x1="630.0" y1="180.0" x2="697.6" y2="273.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="630.0" y1="180.0" x2="562.4" y2="273.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="630.0" y1="180.0" x2="520.6" y2="144.5" stroke="#059669" stroke-width="2.5"/>
+<rect x="578.0" y="158.0" width="104.0" height="44.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="176.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">langage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="193.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">commun</text>
+<circle cx="630.0" cy="65.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="70.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="739.4" cy="144.5" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="739.4" y="149.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="697.6" cy="273.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="697.6" y="278.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="562.4" cy="273.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="562.4" y="278.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="520.6" cy="144.5" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="520.6" y="149.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="28.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">tous reliés deux à deux</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="28.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">un langage commun</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="328.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">5 × 4 / 2 = 10 liens</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="328.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">5 liens</text>
+</svg>
