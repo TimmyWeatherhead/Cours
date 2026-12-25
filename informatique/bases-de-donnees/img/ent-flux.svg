@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 320" width="740" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Des bases de travail à l&#x27;entrepôt</title>
+<rect x="1" y="1" width="738" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="20.0" y="45.0" width="135.0" height="56.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="87.5" y="79.0" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">production</text>
+<line x1="157.0" y1="73.0" x2="228.0" y2="130.0" stroke="#1f2937" stroke-width="2.4" marker-end="url(#m1f2937)"/>
+<rect x="20.0" y="123.0" width="135.0" height="56.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="87.5" y="157.0" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">maintenance</text>
+<line x1="157.0" y1="151.0" x2="228.0" y2="151.0" stroke="#1f2937" stroke-width="2.4" marker-end="url(#m1f2937)"/>
+<rect x="20.0" y="201.0" width="135.0" height="56.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="87.5" y="235.0" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">ventes</text>
+<line x1="157.0" y1="229.0" x2="228.0" y2="172.0" stroke="#1f2937" stroke-width="2.4" marker-end="url(#m1f2937)"/>
+<rect x="232.0" y="105.0" width="135.0" height="92.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="299.5" y="135.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">chargement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="299.5" y="157.0" font-size="15" fill="#1f2937" text-anchor="middle">nettoyer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="299.5" y="179.0" font-size="15" fill="#1f2937" text-anchor="middle">chaque nuit</text>
+<rect x="425.0" y="105.0" width="130.0" height="92.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="135.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">entrepôt</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="157.0" font-size="15" fill="#1f2937" text-anchor="middle">tout</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="179.0" font-size="15" fill="#1f2937" text-anchor="middle">l’historique</text>
+<rect x="612.0" y="105.0" width="110.0" height="92.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.0" y="135.0" font-size="16.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">bilans</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.0" y="157.0" font-size="15" fill="#1f2937" text-anchor="middle">tableaux</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.0" y="179.0" font-size="15" fill="#1f2937" text-anchor="middle">courbes</text>
+<line x1="369.0" y1="151.0" x2="421.0" y2="151.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<line x1="557.0" y1="151.0" x2="608.0" y2="151.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="88.0" y="30.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">bases de travail</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="240.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">une copie pour analyser</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="266.0" font-size="16" fill="#1f2937" text-anchor="middle">le travail du jour n’est pas ralenti</text>
+</svg>

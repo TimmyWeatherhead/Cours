@@ -84,8 +84,9 @@ Ranger les données, puis les retrouver.
 | 8 | [Protéger une base de données, droits, injections et journal](../bases-de-donnees/proteger-une-base.md) | BAC+2 | Donner les droits utiles et fermer la porte aux injections |
 | 9 | [Choisir une base NoSQL, documents, clés et colonnes larges](../bases-de-donnees/choisir-base-nosql.md) | BAC+3 | Ranger les données selon les lectures |
 | 10 | [Répartir une base sur plusieurs serveurs](../bases-de-donnees/repartir-une-base.md) | BAC+3 | Copier, découper et survivre à une panne |
-| 11 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
-| 12 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 11 | [Entrepôt de données, faire des bilans sans ralentir le travail](../bases-de-donnees/entrepot-de-donnees.md) | BAC+3 | Construire des bilans justes et rapides |
+| 12 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 13 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
 
 # Développement web
 

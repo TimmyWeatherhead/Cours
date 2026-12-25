@@ -377,6 +377,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Protéger une base](informatique/bases-de-donnees/proteger-une-base.md)
 - cours : [Choisir une base NoSQL](informatique/bases-de-donnees/choisir-base-nosql.md)
 - cours : [Répartir une base](informatique/bases-de-donnees/repartir-une-base.md)
+- cours : [Entrepôt de données](informatique/bases-de-donnees/entrepot-de-donnees.md)
 
 ## Fonction : Développement avec l'IA
 
