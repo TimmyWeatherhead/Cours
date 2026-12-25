@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois losanges : huit chemins</title>
+<rect x="1" y="1" width="818" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="70.9" y1="108.2" x2="141.5" y2="68.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="185.9" y1="66.8" x2="256.5" y2="106.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="141.0" y="31.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="60.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M1a</text>
+<line x1="70.9" y1="131.8" x2="141.5" y2="171.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="185.9" y1="173.2" x2="256.5" y2="133.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="141.0" y="161.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="190.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M1b</text>
+<line x1="300.9" y1="108.2" x2="371.5" y2="68.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="415.9" y1="66.8" x2="486.5" y2="106.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="371.0" y="31.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="395.0" y="60.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M2a</text>
+<line x1="300.9" y1="131.8" x2="371.5" y2="171.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="415.9" y1="173.2" x2="486.5" y2="133.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="371.0" y="161.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="395.0" y="190.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M2b</text>
+<line x1="530.9" y1="108.2" x2="601.5" y2="68.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="645.9" y1="66.8" x2="716.5" y2="106.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="601.0" y="31.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="60.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M3a</text>
+<line x1="530.9" y1="131.8" x2="601.5" y2="171.7" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="645.9" y1="173.2" x2="716.5" y2="133.3" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="601.0" y="161.0" width="48.0" height="48.0" rx="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="190.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">M3b</text>
+<rect x="26.0" y="96.0" width="48.0" height="48.0" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="125.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">C0</text>
+<rect x="256.0" y="96.0" width="48.0" height="48.0" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="125.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">C1</text>
+<rect x="486.0" y="96.0" width="48.0" height="48.0" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="125.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">C2</text>
+<rect x="716.0" y="96.0" width="48.0" height="48.0" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="125.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">C3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="125.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">× 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="395.0" y="125.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">× 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="125.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">× 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="238.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">2 × 2 × 2 = 8 chemins de C0 à C3</text>
+</svg>
