@@ -6,427 +6,595 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, nsi, algorithme, séquence, condition, si alors sinon, organigramme, pseudo-code]
 ordre: 3
-resume: Un algorithme est une suite finie d'instructions qui résout un problème. On l'écrit en pseudo-code ou en organigramme : des blocs (début/fin, action, test en losange). La condition « si … alors … sinon … » permet de choisir selon un test (capteur actif, carton présent). Exemple : allumer la lampe de la cellule si un carton est détecté.
+resume: Une recette, un itinéraire, la règle d'un jeu : on suit des étapes dans l'ordre, et parfois on choisit selon la situation. Une machine fait pareil, mais il faut tout lui dire. Ce cours apprend à écrire des instructions claires, à poser une question dont la réponse est oui ou non, et à dessiner le chemin suivi.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [maths ch. 14 : algorithmique et programmation](../mathematiques-3eme/14-algorithmique-programmation.md) · **Sert à** : [boucles et variables](04-boucles-variables.md) → [Scratch vers Python](05-scratch-vers-python.md) → [objets programmables](08-objets-programmables-capteurs-actionneurs.md) (automate M221) · [programmation et robotique](../technologie-3eme/09-programmation-robotique.md)
+> **Fil rouge 5 (logique et algorithmique)** · **Vient de** : [algorithmique et programmation en mathématiques](../mathematiques-3eme/14-algorithmique-programmation.md) · **Sert à** : [boucles et variables](04-boucles-variables.md), [de Scratch à Python](05-scratch-vers-python.md), [objets programmables](08-objets-programmables-capteurs-actionneurs.md), [programmation et robotique](../technologie-3eme/09-programmation-robotique.md)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · algorithmique et programmation : séquence d'instructions, condition « si … alors »
 
+**À la fin de ce cours, vous saurez :**
+
+- ranger des instructions dans l'ordre et les suivre pas à pas (exercices 1 et 2) ;
+- prévoir ce que fait un « si … alors … sinon » (exercices 3 et 5) ;
+- enchaîner plusieurs tests sans se tromper d'ordre (exercices 4 et 7) ;
+- tester une règle pour trouver ses défauts (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Un algorithme, c'est une recette
+## Une recette pour quelqu'un qui ne devine rien
 
-Une **recette de cuisine** est un algorithme : une suite d'instructions (« casser les œufs », « chauffer 5 min ») que même un robot peut exécuter, sans réfléchir. En informatique, un **algorithme** est une suite finie d'instructions précises qui mènent d'un état initial à un résultat. Exemple : calculer le prix TTC d'un achat.
+Vous dites à un ami : « fais-toi une tartine ». Il comprend. Dites la même chose à un robot : il ne sait pas s'il faut ouvrir le pot, ni quel côté du couteau tenir. Il faut tout lui dire, dans l'ordre.
+
+Un **algorithme** est une suite d'instructions précises qui mène à un résultat, et qui s'arrête. Une recette, un itinéraire et la notice d'un meuble sont des algorithmes.
+
+Un **programme** est un algorithme écrit dans une langue que l'ordinateur comprend, comme Scratch ou Python.
 
 ::: facile
-Un **algorithme** = une suite finie d'instructions précises.
-Exemple : prix à payer = prix sans taxe × 1,20.
+Un **algorithme** est une liste d'étapes.
+On les suit dans l'ordre.
+À la fin, on a un résultat.
+Une recette est un algorithme.
 :::
 
-## La séquence
+## La séquence : dans l'ordre, une par une
 
-Les instructions s'exécutent **dans l'ordre**, une par une : c'est une **séquence**. Exemple : pour aller à l'automate de la cellule : 1. se lever, 2. marcher jusqu'à l'armoire, 3. ouvrir la porte. Changer l'ordre casse la recette.
+L'ordinateur lit les instructions de haut en bas. Il finit la première avant de commencer la deuxième. Cette suite s'appelle une **séquence**.
 
-## La condition : si … alors … sinon …
+L'ordre compte. Mettre ses chaussettes puis ses chaussures donne un bon résultat. L'inverse, beaucoup moins.
 
-Souvent, il faut **choisir** selon une situation. La structure :
+::: facile
+On fait l'étape 1, puis l'étape 2.
+On change l'ordre : le résultat change.
+:::
 
-```
-si <test> alors
-    <instructions A>
+## La condition : choisir son chemin
+
+« S'il pleut, je prends le bus, sinon je prends mon vélo. » Vous venez d'écrire une **condition**. Elle commence par un **test** : une question dont la réponse est oui ou non.
+
+```text
+si il pleut alors
+    prendre le bus
 sinon
-    <instructions B>
+    prendre le vélo
 fin si
 ```
 
-Le **test** est une condition vraie ou fausse (oui/non) : « le capteur détecte un carton ? ». Si le test est vrai, on exécute A ; sinon B.
-
-**Exemple (cellule de palettisation).** Si le capteur de fin de course détecte un carton, alors allumer la lampe verte ; sinon allumer la lampe rouge.
-
-```mermaid
-flowchart TB
-    D(["Début"]) --> A["Lire le capteur<br/>fin de course"]
-    A --> T{"Carton<br/>détecté ?"}
-    T -->|"oui"| V["Allumer lampe verte"]
-    T -->|"non"| R["Allumer lampe rouge"]
-    V --> F(["Fin"])
-    R --> F
-```
-
-## L'organigramme
-
-On dessine l'algorithme en **organigramme** : des blocs reliés par des flèches — ovale pour début/fin, rectangle pour une action, **losange** pour un test (oui/non). C'est le même schéma que le mermaid ci-dessus, dessiné à la main.
+Un seul des deux chemins est suivi, jamais les deux. Quand il n'y a rien à faire dans le second cas, on enlève la partie « sinon ».
 
 ::: facile
-Organigramme : ovale = début/fin, rectangle = action, losange = test (oui/non).
-La condition « si … alors … sinon … » choisit entre deux chemins.
+On pose une question.
+La réponse est oui ou non.
+Oui : on fait une chose.
+Non : on fait autre chose.
 :::
 
-```mermaid
-flowchart LR
-    subgraph blocs["Les trois blocs"]
-        O1(["Début / Fin"])
-        R1["Action<br/>(rectangle)"]
-        L1{"Test ?<br/>(losange)"}
-    end
-```
+## L'organigramme : dessiner le chemin
 
-> **À retenir** : un algorithme se lit de haut en bas ; le losange teste une condition oui/non et oriente vers « alors » ou « sinon ».
+On peut dessiner un algorithme. Ce dessin s'appelle un **organigramme**. Chaque forme a un sens.
+
+![Les trois formes d'un organigramme : un ovale pour le début et la fin, un rectangle pour une action, un losange pour un test avec deux sorties, oui et non](img/algo-formes.svg)
+
+**Sur le schéma.**
+
+- **Ovale.** Le début et la fin.
+- **Rectangle.** Une action à faire.
+- **Losange.** Un test : il a toujours deux sorties, oui et non.
+- **Interprétation.** On pose le doigt sur le début et l'on suit les flèches. Au losange, on répond à la question pour savoir où aller.
+
+::: facile
+On suit les flèches avec le doigt.
+Le losange pose une question.
+On sort par « oui » ou par « non ».
+:::
 
 # Les formules
 
-## Structures de base (pseudo-code)
+Un algorithme n'a pas de formule à apprendre, mais une petite langue à connaître. On l'appelle le **pseudo-code** : des mots français, écrits toujours de la même façon.
 
-```
-DEBUT
-    instruction 1
-    instruction 2
-    ...
-FIN
-```
+## Ranger une valeur
 
-```
-si <test> alors
-    instruction A
-sinon
-    instruction B
-fin si
+Une **variable** est une boîte avec un nom. La flèche range une valeur dedans :
+
+```text
+prix ← 12
+prix ← prix + 3
+afficher prix
 ```
 
-```
-prix_TTC ← prix_HT × 1,20
-```
+La deuxième ligne se lit : « prix reçoit l'ancien prix plus 3 ». L'ordinateur calcule d'abord à droite, puis il range le résultat à gauche. L'écran affiche 15.
+
+## Comparer
+
+Un test compare deux valeurs. Voici les six comparaisons, avec leur écriture en Python.
+
+| Question | En mathématiques | En Python |
+|---|---|---|
+| plus petit que ? | $a < b$ | `a < b` |
+| plus grand que ? | $a > b$ | `a > b` |
+| plus petit ou égal ? | $a \leq b$ | `a <= b` |
+| plus grand ou égal ? | $a \geq b$ | `a >= b` |
+| égal ? | $a = b$ | `a == b` |
+| différent ? | $a \neq b$ | `a != b` |
+
+En Python, un seul `=` range une valeur, et deux `==` posent une question.
+
+## Combiner deux tests
+
+- **« et »** : les deux réponses doivent être oui. « Il fait beau **et** j'ai fini mes devoirs. »
+- **« ou »** : une seule suffit. « C'est samedi **ou** c'est dimanche. »
+
+| Premier test | Second test | « et » | « ou » |
+|---|---|---|---|
+| oui | oui | oui | oui |
+| oui | non | non | oui |
+| non | oui | non | oui |
+| non | non | non | non |
+
+## Suivre pas à pas
+
+Pour savoir ce que fait un algorithme, on remplit une **table de suivi** : une ligne par instruction, une colonne par variable. C'est la meilleure façon de trouver une erreur.
 
 **Ce que cela représente.**
 
-- **Données.** Un achat de pièces à prix HT = 50 € ; TVA 20 %.
-- **Méthode.** prix_TTC ← 50 × 1,20.
-- **Résultat.** prix_TTC = 60 €.
-- **Interprétation.** La flèche ← signifie « prend la valeur » : la variable prix_TTC vaut maintenant 60.
-
-| Symbole | Rôle | Exemple |
-|---|---|---|
-| ← | affectation (prend la valeur) | `prix_TTC ← 60` |
-| = ou == | test d'égalité | `si capteur = 1` |
-| ≠, <, >, ≤, ≥ | comparaisons | `si stock < 5` |
-
-## Le regard du Système international
-
-- En algorithmique, on compte en **unités abstraites** (instructions, opérations) ; les grandeurs réelles (€, s, m) gardent leurs unités SI (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Le nombre d'instructions d'un algorithme se compte ; il sert (chapitre 7) à comparer les algorithmes.
+- **Données.** Les trois lignes vues plus haut : `prix ← 12`, `prix ← prix + 3`, `afficher prix`.
+- **Résultat.** La boîte vaut 12, puis $12 + 3 = 15$. L'écran affiche 15.
+- **Interprétation.** L'ancienne valeur, 12, est perdue : une boîte ne garde qu'une valeur à la fois.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Séquence<br/>(ordre des instructions)"] --> C["Condition<br/>si … alors … sinon"]
-    C --> B["Boucle<br/>(répéter) — ch. 4"]
-    B --> P["Programme Python<br/>(ch. 5)"]
-    P --> M["Automate M221<br/>(ch. 8, technologie ch. 9)"]
+    S["Séquence et condition<br/>ce cours"] --> B["Boucles<br/>chapitre 4"]
+    B --> P["Python<br/>chapitre 5"]
+    P --> O["Objets programmables<br/>chapitre 8"]
 ```
 
-Le [chapitre 14 de maths](../mathematiques-3eme/14-algorithmique-programmation.md) a posé les mêmes idées (séquence, condition) avec des exemples numériques. Ici, on les applique aux **capteurs de la cellule** : le test porte sur l'état d'un capteur (0/1).
+- **Avant.** Le [chapitre 14 de mathématiques](../mathematiques-3eme/14-algorithmique-programmation.md) utilise les mêmes idées avec des nombres.
+- **Après.** Le [chapitre 4](04-boucles-variables.md) apprend à répéter. Au [chapitre 8](08-objets-programmables-capteurs-actionneurs.md), un capteur répond à la place de l'élève : « y a-t-il un carton ? ».
 
 # Exemple travaillé
 
-**Quel est le prix TTC d'une pièce à 25 € HT avec une TVA de 20 % ? Écrire l'algorithme, l'organigramme, puis le calculer.**
+**La situation.** Un distributeur vend une boisson à 1,50 €. On met des pièces, puis on appuie sur le bouton. Écrivons ce que la machine doit faire.
 
-**Étape 1, l'algorithme en pseudo-code.**
+**Étape 1, chercher la question.** La machine doit choisir : servir, ou réclamer de l'argent. La question est : « y a-t-il assez d'argent ? ».
 
+**Étape 2, écrire l'algorithme.** On compte en centimes, pour éviter les virgules.
+
+```text
+lire argent
+si argent ≥ 150 alors
+    servir la boisson
+    monnaie ← argent - 150
+    rendre monnaie
+sinon
+    manque ← 150 - argent
+    afficher manque
+fin si
 ```
-DEBUT
-    prix_HT ← 25
-    taux_TVA ← 20 / 100
-    prix_TTC ← prix_HT × (1 + taux_TVA)
-    afficher prix_TTC
-FIN
-```
 
-**Étape 2, le calcul.** prix_TTC = 25 × (1 + 0,20) = 25 × 1,20 = **30 €**.
+**Étape 3, le dessiner.**
+
+![Organigramme du distributeur : lire l'argent, tester si l'argent atteint 150 centimes ; oui, servir et rendre la monnaie ; non, afficher la somme qui manque](img/algo-distributeur.svg)
+
+**Sur le schéma.**
+
+- **Losange.** La seule question de l'algorithme.
+- **Chemin de gauche.** Assez d'argent : on sert, puis on rend la monnaie.
+- **Chemin de droite.** Pas assez : on dit combien il manque.
+- **Interprétation.** Les deux chemins se rejoignent à la fin : la machine attend le client suivant.
+
+**Étape 4, tester avec des valeurs bien choisies.** On prend un cas de chaque côté, et la valeur limite.
+
+| Argent mis | $\text{argent} \geq 150$ ? | Ce que fait la machine |
+|---|---|---|
+| 200 | oui | sert, rend $200 - 150 = 50$ centimes |
+| 100 | non | affiche qu'il manque $150 - 100 = 50$ centimes |
+| 150 | oui | sert, rend 0 |
+
+**Étape 5, conclure.** Le troisième test est le plus utile. Si l'on avait écrit « plus grand que » au lieu de « plus grand ou égal », le client avec 1,50 € exactement n'aurait rien reçu.
 
 ```python run
-prix_HT = 25
-taux = 20 / 100
-prix_TTC = prix_HT * (1 + taux)
-print(f"prix HT = {prix_HT} € ; TVA = {taux*100:.0f} % ; prix TTC = {prix_HT} × {1+taux} = {prix_TTC} €")
+PRICE = 150     # centimes
+
+for money in (200, 100, 150):
+    if money >= PRICE:
+        print(money, ": boisson servie, monnaie", money - PRICE)
+    else:
+        print(money, ": il manque", PRICE - money)
 ```
-
-**Étape 3, avec une condition.** Si la commande dépasse 100 € TTC, une remise de 10 % est appliquée :
-
-```
-DEBUT
-    prix_HT ← 90
-    prix_TTC ← prix_HT × 1,20        ← 108 €
-    si prix_TTC > 100 alors
-        prix_TTC ← prix_TTC × 0,90   ← remise 10 %
-    fin si
-    afficher prix_TTC
-FIN
-```
-
-```python run
-prix_HT = 90
-prix_TTC = prix_HT * 1.20
-if prix_TTC > 100:
-    prix_TTC = prix_TTC * 0.90
-    print(f"{90} € HT -> {90*1.2} € TTC > 100 -> remise 10 % -> {prix_TTC} €")
-else:
-    print(f"{prix_TTC} € TTC, pas de remise")
-```
-
-![Organigramme : prix_HT = 90 → prix_TTC = 108 → test "prix_TTC > 100 ?" → oui → × 0,90 → 97,20 €](img/algo-exemple-prix.svg)
-
-**Sur le graphe.** Le losange teste 108 > 100 : oui, on passe par la remise ; le résultat final est 97,20 €.
-
-**Étape 4, interpréter.** La condition a changé le résultat : sans elle, on aurait facturé 108 € au lieu de 97,20 €.
 
 # Pièges classiques
 
-> **Piège 1** : inverser alors et sinon. « Si carton détecté alors lampe rouge » allume le mauvais voyant **Détection :** le test vrai déclenche le bloc « alors ».
+> **Piège classique** : oublier la valeur limite.
+>
+> **Copie fautive.** « Il faut 10 pour être admis », puis `si note > 10`.
+>
+> **Diagnostic.** L'élève qui a exactement 10 est refusé.
+>
+> **Correction.** `si note ≥ 10`. On teste toujours la valeur limite.
 
-> **Piège 2** : oublier le sinon (ou le fin si). Un « si » sans « fin si » ne se comprend pas pour l'ordinateur **Détection :** chaque si a son fin si.
+> **Piège n°2** : donner un ordre trop vague.
+>
+> **Copie fautive.** « Attendre un peu, puis avancer. »
+>
+> **Diagnostic.** « Un peu » ne se mesure pas. Deux machines feraient deux choses différentes.
+>
+> **Correction.** « Attendre 3 secondes, puis avancer de 20 cm. »
 
-> **Piège 3** : confondre = (affectation) et == (test). `prix ← 5` donne la valeur 5 ; `si prix == 5` teste **Détection :** dans un test, c'est l'égalité qui compte.
+> **Piège n°3** : confondre ranger et comparer.
+>
+> **Copie fautive.** En Python, `if note = 10:`.
+>
+> **Diagnostic.** Un seul signe égal range une valeur. Python signale une erreur.
+>
+> **Correction.** `if note == 10:`, avec deux signes égal.
 
-> **Piège 4** : un test qui n'est pas oui/non. « si prix » tout court n'a pas de sens : il faut une comparaison (`si prix > 100`) **Détection :** un test se termine toujours par une comparaison ou un booléen.
+> **Piège n°4** : mettre les tests dans le mauvais ordre.
+>
+> **Copie fautive.** « Si l'âge est inférieur à 18, 7 €. Sinon, si l'âge est inférieur à 12, 5 €. »
+>
+> **Diagnostic.** Un enfant de 8 ans a moins de 18 ans : il paie 7 €. Le second test ne sert jamais.
+>
+> **Correction.** On commence par le cas le plus étroit : moins de 12 ans.
 
-> **Piège 5** : exécuter dans le désordre. Un algorithme se lit de haut en bas, sans sauter **Détection :** lire chaque ligne dans l'ordre, comme une recette.
+> **Piège n°5** : échanger deux boîtes trop vite.
+>
+> **Copie fautive.** Pour échanger a et b : `a ← b`, puis `b ← a`.
+>
+> **Diagnostic.** Après la première ligne, l'ancienne valeur de a est perdue. Les deux boîtes ont la même valeur.
+>
+> **Correction.** On la met de côté : `c ← a`, puis `a ← b`, puis `b ← c`.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire un algorithme (×1)
+## Exercice 1 — Le chocolat chaud
 
+**Difficulté : 1/5**
+
+**Énoncé.** Voici les étapes pour faire un chocolat chaud, dans le désordre.
+
+- A. Mélanger.
+- B. Verser le lait dans la tasse.
+- C. Chauffer un peu.
+- D. Prendre une tasse vide.
+- E. Ajouter 2 cuillères de cacao.
+
+1. Rangez les étapes. Y a-t-il une seule réponse ?
+2. Quelle étape un robot ne pourrait-il pas suivre ? Corrigez-la.
+
+**Solution**
+
+1. **D, B, C, E, A** convient. On peut aussi mettre le cacao avant de chauffer : D, B, E, C, A. Mais D vient toujours en premier, et A toujours après B et E.
+2. **C.** « Un peu » n'est pas précis. On écrit : « chauffer 90 secondes au four à micro-ondes, à 600 watts ».
+
+## Exercice 2 — Suivre pas à pas
+
+**Difficulté : 2/5**
+
+**Énoncé.** On suit cet algorithme.
+
+```text
+x ← 5
+x ← x + 2
+y ← x × 3
+x ← 1
+afficher x
+afficher y
 ```
-DEBUT
-    a ← 7
-    b ← 3
-    c ← a × b
-    afficher c
-FIN
+
+1. Remplissez la table de suivi.
+2. Qu'affiche l'écran ?
+3. Pourquoi y ne change-t-il pas quand x devient 1 ?
+
+**Solution**
+
+| Instruction | x | y |
+|---|---|---|
+| `x ← 5` | 5 | vide |
+| `x ← x + 2` | 7 | vide |
+| `y ← x × 3` | 7 | 21 |
+| `x ← 1` | 1 | 21 |
+
+2. L'écran affiche **1**, puis **21**.
+3. **Le calcul est déjà fait.** La boîte y a reçu le nombre 21, et non la phrase « x fois 3 ».
+
+## Exercice 3 — Admis ou non
+
+**Difficulté : 2/5**
+
+**Énoncé.** On suit cet algorithme.
+
+```text
+lire note
+si note ≥ 10 alors
+    message ← "Admis"
+sinon
+    message ← "Rattrapage"
+fin si
+si note ≥ 16 alors
+    message ← message + " avec félicitations"
+fin si
+afficher message
 ```
 
-Quelle valeur est affichée ?
+1. Qu'affiche-t-il pour 14, pour 8, pour 17 et pour 10 ?
+2. Combien de tests sont faits pour chaque note ?
 
-**Solution.** c = 7 × 3 = 21. La console affiche **21**.
+**Solution**
 
-::: demonstration
+1. **14 :** Admis. **8 :** Rattrapage. **17 :** Admis avec félicitations. **10 :** Admis, car 10 est égal à 10.
+2. **Deux, toujours.** Les deux « si » se suivent : après le premier, on passe au second, quelle que soit la réponse.
 
-**Données.** Les instructions dans l'ordre.
+## Exercice 4 — Le prix du cinéma
 
-**On cherche.** La valeur affichée.
+**Difficulté : 3/5**
 
-**Raisonnement.** On exécute ligne par ligne (table de traçage) : a = 7, b = 3, c = a × b = 21.
+**Énoncé.** Une place coûte 5 € avant 12 ans, 7 € de 12 à 17 ans et 9 € à partir de 18 ans.
 
-**Conclusion.** L'algorithme affiche 21 ✓.
+1. Écrivez l'algorithme avec deux tests.
+2. Quelles valeurs choisir pour le tester ?
+3. Une famille a 8, 12, 17 et 43 ans. Combien paie-t-elle ?
 
-:::
+**Solution**
 
-```python run
-a, b = 7, 3
-c = a * b
-print("a =", a, "; b =", b, "; c = a × b =", c)
-```
+1. On teste du plus jeune au plus âgé :
 
-## Exercice 2 — Table de traçage avec condition (×2)
-
-```
-DEBUT
-    note ← 14
-    si note ≥ 10 alors
-        mention ← "Admis"
+```text
+si âge < 12 alors
+    prix ← 5
+sinon
+    si âge < 18 alors
+        prix ← 7
     sinon
-        mention ← "Refusé"
+        prix ← 9
     fin si
-    afficher mention
-FIN
+fin si
 ```
 
-Quelle mention pour note = 14 ? Et pour note = 8 ?
+Au second test, on sait déjà que la personne a au moins 12 ans. Inutile de le redemander.
 
-**Solution.** 14 ≥ 10 : « **Admis** ». 8 < 10 : « **Refusé** ».
-
-::: demonstration
-
-**Données.** `note`, test `note ≥ 10`.
-
-**On cherche.** La mention.
-
-**Raisonnement.** Le test est vrai si note ≥ 10 (vrai/faux). Si vrai → « Admis », sinon → « Refusé ».
-
-**Conclusion.** La condition produit exactement deux résultats possibles ✓.
-
-:::
+2. **Les valeurs autour des limites :** 11, 12, 17 et 18. Elles doivent donner 5, 7, 7 et 9.
+3. $5 + 7 + 7 + 9 = 28$ €.
 
 ```python run
-def mention(note):
-    return "Admis" if note >= 10 else "Refusé"
-for n in (14, 8):
-    print(f"note = {n} -> {mention(n)}")
+def ticket_price(age):
+    if age < 12:
+        return 5
+    elif age < 18:
+        return 7
+    else:
+        return 9
+
+
+for age in (11, 12, 17, 18):
+    print(age, "ans :", ticket_price(age), "€")
+print("famille :", sum(ticket_price(age) for age in (8, 12, 17, 43)), "€")
 ```
 
-## Exercice 3 — Le bon voyant de la cellule (×3)
+## Exercice 5 — Le bon voyant
 
-La cellule de palettisation a un capteur de présence carton (1 = carton présent). Écrire en pseudo-code : si le capteur vaut 1, allumer la lampe verte et démarrer le tapis ; sinon allumer la lampe rouge.
+**Difficulté : 3/5**
 
-**Solution.**
+**Énoncé.** Un tapis roulant transporte des cartons. Un capteur donne 1 quand un carton est là, 0 sinon. Une porte de sécurité donne 1 quand elle est fermée.
 
+Le tapis avance si un carton est présent **et** si la porte est fermée. Dans ce cas, le voyant est vert. Sinon le tapis s'arrête et le voyant est rouge.
+
+1. Écrivez l'algorithme avec un seul test.
+2. Donnez la couleur du voyant dans les quatre situations possibles.
+3. Un élève a écrit « ou » à la place de « et ». Quel est le danger ?
+
+**Solution**
+
+1. Le test combine les deux capteurs :
+
+```text
+si carton = 1 et porte = 1 alors
+    voyant ← vert
+    tapis ← marche
+sinon
+    voyant ← rouge
+    tapis ← arrêt
+fin si
 ```
-DEBUT
-    lire capteur
-    si capteur == 1 alors
-        lampe_verte ← 1
-        lampe_rouge ← 0
-        tapis ← 1
-    sinon
-        lampe_verte ← 0
-        lampe_rouge ← 1
-        tapis ← 0
-    fin si
-FIN
+
+2. Une seule situation donne le vert.
+
+| Carton | Porte | Voyant |
+|---|---|---|
+| 1 | 1 | vert |
+| 1 | 0 | rouge |
+| 0 | 1 | rouge |
+| 0 | 0 | rouge |
+
+3. **Le tapis avancerait porte ouverte**, dès qu'un carton est là. Quelqu'un pourrait se faire pincer la main. On teste donc les quatre situations avant d'allumer la machine.
+
+## Exercice 6 — La promotion étrange
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un magasin affiche : « 10 % de remise si votre panier dépasse 100 € ».
+
+```text
+si panier > 100 alors
+    à payer ← panier × 0,90
+sinon
+    à payer ← panier
+fin si
 ```
 
-::: demonstration
+1. Calculez le prix payé pour des paniers de 80 €, 100 € et 110 €.
+2. Léo a un panier de 98 €. Son amie a un panier de 102 €. Qui paie le moins ?
+3. Léo veut ajouter un article pour payer moins de 98 €. Combien peut-il coûter ?
+4. Proposez une règle plus juste.
 
-**Données.** capteur ∈ {0, 1}.
+**Solution**
 
-**On cherche.** Les états des actionneurs.
+1. 80 € : pas de remise, il paie **80 €**. 100 € : la valeur ne dépasse pas 100, il paie **100 €**. 110 € : $110 \times 0{,}90 = 99$ €.
 
-**Raisonnement.** Test binaire : capteur == 1 (vrai) → vert + tapis ; sinon → rouge, tapis arrêté.
+2. Léo paie 98 €. Son amie paie $102 \times 0{,}90 = 91{,}80$ €. **Elle paie moins, pour un panier plus gros.**
 
-**Conclusion.** Deux chemins possibles, exclusifs ✓.
+3. Le nouveau panier P doit dépasser 100 €, et $0{,}90 \times P$ doit être inférieur à 98. On divise : $98 \div 0{,}90 \approx 108{,}88$. L'article coûte donc plus de 2 € et au plus 10,88 €.
 
-:::
+4. **Appliquer la remise seulement à ce qui dépasse 100 €.** Pour 102 €, on paie $100 + 2 \times 0{,}90 = 101{,}80$ €. Plus on achète, plus on paie.
+
+![Prix payé selon le panier : la droite monte jusqu'à 100 euros, tombe à 90, puis remonte ; la règle corrigée monte sans cassure](img/algo-remise.svg)
+
+**Sur le graphique.**
+
+- **Trait rouge.** La règle du magasin : à 100 €, le prix tombe d'un coup à 90 €.
+- **Trait vert.** La règle corrigée : aucune chute.
+- **Interprétation.** Un algorithme peut marcher sans erreur et donner un résultat injuste. On le voit en testant autour de la limite.
 
 ```python run
-def voyants(capteur):
-    if capteur == 1:
-        return "vert=1, rouge=0, tapis=1"
-    return "vert=0, rouge=1, tapis=0"
-for c in (1, 0):
-    print(f"capteur = {c} -> {voyants(c)}")
+def store_rule(basket):
+    return basket * 0.90 if basket > 100 else basket
+
+
+def fair_rule(basket):
+    if basket > 100:
+        return 100 + (basket - 100) * 0.90
+    return basket
+
+
+for basket in (80, 98, 100, 102, 110):
+    line = f"{basket} € : {store_rule(basket):.2f} €, "
+    line += f"règle corrigée {fair_rule(basket):.2f} €"
+    print(line.replace(".", ","))
 ```
 
-![Organigramme : capteur ? → oui : lampe verte + tapis ; non : lampe rouge](img/algo-ex3-voyant.svg)
+## Exercice 7 — Commander au bon moment (exercice pivot : logistique)
 
-**Sur le graphe.** Le losange « capteur == 1 ? » oriente vers le bon bloc.
+**Difficulté : 5/5**
 
-## Exercice 4 — Seuil de réapprovisionnement (×4, exercice pivot : logistique)
+**Rappel.** Une [exigence](../technologie-3eme/01-objet-technique-besoin-bete-a-cornes.md) se vérifie avec une mesure. Ici, la mesure est le nombre de cartons vides en stock.
 
-Dans le stock de cartons de la cellule, un capteur compte les cartons restants. Si le stock passe sous 20 cartons, commander 100 cartons.
+**Énoncé.** Une biscuiterie range ses biscuits dans des cartons. Le stock est compté chaque minute. Deux règles sont demandées :
 
-1. Écrire l'algorithme en pseudo-code.
-2. Table de traçage pour stock = 50, puis stock = 12.
-3. Ajouter une condition : si stock < 5, arrêter la production (sécurité).
+- à moins de 20 cartons, commander 100 cartons ;
+- à moins de 5 cartons, arrêter la machine.
 
-**Solution.**
+Un stagiaire propose :
 
-1. 
-```
-DEBUT
-    lire stock
-    si stock < 20 alors
-        commander 100
-    fin si
+```text
+si stock < 20 alors
+    commander 100
+sinon
     si stock < 5 alors
-        arret_production ← 1
+        arrêter la machine
     fin si
-FIN
+fin si
 ```
-2. stock = 50 : 50 < 20 est faux → pas de commande ; 50 < 5 faux → production normale. stock = 12 : 12 < 20 vrai → commande de 100 ; 12 < 5 faux → production continue.
-3. Voir ci-dessus (deux tests indépendants).
 
-::: demonstration
+1. Testez avec 50, 20, 12 et 3 cartons. Où est l'erreur ?
+2. Corrigez l'algorithme.
+3. Le stock passe à 19, puis 18, puis 17, une minute après l'autre. Combien de cartons sont commandés ?
+4. La livraison arrive le lendemain. Ajoutez une variable pour ne commander qu'une fois.
 
-**Données.** stock entier, seuils 20 et 5.
+**Solution**
 
-**On cherche.** Les actions déclenchées.
+1. 50 : rien. 20 : rien, car 20 n'est pas plus petit que 20. 12 : on commande. 3 : on commande, **mais la machine ne s'arrête pas**. Comme 3 est plus petit que 20, on ne passe jamais par le « sinon ».
 
-**Raisonnement.** Deux tests indépendants : `stock < 20` déclenche la commande ; `stock < 5` déclenche l'arrêt. Un stock de 3 déclenche les deux.
+2. Les deux règles sont indépendantes. On écrit deux tests **l'un après l'autre** :
 
-**Conclusion.** Les conditions s'évaluent une par une, dans l'ordre ✓.
+```text
+si stock < 20 alors
+    commander 100
+fin si
+si stock < 5 alors
+    arrêter la machine
+fin si
+```
 
-:::
+3. À chaque minute, le test répond oui : trois commandes, donc **300 cartons** au lieu de 100. Après une heure, ce serait bien pire.
+
+4. On garde en mémoire qu'une commande est en route :
+
+```text
+si stock < 20 et en_route = non alors
+    commander 100
+    en_route ← oui
+fin si
+```
+
+Quand le camion arrive, on remet `en_route ← non`.
 
 ```python run
-def gestion(stock):
+waiting = False                      # aucune commande en route
+ordered = 0
+for stock in (21, 20, 19, 18, 17, 4):
     actions = []
-    if stock < 20:
+    if stock < 20 and not waiting:
+        ordered = ordered + 100
+        waiting = True
         actions.append("commander 100")
     if stock < 5:
-        actions.append("ARRÊT production")
-    return actions or ["rien"]
-for s in (50, 12, 3):
-    print(f"stock = {s} -> {gestion(s)}")
+        actions.append("arrêter la machine")
+    print(stock, "cartons :", ", ".join(actions) or "rien à faire")
+print("total commandé :", ordered)
 ```
 
-## Exercice 5 — Algorithme avec plusieurs conditions en lettres (×5, synthèse)
-
-On veut un algorithme qui calcule le prix TTC d'un achat de $n$ pièces à $p$ € HT l'unité, TVA 20 %, avec remise de 10 % si le total TTC dépasse 100 €.
-
-1. Écrire l'algorithme en pseudo-code.
-2. Exécuter à la main pour n = 3, p = 25 €.
-3. Généraliser : donner la formule du prix final en fonction de n et p (deux cas).
-
-**Solution.**
-
-1. 
-```
-DEBUT
-    lire n, p
-    total_TTC ← n × p × 1,20
-    si total_TTC > 100 alors
-        total_TTC ← total_TTC × 0,90
-    fin si
-    afficher total_TTC
-FIN
-```
-2. n = 3, p = 25 : total_TTC = 3 × 25 × 1,20 = 90 € ; 90 ≤ 100 → pas de remise → **90 €**.
-3. Deux cas : si $1{,}20\,n\,p \leq 100$, prix = $1{,}20\,n\,p$ ; sinon prix = $0,90 \times 1{,}20\,n\,p = 1{,}08\,n\,p$.
-
-::: demonstration
-
-**Théorème.** Le prix final vaut :
-
-$$P = \begin{cases} 1{,}20\,n\,p & \text{si } 1{,}20\,n\,p \leq 100 \\ 1{,}08\,n\,p & \text{si } 1{,}20\,n\,p > 100 \end{cases}$$
-
-**Démonstration.** total_TTC = $n\,p \times 1{,}20$. Le test compare ce total à 100. Si vrai, on multiplie par 0,90 : $0{,}90 \times 1{,}20 = 1{,}08$. **Analyse d'unités** : n sans unité, p en €, donc P en € ✓.
-
-:::
-
-```python run
-def prix_final(n, p):
-    t = n * p * 1.20
-    return t * 0.90 if t > 100 else t
-for n, p in ((3, 25), (10, 25)):
-    print(f"n = {n}, p = {p} € -> {prix_final(n, p):.2f} €")
-```
+**La leçon.** L'algorithme du stagiaire ne contient aucune faute d'écriture. Seul un test avec 3 cartons montre l'erreur.
 
 # Ce qu'il faut retenir
 
-- Un **algorithme** = suite finie d'instructions, exécutées **dans l'ordre** (séquence).
-- La **condition** : `si <test> alors … sinon … fin si` ; le test est vrai/faux.
-- L'**organigramme** : ovale (début/fin), rectangle (action), losange (test oui/non).
-- Affectation : `variable ← valeur` ; test d'égalité : `==`.
-- Application : les voyants et le tapis de la cellule de palettisation réagissent aux capteurs.
-- Image mentale : une recette de cuisine avec un embranchement « selon le goût, saler ou sucrer ».
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelle forme dessine-t-on pour un test ?
+2. `a ← 4`, puis `a ← a × 2`, puis `a ← a - 1`. Que vaut a ?
+3. Une piscine est gratuite avant 6 ans. Quels âges tester en priorité ?
+4. « Il pleut ou il fait froid. » Il fait froid et sec. La réponse est-elle oui ou non ?
+5. Cette question vient du cours sur les pourcentages. Un pull à 40 € baisse de 25 %. Quel est son nouveau prix ?
+
+**Solution**
+
+1. **Un losange.** À revoir : [L'organigramme](#l-organigramme-dessiner-le-chemin).
+2. **7**, car $4 \times 2 = 8$ et $8 - 1 = 7$. À revoir : [Ranger une valeur](#ranger-une-valeur).
+3. **5 et 6**, de chaque côté de la limite. À revoir : l'[exemple travaillé](#exemple-travaille), étape 4.
+4. **Oui**, car une seule des deux suffit. À revoir : [Combiner deux tests](#combiner-deux-tests).
+5. **30 €**, car 25 % de 40 € font 10 €. À revoir : [proportionnalité et pourcentages](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md).
+
+## L'essentiel
+
+- Un algorithme est une suite d'instructions précises, faites dans l'ordre.
+- Une condition pose une question, et la réponse est oui ou non.
+- « et » demande deux oui, « ou » en demande un seul.
+- La flèche `←` range une valeur dans une boîte. L'ancienne valeur est perdue.
+- On teste toujours la valeur limite, et une valeur de chaque côté.
+- Image mentale : un chemin avec des carrefours. À chaque carrefour, un panneau pose une question, et l'on prend une seule route.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil | Section |
 |---|---|---|
-| Exécuter dans l'ordre | séquence d'instructions | Exercice 1 |
-| Choisir un chemin | `si … alors … sinon … fin si` | Exercices 2-3 |
-| Dessiner l'algorithme | organigramme (ovale, rectangle, losange) | Exemple travaillé |
-| Donner une valeur à une variable | `←` | Les formules |
-| Tester | comparaison (==, <, >, ≥…) | Exercice 5 |
+| Donner des ordres clairs | une action par ligne, avec des mesures | Exercice 1 |
+| Savoir ce que fait un algorithme | table de suivi | Les formules, exercice 2 |
+| Choisir entre deux actions | si … alors … sinon … fin si | Exercices 3 et 5 |
+| Choisir entre trois actions | un test dans le « sinon » d'un autre | Exercice 4 |
+| Appliquer deux règles indépendantes | deux tests l'un après l'autre | Exercice 7 |
+| Exiger deux choses à la fois | « et » | Les formules, exercice 5 |
+| Trouver une erreur | tester la limite et ses voisines | Exercices 4, 6 et 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programmes de mathématiques et de technologie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [YouTube — algorithmes, si alors sinon, organigramme, collège](https://www.youtube.com/results?search_query=algorithme+si+alors+sinon+organigramme+coll%C3%A8ge)
-- [Algorithmique et programmation (maths 3e, ch. 14)](../mathematiques-3eme/14-algorithmique-programmation.md)
-- [Programmation et robotique (technologie 3e, ch. 9)](../technologie-3eme/09-programmation-robotique.md)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Algorithmique et programmation*, ressource d'accompagnement du cycle 4, Éduscol, 2016](https://cache.media.eduscol.education.fr/file/Algorithmique_et_programmation/67/9/RA16_C4_MATH_algorithmique_et_programmation_N.D_551679.pdf) : tests vrai ou faux, p. 6 ; variables vues comme des boîtes, p. 7.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
+
+## Vidéos et liens
+
+- [Vidéo — BosseTesMaths : l'instruction conditionnelle « si, alors, sinon »](https://youtu.be/-1EcVyQnOz4)
+- [Vidéo — Techno Chauvet : algorithme et organigramme](https://youtu.be/v8ubjVbnDj8)
+- [Vidéo — Alain Le Berre : l'algorigramme d'une barrière de parking](https://youtu.be/yUT14Uml4h4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
