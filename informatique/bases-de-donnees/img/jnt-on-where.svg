@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Test dans WHERE ou test dans ON</title>
+<rect x="1" y="1" width="898" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="215.0" y="28.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">test dans WHERE : 2 lignes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="28.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">test dans ON : 5 lignes</text>
+<rect x="15.0" y="62.0" width="165.0" height="40.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="97.5" y="87.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">T1 | 101 | 40</text>
+<line x1="180.0" y1="82.0" x2="258.0" y2="82.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="262.0" y="62.0" width="165.0" height="40.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.5" y="87.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T1 | 101 | 40</text>
+<rect x="15.0" y="114.0" width="165.0" height="40.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="97.5" y="139.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">T1 | 104 | 60</text>
+<line x1="180.0" y1="134.0" x2="258.0" y2="134.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="262.0" y="114.0" width="165.0" height="40.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.5" y="139.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T1 | 104 | 60</text>
+<rect x="15.0" y="166.0" width="165.0" height="40.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="97.5" y="191.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">F1 | 102 | 25</text>
+<line x1="180.0" y1="186.0" x2="258.0" y2="186.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="262.0" y="166.0" width="165.0" height="40.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.5" y="191.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">retirée</text>
+<rect x="15.0" y="218.0" width="165.0" height="40.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="97.5" y="243.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">C1 | 103 | 10</text>
+<line x1="180.0" y1="238.0" x2="258.0" y2="238.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="262.0" y="218.0" width="165.0" height="40.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.5" y="243.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">retirée</text>
+<rect x="15.0" y="270.0" width="165.0" height="40.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="97.5" y="295.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">R1 | NULL | NULL</text>
+<line x1="180.0" y1="290.0" x2="258.0" y2="290.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="262.0" y="270.0" width="165.0" height="40.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.5" y="295.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">retirée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">jointure, puis filtre</text>
+<rect x="505.0" y="62.0" width="185.0" height="40.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.5" y="87.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T1 | 101 | 40</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="705.0" y="88.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">paire</text>
+<rect x="505.0" y="114.0" width="185.0" height="40.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.5" y="139.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T1 | 104 | 60</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="705.0" y="140.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">paire</text>
+<rect x="505.0" y="166.0" width="185.0" height="40.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.5" y="191.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">F1 | NULL | NULL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="705.0" y="192.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">machine seule, gardée</text>
+<rect x="505.0" y="218.0" width="185.0" height="40.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.5" y="243.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">C1 | NULL | NULL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="705.0" y="244.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">machine seule, gardée</text>
+<rect x="505.0" y="270.0" width="185.0" height="40.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.5" y="295.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">R1 | NULL | NULL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="705.0" y="296.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">machine seule, gardée</text>
+<line x1="465.0" y1="15.0" x2="465.0" y2="325.0" stroke="#d1d5db" stroke-width="1.5"/>
+</svg>

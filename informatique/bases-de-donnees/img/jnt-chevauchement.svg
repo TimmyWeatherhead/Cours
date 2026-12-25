@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chevauchements dans le planning du tour T1</title>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="242.0" y="30.0" width="76.0" height="215.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="22.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">conflit</text>
+<rect x="470.0" y="30.0" width="76.0" height="215.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="22.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">conflit</text>
+<line x1="90.0" y1="30.0" x2="90.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">8 h</text>
+<line x1="166.0" y1="30.0" x2="166.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="166.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">9 h</text>
+<line x1="242.0" y1="30.0" x2="242.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="242.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">10 h</text>
+<line x1="318.0" y1="30.0" x2="318.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="318.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">11 h</text>
+<line x1="394.0" y1="30.0" x2="394.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="394.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">12 h</text>
+<line x1="470.0" y1="30.0" x2="470.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">13 h</text>
+<line x1="546.0" y1="30.0" x2="546.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">14 h</text>
+<line x1="622.0" y1="30.0" x2="622.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="622.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">15 h</text>
+<line x1="698.0" y1="30.0" x2="698.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="698.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">16 h</text>
+<line x1="774.0" y1="30.0" x2="774.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="774.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">17 h</text>
+<line x1="394.0" y1="30.0" x2="394.0" y2="250.0" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="68.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">201</text>
+<rect x="90.0" y="44.0" width="228.0" height="36.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="204.0" y="67.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">8 h à 11 h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">202</text>
+<rect x="242.0" y="96.0" width="152.0" height="36.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="318.0" y="119.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">10 h à 12 h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="172.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">203</text>
+<rect x="394.0" y="148.0" width="152.0" height="36.0" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="171.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">12 h à 14 h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="224.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">204</text>
+<rect x="470.0" y="200.0" width="304.0" height="36.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="622.0" y="223.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">13 h à 17 h</text>
+</svg>
