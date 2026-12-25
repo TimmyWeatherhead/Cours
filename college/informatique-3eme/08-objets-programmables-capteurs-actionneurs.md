@@ -6,421 +6,532 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, nsi, objet programmable, capteur, actionneur, boucle ouverte, boucle fermée, automate, M221, robot]
 ordre: 8
-resume: Un objet programmable reçoit des informations de capteurs, décide avec un programme, et agit via des actionneurs. En boucle ouverte, l'action ne dépend pas du résultat ; en boucle fermée (asservissement), un capteur mesure le résultat et corrige. Exemple : le robot à ventouses de la cellule de palettisation, piloté par l'automate M221.
+resume: Une porte qui s'ouvre devant vous, un radiateur qui s'arrête quand il fait bon, un robot qui empile des cartons. Tous ces objets font la même chose, des centaines de fois par seconde. Ils regardent, ils décident, ils agissent. Ce cours apprend à écrire leur programme, et à prévoir ce qui peut mal tourner.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [Scratch vers Python](05-scratch-vers-python.md), [recherche et tri](07-recherche-tri-algorithmes.md) · **Sert à** : [réseaux et objets connectés](09-reseaux-web-objets-communicants.md) → automatismes (1re STI2D, Grafcet) · [chaîne d'information](../technologie-3eme/03-chaine-information.md), [programmation et robotique](../technologie-3eme/09-programmation-robotique.md) (technologie)
+> **Fil rouge 5 (logique et algorithmique)** · **Vient de** : [de Scratch à Python](05-scratch-vers-python.md), [recherche et tri](07-recherche-tri-algorithmes.md) · **Sert à** : [réseaux et objets communicants](09-reseaux-web-objets-communicants.md), [chaîne d'information](../technologie-3eme/03-chaine-information.md), [programmation et robotique](../technologie-3eme/09-programmation-robotique.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · chaîne d'information et programmation : capteurs, microcontrôleur, actionneurs, entrées et sorties d'un programme
 
+**À la fin de ce cours, vous saurez :**
+
+- distinguer un capteur d'un actionneur (exercice 1) ;
+- reconnaître un objet qui vérifie son résultat (exercice 2) ;
+- écrire le programme d'une veilleuse et d'un thermostat (exercices 3 et 4) ;
+- compter des objets sans en compter un deux fois (exercice 5) ;
+- prévoir une panne et calculer une cadence (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## La boucle d'un objet programmable
+## Regarder, décider, agir
 
-Tout objet programmable suit le même schéma (comme la [chaîne d'information](../technologie-3eme/03-chaine-information.md)) :
+Vous traversez une rue. Vos yeux regardent, votre cerveau décide, vos jambes agissent. Un objet programmable fait pareil.
 
-```mermaid
-flowchart LR
-    C["Capteurs<br/>(fin de course, vacuostat,<br/>inductif)"] --> P["Programme<br/>(automate M221,<br/>conditions, boucles)"]
-    P --> A["Actionneurs<br/>(moteur, vérin,<br/>ventouse, lampe)"]
-    A --> M["Monde réel<br/>(cartons, tapis)"]
-    M --> C
-```
+- **Le capteur** regarde. Il transforme ce qu'il mesure en signal électrique : une lumière, une chaleur, une présence.
+- **Le programme** décide. Il tourne dans une petite puce, le **microcontrôleur**, ou dans un **automate** en usine.
+- **L'actionneur** agit : un moteur, une lampe, un haut-parleur.
 
-**Capteur** : il transforme une grandeur physique en signal électrique (0/1 pour un TOR, valeur pour un analogique). **Actionneur** : il transforme le signal en action (mouvement, lumière, son).
+![Une boucle : le capteur envoie un signal au programme, le programme commande l'actionneur, l'actionneur change le monde, et le capteur le voit](img/objets-boucle.svg)
 
-## Boucle ouverte et boucle fermée
+**Sur le schéma.**
 
-- **Boucle ouverte** : on agit sans vérifier le résultat. « Allumer la lampe 5 s » : la lampe s'allume, peu importe.
-- **Boucle fermée (asservissement)** : un capteur mesure le résultat et le programme corrige. « Tant que la ventouse ne tient pas le carton (vacuostat), augmenter la dépression. » La boucle fermée rend l'objet **robuste** aux perturbations.
+- **Flèches bleues.** L'information entre dans le programme.
+- **Flèches orange.** L'ordre sort du programme.
+- **Interprétation.** L'action change le monde, et le capteur voit ce changement. L'objet recommence sans arrêt.
 
 ::: facile
-**Capteur** = yeux/oreilles de l'objet (entrée). **Actionneur** = mains/pieds (sortie).
-**Boucle ouverte** : j'agis, je ne vérifie pas.
-**Boucle fermée** : je mesure le résultat et je corrige.
+Le **capteur** regarde.
+Le **programme** décide.
+L'**actionneur** agit.
+Puis tout recommence.
 :::
 
-## Exemple : le robot à ventouses de la cellule
+## Oui ou non, ou bien combien
 
-L'automate Schneider M221 de la cellule de palettisation exécute en boucle :
+Certains capteurs répondent seulement par oui ou par non : un bouton est appuyé ou non. On dit **tout ou rien**. Le programme lit 1 ou 0.
 
-```python run
-# simulation de l'automate (fonctions remplacées par des lectures de capteurs)
-capteurs = [1] * 12          # 12 cartons détectés à la suite
-vacuostat_ok = True         # dépression atteinte
-compteur_couche = 0
-for carton in capteurs:
-    if carton == 1:                       # attendre_capteur_fin_de_course()
-        pass                              # activer_ventouse()
-        if vacuostat_ok:                  # attendre_vacuostat_ok() : boucle fermée
-            pass                          # deplacer_vers_palette() ; desactiver_ventouse()
-            compteur_couche += 1
-print("couche terminée :", compteur_couche, "cartons")
-```
+D'autres donnent une valeur : une température, une luminosité, une distance. On dit **analogique**. Le programme lit un nombre, par exemple entre 0 et 1 023.
 
-La ligne `attendre_vacuostat_ok()` est la **boucle fermée** : si la ventouse ne tient pas (fuite), le programme attend/réessaie au lieu de lâcher le carton.
+::: facile
+Un bouton répond par oui ou par non.
+Un thermomètre donne un nombre.
+Il y a donc 2 sortes de capteurs.
+:::
 
-> **À retenir** : capteur → programme → actionneur ; la boucle fermée mesure le résultat avec un capteur et corrige.
+## Vérifier, ou ne pas vérifier
+
+Un grille-pain chauffe deux minutes, puis il s'arrête. Il ne regarde jamais le pain. Si l'appareil est déjà chaud, le pain brûle. On dit que l'objet travaille en **boucle ouverte**.
+
+Un radiateur avec thermostat mesure la température de la pièce. S'il fait assez chaud, il s'arrête. Si quelqu'un ouvre la fenêtre, il repart. C'est une **boucle fermée** : le résultat revient au programme.
+
+![En haut, le grille-pain agit sans regarder le résultat ; en bas, le radiateur mesure la température et cette mesure revient au programme](img/objets-boucles.svg)
+
+**Sur le schéma.**
+
+- **En haut.** L'ordre part, et personne ne regarde le pain.
+- **En bas.** La flèche verte ramène la mesure au programme.
+- **Interprétation.** Cette flèche de retour permet de corriger. Elle coûte un capteur de plus.
+
+::: facile
+Boucle ouverte : on agit, sans regarder le résultat.
+Boucle fermée : on agit, on regarde, on corrige.
+:::
 
 # Les formules
 
-## Programme embarqué type
+## Le programme type
 
+Presque tous les objets programmables suivent le même plan :
+
+```text
+préparer : tout éteindre
+répéter indéfiniment
+    lire les capteurs
+    décider
+    commander les actionneurs
+fin répéter
 ```
-DEBUT
-    initialiser les entrées/sorties
-    répéter indéfiniment
-        lire les capteurs
-        si <condition> alors <action>
-        mettre à jour les actionneurs
-    fin répéter
-FIN
-```
+
+C'est l'un des rares cas où une boucle sans fin est voulue. L'objet s'arrête quand on coupe le courant.
+
+## Lire un capteur analogique
+
+Une petite carte comme la `micro:bit` mesure une tension entre 0 et 3,3 volts. Elle la transforme en un nombre $N$ entre 0 et 1 023. Il y a proportionnalité. Le pourcentage $P$ vaut :
+
+$$P = \frac{N \times 100}{1\,023}$$
 
 **Ce que cela représente.**
 
-- **Données.** Capteur fin de course (TOR, 0/1), vacuostat (TOR), moteur de tapis (marche/arrêt).
-- **Méthode.** Boucle infinie : lire → décider → agir, en permanence (cycle de scrutation de l'automate, en ms).
-- **Résultat.** Le tapis démarre quand un carton est détecté, s'arrête sinon.
-- **Interprétation.** L'automate « réfléchit » des centaines de fois par seconde.
+- **Données.** Un capteur de lumière donne $N = 300$.
+- **Résultat.** $P = \dfrac{300 \times 100}{1\,023} \approx 29$ %.
+- **Interprétation.** La pièce est plutôt sombre. Pourquoi 1 023 ? La carte écrit le nombre avec 10 bits, et $2^{10} = 1\,024$ valeurs vont de 0 à 1 023.
 
-| Élément | Rôle | Exemple cellule |
-|---|---|---|
-| Capteur TOR | état 0/1 | fin de course, vacuostat |
-| Capteur analogique | valeur continue | pression en bar, température |
-| Actionneur TOR | marche/arrêt | moteur, électrovanne, lampe |
-| Actionneur analogique | valeur réglable | vitesse moteur (variateur) |
+## Compter les passages
 
-## Le regard du Système international
+Quand un carton passe devant un capteur, le programme le lit des dizaines de fois : 1, 1, 1, 1… Il faut compter **un seul** carton. On compte donc les changements de 0 à 1, et non les 1. Ce changement s'appelle un **front montant**.
 
-- Le temps de cycle de l'automate se mesure en **millisecondes (ms)** : $1\,ms = 10^{-3}\,s$ (unité SI : la seconde, BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Les grandeurs des capteurs portent leurs unités SI : pression en Pa (ou bar, 1 bar = 10⁵ Pa), température en K (ou °C), distance en m.
-- Le signal TOR est 0/1 (binaire, chapitre 1) ; souvent 0 V / 24 V en industriel.
+![Signal d'un capteur : 0, puis trois 1, deux 0, deux 1, un 0, un 1, un 0 ; trois flèches marquent les passages de 0 à 1](img/objets-fronts.svg)
+
+**Sur le graphique.**
+
+- **Ligne bleue.** Ce que lit le capteur au fil du temps.
+- **Flèches orange.** Les fronts montants.
+- **Interprétation.** Il y a six lectures à 1, mais seulement trois cartons.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    P["Python (ch. 5) :<br/>if, while, fonctions"] --> A["Programme de l'automate<br/>(M221)"]
-    A --> O["Boucle ouverte :<br/>agir sans vérifier"]
-    A --> F["Boucle fermée :<br/>capteur + correction"]
-    F --> T["Chaîne d'information<br/>(techno ch. 3)"]
-    A --> R["Objets connectés (ch. 9)"]
-    F --> G["Grafcet, régulation<br/>(1re STI2D)"]
+    P["Python<br/>chapitre 5"] --> O["Objets programmables<br/>ce cours"]
+    T["Chaîne d'information<br/>technologie"] --> O
+    O --> R["Réseaux<br/>chapitre 9"]
+    O --> B["Robotique<br/>technologie"]
 ```
 
-Les algorithmes des chapitres 3-5 deviennent ici le **programme embarqué** d'un objet réel. La [technologie ch. 3](../technologie-3eme/03-chaine-information.md) détaille la chaîne d'information (acquérir, traiter, communiquer) ; la [technologie ch. 9](../technologie-3eme/09-programmation-robotique.md) applique au robot.
+- **Avant.** Les conditions et les boucles des chapitres [3](03-algorithmes-sequence-condition.md) et [4](04-boucles-variables.md) deviennent ici des gestes réels.
+- **Après.** Au [chapitre 9](09-reseaux-web-objets-communicants.md), les objets se parlent entre eux.
 
 # Exemple travaillé
 
-**Programmer le tapis de la cellule : démarrer quand un carton est détecté, s'arrêter 2 s après son départ.**
+**La situation.** Une barrière ferme l'entrée d'un parking. Un capteur se trouve **devant** la barrière, un autre **dessous**. Écrivons le programme.
 
-```python run
-# simulation : capteurs à 1 = carton présent
-etat_tapis = 0
-passages = [1, 1, 0, 0, 1, 0]   # capteur fin de course au fil du temps
-for lecture in passages:
-    if lecture == 1:
-        etat_tapis = 1           # boucle ouverte : on démarre
-        print("carton détecté -> tapis ON")
-    else:
-        etat_tapis = 0
-        print("plus de carton -> tapis OFF")
-print("état final du tapis :", "ON" if etat_tapis else "OFF")
+**Étape 1, lister les entrées et les sorties.**
+
+| Élément | Rôle | Valeurs |
+|---|---|---|
+| capteur devant | entrée | 1 si une voiture est là, 0 sinon |
+| capteur dessous | entrée | 1 si une voiture est là, 0 sinon |
+| barrière | sortie | haute ou basse |
+
+**Étape 2, écrire une première version.** « Si une voiture est devant, lever la barrière. Sinon, la baisser. »
+
+**Étape 3, l'essayer dans sa tête.** La voiture avance. Elle quitte le premier capteur alors qu'elle est encore **sous** la barrière. Le programme baisse la barrière sur le toit de la voiture !
+
+**Étape 4, corriger.** Il faut garder la barrière haute tant que l'un des deux capteurs voit la voiture.
+
+```text
+répéter indéfiniment
+    si devant = 1 ou dessous = 1 alors
+        barrière ← haute
+    sinon
+        barrière ← basse
+    fin si
+fin répéter
 ```
 
-**Étape 1, structure.** `if capteur == 1: tapis = 1 else: tapis = 0` — condition du chapitre 3 appliquée à un actionneur.
+**Étape 5, comparer les deux versions.** Le programme rejoue le passage d'une voiture, instant par instant.
 
-**Étape 2, amélioration (boucle fermée).** Un deuxième capteur, en sortie de tapis, vérifie que le carton est bien parti avant d'arrêter : on ajoute `tant que capteur_sortie == 1: attendre`.
+```python run
+moments = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0)]   # (devant, dessous)
+for front, under in moments:
+    first = "haute" if front == 1 else "basse"
+    second = "haute" if front == 1 or under == 1 else "basse"
+    danger = "DANGER" if under == 1 and first == "basse" else ""
+    print(front, under, ": version 1", first, "; version 2", second, danger)
+```
 
-**Étape 3, interpréter.** Boucle ouverte = simple mais aveugle ; boucle fermée = robuste (détecte un bourrage).
-
-![1. Boucle ouverte : capteur → automate → tapis. 2. Boucle fermée : un second capteur en sortie informe l'automate du résultat](img/objets-exemple-tapis.svg)
-
-**Sur le graphe.** Le panneau 2 ajoute la flèche de retour (capteur de sortie → automate) : c'est la boucle fermée.
+**Étape 6, conclure.** La version 2 est sûre dans ce cas. Avant de l'installer, il faut encore se demander : « et si un capteur tombe en panne ? ». C'est le sujet de l'exercice 6.
 
 # Pièges classiques
 
-> **Piège 1** : confondre capteur et actionneur. Le capteur **lit** le monde, l'actionneur **agit** sur le monde **Détection :** un capteur a un câble d'entrée vers l'automate ; un actionneur un câble de sortie.
+> **Piège classique** : confondre capteur et actionneur.
+>
+> **Copie fautive.** « Le bouton est un actionneur, car on agit dessus. »
+>
+> **Diagnostic.** On regarde du côté de l'objet, et non du nôtre. Le bouton informe l'objet.
+>
+> **Correction.** Le bouton est un **capteur**. La sonnette qu'il déclenche est l'actionneur.
 
-> **Piège 2** : boucle ouverte sur un processus critique. Démarrer le robot sans vérifier la ventouse → le carton tombe **Détection :** sur un mouvement qui transporte une charge, préférer la boucle fermée (vacuostat).
+> **Piège n°2** : compter les lectures au lieu des objets.
+>
+> **Copie fautive.** « Si capteur = 1, ajouter 1 au compteur. »
+>
+> **Diagnostic.** Un carton qui reste une seconde devant le capteur est compté des dizaines de fois.
+>
+> **Correction.** On compte seulement quand le capteur **passe** de 0 à 1.
 
-> **Piège 3** : oublier d'initialiser les sorties. Au démarrage, une sortie non initialisée peut valoir n'importe quoi **Détection :** en début de programme, toutes les sorties à 0.
+> **Piège n°3** : attendre pour toujours.
+>
+> **Copie fautive.** « Tant que capteur = 0, attendre. »
+>
+> **Diagnostic.** Si le capteur est cassé, le programme reste bloqué, sans prévenir personne.
+>
+> **Correction.** On ajoute une durée maximale, puis une alarme.
 
-> **Piège 4** : bloquer l'automate avec « attendre ». Un `while` qui attend un capteur peut bloquer tout le programme si le capteur est défectueux : ajouter un **timeout** (attendre au plus 5 s) **Détection :** toujours une durée max dans une attente.
+> **Piège n°4** : utiliser un seul seuil.
+>
+> **Copie fautive.** « En dessous de 19 degrés, chauffer. Sinon, arrêter. »
+>
+> **Diagnostic.** À 19 degrés environ, le chauffage s'allume et s'éteint sans cesse. Il s'use.
+>
+> **Correction.** Deux seuils : allumer sous 19, éteindre à 20.
 
-> **Piège 5** : confondre TOR et analogique. Un capteur TOR donne 0/1 ; lire une pression avec un capteur TOR donne « haut/bas » sans valeur **Détection :** pour une valeur (ex. 6,2 bar), il faut un capteur analogique.
+> **Piège n°5** : oublier l'état de départ.
+>
+> **Copie fautive.** Le programme commence tout de suite par la boucle.
+>
+> **Diagnostic.** Après une coupure de courant, un moteur peut repartir alors que quelqu'un est à côté.
+>
+> **Correction.** La première action est : tout éteindre.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Capteur ou actionneur ? (×1)
+## Exercice 1 — Capteur ou actionneur ?
 
-Classer : fin de course, lampe, vacuostat, moteur de tapis, bouton arrêt d'urgence, buzzer.
+**Difficulté : 1/5**
 
-**Solution.** Capteurs : fin de course, vacuostat, bouton arrêt d'urgence. Actionneurs : lampe, moteur de tapis, buzzer.
+**Énoncé.** Classez ces éléments d'un téléphone : micro, haut-parleur, écran qui affiche, dalle tactile, vibreur, capteur de lumière, appareil photo.
 
-::: demonstration
+**Solution**
 
-**Données.** Liste de composants.
+- **Capteurs :** micro, dalle tactile, capteur de lumière, appareil photo. Ils informent le téléphone.
+- **Actionneurs :** haut-parleur, écran qui affiche, vibreur. Ils agissent vers l'extérieur.
 
-**On cherche.** Le rôle de chacun.
+L'écran d'un téléphone réunit donc les deux : il montre, et il sent le doigt.
 
-**Raisonnement.** Capteur = mesure une grandeur du monde (entrée). Actionneur = produit un effet (sortie).
+## Exercice 2 — Est-ce que l'objet vérifie ?
 
-**Conclusion.** 3 capteurs, 3 actionneurs ✓.
+**Difficulté : 2/5**
 
-:::
+**Énoncé.** Pour chaque objet, dites s'il travaille en boucle ouverte ou fermée.
 
-## Exercice 2 — Boucle ouverte, lampe (×2)
+1. Un arrosage qui se lance chaque jour à 7 heures pendant 10 minutes.
+2. Un four qui garde 180 degrés.
+3. Un feu rouge qui change toutes les 40 secondes.
+4. Un robinet automatique qui coule tant que les mains sont dessous.
 
-Écrire en pseudo-code : allumer la lampe de signalisation quand un carton est détecté, l'éteindre sinon.
+Comment améliorer le premier ?
 
-**Solution.**
+**Solution**
 
-```
+1. **Ouverte.** Il arrose même quand il pleut.
+2. **Fermée.** Un thermomètre mesure la température du four.
+3. **Ouverte.** Il ne regarde pas s'il y a des voitures.
+4. **Fermée.** Un capteur regarde en permanence si les mains sont là.
+
+Pour améliorer l'arrosage, on ajoute un capteur d'humidité dans le sol. On arrose tant que la terre est sèche.
+
+## Exercice 3 — La veilleuse
+
+**Difficulté : 2/5**
+
+**Énoncé.** Une veilleuse doit s'allumer quand il fait sombre. Son capteur de lumière donne un nombre de 0 (noir) à 1 023 (plein soleil). On choisit le seuil de 300.
+
+1. Écrivez l'algorithme.
+2. Que fait la veilleuse pour 120, 299, 300 et 800 ?
+3. Un enfant trouve qu'elle s'allume trop tôt le soir. Faut-il augmenter ou diminuer le seuil ?
+
+**Solution**
+
+1. Un test, dans une boucle sans fin :
+
+```text
 répéter indéfiniment
-    si fin_de_course == 1 alors
-        lampe ← 1
+    si lumière < 300 alors
+        allumer
     sinon
-        lampe ← 0
+        éteindre
     fin si
 fin répéter
 ```
 
-::: demonstration
+2. 120 : **allumée**. 299 : **allumée**. 300 : **éteinte**, car 300 n'est pas plus petit que 300. 800 : **éteinte**.
+3. **Le diminuer.** Avec un seuil de 200, il doit faire plus sombre pour qu'elle s'allume.
 
-**Données.** Capteur TOR, actionneur lampe.
+## Exercice 4 — Le thermostat à deux seuils
 
-**On cherche.** Le programme.
+**Difficulté : 3/5**
 
-**Raisonnement.** Boucle infinie + condition (chapitre 3) : lampe = capteur.
+**Énoncé.** Quand le chauffage est éteint, une pièce perd 0,1 degré par minute. Quand il est allumé, elle gagne 0,2 degré par minute. On compare deux programmes pendant une heure, en partant de 19,5 degrés.
 
-**Conclusion.** Boucle ouverte : la lampe reflète le capteur, sans vérification ✓.
+- **Programme A.** Allumer en dessous de 19 degrés, éteindre sinon.
+- **Programme B.** Allumer en dessous de 19 degrés, éteindre à partir de 20 degrés. Entre les deux, ne rien changer.
 
-:::
+1. Pourquoi le programme A s'allume-t-il sans arrêt ?
+2. Écrivez le test du programme B.
+3. Lancez la simulation. Combien de fois chaque programme allume-t-il le chauffage ?
 
-```python run
-for capteur in (1, 0, 1):
-    lampe = 1 if capteur == 1 else 0
-    print(f"capteur = {capteur} -> lampe = {lampe}")
-```
+**Solution**
 
-## Exercice 3 — Boucle fermée, remplissage d'un bac (×3)
+1. À 18,9 degrés, il allume. Une minute plus tard, il fait 19,1 : il éteint. Deux minutes plus tard, il fait de nouveau 18,9.
 
-Un bac de la cellule se remplit de cartons ; un capteur de niveau haut (TOR) passe à 1 quand le bac est plein. Écrire le programme : démarrer le convoyeur tant que le bac n'est pas plein ; l'arrêter dès que le capteur passe à 1, et allumer un voyant.
+2. Deux tests, et rien entre les deux :
 
-**Solution.**
-
-```
-répéter indéfiniment
-    si niveau_haut == 0 alors
-        convoyeur ← 1
-        voyant ← 0
-    sinon
-        convoyeur ← 0
-        voyant ← 1
-    fin si
-fin répéter
-```
-
-::: demonstration
-
-**Données.** Capteur niveau_haut (0/1).
-
-**On cherche.** Les états du convoyeur et du voyant.
-
-**Raisonnement.** Le capteur mesure l'état réel du bac (résultat de l'action précédente) : c'est une boucle fermée.
-
-**Conclusion.** Le convoyeur s'arrête automatiquement quand le bac est plein ✓.
-
-:::
-
-```python run
-for niveau in (0, 0, 1):
-    convoyeur = 1 if niveau == 0 else 0
-    voyant = 1 - convoyeur
-    print(f"niveau_haut = {niveau} -> convoyeur = {convoyeur}, voyant = {voyant}")
-```
-
-## Exercice 4 — Compteur de cartons avec capteur (×4, exercice pivot : cellule de palettisation)
-
-Programmer le comptage des cartons d'une palette (12 par couche, 5 couches = 60) : à chaque détection (front montant du capteur), incrémenter ; afficher le total et arrêter la palette à 60. Simuler avec une liste de lectures capteur.
-
-**Solution.**
-
-```python run
-lectures = [1, 0, 1, 0, 1, 0, 1]   # fronts montants simulés (1 = carton)
-compteur = 0
-ancien = 0
-for l in lectures:
-    if l == 1 and ancien == 0:      # front montant
-        compteur += 1
-    ancien = l
-print("cartons détectés :", compteur)
-print("palette complète (60) ?", compteur >= 60)
-```
-
-::: demonstration
-
-**Données.** Lectures TOR successives, seuil 60.
-
-**On cherche.** Le nombre de cartons (fronts montants).
-
-**Raisonnement.** Un carton = un passage de 0 à 1 (front montant) ; on incrémente alors seulement, sinon un carton resterait détecté compterait plusieurs fois.
-
-**Conclusion.** Compteur = nombre de fronts montants ; arrêt à 60 ✓.
-
-:::
-
-![Le signal du capteur (0/1) au fil du temps ; chaque front montant (0→1) incrémente le compteur : 3 cartons détectés](img/objets-ex4-compteur.svg)
-
-**Sur le graphe.** Les 3 fronts montants du signal sont marqués : compteur = 3.
-
-## Exercice 5 — Boucle fermée en lettres, timeout (×5, synthèse)
-
-On veut activer une ventouse et attendre que le vacuostat confirme (niveau = 1), mais au plus $T = 5\,s$ (timeout), sinon déclencher une alarme.
-
-1. Écrire l'algorithme en pseudo-code (avec un compteur de temps).
-2. Expliquer pourquoi la boucle « tant que vacuostat == 0 » seule est dangereuse.
-3. Simuler en Python : vacuostat qui passe à 1 après 2 s, puis cas où il ne passe jamais (timeout).
-
-**Solution.**
-
-1. 
-```
-t ← 0
-tant que vacuostat == 0 et t < 5 faire
-    attendre 0,1 s
-    t ← t + 0,1
-fin tant que
-si vacuostat == 1 alors
-    ventouse ← 1
-sinon
-    alarme ← 1
+```text
+si température < 19 alors
+    chauffage ← allumé
+fin si
+si température ≥ 20 alors
+    chauffage ← éteint
 fin si
 ```
-2. Si le vacuostat est défectueux (toujours 0), la boucle ne s'arrête jamais : l'automate est bloqué (piège 4). Le test `t < 5` garantit la sortie.
-3. Simulation :
+
+3. Le programme A allume **18 fois**, le programme B **3 fois**.
 
 ```python run
-def essai(vacuostat_apres):
-    t, dt = 0.0, 0.1
-    while t < 5:
-        if t >= vacuostat_apres:
-            return f"OK à t = {t:.1f} s : ventouse activée"
-        t += dt
-    return "TIMEOUT à t = 5,0 s : alarme"
+def count_starts(stop_at):
+    temperature = 195          # en dixièmes de degré
+    heating = False
+    starts = 0
+    for minute in range(60):
+        if temperature < 190 and not heating:
+            heating = True
+            starts = starts + 1
+        elif temperature >= stop_at:
+            heating = False
+        temperature = temperature + (2 if heating else -1)
+    return starts
 
-print(essai(2.0))    # vacuostat OK après 2 s
-print(essai(99.0))   # jamais -> timeout
+
+print("programme A :", count_starts(190), "allumages")
+print("programme B :", count_starts(200), "allumages")
 ```
 
-::: demonstration
+![Température pendant une heure avec le programme B : elle descend jusqu'à 18,9, remonte à 20,1, et recommence trois fois](img/objets-thermostat.svg)
 
-**Théorème (timeout).** La boucle « tant que cond et t < T » termine toujours en au plus T secondes.
+**Sur le graphique.**
 
-**Démonstration.** À chaque tour, t augmente de dt > 0 ; dès que t ≥ T, la condition `t < T` est fausse : la boucle s'arrête. Nombre de tours maximal : T/dt. **Analyse d'unités** : t et T en secondes (s, SI) ✓.
+- **Traits rouges.** Le chauffage est allumé. **Traits bleus.** Il est éteint.
+- **Lignes pointillées.** Les deux seuils.
+- **Interprétation.** La température varie un peu plus, mais le chauffage travaille tranquillement.
 
-:::
+## Exercice 5 — Compter sans se tromper
 
-## Exercice 6 — Programme embarqué complet, cycle de la couche (×4)
+**Difficulté : 3/5**
 
-Écrire en pseudo-code le programme d'une couche de la palette (12 cartons) : pour chaque carton détecté, activer la ventouse, attendre le vacuostat, déplacer, relâcher, incrémenter le compteur ; à 12, allumer le voyant « couche pleine ».
+**Énoncé.** Un capteur regarde un tapis. Il donne : 0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0.
 
-**Solution.**
+1. Combien de cartons compte un programme qui ajoute 1 à chaque lecture égale à 1 ?
+2. Combien de cartons sont vraiment passés ?
+3. Quelle variable faut-il ajouter ? Écrivez le test.
+4. Deux cartons passent collés l'un à l'autre. Que voit le capteur ?
 
+**Solution**
+
+1. **6**, car il y a six lectures à 1.
+2. **3**, car il y a trois groupes de 1.
+3. Il faut retenir la **lecture précédente** :
+
+```text
+si capteur = 1 et précédent = 0 alors
+    compteur ← compteur + 1
+fin si
+précédent ← capteur
 ```
-DEBUT
-    compteur ← 0
-    tant que compteur < 12 faire
-        attendre capteur_fin_de_course == 1
-        ventouse ← 1
-        attendre vacuostat == 1 (timeout 5 s, sinon alarme)
-        deplacer_vers_palette()
-        ventouse ← 0
-        compteur ← compteur + 1
-    fin tant que
-    voyant_couche ← 1
-FIN
-```
 
-::: demonstration
-
-**Données.** Seuil 12 cartons, capteurs TOR.
-
-**On cherche.** La structure du programme.
-
-**Raisonnement.** Boucle « tant que » bornée par le compteur (chapitre 4) + boucle fermée sur le vacuostat avec timeout (exercice 5) + incrémentation du compteur.
-
-**Conclusion.** Le programme termine toujours (compteur atteint 12 ; timeout sur le vacuostat) ✓.
-
-:::
+4. Il voit un seul long carton, et n'en compte **qu'un**. Le programme n'y peut rien : il faut écarter les cartons, par exemple avec un second tapis plus rapide.
 
 ```python run
-compteur = 0
-alarme = 0
-while compteur < 12:
-    # capteur OK, vacuostat OK (simulé)
-    compteur += 1
-print("couche terminée :", compteur, "cartons ; alarme =", alarme)
+readings = [0, 1, 1, 1, 0, 0, 1, 1, 0, 1, 0]
+previous = 0
+boxes = 0
+for reading in readings:
+    if reading == 1 and previous == 0:
+        boxes = boxes + 1
+    previous = reading
+print("lectures à 1 :", sum(readings))
+print("cartons :", boxes)
 ```
 
-## Exercice 7 — Temps de cycle en lettres (×5, synthèse)
+## Exercice 6 — Ne pas attendre pour toujours
 
-Chaque carton prend $t_c = 2{,}5\,s$ (détection + ventouse + déplacement). Une couche de 12 cartons, puis la palette descend et une nouvelle couche commence après $t_p = 10\,s$ (changement de couche).
+**Difficulté : 4/5**
 
-1. Exprimer la durée $T$ d'une palette de 5 couches en fonction de $t_c$ et $t_p$.
-2. Calculer $T$ pour $t_c = 2{,}5\,s$ et $t_p = 10\,s$. (Unité SI : la seconde.)
-3. Si la journée fait 8 h, combien de palettes au maximum ?
+**Énoncé.** Un robot attrape un carton avec une ventouse. Un capteur donne 1 quand le carton est bien collé. Le programme le lit tous les dixièmes de seconde. Il attend au plus 5 secondes, puis il sonne l'alarme.
 
-**Solution.**
+1. Combien de lectures le programme fait-il au maximum ?
+2. Écrivez l'algorithme. Il faut deux raisons de sortir de la boucle.
+3. Comment sait-on, après la boucle, laquelle des deux a joué ?
+4. Citez deux pannes qui déclenchent l'alarme.
 
-1. Une couche dure $12\,t_c$ ; 5 couches + 4 changements de couche (entre les 5 couches) : $T = 5 \times 12\,t_c + 4\,t_p = 60\,t_c + 4\,t_p$.
-2. $T = 60 \times 2{,}5 + 4 \times 10 = 150 + 40 = 190\,s$.
-3. $8\,h = 28\,800\,s$ ; palettes = $\lfloor 28\,800 / 190 \rfloor = 151$ palettes.
+**Solution**
 
-::: demonstration
+1. $5 \div 0{,}1 = 50$ lectures.
 
-**Théorème.** Durée d'une palette de $n$ couches de $m$ cartons, cycle $t_c$, changement $t_p$ :
+2. On continue tant que le carton n'est pas collé **et** qu'il reste du temps :
 
-$$T = m\,n\,t_c + (n-1)\,t_p$$
+```text
+lectures ← 0
+tant que collé = 0 et lectures < 50
+    attendre 0,1 seconde
+    lectures ← lectures + 1
+fin tant que
+si collé = 1 alors
+    soulever
+sinon
+    sonner l'alarme
+fin si
+```
 
-**Démonstration.** Chaque carton dure $t_c$ : $m\,n$ cartons au total. Les changements de couche sont au nombre de $n - 1$ (pas après la dernière). **Analyse d'unités** : $t_c$ et $t_p$ en secondes (s, SI), donc $T$ en s ✓.
+3. On regarde le capteur une dernière fois, avec le « si ». On ne soulève **jamais** sans cette vérification.
 
-:::
+4. Une ventouse percée, un carton absent, un fil du capteur coupé, une pompe arrêtée.
 
 ```python run
-tc, tp, m, n = 2.5, 10, 12, 5
-T = m * n * tc + (n - 1) * tp
-print(f"T = {m}×{n}×{tc} + {n-1}×{tp} = {T} s")
-print(f"8 h = {8*3600} s -> palettes max = {8*3600 // T}")
+def grab(sticks_after):
+    """Nombre de lectures avant que le carton colle ; None = jamais."""
+    count = 0
+    stuck = False
+    while not stuck and count < 50:
+        count = count + 1
+        stuck = sticks_after is not None and count >= sticks_after
+    seconds = str(count / 10).replace(".", ",")
+    return f"{'soulever' if stuck else 'ALARME'} après {seconds} s"
+
+
+print("cas normal :", grab(8))
+print("cas lent   :", grab(35))
+print("panne      :", grab(None))
 ```
+
+## Exercice 7 — Régler la cellule de palettisation (exercice pivot : robotique)
+
+**Difficulté : 5/5**
+
+**Rappel.** Une boucle dans une boucle multiplie les tours. Voir l'exercice 7 du cours [boucles et variables](04-boucles-variables.md).
+
+**Énoncé.** Un robot remplit une palette de 5 couches de 12 cartons. Il met 2,5 secondes par carton. Entre deux couches, il pose une feuille de carton : 10 secondes. Il travaille 8 heures par jour.
+
+1. Combien de feuilles pose-t-il entre les couches ? Combien de temps prend une palette ?
+2. Combien de palettes complètes fait-il en une journée ?
+3. On peut acheter une seule amélioration. **A** : 2 secondes par carton. **B** : 5 secondes par feuille. Laquelle choisir ?
+4. Avec l'amélioration A, environ 5 cartons tombent chaque jour, et chaque chute arrête le robot 10 minutes. On peut ajouter un capteur qui vérifie la ventouse : plus aucune chute, mais 0,2 seconde de plus par carton. Est-ce rentable ?
+
+**Solution**
+
+1. Entre 5 couches, il y a **4 feuilles**, comme il y a 4 espaces entre 5 doigts. Durée :
+
+$$T = 5 \times 12 \times 2{,}5 + 4 \times 10 = 150 + 40 = 190 \text{ s}$$
+
+2. Huit heures font $8 \times 3\,600 = 28\,800$ secondes. $28\,800 \div 190 \approx 151{,}6$ : **151 palettes** complètes.
+
+3. **A** : $60 \times 2 + 40 = 160$ s, soit 180 palettes. **B** : $150 + 4 \times 5 = 170$ s, soit 169 palettes. On choisit **A** : le temps des cartons pèse bien plus que celui des feuilles.
+
+4. **Sans capteur.** On perd $5 \times 600 = 3\,000$ secondes. Il reste $28\,800 - 3\,000 = 25\,800$ secondes, et $25\,800 \div 160 \approx 161{,}3$ : 161 palettes.
+
+   **Avec capteur.** Une palette dure $60 \times 2{,}2 + 40 = 172$ s, et $28\,800 \div 172 \approx 167{,}4$ : 167 palettes.
+
+   **Oui, le capteur est rentable** : 6 palettes de plus par jour, et personne n'est sous un carton qui tombe.
+
+```python run
+DAY = 8 * 3600       # secondes
+
+
+def pallets(per_box, per_sheet, lost=0):
+    duration = 5 * 12 * per_box + 4 * per_sheet
+    return int((DAY - lost) // duration)
+
+
+print("au départ        :", pallets(2.5, 10))
+print("amélioration A   :", pallets(2, 10))
+print("amélioration B   :", pallets(2.5, 5))
+print("A avec 5 chutes  :", pallets(2, 10, lost=5 * 600))
+print("A avec capteur   :", pallets(2.2, 10))
+```
+
+**La leçon.** Vérifier prend un peu de temps à chaque carton. Ne pas vérifier en fait perdre beaucoup, d'un seul coup.
 
 # Ce qu'il faut retenir
 
-- Objet programmable : **capteurs → programme → actionneurs** (boucle infinie de l'automate).
-- **Boucle ouverte** : agir sans vérifier ; **boucle fermée** : mesurer le résultat et corriger (asservissement).
-- Capteur TOR = 0/1 (ex. 0/24 V) ; analogique = valeur continue (pression, température).
-- Compter des événements = détecter les **fronts montants** (0 → 1).
-- Toujours un **timeout** dans une attente de capteur.
-- Image mentale : le capteur = les yeux, l'actionneur = les mains, le programme = le cerveau.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Un détecteur de fumée contient un capteur et un actionneur. Lesquels ?
+2. Une machine à laver rince pendant 6 minutes, quoi qu'il arrive. Boucle ouverte ou fermée ?
+3. Un capteur donne 0, 1, 1, 0, 1, 1, 1. Combien d'objets sont passés ?
+4. Pourquoi prévoir une durée maximale quand on attend un capteur ?
+5. Cette question vient du chapitre 7. On cherche dans une liste triée de 100 valeurs, en coupant en deux. Combien de questions au pire ?
+
+**Solution**
+
+1. **Capteur :** la cellule qui détecte la fumée. **Actionneur :** la sirène. À revoir : [Regarder, décider, agir](#regarder-decider-agir).
+2. **Ouverte** : elle ne vérifie pas s'il reste du savon. À revoir : [Vérifier, ou ne pas vérifier](#verifier-ou-ne-pas-verifier).
+3. **Deux.** À revoir : [Compter les passages](#compter-les-passages).
+4. **Pour ne pas rester bloqué** si le capteur est en panne. À revoir : l'exercice 6.
+5. **7 questions**, car $2^7 - 1 = 127$. À revoir : [recherche et tri](07-recherche-tri-algorithmes.md).
+
+## L'essentiel
+
+- Un objet programmable regarde avec ses capteurs, décide avec son programme, agit avec ses actionneurs.
+- Un capteur tout ou rien donne 0 ou 1, un capteur analogique donne un nombre.
+- En boucle fermée, le résultat est mesuré, et le programme corrige.
+- Pour compter des objets, on compte les passages de 0 à 1.
+- Toute attente a une durée maximale.
+- Image mentale : les yeux, le cerveau, les jambes. Et l'on regarde encore pendant que l'on traverse.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil | Section |
 |---|---|---|
-| Classer un composant | capteur (entrée) / actionneur (sortie) | Exercice 1 |
-| Agir simplement | boucle ouverte : action = capteur | Exercice 2 |
-| Agir robustément | boucle fermée : capteur de résultat + correction | Exercice 3 |
-| Compter des passages | front montant 0→1 | Exercice 4 |
-| Sécuriser une attente | timeout `t < T` | Exercice 5 |
+| Classer un élément | il informe l'objet : capteur ; il agit : actionneur | Exercice 1 |
+| Savoir si l'objet peut corriger | chercher la mesure du résultat | Exercice 2 |
+| Convertir une lecture en pourcentage | $P = N \times 100 \div 1\,023$ | Les formules |
+| Éviter les allumages répétés | deux seuils | Exercice 4 |
+| Compter des objets | capteur à 1 et lecture précédente à 0 | Exercice 5 |
+| Survivre à une panne | durée maximale, puis alarme | Exercice 6 |
+| Calculer une cadence | temps de travail ÷ durée d'un cycle | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programmes de mathématiques et de technologie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [YouTube — capteurs, actionneurs, boucle ouverte/fermée, collège](https://www.youtube.com/results?search_query=capteur+actionneur+boucle+ouverte+ferm%C3%A9e+technologie+cours)
-- [Chaîne d'information (technologie 3e, ch. 3)](../technologie-3eme/03-chaine-information.md)
-- [Programmation et robotique (technologie 3e, ch. 9)](../technologie-3eme/09-programmation-robotique.md)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : capteurs, actionneurs et programmation.
+- [Éduscol, sciences et techniques industrielles, *Corrections des asservissements*, p. 1](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/3327/3327-2-document-ressource-les-systemes-asservis-lineraires-rnr-sti.pdf) : pourquoi surveiller et corriger la sortie (niveau supérieur).
+- [Documentation de la carte `micro:bit`, *Entrées et sorties*, en anglais](https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html) : lecture de 0 à 1 023 pour 0 à 3,3 volts.
+
+## Vidéos et liens
+
+- [Vidéo — Le Techno Show : capteurs et actionneurs](https://youtu.be/ZI7ZLVOlhR8)
+- [Vidéo — Alain Le Berre : l'algorigramme d'une barrière de parking](https://youtu.be/yUT14Uml4h4)
+- [Vidéo — NDM Automation : comment fonctionne une chaîne d'information ?](https://youtu.be/oYq2eejXFw8)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
