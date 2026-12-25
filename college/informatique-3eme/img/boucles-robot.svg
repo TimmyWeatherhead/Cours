@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le robot dessinateur</title>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<polygon points="75.0,50.0 205.0,50.0 140.0,162.6" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<line x1="205.0" y1="50.0" x2="255.0" y2="50.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="75.0" cy="50.0" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<path d="M 229.0 50.0 A 24 24 0 0 1 193.0 70.8" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="78.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">120°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="240.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">triangle</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="264.0" font-size="15" fill="#1f2937" text-anchor="middle">3 tours de boucle</text>
+<polygon points="340.0,50.0 460.0,50.0 460.0,170.0 340.0,170.0" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<line x1="460.0" y1="50.0" x2="510.0" y2="50.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="340.0" cy="50.0" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<path d="M 484.0 50.0 A 24 24 0 0 1 460.0 74.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="78.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">90°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="240.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">carré</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="264.0" font-size="15" fill="#1f2937" text-anchor="middle">4 tours de boucle</text>
+<polygon points="629.0,50.0 701.0,50.0 737.0,112.4 701.0,174.7 629.0,174.7 593.0,112.4" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<line x1="701.0" y1="50.0" x2="751.0" y2="50.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="629.0" cy="50.0" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<path d="M 725.0 50.0 A 24 24 0 0 1 713.0 70.8" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="731.0" y="78.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">60°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="665.0" y="240.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">hexagone</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="665.0" y="264.0" font-size="15" fill="#1f2937" text-anchor="middle">6 tours de boucle</text>
+</svg>
