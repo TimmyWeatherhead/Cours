@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Tarif par paliers et six points de test</title>
+<rect x="1" y="1" width="838" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="80.0" y1="290.0" x2="790.0" y2="290.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="294.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="80.0" y1="180.9" x2="790.0" y2="180.9" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="184.9" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="80.0" y1="93.6" x2="790.0" y2="93.6" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="97.6" font-size="12" fill="#374151" text-anchor="end">9</text>
+<line x1="80.0" y1="290.0" x2="80.0" y2="295.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="310.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="181.4" y1="290.0" x2="181.4" y2="295.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="181.4" y="310.0" font-size="12" fill="#374151" text-anchor="middle">2000</text>
+<line x1="587.1" y1="290.0" x2="587.1" y2="295.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="587.1" y="310.0" font-size="12" fill="#374151" text-anchor="middle">10000</text>
+<line x1="80.0" y1="290.0" x2="812.0" y2="290.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="80.0" y1="290.0" x2="80.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="818.0" y="295.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">prix (€)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="342.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">masse (g)</text>
+<line x1="80.0" y1="180.9" x2="181.4" y2="180.9" stroke="#2563eb" stroke-width="4"/>
+<line x1="181.4" y1="93.6" x2="587.1" y2="93.6" stroke="#2563eb" stroke-width="4"/>
+<rect x="587.1" y="60.0" width="197.8" height="230.0" rx="0" fill="#fee2e2" stroke="#fee2e2" stroke-width="0"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="686.0" y="170.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">refusé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.7" y="166.9" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">5 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="384.3" y="79.6" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">9 €</text>
+<circle cx="82.0" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="95.0" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="181.4" y1="60.0" x2="181.4" y2="290.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5 5"/>
+<circle cx="175.4" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="188.4" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="587.1" y1="60.0" x2="587.1" y2="290.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5 5"/>
+<circle cx="581.1" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="594.1" cy="290.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="197.4" y="262.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">tests à 2 000 et 2 001</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.1" y="262.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">tests à 10 000 et 10 001</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="94.0" y="240.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">0 et 1</text>
+</svg>
