@@ -81,8 +81,9 @@ Ranger les données, puis les retrouver.
 | 5 | [Normaliser une base, ranger chaque information une seule fois](../bases-de-donnees/normaliser-une-base.md) | BAC+2 | Découper une table sans perdre ni inventer de ligne |
 | 6 | [Transactions et accès simultanés, pour que rien ne se perde](../bases-de-donnees/transactions-acces-simultanes.md) | BAC+2 | Écrire à plusieurs sans perdre une mise à jour |
 | 7 | [Index et requêtes rapides, pour trouver sans tout lire](../bases-de-donnees/index-requetes-rapides.md) | BAC+2 | Trouver une ligne sans lire toute la table |
-| 8 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
-| 9 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 8 | [Protéger une base de données, droits, injections et journal](../bases-de-donnees/proteger-une-base.md) | BAC+2 | Donner les droits utiles et fermer la porte aux injections |
+| 9 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 10 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
 
 # Développement web
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Comptes, rôles et droits</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="36.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">48 comptes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="36.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">3 rôles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="36.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">droits</text>
+<rect x="30.0" y="75.0" width="160.0" height="60.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="111.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">40 comptes</text>
+<rect x="285.0" y="75.0" width="160.0" height="60.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="111.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">technicien</text>
+<rect x="520.0" y="60.0" width="200.0" height="92.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="87.0" font-size="15" fill="#1f2937" text-anchor="middle">lire les machines</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="110.0" font-size="15" fill="#1f2937" text-anchor="middle">lire, ajouter une</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="133.0" font-size="15" fill="#1f2937" text-anchor="middle">intervention</text>
+<line x1="192.0" y1="105.0" x2="281.0" y2="105.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<line x1="447.0" y1="105.0" x2="516.0" y2="105.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<rect x="30.0" y="185.0" width="160.0" height="60.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="221.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">6 comptes</text>
+<rect x="285.0" y="185.0" width="160.0" height="60.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="221.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">planificateur</text>
+<rect x="520.0" y="170.0" width="200.0" height="92.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="197.0" font-size="15" fill="#1f2937" text-anchor="middle">lire machines,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="middle">interventions ; lire,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="243.0" font-size="15" fill="#1f2937" text-anchor="middle">ajouter, changer un ordre</text>
+<line x1="192.0" y1="215.0" x2="281.0" y2="215.0" stroke="#ea580c" stroke-width="2.6" marker-end="url(#mea580c)"/>
+<line x1="447.0" y1="215.0" x2="516.0" y2="215.0" stroke="#ea580c" stroke-width="2.6" marker-end="url(#mea580c)"/>
+<rect x="30.0" y="295.0" width="160.0" height="60.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="331.0" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">2 comptes</text>
+<rect x="285.0" y="295.0" width="160.0" height="60.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="331.0" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">chef</text>
+<rect x="520.0" y="280.0" width="200.0" height="92.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="307.0" font-size="15" fill="#1f2937" text-anchor="middle">les 2 autres rôles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle">+ corriger une</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="353.0" font-size="15" fill="#1f2937" text-anchor="middle">intervention</text>
+<line x1="192.0" y1="325.0" x2="281.0" y2="325.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+<line x1="447.0" y1="325.0" x2="516.0" y2="325.0" stroke="#7c3aed" stroke-width="2.6" marker-end="url(#m7c3aed)"/>
+</svg>
