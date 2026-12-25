@@ -8,5 +8,5 @@ Liste générée par `python3 tools/upcoming_courses.py` depuis les lignes « - 
 
 | Cours à venir | Classe | Cité par |
 |---|---|---|
-| Calcul des besoins (MRP) | BAC+2 | `metiers.md` ligne 124 (Fonction : Approvisionnement et logistique) |
-| Plans d'échantillonnage pour le contrôle de réception | BAC+2 | `metiers.md` ligne 136 (Fonction : Qualité fournisseurs) |
+| Calcul des besoins (MRP) | BAC+2 | `metiers.md` ligne 129 (Fonction : Approvisionnement et logistique) |
+| Plans d'échantillonnage pour le contrôle de réception | BAC+2 | `metiers.md` ligne 141 (Fonction : Qualité fournisseurs) |

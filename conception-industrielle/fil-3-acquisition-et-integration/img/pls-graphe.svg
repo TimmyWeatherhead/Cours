@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 500" width="740" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphe de risque</title>
+<rect x="1" y="1" width="738" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">gravité</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">exposition</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">évitement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="30.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">niveau</text>
+<line x1="52.0" y1="259.0" x2="164.0" y2="151.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="216.0" y1="151.0" x2="314.0" y2="97.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="366.0" y1="97.0" x2="464.0" y2="70.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="70.0" x2="622.0" y2="70.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="52.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="76.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="630.0" y="50.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="77.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">a</text>
+<line x1="366.0" y1="97.0" x2="464.0" y2="124.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="124.0" x2="622.0" y2="124.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="106.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="130.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="630.0" y="104.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="131.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">b</text>
+<rect x="314.0" y="79.0" width="52.0" height="36.0" rx="6" fill="#eff6ff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="103.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F1</text>
+<line x1="216.0" y1="151.0" x2="314.0" y2="205.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="366.0" y1="205.0" x2="464.0" y2="178.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="178.0" x2="622.0" y2="178.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="160.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="184.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="630.0" y="158.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="185.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">b</text>
+<line x1="366.0" y1="205.0" x2="464.0" y2="232.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="232.0" x2="622.0" y2="232.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="214.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="238.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="630.0" y="212.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="239.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">c</text>
+<rect x="314.0" y="187.0" width="52.0" height="36.0" rx="6" fill="#eff6ff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="211.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F2</text>
+<rect x="164.0" y="133.0" width="52.0" height="36.0" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="157.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">S1</text>
+<line x1="52.0" y1="259.0" x2="164.0" y2="367.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="216.0" y1="367.0" x2="314.0" y2="313.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="366.0" y1="313.0" x2="464.0" y2="286.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="286.0" x2="622.0" y2="286.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="268.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="292.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="630.0" y="266.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="293.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">c</text>
+<line x1="366.0" y1="313.0" x2="464.0" y2="340.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="340.0" x2="622.0" y2="340.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="322.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="346.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="630.0" y="320.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="347.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">d</text>
+<rect x="314.0" y="295.0" width="52.0" height="36.0" rx="6" fill="#eff6ff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="319.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F1</text>
+<line x1="216.0" y1="367.0" x2="314.0" y2="421.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="366.0" y1="421.0" x2="464.0" y2="394.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="394.0" x2="622.0" y2="394.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="376.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="400.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="630.0" y="374.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="401.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">d</text>
+<line x1="366.0" y1="421.0" x2="464.0" y2="448.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="516.0" y1="448.0" x2="622.0" y2="448.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="464.0" y="430.0" width="52.0" height="36.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="454.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="630.0" y="428.0" width="40.0" height="40.0" rx="20" fill="#ffffff" stroke="#7c3aed" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="455.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">e</text>
+<rect x="314.0" y="403.0" width="52.0" height="36.0" rx="6" fill="#eff6ff" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="427.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F2</text>
+<rect x="164.0" y="349.0" width="52.0" height="36.0" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="373.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">S2</text>
+<circle cx="40.0" cy="259.0" r="10" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="237.0" font-size="15" fill="#1f2937" text-anchor="start">départ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="488.0" font-size="15" fill="#1f2937" text-anchor="middle">1 : léger, rare, évitable · 2 : grave, fréquent, inévitable</text>
+</svg>

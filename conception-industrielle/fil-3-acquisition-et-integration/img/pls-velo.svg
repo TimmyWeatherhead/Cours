@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux chemins de freinage</title>
+<rect x="1" y="1" width="718" height="258" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="140.0" y1="75.0" x2="205.0" y2="75.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="315.0" y1="75.0" x2="340.0" y2="75.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="346.0" y1="61.0" x2="366.0" y2="89.0" stroke="#dc2626" stroke-width="5"/>
+<line x1="366.0" y1="61.0" x2="346.0" y2="89.0" stroke="#dc2626" stroke-width="5"/>
+<rect x="20.0" y="53.0" width="120.0" height="44.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="81.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">levier avant</text>
+<rect x="205.0" y="53.0" width="110.0" height="44.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="81.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">câble</text>
+<rect x="380.0" y="53.0" width="120.0" height="44.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="81.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">patin avant</text>
+<line x1="140.0" y1="185.0" x2="205.0" y2="185.0" stroke="#059669" stroke-width="4"/>
+<line x1="315.0" y1="185.0" x2="378.0" y2="185.0" stroke="#059669" stroke-width="4" marker-end="url(#m059669)"/>
+<line x1="500.0" y1="185.0" x2="578.0" y2="150.0" stroke="#059669" stroke-width="4" marker-end="url(#m059669)"/>
+<rect x="20.0" y="163.0" width="120.0" height="44.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="191.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">levier arrière</text>
+<rect x="205.0" y="163.0" width="110.0" height="44.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="191.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">câble</text>
+<rect x="380.0" y="163.0" width="120.0" height="44.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="191.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">patin arrière</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="356.0" y="40.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">cassé</text>
+<rect x="580.0" y="102.0" width="110.0" height="56.0" rx="6" fill="#f0fdf4" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="635.0" y="136.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">la roue</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="635.0" y="180.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">s’arrête</text>
+</svg>

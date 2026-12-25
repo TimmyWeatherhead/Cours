@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Plan actuel et nouveau plan</title>
+<rect x="1" y="1" width="898" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="227.0" y="42.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">Actuel : 8 789 m par jour</text>
+<rect x="20.0" y="62.0" width="415.0" height="330.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="20.0" y="200.0" width="415.0" height="50.0" rx="0" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="71.8" y1="214.3" x2="248.4" y2="143.7" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<line x1="285.2" y1="147.4" x2="170.0" y2="301.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<line x1="204.0" y1="329.0" x2="248.0" y2="329.0" stroke="#ea580c" stroke-width="5" marker-end="url(#mea580c)"/>
+<line x1="285.2" y1="302.6" x2="170.0" y2="149.0" stroke="#ea580c" stroke-width="5" marker-end="url(#mea580c)"/>
+<line x1="203.8" y1="142.9" x2="380.4" y2="213.5" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<rect x="21.0" y="205.0" width="48.0" height="40.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="45.0" y="231.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<rect x="385.0" y="205.0" width="48.0" height="40.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="409.0" y="231.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
+<rect x="97.0" y="97.0" width="104.0" height="48.0" rx="6" fill="#fef3c7" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="149.0" y="127.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">contrôle</text>
+<rect x="253.0" y="97.0" width="104.0" height="48.0" rx="6" fill="#fef3c7" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="127.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">usinage</text>
+<rect x="97.0" y="305.0" width="104.0" height="48.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="149.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">ébavurage</text>
+<rect x="253.0" y="305.0" width="104.0" height="48.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">lavage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="227.0" y="378.0" font-size="14" fill="#1f2937" text-anchor="middle">égout le long de ce mur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="662.0" y="42.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">Nouveau : 5 279 m par jour</text>
+<rect x="455.0" y="62.0" width="415.0" height="330.0" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="455.0" y="200.0" width="415.0" height="50.0" rx="0" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="502.1" y1="202.9" x2="556.5" y2="148.5" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<line x1="584.0" y1="148.0" x2="584.0" y2="300.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<line x1="639.0" y1="329.0" x2="683.0" y2="329.0" stroke="#ea580c" stroke-width="5" marker-end="url(#mea580c)"/>
+<line x1="740.0" y1="302.0" x2="740.0" y2="150.0" stroke="#ea580c" stroke-width="5" marker-end="url(#mea580c)"/>
+<line x1="766.1" y1="147.1" x2="820.5" y2="201.5" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<rect x="456.0" y="205.0" width="48.0" height="40.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="480.0" y="231.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<rect x="820.0" y="205.0" width="48.0" height="40.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="844.0" y="231.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
+<rect x="532.0" y="97.0" width="104.0" height="48.0" rx="6" fill="#fef3c7" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="127.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">usinage</text>
+<rect x="688.0" y="97.0" width="104.0" height="48.0" rx="6" fill="#fef3c7" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="127.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">contrôle</text>
+<rect x="532.0" y="305.0" width="104.0" height="48.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">ébavurage</text>
+<rect x="688.0" y="305.0" width="104.0" height="48.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">lavage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="662.0" y="378.0" font-size="14" fill="#1f2937" text-anchor="middle">égout le long de ce mur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="450.0" y="418.0" font-size="15" fill="#1f2937" text-anchor="middle">orange : 84 trajets · bleu : 50 trajets</text>
+</svg>

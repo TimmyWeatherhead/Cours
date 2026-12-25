@@ -3,7 +3,7 @@ titre: Progression en conception industrielle, du besoin à la mise en service
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 23 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 28 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
@@ -59,6 +59,11 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 10 | [Arrêter, céder ou éliminer un moyen](../fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md) | BAC+3 | Comparer quatre issues, écrire l'acte de cession et réunir les preuves d'élimination |
 | 11 | [Mettre en conformité une machine en service](../fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md) | BAC+3 | Relever et classer les écarts, protéger tout de suite et tenir un plan d'action |
 | 12 | [Ergonomie d'un poste de travail](../fil-3-acquisition-et-integration/ergonomie-poste-travail.md) | BAC+3 | Mesurer masses, gestes et postures, puis choisir et essayer une aide |
+| 13 | [Calculer la capacité d'une ligne](../fil-3-acquisition-et-integration/calculer-capacite-ligne.md) | BAC+3 | Trouver le poste qui limite, calculer son rendement et compter les machines |
+| 14 | [Implanter un atelier](../fil-3-acquisition-et-integration/implanter-un-atelier.md) | BAC+3 | Comparer des plans par les distances et garder les largeurs de passage |
+| 15 | [Automatismes d'une machine](../fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md) | BAC+2 | Lire un Grafcet, écrire un cycle et prévoir les modes de marche et d'arrêt |
+| 16 | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) | BAC+4 | Fixer le niveau de fiabilité d'un circuit d'arrêt et le vérifier par le calcul |
+| 17 | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) | BAC+4 | Prouver qu'une machine produit bon, dans la durée, et fixer la taille des essais |
 
 # Par où commencer
 
@@ -78,6 +83,11 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Une vieille machine prend de la place | [Arrêter, céder ou éliminer un moyen](../fil-3-acquisition-et-integration/arreter-ceder-eliminer-moyen.md) |
 | Une machine ancienne me semble dangereuse | [Mettre en conformité une machine en service](../fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md) |
 | On me demande un bras de levage | [Ergonomie d'un poste de travail](../fil-3-acquisition-et-integration/ergonomie-poste-travail.md) |
+| La ligne doit produire plus | [Calculer la capacité d'une ligne](../fil-3-acquisition-et-integration/calculer-capacite-ligne.md) |
+| Je dois placer des machines dans un atelier | [Implanter un atelier](../fil-3-acquisition-et-integration/implanter-un-atelier.md) |
+| Je dois décrire le cycle d'une machine | [Automatismes d'une machine](../fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md) |
+| Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
+| Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 
 # Les liens avec les autres matières
 

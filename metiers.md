@@ -93,6 +93,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
+- cours : [Calculer la capacité d'une ligne](conception-industrielle/fil-3-acquisition-et-integration/calculer-capacite-ligne.md)
+- cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
+- cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
+- cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 
 ## Fonction : Achats industriels
 
@@ -191,6 +196,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
+- cours : [Calculer la capacité d'une ligne](conception-industrielle/fil-3-acquisition-et-integration/calculer-capacite-ligne.md)
+- cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
+- cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 
 ## Fonction : Maintenance
 
@@ -217,6 +226,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
+- cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
+- cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Outillage
 
@@ -244,6 +256,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Thalès et mise à l'échelle](mathematiques/fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)
 - cours : [Tolérances et cotes limites](mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md)
 - cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
+- cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 
 ## Fonction : Programmation machine-outil
 
@@ -273,6 +286,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 - cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
+- cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Électricité
 
@@ -286,6 +301,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
 - cours : [Signaux sinusoïdaux](physique/fil-5-electricite-signaux/signaux-sinusoidaux.md)
 - cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
+- cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Qualité
 
@@ -303,6 +319,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Contrôle géométrique sur MMT](mathematiques/fil-7-dimensionnel/controle-geometrique-mmt.md)
 - cours : [Écart type](mathematiques/fil-4-statistiques/ecart-type-dispersion.md)
 - cours : [Incertitude thermique de mesure](physique/fil-6-thermique/incertitude-thermique-mesure.md)
+- cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 
 ## Fonction : Applications métier
 
@@ -391,6 +408,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
 - cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
+- cours : [Calculer la capacité d'une ligne](conception-industrielle/fil-3-acquisition-et-integration/calculer-capacite-ligne.md)
+- cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
+- cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
+- cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 
 ## Poste : PMO
 

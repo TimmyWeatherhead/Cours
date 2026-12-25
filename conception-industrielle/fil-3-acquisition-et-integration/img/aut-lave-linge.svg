@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 510" width="480" height="510" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Grafcet du lave-linge</title>
+<rect x="1" y="1" width="478" height="508" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="120.0" y1="70.0" x2="120.0" y2="114.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="158.0" x2="120.0" y2="202.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="246.0" x2="120.0" y2="290.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="334.0" x2="120.0" y2="378.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="422.0" x2="120.0" y2="466.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="466.0" x2="45.0" y2="466.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="466.0" x2="45.0" y2="12.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="12.0" x2="120.0" y2="12.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="12.0" x2="120.0" y2="26.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="253.0" x2="45.0" y2="223.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="96.0" y="26.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<rect x="101.0" y="31.0" width="38.0" height="34.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="54.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="144.0" y1="48.0" x2="168.0" y2="48.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="28.0" width="170.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="54.0" font-size="17" fill="#1f2937" text-anchor="start">ATTENDRE</text>
+<line x1="100.0" y1="92.0" x2="140.0" y2="92.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="98.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">hublot fermé et départ</text>
+<rect x="96.0" y="114.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="142.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<line x1="144.0" y1="136.0" x2="168.0" y2="136.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="116.0" width="170.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="142.0" font-size="17" fill="#1f2937" text-anchor="start">REMPLIR</text>
+<line x1="100.0" y1="180.0" x2="140.0" y2="180.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="186.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">niveau atteint</text>
+<rect x="96.0" y="202.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="230.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="144.0" y1="224.0" x2="168.0" y2="224.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="204.0" width="170.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="230.0" font-size="17" fill="#1f2937" text-anchor="start">LAVER</text>
+<line x1="100.0" y1="268.0" x2="140.0" y2="268.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="274.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">40 minutes</text>
+<rect x="96.0" y="290.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="318.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<line x1="144.0" y1="312.0" x2="168.0" y2="312.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="292.0" width="170.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="318.0" font-size="17" fill="#1f2937" text-anchor="start">VIDANGER</text>
+<line x1="100.0" y1="356.0" x2="140.0" y2="356.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="362.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">cuve vide</text>
+<rect x="96.0" y="378.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="406.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<line x1="144.0" y1="400.0" x2="168.0" y2="400.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="380.0" width="170.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="406.0" font-size="17" fill="#1f2937" text-anchor="start">ESSORER</text>
+<line x1="100.0" y1="444.0" x2="140.0" y2="444.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="450.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">8 minutes</text>
+</svg>

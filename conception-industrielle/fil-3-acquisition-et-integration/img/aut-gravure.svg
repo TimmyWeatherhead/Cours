@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 658" width="500" height="658" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Grafcet du poste de gravure</title>
+<rect x="1" y="1" width="498" height="656" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="120.0" y1="70.0" x2="120.0" y2="110.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="154.0" x2="120.0" y2="194.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="238.0" x2="120.0" y2="278.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="322.0" x2="120.0" y2="362.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="406.0" x2="120.0" y2="446.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="490.0" x2="120.0" y2="530.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="574.0" x2="120.0" y2="614.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="614.0" x2="45.0" y2="614.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="614.0" x2="45.0" y2="12.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="12.0" x2="120.0" y2="12.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="12.0" x2="120.0" y2="26.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="45.0" y1="327.0" x2="45.0" y2="297.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="96.0" y="26.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<rect x="101.0" y="31.0" width="38.0" height="34.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="54.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="144.0" y1="48.0" x2="168.0" y2="48.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="28.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="54.0" font-size="17" fill="#1f2937" text-anchor="start">attendre</text>
+<line x1="100.0" y1="90.0" x2="140.0" y2="90.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="96.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">dcy · cp</text>
+<rect x="96.0" y="110.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="138.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<line x1="144.0" y1="132.0" x2="168.0" y2="132.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="112.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="138.0" font-size="17" fill="#1f2937" text-anchor="start">SERRER</text>
+<line x1="100.0" y1="174.0" x2="140.0" y2="174.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="180.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">s1 : pince serrée</text>
+<rect x="96.0" y="194.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="222.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="144.0" y1="216.0" x2="168.0" y2="216.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="196.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="222.0" font-size="17" fill="#1f2937" text-anchor="start">SERRER, DESCENDRE</text>
+<line x1="100.0" y1="258.0" x2="140.0" y2="258.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="264.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">bas</text>
+<rect x="96.0" y="278.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="306.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<line x1="144.0" y1="300.0" x2="168.0" y2="300.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="280.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="306.0" font-size="17" fill="#1f2937" text-anchor="start">SERRER, GRAVER</text>
+<line x1="100.0" y1="342.0" x2="140.0" y2="342.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="348.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">3 s / X4</text>
+<rect x="96.0" y="362.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="390.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<line x1="144.0" y1="384.0" x2="168.0" y2="384.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="364.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="390.0" font-size="17" fill="#1f2937" text-anchor="start">SERRER, MONTER</text>
+<line x1="100.0" y1="426.0" x2="140.0" y2="426.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="432.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">haut</text>
+<rect x="96.0" y="446.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="474.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<line x1="144.0" y1="468.0" x2="168.0" y2="468.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="448.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="474.0" font-size="17" fill="#1f2937" text-anchor="start">desserrer</text>
+<line x1="100.0" y1="510.0" x2="140.0" y2="510.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="516.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">s0 : pince ouverte</text>
+<rect x="96.0" y="530.0" width="48.0" height="44.0" rx="0" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="558.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<line x1="144.0" y1="552.0" x2="168.0" y2="552.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="168.0" y="532.0" width="230.0" height="40.0" rx="0" fill="#eff6ff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="178.0" y="558.0" font-size="17" fill="#1f2937" text-anchor="start">ÉVACUER</text>
+<line x1="100.0" y1="594.0" x2="140.0" y2="594.0" stroke="#ea580c" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="600.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">cp vaut 0</text>
+</svg>
