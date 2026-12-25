@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Hériter de list ouvre cinq entrées ; contenir une liste n&#x27;en ouvre qu&#x27;une</title>
+<rect x="1" y="1" width="878" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="450.0" y1="25.0" x2="450.0" y2="345.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="40.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">le bon hérite de list</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="665.0" y="40.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">le bon contient une liste</text>
+<rect x="270.0" y="70.0" width="155.0" height="265.0" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="347.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">durées</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="347.0" y="218.0" font-size="13" fill="#1f2937" text-anchor="middle">90, 150, 120</text>
+<rect x="20.0" y="75.0" width="160.0" height="36.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="98.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">add_intervention</text>
+<line x1="180.0" y1="93.0" x2="266.0" y2="93.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="20.0" y="127.0" width="160.0" height="36.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="150.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">append</text>
+<line x1="180.0" y1="145.0" x2="266.0" y2="145.0" stroke="#dc2626" stroke-width="2" marker-end="url(#mdc2626)"/>
+<rect x="20.0" y="179.0" width="160.0" height="36.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="202.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">extend</text>
+<line x1="180.0" y1="197.0" x2="266.0" y2="197.0" stroke="#dc2626" stroke-width="2" marker-end="url(#mdc2626)"/>
+<rect x="20.0" y="231.0" width="160.0" height="36.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="254.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">insert</text>
+<line x1="180.0" y1="249.0" x2="266.0" y2="249.0" stroke="#dc2626" stroke-width="2" marker-end="url(#mdc2626)"/>
+<rect x="20.0" y="283.0" width="160.0" height="36.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="306.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">order[0] = …</text>
+<line x1="180.0" y1="301.0" x2="266.0" y2="301.0" stroke="#dc2626" stroke-width="2" marker-end="url(#mdc2626)"/>
+<rect x="700.0" y="120.0" width="155.0" height="150.0" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="777.0" y="185.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">liste privée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="777.0" y="208.0" font-size="13" fill="#1f2937" text-anchor="middle">90, 150, 120</text>
+<rect x="475.0" y="175.0" width="150.0" height="40.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="200.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">add_intervention</text>
+<line x1="625.0" y1="195.0" x2="696.0" y2="195.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="242.0" font-size="13" fill="#059669" text-anchor="middle">contrôle le budget</text>
+</svg>

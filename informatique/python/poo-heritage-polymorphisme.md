@@ -3,14 +3,30 @@ id: Timmy-INF-PYT-PHER-001
 titre: Héritage, polymorphisme et protocoles en Python
 niveau: intermediaire
 classe: BAC+1
+filiere: [BUT]
 tags: [but-informatique, python, poo, heritage, polymorphisme, composition, protocole, injection-de-dependance, ddd]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 2
-resume: Une classe fille hérite de sa classe mère, la complète et redéfinit ses méthodes ; le polymorphisme laisse un même appel choisir la bonne méthode. Ce cours apprend aussi à préférer la composition, à décrire un rôle par un protocole et à injecter les dépendances, sur le bon de travail de la GMAO.
+resume: Trois réparations de nature différente se notent de la même façon, mais demandent des pièces différentes. L'héritage écrit une seule fois ce qu'elles ont en commun, le polymorphisme laisse chacune répondre à sa manière. Ce cours montre aussi quand il vaut mieux ne pas hériter, et comment tester un programme sans sa base de données.
 ---
 
-> **Fil rouge (programmation orientée objet en Python)** · **Référentiel : documentation officielle de Python 3 ; PEP (proposition d'amélioration de Python) 544, *Protocols* (2017) ; Gamma, Helm, Johnson et Vlissides, *Design Patterns* (1994)** · **Vient de** : [Programmation orientée objet en Python](poo.md) · **Sert à** : [Langage de modélisation unifié (UML) 2 : les diagrammes de structure](../uml/uml2-par-la-pratique.md), [Patrons de conception](../design-patterns/design-patterns.md), [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [Les tests d'abord](../conception-logicielle/tests-d-abord.md), [Architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
->
+> **Fil rouge Python** · **Vient de** : [programmation orientée objet en Python](poo.md) · **Sert à** : [les diagrammes de structure](../uml/uml2-par-la-pratique.md), [patrons de conception](../design-patterns/design-patterns.md), [entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [les tests d'abord](../conception-logicielle/tests-d-abord.md), [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
+
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 1 « Développer des applications informatiques simples » ; apprentissages critiques « AC11.01 : Implémenter des conceptions simples » et « AC11.02 : Élaborer des conceptions simples » ; ressources R2.01 « Développement orienté objets » et R2.03 « Qualité de développement » (semestre 2)
+
+**À la fin de ce cours, vous saurez :**
+
+- dire quelle méthode s'exécute quand une classe fille redéfinit celle de sa mère (exercices 1 et 5) ;
+- choisir entre héritage, composition et protocole (exercices 2 et 4) ;
+- remplacer une suite de tests par un appel polymorphe (exercice 3) ;
+- vérifier qu'une fille peut remplacer sa mère (exercice 6) ;
+- tester un service sans base de données, grâce à l'injection (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -24,6 +40,12 @@ Le [cours précédent](poo.md) a écrit la classe `Duration`, un objet-valeur en
 
 Les trois ont une durée et se notent de la même façon. Elles diffèrent par les pièces demandées au magasin. Trois classes sans lien répéteraient le code commun ; une seule classe remplie de `if` mélangerait les trois métiers.
 
+::: facile
+3 réparations se ressemblent, mais demandent des pièces différentes.
+On écrit 1 seule fois ce qui est commun.
+Chaque réparation ajoute ce qui lui est propre.
+:::
+
 ## Héritage : une classe fille reprend sa classe mère
 
 L'**héritage** est la relation entre deux classes où la **classe fille** (ou sous-classe) reçoit tous les attributs et toutes les méthodes de la **classe mère** (ou superclasse). On l'écrit `class PreventiveIntervention(Intervention):`.
@@ -36,13 +58,42 @@ La classe fille peut faire trois choses :
 
 L'héritage exprime la relation « **est un** » : une intervention préventive **est une** intervention. Le diagramme de classes la dessine par une flèche à pointe triangulaire, la **généralisation**.
 
+![La classe mère Intervention porte minutes, spare_parts et describe ; trois classes filles en héritent : la préventive et la corrective redéfinissent spare_parts et describe, l'inspection ne redéfinit rien](img/phe-heritage.svg)
+
+**Sur le schéma.**
+
+- **En haut.** La classe mère : ce que les trois interventions partagent.
+- **En bas.** Les classes filles. En vert, ce qu'elles redéfinissent ; en gris, ce qu'elles reçoivent tel quel.
+- **Interprétation.** L'attribut `minutes` est écrit une fois et sert quatre classes.
+
+::: facile
+Une **classe mère** contient ce qui est commun.
+Une **classe fille** reçoit tout de sa mère.
+Elle peut ajouter ou remplacer une action.
+C'est comme une recette de base, puis ses variantes.
+:::
+
 ## Polymorphisme : un même appel, plusieurs comportements
 
 Le bon de travail demande à chaque intervention ses pièces, par le même appel `intervention.spare_parts()`. Il ne connaît pas la classe exacte de l'objet : Python cherche la méthode dans cette classe au moment de l'appel.
 
-Le **polymorphisme** est la propriété d'un appel de méthode qui exécute un code différent selon la classe de l'objet qui le reçoit. Le mot vient du grec : « plusieurs formes ».
+Le **polymorphisme** est la propriété d'un appel de méthode qui exécute un code différent selon la classe de l'objet qui le reçoit. Le mot vient du grec : « plusieurs formes ». Sur un téléphone, le même bouton « lecture » lance une chanson, une vidéo ou un message vocal : l'appareil choisit selon le fichier.
 
-En Python, il suffit que l'objet possède la méthode appelée, même sans mère commune : c'est le **typage canard** (*duck typing*). Un **protocole** (`typing.Protocol`, PEP 544) écrit cette attente noir sur blanc.
+![Le même appel spare_parts part vers trois objets : la préventive rend le kit filtre, la corrective rend le joint, l'inspection ne rend aucune pièce](img/phe-appel.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Un seul appel, écrit une seule fois dans la boucle.
+- **À droite.** Trois réponses, choisies par la classe de chaque objet.
+- **Interprétation.** Celui qui appelle ne teste rien : c'est l'objet qui sait répondre.
+
+En Python, il suffit que l'objet possède la méthode appelée, même sans mère commune : c'est le **typage canard** (*duck typing*). Un **protocole** (`typing.Protocol`) écrit cette attente noir sur blanc. Il vient d'une proposition d'amélioration de Python (PEP), la PEP 544.
+
+::: facile
+On pose la même question à 3 objets.
+Chaque objet répond à sa façon.
+Le programme pose la question sans connaître la classe.
+:::
 
 ## Composition : un objet en contient d'autres
 
@@ -50,9 +101,18 @@ Le bon de travail **a des** interventions ; il n'**est pas** une liste d'interve
 
 Le livre *Design Patterns* de Gamma, Helm, Johnson et Vlissides (1994) en fait une règle : « préférez la composition d'objets à l'héritage de classes ». Ce cours montre pourquoi, sur le budget de 480 min du bon.
 
+> **À retenir** : « est un » s'écrit par héritage, « a un » par composition. Le polymorphisme laisse chaque objet répondre à sa façon au même appel.
+
+::: facile
+Une voiture a un moteur : le moteur est dans la voiture.
+C'est une **composition**.
+Une voiture est un véhicule.
+C'est un **héritage**.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — La classe fille hérite, ajoute, et appelle sa mère par `super()`
+## Règle 1 : hériter et appeler sa mère
 
 Le domaine Maintenance refuse deux choses : dépasser le budget, et toucher un bon clos. On écrit une classe mère `DomainError` pour toutes les erreurs du domaine, puis une fille par refus.
 
@@ -94,7 +154,13 @@ print("Est une DomainError :", "oui" if is_child else "non")
 
 Les deux erreurs passent par la même clause `except DomainError` : le service d'application n'en écrit qu'une pour toutes les erreurs du métier, présentes et futures.
 
-## Règle 2 — Redéfinir une méthode donne le polymorphisme
+::: facile
+`super()` veut dire : la version de ma mère.
+La fille appelle d'abord le constructeur de sa mère.
+Elle ajoute ensuite ses propres informations.
+:::
+
+## Règle 2 : redéfinir une méthode
 
 La classe mère `Intervention` porte la durée et deux méthodes : `spare_parts()`, qui ne rend aucune pièce, et `describe()`. Chaque fille redéfinit ce qui la distingue.
 
@@ -156,7 +222,12 @@ for intervention in day:
 - **Résultat.** $n = 1 + 1 + 0 = 2$ pièces : le kit filtre et le joint ; l'inspection n'en demande aucune.
 - **Interprétation.** Une quatrième sorte d'intervention ne change pas la boucle : on écrit une classe fille de plus.
 
-## Règle 3 — « Est un » s'écrit par héritage, « a un » par composition
+::: facile
+La fille réécrit l'action : sa version gagne.
+Sinon, l'action de sa mère reste.
+:::
+
+## Règle 3 : choisir entre hériter et contenir
 
 Hériter d'une classe, c'est recevoir **toutes** ses méthodes, y compris celles qui contournent nos règles. Un bon qui hérite de `list` reçoit `append` et `extend`, qui ignorent le budget.
 
@@ -218,9 +289,59 @@ print(f"Composition : total {right.total()} min")
 
 Le test tient en une phrase. Si « un X **est un** Y » est vrai et que **toutes** les opérations de Y ont un sens pour X, l'héritage convient. Sinon, X **a un** Y : composition.
 
-Ce test suit le **principe de substitution de Liskov** (Barbara Liskov, 1987). Un objet de la classe fille doit pouvoir remplacer un objet de la mère sans casser le programme. Un bon qui refuserait `append` ne remplacerait pas une liste.
+Ce test suit le **principe de substitution de Liskov** (Barbara Liskov, 1987). Un objet de la classe fille doit pouvoir remplacer un objet de la mère sans fausser le programme. Un bon qui refuserait `append` ne remplacerait pas une liste.
 
-## Règle 4 — Un protocole décrit un rôle, et le service le reçoit par injection
+![À gauche, le bon hérite de list : cinq entrées sont ouvertes et une seule contrôle le budget ; à droite, le bon contient une liste privée : la seule entrée est add_intervention, qui contrôle le budget](img/phe-composition.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Les entrées héritées, en rouge, modifient la liste sans regarder le budget.
+- **À droite.** Une seule entrée : elle vérifie, puis elle range.
+- **Interprétation.** Fermer les entrées une à une demande de toutes les connaître. La composition n'en ouvre qu'une.
+
+La preuve vaut pour n'importe quel budget. Notons $T'$ le total après un appel hérité :
+
+$$T' = T + d$$
+
+::: demonstration Une méthode héritée contourne l'invariant
+
+**Données.** Une classe qui hérite de `list` et dont `add_intervention` contrôle le budget $B$. Un total $T \leq B$.
+
+**On cherche.** Une preuve que cette classe ne garantit pas $T \leq B$ après tout appel public.
+
+**Raisonnement.** Démonstration par l'absurde : on suppose la garantie vraie, puis on construit un appel public qui la contredit.
+
+:::: calcul Un appel qui dépasse le budget
+- [3] Supposons que tout appel public laisse un total $T' \leq B$.
+- [4] La méthode `append` est publique dans `list`. La classe fille la reçoit sans la redéfinir : elle ajoute $d$ sans aucun test, donc $T' = T + d$.
+- [3] Choisissons une durée plus grande que le reste du budget :
+
+  $$d > B - T$$
+
+- [4] On ajoute $T$ aux deux membres :
+
+  $$T + d > B$$
+
+- [1] Le total dépasse le budget, ce qui contredit la supposition :
+
+  $$T' > B$$
+
+::::
+
+**Conclusion.** La classe qui hérite de `list` ne garantit pas l'invariant : une seule durée, en min, plus grande que le reste du budget suffit à le violer.
+
+**Source.** [*Inheritance & Composition*, cours *Software Construction*, MIT (Massachusetts Institute of Technology), 2014](https://web.mit.edu/6.005/www/fa14/classes/14-inheritance/), partie « Inherited superclass methods can break the subclass's rep invariant ». La preuve est appliquée ici au budget.
+
+:::
+
+::: facile
+Hériter d'une liste ouvre toutes les portes de la liste.
+Certaines portes oublient le budget.
+Contenir une liste ouvre 1 seule porte.
+Cette porte contrôle le budget.
+:::
+
+## Règle 4 : décrire un rôle et injecter la dépendance
 
 Le service `RecordIntervention` charge un bon, le modifie, puis l'enregistre. Peu lui importe où : un dictionnaire pendant les tests, une base SQL (langage de requêtes structuré) en production. Il attend un **rôle** : savoir faire `get` et `save`.
 
@@ -302,7 +423,21 @@ for minutes in REQUESTS:
         print(f"{minutes} min refusé : {error}")
 ```
 
-## Règle 5 — Les méthodes spéciales branchent l'objet sur la syntaxe de Python
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min et quatre demandes.
+- **Méthode.** Le service charge, modifie, enregistre ; le bon teste $T + d = 360 + 180 = 540 > 480$ à la quatrième demande.
+- **Résultat.** Le total enregistré reste $T = 360$ min.
+- **Interprétation.** Le service ne contient aucun mot de stockage : on peut changer de dépôt sans le relire.
+
+::: facile
+Une prise électrique accepte tous les appareils au bon format.
+Un **protocole** décrit la forme de la prise.
+Le service reçoit son dépôt de l'extérieur.
+Pour les tests, on lui donne un dépôt simple.
+:::
+
+## Règle 5 : brancher l'objet sur la syntaxe de Python
 
 Une **méthode spéciale** a un nom entouré de deux tirets bas, comme `__add__`. Python l'appelle tout seul quand on utilise un opérateur ou une fonction native.
 
@@ -366,11 +501,61 @@ print("150 min sur le bon :", "oui" if found else "non")
 - **Résultat.** Total de 360 min, plus longue intervention $\max(90\,;\,150\,;\,120) = 150$ min, et `len(order)` vaut 3.
 - **Interprétation.** Le bon se lit comme une collection Python, sans exposer sa liste interne.
 
-## Approfondissement : héritage multiple et ordre de résolution
+::: facile
+Python traduit `a + b` en un appel de méthode.
+On écrit cette méthode pour ses propres objets.
+On additionne alors 2 durées comme 2 nombres.
+:::
 
-Une classe peut hériter de plusieurs mères : `class Lubrication(PreventiveIntervention, ElectricalWork):`. Python cherche alors une méthode dans l'ordre de résolution des méthodes (MRO), lisible dans `Classe.__mro__`.
+## Règle 6 : prévoir l'ordre de recherche d'une méthode
+
+Une classe peut hériter de plusieurs mères : `class Lubrication(PreventiveIntervention, ElectricalWork):`. Python cherche alors une méthode dans un ordre fixe : l'ordre de résolution des méthodes, ou MRO (method resolution order). On le lit dans `Classe.__mro__`.
 
 Cet ordre est calculé par la **linéarisation C3**. Ce n'est **pas** un parcours en profondeur « de gauche à droite puis vers le haut » : une mère commune passe **après** toutes ses filles. `super()` suit le même ordre, et chaque classe appelle ainsi la suivante une seule fois.
+
+![Losange d'héritage : Lubrication en bas, PreventiveIntervention et ElectricalWork au milieu, Intervention en haut ; les numéros 1 à 4 donnent l'ordre de recherche](img/phe-mro.svg)
+
+**Sur le schéma.**
+
+- **Flèches.** Chaque fille pointe vers ses mères.
+- **Numéros.** L'ordre dans lequel Python cherche la méthode.
+- **Interprétation.** La mère commune porte le numéro 4 : elle passe après ses deux filles.
+
+**La règle de fusion.** On note $L(X)$ la liste ordonnée d'une classe $X$. Pour une classe $D$ de mères $B$ et $C$ :
+
+$$L(D) = D + \operatorname{fusion}\big(L(B),\ L(C),\ (B, C)\big)$$
+
+La fusion prend le premier élément d'une liste s'il n'apparaît pas **plus loin** dans une autre. Sinon, elle essaie la liste suivante. L'élément pris est retiré partout, et on recommence.
+
+Pour un losange, où $B$ et $C$ ont la même mère $A$, on obtient :
+
+$$L(D) = (D, B, C, A)$$
+
+::: demonstration L'ordre de recherche dans un losange
+
+**Données.** Quatre classes : $B$ et $C$ héritent de $A$ ; $D$ hérite de $B$, puis de $C$. On laisse de côté la classe `object`, toujours dernière.
+
+**On cherche.** La liste $L(D)$.
+
+**Raisonnement.** Démonstration directe : on applique la règle de fusion, un élément à la fois.
+
+:::: calcul Fusion pas à pas
+- [3] Les listes des mères sont $L(B) = (B, A)$ et $L(C) = (C, A)$. On fusionne donc $(B, A)$, $(C, A)$ et $(B, C)$.
+- [4] $B$ est premier de la première liste et n'apparaît plus loin dans aucune autre : on le prend. Il reste $(A)$, $(C, A)$ et $(C)$.
+- [4] $A$ est premier de la première liste, mais il apparaît plus loin dans $(C, A)$ : on le refuse.
+- [4] $C$ est premier de la deuxième liste et n'apparaît plus loin nulle part : on le prend. Il reste $(A)$ et $(A)$.
+- [4] $A$ est maintenant seul : on le prend, et la fusion est finie.
+- [1] On écrit $D$ devant la fusion :
+
+  $$L(D) = (D, B, C, A)$$
+
+::::
+
+**Conclusion.** Python cherche dans $D$, puis $B$, puis $C$, et enfin dans la mère commune $A$ (ordre sans unité).
+
+**Source.** [François Schwarzentruber, *Multiple inheritance*, cours de programmation de L3, ENS (école normale supérieure) de Lyon](https://perso.ens-lyon.fr/francois.schwarzentruber/teaching/l3-prog/book/Python/python_oop_multipleinheritance.html), algorithme `mro` et fusion.
+
+:::
 
 ```python run
 class Intervention:
@@ -397,6 +582,12 @@ print("describe :", Lubrication().describe())
 ```
 
 Un parcours en profondeur aurait visité `Intervention` avant `ElectricalWork`. La linéarisation C3 la place après ses deux filles. Gardez l'héritage multiple pour de petites classes sans état ; le plus souvent, la composition se lit mieux.
+
+::: facile
+Une classe peut avoir 2 mères.
+Python cherche l'action dans un ordre fixe.
+La grand-mère commune passe en dernier.
+:::
 
 # Le lien dans le fil rouge
 
@@ -430,7 +621,7 @@ classDiagram
 - **Triangles pleins.** Héritage : les trois classes filles sont des interventions.
 - **Triangle en pointillés.** Réalisation : le dépôt en mémoire satisfait le protocole `WorkOrderRepository`.
 - **Flèche simple.** Le service `RecordIntervention` dépend du protocole, jamais de l'adaptateur.
-- **Interprétation.** Chaque relation du cours a sa notation, que le cours [UML 2](../uml/uml2-par-la-pratique.md) détaille.
+- **Interprétation.** Chaque relation du cours a sa notation, issue du langage de modélisation unifié (UML). Le cours [UML 2](../uml/uml2-par-la-pratique.md) les détaille.
 
 Le [cours de programmation orientée objet](poo.md) a donné les classes, l'encapsulation et l'objet-valeur `Duration`. Ce cours relie ces classes entre elles.
 
@@ -442,15 +633,15 @@ Les [patrons de conception](../design-patterns/design-patterns.md) s'appuient su
 
 En fin de journée, le chef d'atelier veut la liste des pièces à sortir du magasin pour le bon `WO-2026-014`. Une quatrième intervention, corrective, de 180 min, est arrivée en dernier.
 
-**Étape 1 — Brancher le service.** On range le bon vide de 480 min dans le dépôt en mémoire, puis on **injecte** ce dépôt dans `RecordIntervention`.
+**Étape 1, brancher le service.** On range le bon vide de 480 min dans le dépôt en mémoire, puis on **injecte** ce dépôt dans `RecordIntervention`.
 
-**Étape 2 — Noter les interventions.** Le bon accepte la préventive, la corrective et l'inspection :
+**Étape 2, noter les interventions.** Le bon accepte la préventive, la corrective et l'inspection :
 
 $$T = 90 + 150 + 120 = 360 \leq 480$$
 
-**Étape 3 — Refuser la quatrième.** Le nouveau total serait $T + d = 360 + 180 = 540$ min, et $540 > 480$. Le bon lève `BudgetExceededError`, que le service attrape comme une `DomainError`.
+**Étape 3, refuser la quatrième.** Le nouveau total serait $T + d = 360 + 180 = 540$ min, et $540 > 480$. Le bon lève `BudgetExceededError`. Le service la laisse passer, et le programme qui l'appelle l'attrape comme une `DomainError`.
 
-**Étape 4 — Demander les pièces.** Le bon appelle `spare_parts()` sur chaque intervention, sans tester sa classe. Le polymorphisme rend le kit filtre, le joint, puis rien.
+**Étape 4, demander les pièces.** Le bon appelle `spare_parts()` sur chaque intervention, sans tester sa classe. Le polymorphisme rend le kit filtre, le joint, puis rien.
 
 Le programme de la règle 2 rend ces pièces, celui de la règle 4 rejoue les quatre demandes. Mis bout à bout, ils donnent la journée entière.
 
@@ -466,33 +657,85 @@ Le programme de la règle 2 rend ces pièces, celui de la règle 4 rejoue les qu
 
 # Pièges classiques
 
-> **Piège classique** : hériter d'une collection pour « gagner du temps ». `class WorkOrder(list)` reçoit `append`, et `order.append(180)` porte le total à 540 min sans contrôle.
->
-> Moyen de détection : dites la phrase « un bon de travail **est une** liste ». Si elle sonne faux, passez à la composition, avec une liste privée.
+> **Piège classique** : hériter d'une collection pour gagner du temps. **Copie fautive :** « `class WorkOrder(list):` puis `order.append(180)` » **Diagnostic :** la méthode héritée ne connaît pas le budget ; le total passe à 540 min. **Correction :** la phrase « un bon est une liste » est fausse ; le bon contient une liste privée.
 
-> **Piège n°2** : redéfinir `__init__` dans la classe fille sans appeler `super().__init__(...)`. Les attributs posés par la mère n'existent pas.
->
-> Un chef d'équipe `LeadTechnician(Technician)` qui ne range que son équipe n'a pas de badge : `lead.badge` lève `AttributeError`, loin de la cause.
->
-> Moyen de détection : le `__init__` d'une classe fille commence par `super().__init__(...)`, sauf raison écrite en commentaire.
+> **Piège n°2** : oublier le constructeur de la mère. **Copie fautive :** « `class LeadTechnician(Technician)`, avec un `__init__` qui ne range que l'équipe. » **Diagnostic :** l'attribut `badge` posé par la mère n'existe pas ; `lead.badge` lève `AttributeError`, loin de la cause. **Correction :** le constructeur de la fille commence par `super().__init__(…)`.
 
-> **Piège n°3** : tester la classe au lieu d'appeler la méthode. Une fonction enchaîne `if isinstance(i, PreventiveIntervention): … elif isinstance(i, CorrectiveIntervention): …`.
->
-> La nouvelle classe `Inspection` n'entre dans aucune branche : la fonction l'oublie sans le dire.
->
-> Moyen de détection : une suite de `isinstance` sur des classes sœurs se remplace par une méthode redéfinie dans chaque fille.
+> **Piège n°3** : tester la classe au lieu d'appeler la méthode. **Copie fautive :** « `if isinstance(i, PreventiveIntervention): … elif isinstance(i, CorrectiveIntervention): …` » **Diagnostic :** la classe `Inspection` n'entre dans aucune branche, et la fonction l'oublie sans rien dire. **Correction :** on redéfinit une méthode dans chaque fille (exercice 3).
 
-> **Piège n°4** : créer la dépendance dans le constructeur, par `self._repository = SqlWorkOrderRepository()`. Le service ne se teste plus sans base de données.
->
-> Moyen de détection : le constructeur d'un service n'appelle aucune classe d'infrastructure ; il reçoit ses dépendances en paramètres.
+> **Piège n°4** : créer la dépendance dans le constructeur. **Copie fautive :** « `self._repository = SqlWorkOrderRepository()` » **Diagnostic :** le service ne se teste plus sans base de données. **Correction :** le constructeur reçoit le dépôt en paramètre (exercice 7).
+
+> **Piège n°5** : redéfinir une méthode avec d'autres paramètres. **Copie fautive :** « `def spare_parts(self, store):` dans une seule classe fille. » **Diagnostic :** la boucle appelle `spare_parts()` sans argument ; Python lève `TypeError` sur cette fille seulement. **Correction :** une méthode redéfinie garde les paramètres de sa mère.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de regarder la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Est un, a un, ou sait faire ?
+## Exercice 1 — Quelle méthode s'exécute ?
 
-La GMAO contient quatre couples de classes :
+**Difficulté : 1/5**
+
+**Énoncé.** Deux classes décrivent des alarmes :
+
+```python
+class Alarm:
+    def label(self):
+        return "alarme"
+
+    def message(self):
+        return "Attention : " + self.label()
+
+
+class PressureAlarm(Alarm):
+    def label(self):
+        return super().label() + " de pression"
+
+
+class DoorAlarm(Alarm):
+    pass
+```
+
+1. Quelle est la classe mère ? Quelles sont les classes filles ?
+2. Que rend `DoorAlarm().message()` ?
+3. Que rend `PressureAlarm().message()` ? Citez les méthodes exécutées, dans l'ordre.
+
+**Solution**
+
+1. **Vocabulaire.** `Alarm` est la mère. `PressureAlarm` et `DoorAlarm` sont les filles.
+2. **`DoorAlarm`.** Cette classe ne redéfinit rien : elle utilise les deux méthodes de sa mère. On obtient « Attention : alarme ».
+3. **`PressureAlarm`.** On suit l'appel pas à pas :
+   - **`message`** n'existe pas dans la fille : Python exécute celle de la mère.
+   - **`self.label()`** repart de l'objet : la fille redéfinit `label`, donc sa version s'exécute.
+   - **`super().label()`** appelle la version de la mère, qui rend « alarme ».
+   - **Résultat obtenu :** « Attention : alarme de pression ».
+
+```python run
+class Alarm:
+    def label(self):
+        return "alarme"
+
+    def message(self):
+        return "Attention : " + self.label()
+
+
+class PressureAlarm(Alarm):
+    def label(self):
+        return super().label() + " de pression"
+
+
+class DoorAlarm(Alarm):
+    pass
+
+
+for alarm in (DoorAlarm(), PressureAlarm()):
+    print(type(alarm).__name__, "->", alarm.message())
+```
+
+## Exercice 2 — Est un, a un, ou sait faire ?
+
+**Difficulté : 2/5**
+
+**Énoncé.** Le logiciel contient quatre couples de classes :
 
 - `BudgetExceededError` et `DomainError` ;
 - `WorkOrder` et `Intervention` ;
@@ -504,36 +747,16 @@ La GMAO contient quatre couples de classes :
 
 **Solution**
 
-`BudgetExceededError` **est une** `DomainError`, et `CorrectiveIntervention` **est une** `Intervention` : héritage. `WorkOrder` **a des** interventions : composition.
+1. **Les quatre relations.** On dit la phrase « un X est un Y », puis on vérifie qu'elle a un sens.
 
-`InMemoryWorkOrderRepository` **sait faire** `get` et `save`, sans être de la famille du port : il satisfait le protocole `WorkOrderRepository`.
+| Couple | Phrase juste | Relation |
+|---|---|---|
+| `BudgetExceededError`, `DomainError` | un dépassement est une erreur du domaine | héritage |
+| `WorkOrder`, `Intervention` | un bon a des interventions | composition |
+| `CorrectiveIntervention`, `Intervention` | une corrective est une intervention | héritage |
+| `InMemoryWorkOrderRepository`, `WorkOrderRepository` | le dépôt sait faire `get` et `save` | protocole satisfait |
 
-::: demonstration
-
-**Données.** Quatre couples de classes $(X, Y)$ et le critère de la règle 3.
-
-**On cherche.** La relation de chaque couple.
-
-**Raisonnement.** Raisonnement par disjonction de cas. Soit X est un Y, soit X contient un Y, soit X possède seulement les méthodes de Y : ces trois cas couvrent les relations du cours.
-
-**Étape 1, le critère.** On dit la phrase « un X est un Y » ; si elle est vraie et que toutes les opérations de Y ont un sens pour X, c'est l'héritage.
-
-**Étape 2, les trois cas.** On applique le critère à chaque couple.
-
-:::: calcul Classement des quatre couples
-- [3] Cas « est un » : un refus de budget est une erreur du domaine, une intervention corrective est une intervention.
-- [4] Vérification par Liskov : partout où le code attend une `DomainError`, une `BudgetExceededError` convient ; de même pour l'intervention.
-- [3] Cas « a un » : un bon de travail contient des interventions, il n'en est pas une.
-- [4] Le bon a un budget et un identifiant, qu'une intervention n'a pas : « un bon est une intervention » est faux, donc composition.
-- [3] Cas « sait faire » : le dépôt en mémoire possède `get` et `save` sans hériter du port.
-- [4] Le typage structurel de la PEP 544 suffit : la déclaration du dépôt ne nomme pas `WorkOrderRepository`.
-- [1] Résultat : $2$ héritages, $1$ composition, $1$ protocole satisfait, soit $2 + 1 + 1 = 4$ couples.
-
-::::
-
-**Conclusion.** Il y a 2 relations d'héritage, 1 composition et 1 protocole satisfait ; `issubclass` le confirme pour les 2 héritages.
-
-:::
+2. **Vérification.** `issubclass` rend `True` pour les deux héritages, et `False` pour le bon de travail.
 
 ```python run
 class DomainError(Exception):
@@ -557,154 +780,377 @@ class WorkOrder:
         self._interventions = [CorrectiveIntervention()]
 
 
-class InMemoryWorkOrderRepository:
-    def get(self, order_id): ...
-
-    def save(self, order): ...
-
-
-checks = (issubclass(BudgetExceededError, DomainError),
-          issubclass(CorrectiveIntervention, Intervention))
-print("Héritages vérifiés :", sum(checks), "sur 2")
-is_child = issubclass(WorkOrder, Intervention)
-print("WorkOrder hérite d'Intervention :", "oui" if is_child else "non")
-has_all = all(hasattr(InMemoryWorkOrderRepository, name)
-              for name in ("get", "save"))
-print("Le dépôt sait faire get et save :", "oui" if has_all else "non")
+PAIRS = ((BudgetExceededError, DomainError),
+         (CorrectiveIntervention, Intervention),
+         (WorkOrder, Intervention))
+for child, parent in PAIRS:
+    answer = "oui" if issubclass(child, parent) else "non"
+    print(child.__name__, "hérite de", parent.__name__, ":", answer)
 ```
 
-## Exercice 2 — Pourquoi le bon ne doit pas hériter de `list`
+## Exercice 3 — Le devis sans `if`
 
-Un collègue propose `class WorkOrder(list)`, avec une méthode `add_intervention` qui vérifie le budget de 480 min. Le bon contient déjà 90, 150 et 120 min.
+**Difficulté : 3/5**
 
-1. Montrez qu'un autre appel permet quand même d'ajouter 180 min.
-2. Démontrez que cette conception ne peut pas garantir l'invariant $T \leq B$.
-3. Réécrivez le bon par composition et vérifiez que les 180 min sont refusées.
+**Énoncé.** Un devis additionne le coût de trois opérations. Chaque opération a sa règle :
+
+- **Tournage.** Un temps $t$ en minutes, à un taux de $\tau = 60$ € par heure.
+- **Perçage.** Un nombre $n$ de trous, à $p = 0{,}50$ € le trou.
+- **Contrôle.** Un prix fixe de 12 €.
+
+Le programme actuel enchaîne trois `isinstance`. On veut le remplacer.
+
+1. Écrivez trois classes filles d'`Operation`, avec chacune sa méthode `cost()`.
+2. Calculez le devis d'une pièce : 25 min de tournage, 8 trous et un contrôle.
+3. On ajoute une opération de peinture, à 3 € par face. Que faut-il modifier dans la boucle qui additionne ?
 
 **Solution**
 
-La classe hérite de `list`, donc de `append`, qui ne vérifie rien. `order.append(180)` porte le total à 540 min, au-delà des 480 min. L'invariant est donc violable, quelle que soit la qualité d'`add_intervention`.
+1. **Les classes.** Chacune range ses propres données et sait calculer son coût. La mère `Operation` annonce la méthode et lève une erreur si une fille l'oublie.
+2. **Le devis.** On écrit d'abord chaque coût en symboles.
 
-Par composition, la liste est privée : le seul chemin public est `add_intervention`, qui refuse les 180 min, et le total reste 360 min.
+:::: calcul Coût de la pièce
+- [3] Le taux est donné par heure, et le temps en minutes. On divise par 60 :
 
-::: demonstration
+  $$C_1 = \frac{\tau\,t}{60}$$
 
-**Données.** $B = 480$ min ; durées notées $d_1 = 90$, $d_2 = 150$, $d_3 = 120$ min ; demande $d_4 = 180$ min.
+- [4] Les deux autres coûts s'écrivent $C_2 = n\,p$ et $C_3 = 12$ €.
+- [2] Application numérique :
 
-**On cherche.** Une preuve que `class WorkOrder(list)` ne garantit pas $T \leq B$.
+  $$C_1 = \frac{60 \times 25}{60} = 25 \text{ €}$$
 
-**Raisonnement.** Démonstration par l'absurde : on suppose que la classe qui hérite de `list` garantit l'invariant, puis on construit un appel qui le contredit.
+- [2] Pour le perçage :
 
-**Étape 1, la supposition.** Supposons qu'après tout appel public sur un objet `WorkOrder(list)`, le total vérifie $T \leq B$.
+  $$C_2 = 8 \times 0{,}50 = 4 \text{ €}$$
 
-**Étape 2, l'appel hérité.** `append` est une méthode publique de `list` ; la classe fille l'hérite sans la redéfinir. Elle n'appelle donc pas le contrôle du budget.
+- [1] Résultat :
 
-:::: calcul Total après l'appel hérité
-- [3] Total avant l'appel : on additionne les trois durées notées.
-
-  $$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360$$
-
-- [4] `append(180)` ajoute $d_4$ sans test, donc le nouveau total est $T' = T + d_4$.
-- [3] Application numérique : $T' = 360 + 180 = 540$ min.
-- [4] On compare au budget : $540 > 480$, donc $T' > B$.
-- [1] Résultat : $T' = 540$ min, et $540 > 480$.
+  $$C = C_1 + C_2 + C_3 = 25 + 4 + 12 = 41 \text{ €}$$
 
 ::::
 
-**Étape 3, la contradiction.** L'appel public `append` laisse $T' > B$ : cela contredit la supposition de l'étape 1. La classe ne garantit donc pas l'invariant.
+3. **La peinture.** Rien à modifier dans la boucle : on écrit une classe fille de plus. Avec une suite de `isinstance`, il faudrait retrouver et corriger chaque fonction qui les énumère.
 
-**Conclusion.** Un bon qui hérite de `list` accepte 540 min pour 480 min de budget ; la composition refuse les 180 min et garde un total de 360 min.
+```python run
+class Operation:
+    def cost(self):
+        raise NotImplementedError("each operation defines its cost")
 
-:::
+
+class Turning(Operation):
+    HOURLY_RATE = 60
+
+    def __init__(self, minutes):
+        self.minutes = minutes
+
+    def cost(self):
+        return self.HOURLY_RATE * self.minutes / 60
+
+
+class Drilling(Operation):
+    PRICE_PER_HOLE = 0.5
+
+    def __init__(self, holes):
+        self.holes = holes
+
+    def cost(self):
+        return self.PRICE_PER_HOLE * self.holes
+
+
+class Inspection(Operation):
+    def cost(self):
+        return 12
+
+
+class Painting(Operation):
+    def __init__(self, faces):
+        self.faces = faces
+
+    def cost(self):
+        return 3 * self.faces
+
+
+def quote(operations):
+    return sum(operation.cost() for operation in operations)
+
+
+part = [Turning(25), Drilling(8), Inspection()]
+print(f"Devis : {quote(part):.0f} €")
+print(f"Avec 2 faces peintes : {quote(part + [Painting(2)]):.0f} €")
+```
+
+## Exercice 4 — Fermer toutes les portes d'une liste
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un collègue garde `class WorkOrder(list)`. Pour corriger le défaut, il redéfinit `append`, qui vérifie maintenant le budget de 480 min. Le bon contient 90, 150 et 120 min.
+
+1. Quel est le total de départ ?
+2. On essaie quatre autres actions, chacune sur un bon neuf : `extend([180])`, `insert(0, 180)`, `order[0] = 300` et `order *= 2`. Calculez le total après chacune.
+3. Lesquelles dépassent le budget ? Que conseillez-vous ?
+
+**Solution**
+
+1. **Départ.** Le total vaut $90 + 150 + 120 = 360$ min.
+2. **Les quatre actions.** Aucune ne passe par `append` : aucune ne regarde le budget.
+
+| Action | Calcul | Total |
+|---|---|---|
+| `extend([180])` | $360 + 180$ | 540 min |
+| `insert(0, 180)` | $180 + 360$ | 540 min |
+| `order[0] = 300` | $300 + 150 + 120$ | 570 min |
+| `order *= 2` | $2 \times 360$ | 720 min |
+
+3. **Conseil.** Les quatre dépassent 480 min. Redéfinir chaque méthode demande de les connaître toutes, y compris celles d'une future version de Python. La composition n'ouvre qu'une entrée : c'est elle qu'il faut choisir.
 
 ```python run
 BUDGET_MINUTES = 480
-FIRST_REQUESTS = (90, 150, 120)
-LATE_REQUEST = 180
+START = (90, 150, 120)
 
 
-class WorkOrderAsList(list):
-    pass
+class WorkOrder(list):
+    """Still wrong: only append is guarded."""
 
-
-class WorkOrder:
-    def __init__(self, budget_minutes):
-        self.budget_minutes = budget_minutes
-        self._interventions = []
-
-    def total(self):
-        return sum(self._interventions)
-
-    def add_intervention(self, minutes):
-        if self.total() + minutes > self.budget_minutes:
+    def append(self, minutes):
+        if sum(self) + minutes > BUDGET_MINUTES:
             raise ValueError("budget dépassé")
-        self._interventions.append(minutes)
+        super().append(minutes)
 
 
-as_list = WorkOrderAsList(FIRST_REQUESTS)
-as_list.append(LATE_REQUEST)
-print(f"Héritage : {sum(as_list)} min pour {BUDGET_MINUTES} min de budget")
-composed = WorkOrder(BUDGET_MINUTES)
-for minutes in FIRST_REQUESTS:
-    composed.add_intervention(minutes)
+def use_extend(order):
+    order.extend([180])
+
+
+def use_insert(order):
+    order.insert(0, 180)
+
+
+def use_index(order):
+    order[0] = 300
+
+
+def use_repeat(order):
+    order *= 2
+
+
 try:
-    composed.add_intervention(LATE_REQUEST)
+    WorkOrder(START).append(180)
 except ValueError as error:
-    print(f"Composition : {LATE_REQUEST} min refusées ({error})")
-print(f"Composition : total {composed.total()} min")
+    print("append(180) :", error)
+for action in (use_extend, use_insert, use_index, use_repeat):
+    order = WorkOrder(START)
+    action(order)
+    print(action.__name__, ":", sum(order), "min")
 ```
 
-## Exercice 3 — Tester le service avec un faux dépôt (exercice pivot : protocole et injection)
+## Exercice 5 — Prévoir l'ordre de recherche
 
-Le service `RecordIntervention` reçoit un `WorkOrderRepository` par son constructeur. On veut le tester sans base de données.
+**Difficulté : 4/5**
 
-1. Écrivez un faux dépôt `FakeWorkOrderRepository` qui satisfait le protocole et compte les enregistrements.
-2. Écrivez trois tests : total de 360 min après trois ajouts ; refus de 180 min sans enregistrement ; trois enregistrements en tout.
-3. Démontrez que le service fonctionne avec **n'importe quel** objet qui satisfait le protocole.
+**Énoncé.** Un atelier décrit ses machines par quatre classes. `Connected` et `Heated` héritent de `Machine`. `Oven` hérite de `Heated`, puis de `Connected`. `Machine`, `Connected` et `Heated` ont une méthode `check()`, et `Oven` n'en a pas.
+
+1. Calculez à la main l'ordre de recherche de `Oven`, avec la règle de fusion.
+2. Quelle méthode `check()` s'exécute pour un four ?
+3. Un collègue écrit `class Wrong(Machine, Heated)`. Montrez que Python doit refuser cette classe.
 
 **Solution**
 
-Le faux dépôt garde les bons dans un dictionnaire et augmente un compteur à chaque `save`. Après 90, 150 et 120 min, le total vaut 360 min et le compteur 3.
+1. **Ordre de `Oven`.** On note $M$, $C$, $H$ et $O$ les quatre classes, par leur initiale.
 
-La demande de 180 min est refusée par le bon avant `save` : le compteur reste à 3. Les trois tests passent, sans base de données.
-
-::: demonstration
-
-**Données.** Le service n'appelle que `get` et `save` sur son dépôt ; $B = 480$ min ; demandes de 90, 150, 120 puis 180 min.
-
-**On cherche.** Le total, le nombre $s$ d'enregistrements, et une preuve que le service accepte tout dépôt qui satisfait le protocole.
-
-**Raisonnement.** Démonstration directe : on part du code du service et de la définition du protocole, puis on en déduit le comportement.
-
-**Étape 1, ce que le service utilise.** Le corps d'`execute` appelle `get`, puis la méthode du bon, puis `save`. Il n'appelle aucune autre méthode du dépôt.
-
-**Étape 2, la conséquence.** Tout objet qui possède `get` et `save` satisfait le protocole. Donc le service s'exécute avec lui : le faux dépôt convient, l'adaptateur SQL aussi.
-
-**Étape 3, le calcul.** On suit les quatre demandes et le compteur $s$.
-
-:::: calcul Totaux et enregistrements
-- [3] Première demande : $T = 0 + 90 = 90$ et $90 \leq 480$, acceptée, puis `save` : $s = 1$.
-- [3] Deuxième demande : $T = 90 + 150 = 240$ et $240 \leq 480$, acceptée : $s = 2$.
-- [3] Troisième demande : $T = 240 + 120 = 360$ et $360 \leq 480$, acceptée : $s = 3$.
-- [4] Quatrième demande : $360 + 180 = 540$ et $540 > 480$ ; le bon lève l'erreur avant `save`, donc $T = 360$ et $s = 3$.
-- [4] Reste du budget : $B - T = 480 - 360 = 120$ min.
+:::: calcul Fusion pour la classe Oven
+- [3] Les listes des mères sont $L(H) = (H, M)$ et $L(C) = (C, M)$. L'ordre écrit dans la déclaration est $(H, C)$.
+- [4] $H$ est premier et n'apparaît plus loin dans aucune liste : on le prend. Il reste $(M)$, $(C, M)$ et $(C)$.
+- [4] $M$ apparaît plus loin dans $(C, M)$ : on le refuse. $C$ convient : on le prend.
+- [4] Il ne reste que $M$ : on le prend.
 - [1] Résultat :
 
-  $$T = 360 \text{ min}, \quad s = 3$$
+  $$L(O) = (O, H, C, M)$$
 
 ::::
 
-**Conclusion.** Le service fonctionne avec tout objet qui satisfait le protocole ; avec le faux dépôt, le total vaut 360 min après 3 enregistrements, et les 3 tests réussissent.
+2. **Méthode exécutée.** `Oven` n'a pas de `check`. La classe suivante est `Heated` : c'est la sienne qui s'exécute.
+3. **Classe refusée.** On fusionne $L(M) = (M)$, $L(H) = (H, M)$ et $(M, H)$.
+   - **Prendre $M$ ?** Non : il apparaît plus loin dans $(H, M)$.
+   - **Prendre $H$ ?** Non : il apparaît plus loin dans $(M, H)$.
+   - **Bilan.** Aucun premier élément ne convient : la fusion est impossible. Python lève `TypeError` à la définition de la classe.
+
+```python run
+class Machine:
+    def check(self):
+        return "contrôle général"
+
+
+class Connected(Machine):
+    def check(self):
+        return "contrôle du réseau"
+
+
+class Heated(Machine):
+    def check(self):
+        return "contrôle de température"
+
+
+class Oven(Heated, Connected):
+    pass
+
+
+print("Ordre :", [cls.__name__ for cls in Oven.__mro__])
+print("Four :", Oven().check())
+try:
+    Wrong = type("Wrong", (Machine, Heated), {})
+except TypeError:
+    print("Wrong(Machine, Heated) : refusée par Python")
+```
+
+## Exercice 6 — Un carré peut-il remplacer un rectangle ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** La classe `Sheet` décrit une tôle rectangulaire de largeur $w$ et de hauteur $h$, en décimètres. Son contrat dit : « `set_width(x)` change la largeur, et elle seule ». Un collègue écrit `class SquareSheet(Sheet)`. Pour rester carrée, elle change aussi la hauteur.
+
+1. Une tôle mesure 3 dm sur 3 dm. On appelle `set_width(5)`. Quelle aire le contrat annonce-t-il ?
+2. Quelle aire obtient-on avec `SquareSheet` ?
+3. Le principe de substitution est-il respecté ? Proposez une autre conception.
+
+**Solution**
+
+1. **Aire annoncée.** La hauteur ne change pas.
+
+:::: calcul Aire prévue et aire obtenue
+- [3] Après `set_width(x)`, le contrat annonce une largeur $x$ et une hauteur $h$ :
+
+  $$A = x\,h$$
+
+- [4] La tôle carrée met les deux côtés à $x$. Elle donne donc une autre aire :
+
+  $$A' = x^2$$
+
+- [4] Les deux aires sont égales seulement si $x = h$, c'est-à-dire quand on ne change rien.
+- [2] Pour $x = 5$ et $h = 3$ :
+
+  $$A = 5 \times 3 = 15 \text{ dm}^2$$
+
+- [1] Avec la tôle carrée :
+
+  $$A' = 5^2 = 25 \text{ dm}^2$$
+
+::::
+
+2. **Aire obtenue.** 25 dm² au lieu de 15 dm² : 10 dm² de trop dans la commande de matière.
+3. **Substitution.** Elle n'est pas respectée. Un programme écrit pour `Sheet` donne un résultat faux avec `SquareSheet`. En géométrie, un carré est un rectangle. Une tôle carrée **modifiable** ne se comporte pourtant pas comme une tôle rectangulaire modifiable. Avec des objets figés, sans `set_width`, le problème disparaît.
+
+![À gauche, la tôle Sheet passe de 3 sur 3 à 5 sur 3 dm, aire 15 dm² ; à droite, SquareSheet passe à 5 sur 5 dm, aire 25 dm² au lieu de 15](img/phe-substitution.svg)
+
+**Sur le schéma.**
+
+- **En gris.** La tôle avant l'appel, 3 dm sur 3 dm dans les deux cas.
+- **En vert et en rouge.** La tôle après `set_width(5)`.
+- **Interprétation.** La fille fait plus que le contrat de sa mère : elle ne peut pas la remplacer.
+
+```python run
+from dataclasses import dataclass
+
+
+class Sheet:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def set_width(self, value):
+        self.width = value
+
+    def area(self):
+        return self.width * self.height
+
+
+class SquareSheet(Sheet):
+    def set_width(self, value):
+        self.width = value
+        self.height = value
+
+
+@dataclass(frozen=True)
+class FrozenSheet:
+    width: int
+    height: int
+
+    def with_width(self, value):
+        return FrozenSheet(value, self.height)
+
+    def area(self):
+        return self.width * self.height
+
+
+for sheet in (Sheet(3, 3), SquareSheet(3, 3)):
+    expected = 5 * sheet.height
+    sheet.set_width(5)
+    print(type(sheet).__name__, ": prévu", expected,
+          "dm², obtenu", sheet.area(), "dm²")
+print("Objet figé :", FrozenSheet(3, 3).with_width(5).area(), "dm²")
+```
+
+## Exercice 7 — Tester sans base de données (exercice pivot : protocole et injection)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le service `RecordIntervention` reçoit un dépôt `WorkOrderRepository` par son constructeur. On veut le tester sans base de données.
+
+**Rappel.** Un bon garde son [invariant](poo.md) : il refuse toute demande qui porterait son total $T$ au-dessus du budget $B$, et le refus ne change pas $T$.
+
+1. Écrivez un faux dépôt qui satisfait le protocole et compte les enregistrements.
+2. Le service traite $k$ demandes, dont $r$ sont refusées. Démontrez que le nombre d'enregistrements vaut $s = k - r$.
+3. Le budget est de 480 min. On demande 90, 150, 120, 180, puis 120 min. Calculez $T$ et $s$.
+4. Écrivez trois tests, puis dites pourquoi ils resteront valables avec une base SQL.
+
+**Solution**
+
+1. **Le faux dépôt.** Il garde les bons dans un dictionnaire et augmente un compteur à chaque `save`.
+2. **La preuve.** On suit les instructions de la méthode `execute`.
+
+::: demonstration
+
+**Données.** La méthode `execute` appelle `get`, puis `add_intervention`, puis `save`, une fois chacune et dans cet ordre. Le bon lève une erreur quand il refuse.
+
+**On cherche.** Le nombre $s$ d'enregistrements après $k$ demandes, dont $r$ refusées.
+
+**Raisonnement.** Démonstration directe, par disjonction de cas : une demande est soit acceptée, soit refusée.
+
+:::: calcul Compter les enregistrements
+- [4] **Demande acceptée.** Aucune erreur n'est levée : `save` s'exécute, et le compteur augmente de 1.
+- [4] **Demande refusée.** L'erreur sort de la méthode avant `save` : le compteur ne change pas.
+- [3] Il y a $k - r$ demandes acceptées et $r$ refusées. On additionne :
+
+  $$s = (k - r) \times 1 + r \times 0$$
+
+- [1] Résultat :
+
+  $$s = k - r$$
+
+::::
+
+**Conclusion.** Le nombre d'enregistrements est le nombre de demandes acceptées (sans unité), quel que soit le dépôt.
 
 :::
+
+3. **Application.** Quatre demandes passent, une est refusée.
+
+| Demande | Calcul | Réponse | $T$ | $s$ |
+|---|---|---|---|---|
+| 90 min | $0 + 90 = 90$ | acceptée | 90 min | 1 |
+| 150 min | $90 + 150 = 240$ | acceptée | 240 min | 2 |
+| 120 min | $240 + 120 = 360$ | acceptée | 360 min | 3 |
+| 180 min | $360 + 180 = 540 > 480$ | refusée | 360 min | 3 |
+| 120 min | $360 + 120 = 480$ | acceptée | 480 min | 4 |
+
+On retrouve $s = k - r = 5 - 1 = 4$. Le total atteint exactement le budget, ce que l'invariant autorise.
+
+4. **Les tests.** Le service n'appelle que `get` et `save`. Un dépôt SQL qui respecte ces deux méthodes donne donc les mêmes totaux. Il faudra seulement un test de plus, pour vérifier le dépôt SQL lui-même.
 
 ```python run
 from typing import Protocol
 
 BUDGET_MINUTES = 480
-FIRST_REQUESTS = (90, 150, 120)
-OVER_BUDGET_REQUEST = 180
-EXPECTED_TOTAL = 360
+REQUESTS = (90, 150, 120, 180, 120)
 ORDER_ID = "WO-2026-014"
 
 
@@ -751,85 +1197,119 @@ class RecordIntervention:
         self._repository.save(order)
 
 
-def make_service():
-    """Arrange: a fake repository holding a work order at 360 min."""
-    repository = FakeWorkOrderRepository(WorkOrder(ORDER_ID, BUDGET_MINUTES))
+def run(requests):
+    """Process the requests; return total, saves and refusals."""
+    order = WorkOrder(ORDER_ID, BUDGET_MINUTES)
+    repository = FakeWorkOrderRepository(order)
     service = RecordIntervention(repository)
-    for minutes in FIRST_REQUESTS:
-        service.execute(ORDER_ID, minutes)
-    return service, repository
+    refused = 0
+    for minutes in requests:
+        try:
+            service.execute(ORDER_ID, minutes)
+        except ValueError:
+            refused += 1
+    total = repository.get(ORDER_ID).total_minutes
+    return total, repository.save_count, refused
 
 
 def test_total_after_three_interventions():
-    _, repository = make_service()
-    assert repository.get(ORDER_ID).total_minutes == EXPECTED_TOTAL
+    assert run(REQUESTS[:3]) == (360, 3, 0)
 
 
-def test_over_budget_is_not_saved():
-    service, repository = make_service()
-    try:
-        service.execute(ORDER_ID, OVER_BUDGET_REQUEST)
-    except ValueError:
-        assert repository.save_count == len(FIRST_REQUESTS)
-    else:
-        raise AssertionError("540 min auraient dû être refusées")
+def test_refused_request_is_not_saved():
+    assert run(REQUESTS[:4]) == (360, 3, 1)
 
 
-def test_three_saves():
-    _, repository = make_service()
-    assert repository.save_count == len(FIRST_REQUESTS)
+def test_saves_are_accepted_requests():
+    total, saves, refused = run(REQUESTS)
+    assert saves == len(REQUESTS) - refused
 
 
 TESTS = (test_total_after_three_interventions,
-         test_over_budget_is_not_saved, test_three_saves)
+         test_refused_request_is_not_saved,
+         test_saves_are_accepted_requests)
 for test in TESTS:
     test()
-print(f"{len(TESTS)} tests réussis")
-_, repository = make_service()
-total = repository.get(ORDER_ID).total_minutes
-print(f"Total {total} min, {repository.save_count} enregistrements, "
-      f"reste {BUDGET_MINUTES - total} min")
+print(len(TESTS), "tests réussis")
+total, saves, refused = run(REQUESTS)
+print("Total", total, "min ;", saves, "enregistrements ;",
+      refused, "refus")
 ```
+
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min et $k = 5$ demandes.
+- **Méthode.** Le service charge, modifie, enregistre ; un refus s'arrête avant l'enregistrement, donc $s = k - r$.
+- **Résultat.** Le total vaut $T = 480$ min après $s = 4$ enregistrements.
+- **Interprétation.** L'injection permet de compter ce que le service fait, sans base et en une fraction de seconde.
 
 # Ce qu'il faut retenir
 
-- Une classe fille hérite de toutes les méthodes de sa mère ; elle ajoute, redéfinit, ou étend par `super()`.
+## Cinq questions pour vérifier
 
-- Le polymorphisme laisse le même appel exécuter la méthode de la classe de l'objet ; il remplace les suites de `isinstance`.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- « Est un » s'écrit par héritage, « a un » par composition ; dans le doute, la composition garde mieux les invariants.
+1. Une classe fille ne définit pas la méthode `describe`. Laquelle s'exécute quand on l'appelle sur un objet de cette fille ?
+2. Complétez par « est un » ou « a un » : un atelier … parc de machines ; un tour … machine. Quelle relation choisissez-vous dans chaque cas ?
+3. Pourquoi la boucle `for i in day: i.spare_parts()` n'a-t-elle besoin d'aucun `if` ?
+4. Emma écrit un service qui crée lui-même sa connexion à la base. Que lui conseillez-vous ?
+5. `class D(B, C)`, où `B` et `C` héritent de `A`.
+   - **Question a.** Dans quel ordre Python cherche-t-il une méthode ?
+   - **Question b.** `A` et `C` définissent `check`, mais pas `B` ni `D`. Laquelle s'exécute ?
 
-  - $\boldsymbol{T + d \leq B}$ : $\boldsymbol{360 + 180 = 540 > 480}$ min, refusé par la composition, accepté par `list.append`
+**Solution**
 
-- Un protocole (`typing.Protocol`) décrit un rôle par ses méthodes ; un objet le satisfait sans en hériter.
+1. **Celle de la classe mère.** À revoir : [L'héritage](#heritage-une-classe-fille-reprend-sa-classe-mere).
+2. **Un atelier a un parc de machines : composition. Un tour est une machine : héritage.** À revoir : [Choisir entre hériter et contenir](#regle-3-choisir-entre-heriter-et-contenir).
+3. **Chaque objet connaît sa propre méthode.** Python la trouve dans sa classe au moment de l'appel. À revoir : [Le polymorphisme](#polymorphisme-un-meme-appel-plusieurs-comportements).
+4. **Recevoir la connexion en paramètre du constructeur.** Elle pourra tester avec un faux dépôt. À revoir : [Injecter la dépendance](#regle-4-decrire-un-role-et-injecter-la-dependance).
+5. **On applique la règle de fusion.** À revoir : [L'ordre de recherche](#regle-6-prevoir-l-ordre-de-recherche-d-une-methode).
+   - **Réponse a.** `D`, `B`, `C`, puis `A`.
+   - **Réponse b.** Celle de `C`, qui passe avant `A`.
 
-- L'injection de dépendance passe le dépôt au constructeur : le service se teste avec un faux dépôt.
+## L'essentiel
 
-- Les méthodes spéciales (`__add__`, `__lt__`, `__len__`, `__iter__`…) font lire un objet du domaine comme un objet natif.
+- Une classe fille reçoit tout de sa mère ; elle ajoute, redéfinit, ou étend par `super()`.
+- Le polymorphisme : un même appel exécute la méthode de la classe de l'objet. Il remplace les suites de `isinstance`.
+- « Est un » s'écrit par héritage, « a un » par composition. Dans le doute, la composition garde mieux les règles du métier.
+- Une fille doit pouvoir remplacer sa mère partout, sans surprise : c'est le principe de substitution.
+- Hériter de `list` laisse entrer une durée trop longue :
+  - $\boldsymbol{T' = T + d > B}$
+- Un protocole décrit un rôle par ses méthodes ; un objet le satisfait sans en hériter.
+- L'injection passe le dépôt au constructeur : le service se teste avec un faux dépôt.
+- Image mentale : la prise murale. Elle fixe la forme de la fiche, et accepte tout appareil qui la respecte.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil Python | Section |
 |---|---|---|
 | Réutiliser une classe en la spécialisant | `class Fille(Mere):` | Règle 1 |
-| Appeler la version de la mère | `super().methode(...)` | Règles 1 et 2 |
-| Regrouper les erreurs du métier | hiérarchie d'exceptions `DomainError` | Règle 1 |
-| Un appel, un comportement par classe | méthode redéfinie (polymorphisme) | Règle 2 |
-| Contenir des objets sans tout exposer | composition, attribut privé | Règle 3 |
+| Appeler la version de la mère | `super().methode(…)` | Règles 1 et 2, exercice 1 |
+| Regrouper les erreurs du métier | `class BudgetExceededError(DomainError):` | Règle 1 |
+| Un appel, un comportement par classe | méthode redéfinie | Règle 2, exercice 3 |
+| Contenir des objets sans tout exposer | attribut privé `_interventions` | Règle 3, exercice 4 |
+| Vérifier qu'une fille remplace sa mère | comparer au contrat de la mère | Règle 3, exercice 6 |
 | Décrire un rôle sans famille | `typing.Protocol` | Règle 4 |
-| Rendre un service testable | injection par le constructeur | Règle 4, exercice 3 |
+| Rendre un service testable | dépôt reçu par le constructeur | Règle 4, exercice 7 |
 | Additionner, comparer, compter, parcourir | `__add__`, `order=True`, `__len__`, `__iter__` | Règle 5 |
-| Savoir quelle méthode s'exécute | `Classe.__mro__`, linéarisation C3 | Approfondissement |
-| Prouver qu'un héritage casse l'invariant | démonstration par l'absurde | Exercice 2 |
+| Savoir quelle méthode s'exécute | `Classe.__mro__`, règle de fusion | Règle 6, exercice 5 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [*Inheritance & Composition*, cours *Software Construction*, MIT, 2014](https://web.mit.edu/6.005/www/fa14/classes/14-inheritance/) : preuve « Une méthode héritée contourne l'invariant », principe de substitution.
+- [François Schwarzentruber, *Multiple inheritance*, ENS de Lyon](https://perso.ens-lyon.fr/francois.schwarzentruber/teaching/l3-prog/book/Python/python_oop_multipleinheritance.html) : preuve « L'ordre de recherche dans un losange ».
+- [Michele Simionato, notice sur l'ordre de résolution des méthodes, documentation Python](https://docs.python.org/fr/3/howto/mro.html) : règle de fusion et cas impossibles.
+
+## Vidéos et liens
+
+- [Vidéo — Graven : l'héritage en Python](https://youtu.be/fW4818AS88I)
+- [Vidéo — Cours Python : héritage multiple et ordre de résolution](https://youtu.be/-RX6XLky5l8)
 - [Documentation Python, tutoriel : les classes et l'héritage](https://docs.python.org/fr/3/tutorial/classes.html)
 - [Documentation Python : la fonction `super()`](https://docs.python.org/fr/3/library/functions.html#super)
 - [Documentation Python : noms des méthodes spéciales](https://docs.python.org/fr/3/reference/datamodel.html#special-method-names)
 - [Documentation Python : `typing.Protocol`](https://docs.python.org/fr/3/library/typing.html#typing.Protocol)
-- [Documentation Python : `dataclasses`, classes de données](https://docs.python.org/fr/3/library/dataclasses.html)
-- [Documentation Python : l'ordre de résolution des méthodes (linéarisation C3)](https://docs.python.org/fr/3/howto/mro.html)
 - [PEP 544, *Protocols: Structural subtyping (static duck typing)*](https://peps.python.org/pep-0544/)
 - [PEP 484, *Type Hints*](https://peps.python.org/pep-0484/)
 - [Martin Fowler, *Inversion of Control Containers and the Dependency Injection pattern* (2004)](https://martinfowler.com/articles/injection.html)
