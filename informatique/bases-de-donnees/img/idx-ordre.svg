@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ordre des colonnes dans un index</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="42.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">index (machine, instant)</text>
+<rect x="25.0" y="60.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="82.0" font-size="16" fill="#1f2937" text-anchor="middle">11</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="82.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<rect x="25.0" y="98.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="120.0" font-size="16" fill="#1f2937" text-anchor="middle">11</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="120.0" font-size="16" fill="#1f2937" text-anchor="middle">3 mars</text>
+<rect x="25.0" y="136.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="158.0" font-size="16" fill="#1f2937" text-anchor="middle">12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="158.0" font-size="16" fill="#1f2937" text-anchor="middle">1er mars</text>
+<rect x="25.0" y="174.0" width="320.0" height="32.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="196.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="196.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">2 mars</text>
+<rect x="25.0" y="212.0" width="320.0" height="32.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="234.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="234.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">2 mars</text>
+<rect x="25.0" y="250.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="272.0" font-size="16" fill="#1f2937" text-anchor="middle">12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="272.0" font-size="16" fill="#1f2937" text-anchor="middle">3 mars</text>
+<rect x="25.0" y="288.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.0" y="310.0" font-size="16" fill="#1f2937" text-anchor="middle">13</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="310.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="42.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">index (instant, machine)</text>
+<rect x="390.0" y="60.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="82.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="82.0" font-size="16" fill="#1f2937" text-anchor="middle">11</text>
+<rect x="390.0" y="98.0" width="320.0" height="32.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="120.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="120.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">12</text>
+<rect x="390.0" y="136.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="158.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="158.0" font-size="16" fill="#1f2937" text-anchor="middle">13</text>
+<rect x="390.0" y="174.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="196.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="196.0" font-size="16" fill="#1f2937" text-anchor="middle">11</text>
+<rect x="390.0" y="212.0" width="320.0" height="32.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="234.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="234.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">12</text>
+<rect x="390.0" y="250.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="272.0" font-size="16" fill="#1f2937" text-anchor="middle">2 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="272.0" font-size="16" fill="#1f2937" text-anchor="middle">13</text>
+<rect x="390.0" y="288.0" width="320.0" height="32.0" rx="5" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="310.0" font-size="16" fill="#1f2937" text-anchor="middle">3 mars</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="310.0" font-size="16" fill="#1f2937" text-anchor="middle">11</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="360.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">lignes voisines</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="360.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">lignes dispersées</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="386.0" font-size="15.5" fill="#1f2937" text-anchor="middle">on cherche la machine 12, le 2 mars</text>
+</svg>
