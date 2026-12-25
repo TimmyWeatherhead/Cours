@@ -64,6 +64,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 15 | [Automatismes d'une machine](../fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md) | BAC+2 | Lire un Grafcet, écrire un cycle et prévoir les modes de marche et d'arrêt |
 | 16 | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) | BAC+4 | Fixer le niveau de fiabilité d'un circuit d'arrêt et le vérifier par le calcul |
 | 17 | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) | BAC+4 | Prouver qu'une machine produit bon, dans la durée, et fixer la taille des essais |
+| 18 | [Programmer un automate](../fil-3-acquisition-et-integration/programmer-automate-langages.md) | BAC+2 | Écrire un programme simple, garder un ordre en mémoire, compter des pièces et lire un capteur |
 
 # Par où commencer
 
@@ -86,6 +87,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | La ligne doit produire plus | [Calculer la capacité d'une ligne](../fil-3-acquisition-et-integration/calculer-capacite-ligne.md) |
 | Je dois placer des machines dans un atelier | [Implanter un atelier](../fil-3-acquisition-et-integration/implanter-un-atelier.md) |
 | Je dois décrire le cycle d'une machine | [Automatismes d'une machine](../fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md) |
+| Je dois lire ou contrôler le programme d'un automate | [Programmer un automate](../fil-3-acquisition-et-integration/programmer-automate-langages.md) |
 | Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
 | Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 

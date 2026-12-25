@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Effet du filtre sur un carton de 12 kg</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="70.0" y1="330.0" x2="680.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="70.0" y1="261.5" x2="680.0" y2="261.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="265.5" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="70.0" y1="193.0" x2="680.0" y2="193.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="197.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="70.0" y1="124.5" x2="680.0" y2="124.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="128.5" font-size="12" fill="#374151" text-anchor="end">9</text>
+<line x1="70.0" y1="56.0" x2="680.0" y2="56.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="60.0" font-size="12" fill="#374151" text-anchor="end">12</text>
+<line x1="70.0" y1="330.0" x2="70.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="171.7" y1="330.0" x2="171.7" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="171.7" y="350.0" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<line x1="273.3" y1="330.0" x2="273.3" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="273.3" y="350.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<line x1="375.0" y1="330.0" x2="375.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">150</text>
+<line x1="476.7" y1="330.0" x2="476.7" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="476.7" y="350.0" font-size="12" fill="#374151" text-anchor="middle">200</text>
+<line x1="578.3" y1="330.0" x2="578.3" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="578.3" y="350.0" font-size="12" fill="#374151" text-anchor="middle">250</text>
+<line x1="680.0" y1="330.0" x2="680.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="680.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">300</text>
+<line x1="70.0" y1="330.0" x2="702.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="70.0" y1="330.0" x2="70.0" y2="36.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="708.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="44.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">poids affiché (kg)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="378.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">temps (ms)</text>
+<line x1="476.7" y1="215.8" x2="476.7" y2="56.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="70.0,330.0 90.3,302.6 110.7,277.9 131.0,255.7 151.3,235.8 171.7,217.8 192.0,201.6 212.3,187.1 232.7,173.9 253.0,162.2 273.3,151.5 293.7,142.0 314.0,133.4 334.3,125.6 354.7,118.7 375.0,112.4 395.3,106.8 415.7,101.7 436.0,97.1 456.3,93.0 476.7,89.3 497.0,86.0 517.3,83.0 537.7,80.3 558.0,77.9 578.3,75.7 598.7,73.7 619.0,71.9 639.3,70.3 659.7,68.9 680.0,67.6" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="476.7" cy="89.3" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<polyline points="70.0,330.0 90.3,291.6 110.7,258.7 131.0,230.3 151.3,205.9 171.7,184.9 192.0,166.9 212.3,151.3 232.7,138.0 253.0,126.5 273.3,116.6 293.7,108.1 314.0,100.8 334.3,94.6 354.7,89.2 375.0,84.5 395.3,80.5 415.7,77.1 436.0,74.1 456.3,71.6 476.7,69.4 497.0,67.5 517.3,65.9 537.7,64.5 558.0,63.3 578.3,62.3 598.7,61.4 619.0,60.7 639.3,60.0 659.7,59.5 680.0,59.0" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="476.7" cy="69.4" r="6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<polyline points="70.0,330.0 110.7,291.6 151.3,258.7 192.0,230.3 232.7,205.9 273.3,184.9 314.0,166.9 354.7,151.3 395.3,138.0 436.0,126.5 476.7,116.6 517.3,108.1 558.0,100.8 598.7,94.6 639.3,89.2 680.0,84.5" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="476.7" cy="116.6" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="238.0" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">α = 0,14, tour de 10 ms : 11,4 kg</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="264.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">α = 0,1, tour de 10 ms : 10,5 kg</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="290.0" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">α = 0,14, tour de 20 ms : 9,3 kg</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="484.7" y="318.6" font-size="15" fill="#6b7280" text-anchor="start" font-weight="bold">le carton part</text>
+</svg>

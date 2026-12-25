@@ -287,6 +287,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 - cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
 - cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
+- cours : [Programmer un automate](conception-industrielle/fil-3-acquisition-et-integration/programmer-automate-langages.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Électricité

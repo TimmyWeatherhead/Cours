@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Du courant au poids : balance de 0 à 40 kg</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="70.0" y1="330.0" x2="690.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="70.0" y1="261.5" x2="690.0" y2="261.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="265.5" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="70.0" y1="193.0" x2="690.0" y2="193.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="197.0" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="70.0" y1="124.5" x2="690.0" y2="124.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="128.5" font-size="12" fill="#374151" text-anchor="end">30</text>
+<line x1="70.0" y1="56.0" x2="690.0" y2="56.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="61.0" y="60.0" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="70.0" y1="330.0" x2="70.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="182.7" y1="330.0" x2="182.7" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="182.7" y="350.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="295.5" y1="330.0" x2="295.5" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="295.5" y="350.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="408.2" y1="330.0" x2="408.2" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.2" y="350.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="520.9" y1="330.0" x2="520.9" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="520.9" y="350.0" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<line x1="633.6" y1="330.0" x2="633.6" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="633.6" y="350.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="70.0" y1="330.0" x2="712.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="70.0" y1="330.0" x2="70.0" y2="36.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="718.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="44.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">poids (kg)</text>
+
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="378.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">courant (mA)</text>
+<rect x="70.0" y="56.0" width="101.5" height="274.0" rx="0" fill="#fecaca" stroke="none" stroke-width="0"/>
+<line x1="182.7" y1="330.0" x2="633.6" y2="56.0" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="318.0" y1="330.0" x2="318.0" y2="247.8" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="70.0" y1="247.8" x2="318.0" y2="247.8" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="182.7" cy="330.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="633.6" cy="56.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="318.0" cy="247.8" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="332.0" y="263.8" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">8,8 mA : 12 kg</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="607.6" y="62.0" font-size="17" fill="#2563eb" text-anchor="end" font-weight="bold">20 mA : 40 kg</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.7" y="117.7" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">défaut</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.7" y="145.1" font-size="15" fill="#dc2626" text-anchor="middle">fil coupé</text>
+</svg>
