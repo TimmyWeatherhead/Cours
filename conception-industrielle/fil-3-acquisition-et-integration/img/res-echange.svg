@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 250" width="740" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un échange de 18,75 ms</title>
+<rect x="1" y="1" width="738" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="24.0" y="60.0" width="169.2" height="90.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="108.6" y="98.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">question</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="108.6" y="122.0" font-size="16" fill="#1f2937" text-anchor="middle">8 octets</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="108.6" y="176.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">4,6 ms</text>
+<rect x="193.2" y="60.0" width="74.0" height="90.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.2" y="98.0" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">silence</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.2" y="176.0" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">2,0 ms</text>
+<rect x="267.2" y="60.0" width="184.5" height="90.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="359.4" y="98.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">l&#x27;appareil</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="359.4" y="122.0" font-size="16" fill="#1f2937" text-anchor="middle">réfléchit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="359.4" y="176.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">5,0 ms</text>
+<rect x="451.7" y="60.0" width="190.3" height="90.0" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.8" y="98.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">réponse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.8" y="122.0" font-size="16" fill="#1f2937" text-anchor="middle">9 octets</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.8" y="176.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">5,2 ms</text>
+<rect x="642.0" y="60.0" width="74.0" height="90.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="679.0" y="98.0" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">silence</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="679.0" y="176.0" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">2,0 ms</text>
+<line x1="24.0" y1="204.0" x2="716.0" y2="204.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="232.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">total : 18,75 ms</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="24.0" y="38.0" font-size="16" fill="#6b7280" text-anchor="start">le temps passe</text>
+</svg>

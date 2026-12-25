@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Interroger ou publier</title>
+<rect x="1" y="1" width="738" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="370.0" y1="20.0" x2="370.0" y2="340.0" stroke="#d1d5db" stroke-width="2" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="36.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">Interroger</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="36.0" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">Publier</text>
+<rect x="110.0" y="60.0" width="140.0" height="54.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="93.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">maître</text>
+<rect x="20.0" y="230.0" width="104.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="72.0" y="261.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">variateur</text>
+<line x1="144.0" y1="118.0" x2="66.0" y2="224.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<line x1="80.0" y1="224.0" x2="158.0" y2="118.0" stroke="#6b7280" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<rect x="132.0" y="230.0" width="104.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="184.0" y="261.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">four</text>
+<line x1="174.0" y1="118.0" x2="178.0" y2="224.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<line x1="192.0" y1="224.0" x2="188.0" y2="118.0" stroke="#6b7280" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<rect x="244.0" y="230.0" width="104.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="296.0" y="261.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">balance</text>
+<line x1="204.0" y1="118.0" x2="290.0" y2="224.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<line x1="304.0" y1="224.0" x2="218.0" y2="118.0" stroke="#6b7280" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="316.0" font-size="16.5" fill="#1f2937" text-anchor="middle">question, puis réponse</text>
+<rect x="384.0" y="70.0" width="96.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.0" y="101.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">variateur</text>
+<line x1="482.0" y1="95.0" x2="502.0" y2="160.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<rect x="384.0" y="148.0" width="96.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.0" y="179.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">four</text>
+<line x1="482.0" y1="173.0" x2="502.0" y2="172.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<rect x="384.0" y="226.0" width="96.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.0" y="257.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">balance</text>
+<line x1="482.0" y1="251.0" x2="502.0" y2="184.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<rect x="504.0" y="134.0" width="84.0" height="76.0" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="178.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">courtier</text>
+<rect x="618.0" y="70.0" width="112.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="674.0" y="101.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">supervision</text>
+<line x1="590.0" y1="160.0" x2="616.0" y2="95.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<rect x="618.0" y="148.0" width="112.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="674.0" y="179.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">maintenance</text>
+<line x1="590.0" y1="172.0" x2="616.0" y2="173.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<rect x="618.0" y="226.0" width="112.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="674.0" y="257.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">historique</text>
+<line x1="590.0" y1="184.0" x2="616.0" y2="251.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="316.0" font-size="16.5" fill="#1f2937" text-anchor="middle">une annonce, trois lecteurs</text>
+</svg>

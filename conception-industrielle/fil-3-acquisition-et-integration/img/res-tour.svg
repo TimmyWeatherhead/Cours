@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" width="740" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un tour de huit questions</title>
+<rect x="1" y="1" width="738" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="370.0" y1="160.0" x2="370.0" y2="90.0" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="324.0" y="36.0" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="67.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 1</text>
+<line x1="446.5" y1="181.2" x2="496.4" y2="123.5" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="493.7" y="82.9" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="539.7" y="113.9" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 2</text>
+<line x1="462.0" y1="220.0" x2="558.0" y2="220.0" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="564.0" y="196.0" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="227.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 3</text>
+<line x1="446.5" y1="258.8" x2="496.4" y2="316.5" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="493.7" y="309.1" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="539.7" y="340.1" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 4</text>
+<line x1="370.0" y1="280.0" x2="370.0" y2="350.0" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="324.0" y="356.0" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="387.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 5</text>
+<line x1="293.5" y1="258.8" x2="243.6" y2="316.5" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="154.3" y="309.1" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.3" y="340.1" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 6</text>
+<line x1="278.0" y1="220.0" x2="182.0" y2="220.0" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="84.0" y="196.0" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="227.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 7</text>
+<line x1="293.5" y1="181.2" x2="243.6" y2="123.5" stroke="#6b7280" stroke-width="2" marker-end="url(#m6b7280)"/>
+<rect x="154.3" y="82.9" width="92.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.3" y="113.9" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">n° 8</text>
+<rect x="286.0" y="176.0" width="168.0" height="88.0" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="208.0" font-size="20" fill="#ea580c" text-anchor="middle" font-weight="bold">maître</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="232.0" font-size="15.5" fill="#1f2937" text-anchor="middle">18,75 ms chacun</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="254.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">tour : 150 ms</text>
+</svg>
