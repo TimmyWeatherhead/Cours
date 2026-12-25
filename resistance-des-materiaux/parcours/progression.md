@@ -39,7 +39,7 @@ Première année de BUT GMP : la ressource R2.02 « Dimensionnement des structur
 
 # BAC+2
 
-Deuxième année de BUT : R3.02 et R4.02 « Dimensionnement des Structures » ajoutent la flèche, le cisaillement en flexion, les sollicitations composées et les treillis.
+Deuxième année de BUT : la ressource R3.02 « Dimensionnement des Structures » ajoute la flèche, le cisaillement en flexion, les sollicitations composées et les treillis.
 
 | Cours | Fil | Programme | Repère |
 |---|---|---|---|
@@ -47,17 +47,17 @@ Deuxième année de BUT : R3.02 et R4.02 « Dimensionnement des Structures » aj
 | [Cisaillement en flexion : la formule de Jourawski](../fil-2-flexion/cisaillement-flexion.md) | 2 · Flexion | BUT GMP | ressource R3.02 |
 | [Flexion composée et flexion déviée](../fil-3-composees/flexion-traction-deviee.md) | 3 · Composées | BUT GMP | ressource R3.02 |
 | [Flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) | 3 · Composées | BUT GMP | ressource R3.02 |
-| [Treillis plans : calculer les efforts dans les barres](../fil-4-stabilite-energie/treillis-plans.md) | 4 · Stabilité, énergie | BUT GMP | ressource R4.02 |
+| [Treillis plans : calculer les efforts dans les barres](../fil-4-stabilite-energie/treillis-plans.md) | 4 · Stabilité, énergie | BUT GMP | ressource R2.02 |
 
 # BAC+3
 
-Troisième année de BUT (R5.02, R6.01) ou licence Mécanique : état de contrainte, critères, flambement, hyperstatisme, concentrations de contraintes.
+Fin du BUT (R3.02 en approfondissement, R5.02, R6.01) ou licence Mécanique : état de contrainte, critères, flambement, hyperstatisme, concentrations de contraintes.
 
 | Cours | Fil | Programme | Repère |
 |---|---|---|---|
 | [État de contrainte plan et cercle de Mohr](../fil-3-composees/etat-contrainte-cercle-mohr.md) | 3 · Composées | Licence Mécanique | bloc BC06 |
 | [Critères de limite élastique : Tresca et von Mises](../fil-3-composees/criteres-tresca-von-mises.md) | 3 · Composées | Licence Mécanique | bloc BC06 |
-| [Flambement des poutres comprimées](../fil-4-stabilite-energie/flambement.md) | 4 · Stabilité, énergie | BUT GMP | ressource R5.02 |
+| [Flambement des poutres comprimées](../fil-4-stabilite-energie/flambement.md) | 4 · Stabilité, énergie | BUT GMP | ressource R3.02 |
 | [Poutres hyperstatiques](../fil-4-stabilite-energie/poutres-hyperstatiques.md) | 4 · Stabilité, énergie | BUT GMP | ressource R5.02 |
 | [Concentrations de contraintes](../fil-5-fatigue/concentrations-contraintes.md) | 5 · Fatigue | BUT GMP | ressource R6.01 |
 

@@ -19,8 +19,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.0" y="144.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">Q (fictive)</text>
 <circle cx="270.9" cy="185.7" r="5" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.9" y="207.7" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">B déplacé</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="150.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">v_B ≈ 1,90 mm vers le bas</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="172.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">u_B ≈ −1,21 mm (vers −x)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="150.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">v<tspan font-size="12" baseline-shift="sub">B</tspan> ≈ 1,90 mm vers le bas</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="172.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">u<tspan font-size="12" baseline-shift="sub">B</tspan> ≈ −1,21 mm (vers −x)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="200.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">M(θ) = F R cos θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="222.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">rond plein, de 20 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="428.0" font-size="12" fill="#6b7280" text-anchor="middle">à l&#x27;échelle ; déformée exacte, déplacements × 20</text>

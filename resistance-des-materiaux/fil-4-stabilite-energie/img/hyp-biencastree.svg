@@ -15,7 +15,7 @@
 <line x1="106.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="374.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (m)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Mfz (kN·m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">M<tspan font-size="12" baseline-shift="sub">fz</tspan> (kN·m)</text>
 <line x1="110.0" y1="367.0" x2="110.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
 <line x1="262.5" y1="367.0" x2="262.5" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
@@ -54,5 +54,5 @@
 <circle cx="591.1" cy="253.3" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="597.1" y="243.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">3,155 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : moment de la passerelle encastrée à ses deux bouts</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">Mfz = −4 + 6 x − 1,5 x² ; IPE 180, L = 4 m, q = 3 kN/m ; flèche 0,723 mm au lieu de 3,62 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">M<tspan font-size="12" baseline-shift="sub">fz</tspan> = −4 + 6 x − 1,5 x² ; IPE 180, L = 4 m, q = 3 kN/m ; flèche 0,723 mm au lieu de 3,62 mm</text>
 </svg>

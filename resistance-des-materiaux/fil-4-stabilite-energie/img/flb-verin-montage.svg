@@ -31,5 +31,5 @@
 <line x1="320.0" y1="360.0" x2="560.0" y2="360.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="376.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">L = 600 mm (tige réelle, quart d&#x27;onde)</text>
 <line x1="80.0" y1="394.0" x2="560.0" y2="394.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="412.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">L_f = 2 L = 1 200 mm (avec l&#x27;image en tirets)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="412.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">L<tspan font-size="12" baseline-shift="sub">f</tspan> = 2 L = 1 200 mm (avec l&#x27;image en tirets)</text>
 </svg>

@@ -14,7 +14,7 @@
 <line x1="106.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="374.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">λ</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Δθ_cr (°C)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Δθ<tspan font-size="12" baseline-shift="sub">cr</tspan> (°C)</text>
 <line x1="181.8" y1="367.0" x2="181.8" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="181.8" y="388.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
 <line x1="361.2" y1="367.0" x2="361.2" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
@@ -41,11 +41,11 @@
 <line x1="110.0" y1="139.7" x2="181.8" y2="139.7" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="181.8" y1="139.7" x2="181.8" y2="370.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="181.8" cy="139.7" r="6" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.8" y="133.7" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">λ = 100 (encastrée, L_f = 0,5 m) : 82,2 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="193.8" y="133.7" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">λ = 100 (encastrée, L<tspan font-size="12" baseline-shift="sub">f</tspan> = 0,5 m) : 82,2 °C</text>
 <line x1="110.0" y1="312.4" x2="540.6" y2="312.4" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
 <line x1="540.6" y1="312.4" x2="540.6" y2="370.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="540.6" cy="312.4" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.6" y="340.4" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">λ = 200 (articulée) : 20,6 °C</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : échauffement qui fait flamber la barre bloquée</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">Δθ_cr = π² / (α λ²), α = 12 × 10⁻⁶ par °C ; courbe tracée pour λ ≥ 93,9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">Δθ<tspan font-size="12" baseline-shift="sub">cr</tspan> = π² / (α λ²), α = 12 × 10⁻⁶ par °C ; courbe tracée pour λ ≥ 93,9</text>
 </svg>

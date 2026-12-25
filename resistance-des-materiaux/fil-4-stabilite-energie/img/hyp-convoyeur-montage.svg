@@ -62,15 +62,15 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="220.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">tube 42,4 × 3,2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="240.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">Δθ = 30 °C : +1,08 mm</text>
 <line x1="110.0" y1="110.0" x2="110.0" y2="410.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="260.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">h = 3 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="260.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">H = 3 m</text>
 <line x1="450.0" y1="170.0" x2="450.0" y2="129.0" stroke="#2563eb" stroke-width="3"/>
 <polygon points="450.0,120.0 445.0,129.0 455.0,129.0" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="160.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">R_C ≈ 3,13 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="160.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">C</tspan> ≈ 3,13 kN</text>
 <line x1="162.0" y1="122.0" x2="162.0" y2="153.0" stroke="#dc2626" stroke-width="2.5"/>
 <polygon points="162.0,162.0 157.0,153.0 167.0,153.0" fill="#dc2626"/>
 <line x1="762.0" y1="122.0" x2="762.0" y2="153.0" stroke="#dc2626" stroke-width="2.5"/>
 <polygon points="762.0,162.0 757.0,153.0 767.0,153.0" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">R_A ≈ −0,06 kN</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="738.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">R_B ≈ −0,06 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">A</tspan> ≈ −0,06 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="738.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">B</tspan> ≈ −0,06 kN</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="432.0" font-size="12" fill="#6b7280" text-anchor="middle">les bouts de la poutre se soulèvent : il faudrait les retenir vers le bas</text>
 </svg>

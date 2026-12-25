@@ -13,13 +13,13 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="314.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">i ≈ 16,54 mm ; λ ≈ 90,7</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="90.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">rond plein : flambement</text>
 <rect x="540.0" y="104.0" width="264.9" height="26.0" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="122.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">P_cr = 17,7 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="122.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">P<tspan font-size="12" baseline-shift="sub">cr</tspan> = 17,7 kN</text>
 <line x1="810.0" y1="96.0" x2="810.0" y2="140.0" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="158.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">s P = 18 kN : refusé</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">tube : pièce courte, compression</text>
 <rect x="540.0" y="236.0" width="41.5" height="26.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="589.5" y="254.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">σ = 12,2 MPa</text>
 <line x1="806.3" y1="228.0" x2="806.3" y2="272.0" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.3" y="290.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">R_pe = 78,3 MPa : vérifié</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="middle">sections à l&#x27;échelle (3 px par mm) ; L = 1,5 m articulée, P = 6 kN, s = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.3" y="290.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">pe</tspan> = 78,3 MPa : vérifié</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="middle">sections à l&#x27;échelle ; L = 1,5 m articulée, P = 6 kN, s = 3</text>
 </svg>
