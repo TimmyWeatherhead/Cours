@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un seul salaire tire la moyenne</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="60.0" y1="310.0" x2="770.0" y2="310.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="75.0" y="266.8" width="38.0" height="43.2" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="127.0" y="266.8" width="38.0" height="43.2" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="179.0" y="263.9" width="38.0" height="46.1" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="231.0" y="263.9" width="38.0" height="46.1" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="283.0" y="261.0" width="38.0" height="49.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="335.0" y="258.2" width="38.0" height="51.8" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="387.0" y="255.3" width="38.0" height="54.7" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="439.0" y="252.4" width="38.0" height="57.6" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="491.0" y="240.9" width="38.0" height="69.1" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="543.0" y="50.8" width="38.0" height="259.2" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<line x1="60.0" y1="238.0" x2="625.0" y2="238.0" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="8 5"/>
+<line x1="60.0" y1="259.6" x2="625.0" y2="259.6" stroke="#059669" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="240.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">moyenne : 2 500 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="269.6" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">médiane : 1 750 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="536.0" y="70.0" font-size="18" fill="#dc2626" text-anchor="end" font-weight="bold">9 000 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="300.0" y="336.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">dix salariés, du plus petit au plus grand salaire</text>
+</svg>

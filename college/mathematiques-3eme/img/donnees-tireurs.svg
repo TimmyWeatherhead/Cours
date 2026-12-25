@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Devant partout, derrière au total</title>
+<rect x="1" y="1" width="818" height="308" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="60.0" y1="250.0" x2="770.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="95.0" y="65.5" width="72.0" height="184.5" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="131.0" y="57.5" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">90 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="131.0" y="242.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Léa</text>
+<rect x="180.0" y="86.0" width="72.0" height="164.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="216.0" y="78.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">80 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="216.0" y="242.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Noé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="173.0" y="282.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">de près</text>
+<rect x="330.0" y="182.4" width="72.0" height="67.6" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="366.0" y="174.4" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">33 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="366.0" y="242.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Léa</text>
+<rect x="415.0" y="188.5" width="72.0" height="61.5" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="451.0" y="180.5" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">30 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="451.0" y="242.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Noé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.0" y="282.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">de loin</text>
+<rect x="565.0" y="170.1" width="72.0" height="79.9" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="601.0" y="162.1" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">39 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="601.0" y="242.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Léa</text>
+<rect x="650.0" y="96.2" width="72.0" height="153.8" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="686.0" y="88.2" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">75 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="686.0" y="242.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Noé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="643.0" y="282.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">total</text>
+</svg>

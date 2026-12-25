@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les mêmes nombres, deux dessins</title>
+<rect x="1" y="1" width="818" height="308" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="90.0" y1="250.0" x2="360.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="90.0" y1="250.0" x2="90.0" y2="34.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="85.0" y1="250.0" x2="90.0" y2="250.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="255.0" font-size="14" fill="#1f2937" text-anchor="end">49</text>
+<line x1="85.0" y1="191.7" x2="90.0" y2="191.7" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="196.7" font-size="14" fill="#1f2937" text-anchor="end">50</text>
+<line x1="85.0" y1="133.3" x2="90.0" y2="133.3" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="138.3" font-size="14" fill="#1f2937" text-anchor="end">51</text>
+<line x1="85.0" y1="75.0" x2="90.0" y2="75.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="end">52</text>
+<rect x="135.0" y="191.7" width="75.0" height="58.3" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="172.0" y="183.7" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">50 h</text>
+<rect x="250.0" y="75.0" width="75.0" height="175.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="287.0" y="67.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">52 h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="225.0" y="286.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">axe qui part de 49</text>
+<line x1="480.0" y1="250.0" x2="750.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="480.0" y1="250.0" x2="480.0" y2="34.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="475.0" y1="250.0" x2="480.0" y2="250.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="255.0" font-size="14" fill="#1f2937" text-anchor="end">0</text>
+<line x1="475.0" y1="180.0" x2="480.0" y2="180.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="185.0" font-size="14" fill="#1f2937" text-anchor="end">20</text>
+<line x1="475.0" y1="110.0" x2="480.0" y2="110.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="end">40</text>
+<line x1="475.0" y1="40.0" x2="480.0" y2="40.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="45.0" font-size="14" fill="#1f2937" text-anchor="end">60</text>
+<rect x="525.0" y="75.0" width="75.0" height="175.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="562.0" y="67.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">50 h</text>
+<rect x="640.0" y="68.0" width="75.0" height="182.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="677.0" y="60.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">52 h</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="615.0" y="286.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">axe qui part de 0</text>
+</svg>
