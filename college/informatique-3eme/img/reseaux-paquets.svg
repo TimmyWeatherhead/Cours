@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="820" height="210" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quatre paquets</title>
+<rect x="1" y="1" width="818" height="208" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="128.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">au départ</text>
+<rect x="30.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="52.0" y="108.0" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<rect x="80.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="102.0" y="108.0" font-size="22" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="152.0" y="108.0" font-size="22" fill="#ea580c" text-anchor="middle" font-weight="bold">3</text>
+<rect x="180.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="202.0" y="108.0" font-size="22" fill="#7c3aed" text-anchor="middle" font-weight="bold">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">à l&#x27;arrivée</text>
+<rect x="310.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="332.0" y="108.0" font-size="22" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<rect x="360.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="382.0" y="108.0" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<rect x="410.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.0" y="108.0" font-size="22" fill="#7c3aed" text-anchor="middle" font-weight="bold">4</text>
+<rect x="460.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="482.0" y="108.0" font-size="22" fill="#ea580c" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="688.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">remis dans l&#x27;ordre</text>
+<rect x="590.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="108.0" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<rect x="640.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="662.0" y="108.0" font-size="22" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<rect x="690.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="712.0" y="108.0" font-size="22" fill="#ea580c" text-anchor="middle" font-weight="bold">3</text>
+<rect x="740.0" y="65.0" width="44.0" height="70.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="762.0" y="108.0" font-size="22" fill="#7c3aed" text-anchor="middle" font-weight="bold">4</text>
+<line x1="236.0" y1="100.0" x2="300.0" y2="100.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#m1f2937)"/>
+<line x1="516.0" y1="100.0" x2="580.0" y2="100.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="268.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">voyage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="548.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">on trie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">chaque paquet porte une adresse et un numéro</text>
+</svg>

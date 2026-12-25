@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ouvrir une page</title>
+<rect x="1" y="1" width="818" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="55.0" y="15.0" width="150.0" height="40.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="41.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">Annuaire DNS</text>
+<line x1="130.0" y1="55.0" x2="130.0" y2="350.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="335.0" y="15.0" width="150.0" height="40.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="41.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Téléphone</text>
+<line x1="410.0" y1="55.0" x2="410.0" y2="350.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="615.0" y="15.0" width="150.0" height="40.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="41.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">Serveur</text>
+<line x1="690.0" y1="55.0" x2="690.0" y2="350.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="686,208 686,315 416,328 416,221" fill="#d1fae5" opacity="0.6"/>
+<line x1="406.0" y1="85.0" x2="136.0" y2="95.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="271.0" y="79.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">quelle adresse ?</text>
+<line x1="134.0" y1="125.0" x2="404.0" y2="135.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="269.0" y="119.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">203.0.113.8</text>
+<line x1="414.0" y1="165.0" x2="684.0" y2="178.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="549.0" y="159.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">je veux la page</text>
+<line x1="686.0" y1="208.0" x2="416.0" y2="221.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="551.0" y="202.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">début de la page</text>
+<line x1="686.0" y1="315.0" x2="416.0" y2="328.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="551.0" y="309.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">fin de la page</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="275.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">500 ko</text>
+<line x1="396.0" y1="85.0" x2="396.0" y2="135.0" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="115.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">20 ms</text>
+<line x1="396.0" y1="165.0" x2="396.0" y2="221.0" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="198.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">30 ms</text>
+<line x1="396.0" y1="221.0" x2="396.0" y2="328.0" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="280.0" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">200 ms</text>
+</svg>
