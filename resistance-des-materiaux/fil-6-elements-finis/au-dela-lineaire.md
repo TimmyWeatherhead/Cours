@@ -928,7 +928,7 @@ print(f"facteur de forme = {fr(MOMENT_PLASTIC / MOMENT_ELASTIC, 3)}")
 
 **On cherche.** Les rayons sous charge et après relâchement, et les contraintes résiduelles.
 
-**Raisonnement.** Démonstration directe : on inverse la [relation moment-courbure](#la-relation-moment-courbure-du-rectangle) pour trouver $\kappa$. Puis on superpose une décharge élastique de moment $-M$.
+**Raisonnement.** Démonstration directe : on inverse la [relation moment-courbure](#le-facteur-de-forme) pour trouver $\kappa$. Puis on superpose une décharge élastique de moment $-M$.
 
 :::: calcul Cintrage et retour élastique
 - [4] Seuils : $M_{el} = b\,h^2\,R_e/6$, $M_{pl} = 1{,}5\,M_{el}$ et $\kappa_{el} = 2\,\varepsilon_e/h$, avec $\varepsilon_e = R_e/E$.

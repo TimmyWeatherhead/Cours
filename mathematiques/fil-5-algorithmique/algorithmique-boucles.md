@@ -185,7 +185,7 @@ Par exemple, une variable part de 5 et gagne 2 à chaque tour. Après 10 tours, 
 
 ## La boucle non bornée « tant que » : on s'arrête quand c'est fini
 
-Quand on ne sait pas d'avance combien de tours il faudra, on répète **tant qu'**une condition est vraie. C'est une **boucle non bornée**, écrite `while` en Python :
+Quand on ne sait pas d'avance combien de tours il faudra, on répète **tant qu'une condition est vraie**. C'est une **boucle non bornée**, écrite `while` en Python :
 
 ```python
 x = 1.0

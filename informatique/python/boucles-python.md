@@ -49,7 +49,7 @@ En Python, les lignes répétées sont décalées vers la droite.
 Python a deux boucles, avec le vocabulaire du programme de seconde :
 
 - la **boucle bornée** `for` (« pour ») : on connaît **à l'avance** le nombre de tours ;
-- la **boucle non bornée** `while` (« tant que ») : on répète **tant qu'**une condition est vraie, sans savoir d'avance combien de tours il faudra.
+- la **boucle non bornée** `while` (« tant que ») : on répète **tant qu'une condition est vraie**, sans savoir d'avance combien de tours il faudra.
 
 ```mermaid
 flowchart TB

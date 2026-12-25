@@ -630,7 +630,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. **Faux.** La somme peut dépasser $10^{-6}$ par heure, par exemple avec trois fois $0{,}4 \times 10^{-6}$. À revoir : [Règle 5](#regle-5-calculer-le-niveau-de-l-ensemble).
 2. **c** : S2, F1, P1. À revoir : [Règle 2](#regle-2-fixer-le-niveau-exige-avec-le-graphe).
-3. **Au bout de 5 ans** au plus tard : $1\,000\,000/200\,000 = 5$. À revoir : [Règle 7](#regle-7-compter-les-manoeuvres).
+3. **Au bout de 5 ans** au plus tard : $1\,000\,000/200\,000 = 5$. À revoir : [Règle 7](#regle-7-compter-les-man-uvres).
 4. **300 mm** : $2\,000 \times 0{,}15 + 0 = 300$. À revoir : [Règle 8](#regle-8-verifier-que-l-arret-arrive-a-temps).
 5. **Une erreur ou un blocage du programme ne doit pas empêcher l'arrêt.** À revoir : [Automatismes d'une machine](automatismes-grafcet-modes-marche.md).
 
