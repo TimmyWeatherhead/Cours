@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 420" width="740" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vibration régulière, vibration avec chocs</title>
+<rect x="1" y="1" width="738" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="60.0" y1="120.0" x2="710.0" y2="120.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="24.0" y="46.0" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">Machine A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="46.0" font-size="17" fill="#1f2937" text-anchor="start">valeur efficace 3 mm/s, facteur de crête 1</text>
+<circle cx="118.0" cy="81.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="194.0" cy="159.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="270.0" cy="81.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="346.0" cy="159.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.0" cy="81.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="498.0" cy="159.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="574.0" cy="81.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="650.0" cy="159.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<polyline points="80.0,120.0 118.0,81.0 194.0,159.0 270.0,81.0 346.0,159.0 422.0,81.0 498.0,159.0 574.0,81.0 650.0,159.0 700.0,120.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="60.0" y1="310.0" x2="710.0" y2="310.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="24.0" y="236.0" font-size="19" fill="#ea580c" text-anchor="start" font-weight="bold">Machine B</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="236.0" font-size="17" fill="#1f2937" text-anchor="start">valeur efficace 2,65 mm/s, facteur de crête 1,9</text>
+<circle cx="118.0" cy="297.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="194.0" cy="323.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="270.0" cy="297.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="346.0" cy="323.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.0" cy="297.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="498.0" cy="323.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="574.0" cy="245.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="650.0" cy="375.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<polyline points="80.0,310.0 118.0,297.0 194.0,323.0 270.0,297.0 346.0,323.0 422.0,297.0 498.0,323.0 574.0,245.0 650.0,375.0 700.0,310.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="588.0" y="247.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">+5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="664.0" y="381.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">−5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="132.0" y="77.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">+3</text>
+</svg>

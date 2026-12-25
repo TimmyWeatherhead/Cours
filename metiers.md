@@ -224,6 +224,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Mettre en conformité une machine en service](conception-industrielle/fil-3-acquisition-et-integration/mise-en-conformite-machine-en-service.md)
 - cours : [Ergonomie d'un poste de travail](conception-industrielle/fil-3-acquisition-et-integration/ergonomie-poste-travail.md)
 - cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
+- cours : [Maintenance prévisionnelle](conception-industrielle/fil-3-acquisition-et-integration/maintenance-previsionnelle.md)
 - cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 - cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
@@ -289,6 +290,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
 - cours : [Programmer un automate](conception-industrielle/fil-3-acquisition-et-integration/programmer-automate-langages.md)
 - cours : [Réseaux industriels et supervision](conception-industrielle/fil-3-acquisition-et-integration/reseaux-industriels-supervision.md)
+- cours : [Maintenance prévisionnelle](conception-industrielle/fil-3-acquisition-et-integration/maintenance-previsionnelle.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 
 ## Fonction : Électricité

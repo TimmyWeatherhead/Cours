@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L&#x27;intervalle entre deux mesures mange le délai</title>
+<rect x="1" y="1" width="738" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="30.0" y1="150.0" x2="716.0" y2="150.0" stroke="#1f2937" stroke-width="3" marker-end="url(#m1f2937)"/>
+<line x1="150.0" y1="78.0" x2="150.0" y2="162.0" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="150.0" cy="150.0" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="70.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">défaut visible</text>
+<line x1="330.0" y1="108.0" x2="330.0" y2="162.0" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="330.0" cy="150.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="100.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">mesure suivante</text>
+<line x1="680.0" y1="78.0" x2="680.0" y2="162.0" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="680.0" cy="150.0" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="680.0" y="70.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">panne</text>
+<line x1="150.0" y1="192.0" x2="330.0" y2="192.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="216.0" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">τ</text>
+<line x1="330.0" y1="192.0" x2="680.0" y2="192.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="216.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">d − τ : temps qui reste</text>
+<line x1="150.0" y1="250.0" x2="680.0" y2="250.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="415.0" y="276.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">d : du signe à la panne</text>
+<circle cx="120.0" cy="150.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="96.0" y="184.0" font-size="15.5" fill="#2563eb" text-anchor="middle">mesure</text>
+</svg>

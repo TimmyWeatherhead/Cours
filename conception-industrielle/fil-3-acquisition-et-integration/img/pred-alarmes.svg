@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 370" width="740" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux cents machines et leurs alarmes</title>
+<rect x="1" y="1" width="738" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="270.0" y="20.0" width="200.0" height="54.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="54.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">200 machines</text>
+<line x1="370.0" y1="78.0" x2="180.0" y2="116.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#mdc2626)"/>
+<rect x="80.0" y="120.0" width="200.0" height="54.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="154.0" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">2 en défaut</text>
+<line x1="180.0" y1="178.0" x2="180.0" y2="226.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="194.0" y="208.0" font-size="16.5" fill="#1f2937" text-anchor="start">90 % sonnent</text>
+<line x1="370.0" y1="78.0" x2="560.0" y2="116.0" stroke="#059669" stroke-width="2.5" marker-end="url(#m059669)"/>
+<rect x="460.0" y="120.0" width="200.0" height="54.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="154.0" font-size="19" fill="#059669" text-anchor="middle" font-weight="bold">198 saines</text>
+<line x1="560.0" y1="178.0" x2="560.0" y2="226.0" stroke="#059669" stroke-width="2.5" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="574.0" y="208.0" font-size="16.5" fill="#1f2937" text-anchor="start">5 % sonnent</text>
+<rect x="80.0" y="230.0" width="200.0" height="54.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="264.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">1,8 alarme vraie</text>
+<rect x="450.0" y="230.0" width="220.0" height="54.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="264.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">9,9 fausses alarmes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="330.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">1,8 vraie sur 11,7 alarmes : environ 15 %</text>
+</svg>
