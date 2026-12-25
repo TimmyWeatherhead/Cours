@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le cerveau et les muscles</title>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="32.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Chaîne d&#x27;information</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="192.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">Chaîne d&#x27;énergie</text>
+<rect x="90.0" y="45.0" width="170.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="175.0" y="79.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Acquérir</text>
+<rect x="340.0" y="45.0" width="170.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="425.0" y="79.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Traiter</text>
+<rect x="590.0" y="45.0" width="170.0" height="56.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="675.0" y="79.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Communiquer</text>
+<line x1="260.0" y1="73.0" x2="336.0" y2="73.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m2563eb)"/>
+<line x1="510.0" y1="73.0" x2="586.0" y2="73.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m2563eb)"/>
+<rect x="90.0" y="205.0" width="140.0" height="56.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="239.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Alimenter</text>
+<rect x="270.0" y="205.0" width="140.0" height="56.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="239.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Distribuer</text>
+<rect x="450.0" y="205.0" width="140.0" height="56.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="520.0" y="239.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Convertir</text>
+<rect x="630.0" y="205.0" width="140.0" height="56.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="700.0" y="239.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Transmettre</text>
+<line x1="230.0" y1="233.0" x2="266.0" y2="233.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<line x1="410.0" y1="233.0" x2="446.0" y2="233.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<line x1="590.0" y1="233.0" x2="626.0" y2="233.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<line x1="675.0" y1="101.0" x2="675.0" y2="150.0" stroke="#ea580c" stroke-width="2.6"/>
+<line x1="675.0" y1="150.0" x2="340.0" y2="150.0" stroke="#ea580c" stroke-width="2.6"/>
+<line x1="340.0" y1="150.0" x2="340.0" y2="201.0" stroke="#ea580c" stroke-width="2.6" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="500.0" y="142.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">ordre</text>
+<line x1="700.0" y1="261.0" x2="700.0" y2="285.0" stroke="#059669" stroke-width="2.6"/>
+<line x1="700.0" y1="285.0" x2="40.0" y2="285.0" stroke="#059669" stroke-width="2.6"/>
+<line x1="40.0" y1="285.0" x2="40.0" y2="73.0" stroke="#059669" stroke-width="2.6"/>
+<line x1="40.0" y1="73.0" x2="86.0" y2="73.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="278.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">les capteurs observent le résultat</text>
+</svg>
