@@ -3,16 +3,32 @@ id: Timmy-INF-WEB-HAPI-001
 titre: "HTTP et API REST : exposer le domaine sur le web"
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [but-informatique, web, http, api-rest, json, ddd]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 4
-resume: La tablette de l'atelier et le serveur de la GMAO échangent des requêtes et des réponses HTTP, dont le corps est écrit en JSON. Ce cours définit les méthodes, les codes d'état et les ressources d'une API REST, puis construit cette API comme un adaptateur primaire qui appelle le service d'application RecordIntervention.
+resume: Quand on appuie sur « Enregistrer », la tablette envoie une demande à un ordinateur distant, qui répond par un code et un court message. Ce cours apprend à lire et à écrire ces échanges, à choisir le bon code de réponse, à renvoyer une demande sans créer de doublon, et à garder les règles de l'atelier à un seul endroit.
 ---
 
-> **Fil rouge (développement web)** · **Référentiel : RFC (Request for Comments) 9110, HTTP (protocole de transfert hypertexte) Semantics, 2022 ; RFC 8259, JSON (notation objet issue de JavaScript), 2017** · **Vient de** : [HTML sémantique](html-semantique.md), [Accessibilité et RGAA (référentiel général d'amélioration de l'accessibilité)](accessibilite-rgaa.md), [L'architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) · **Sert à** : [Bases relationnelles et SQL (langage de requêtes structuré)](../bases-de-donnees/bases-relationnelles-sql.md), [Design patterns](../design-patterns/design-patterns.md)
+> **Fil rouge Développement web** · **Vient de** : [structurer une page web](html-semantique.md), [accessibilité](accessibilite-rgaa.md), [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) · **Sert à** : [bases relationnelles](../bases-de-donnees/bases-relationnelles-sql.md), [patrons de conception](../design-patterns/design-patterns.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète » ; apprentissage critique « AC21.01 : Élaborer et implémenter les spécifications fonctionnelles et non fonctionnelles à partir des exigences » ; ressource R3.01 « Développement web » (semestre 3)
 
-# Ce que la méthode représente
+**À la fin de ce cours, vous saurez :**
+
+- choisir une méthode et une adresse (exercices 1 et 2) ;
+- prévoir le code d'une réponse (exercice 3) ;
+- écrire et mesurer un message JSON (exercice 4) ;
+- répéter une demande sans doublon ni surcharge (exercices 5 et 6) ;
+- assembler et tester une API (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+# Ce que la notion représente
 
 ## Le problème : la tablette et le serveur
 
@@ -23,6 +39,12 @@ La règle du budget de 480 min ne vit pas dans la tablette. Elle vit dans l'agr�
 Le formulaire du cours HTML envoie ses champs au format des formulaires, `minutes=120&comment=…`. Pour parler au serveur de la GMAO, un script de la page envoie le même contenu en JSON. C'est ce message JSON que ce cours étudie.
 
 Ce protocole est **HTTP** (*HyperText Transfer Protocol*, protocole de transfert hypertexte). Le sens de chaque méthode et de chaque code, sa sémantique, est fixé par la **RFC 9110** de l'IETF (groupe de travail de l'ingénierie d'Internet), en 2022. Une RFC est un document de normalisation d'Internet.
+
+::: facile
+Le technicien appuie sur un bouton.
+La tablette demande à un autre ordinateur.
+Cet ordinateur répond oui ou non.
+:::
 
 ## Client, serveur, requête, réponse
 
@@ -75,6 +97,12 @@ L'API de la GMAO a deux ressources : le bon, lu par `GET /api/work-orders/WO-202
 
 Le chemin est fait de **noms**, au pluriel, et jamais de verbes : on écrit `POST …/interventions`, pas `GET …/addIntervention`. Le verbe est déjà porté par la méthode.
 
+::: facile
+Chaque bon a son adresse, comme une maison.
+L'adresse dit quoi.
+La méthode dit quoi en faire.
+:::
+
 ## JSON, la langue commune
 
 Le corps des messages est écrit en **JSON** (*JavaScript Object Notation*), défini par la **RFC 8259** (2017). JSON a quatre types simples : chaîne, nombre, booléen (`true`, `false`), `null`. Il a deux types composés : l'**objet** (paires nom-valeur entre accolades) et le **tableau** (liste entre crochets).
@@ -88,9 +116,15 @@ La réponse au `GET` du bon `WO-2026-014` est l'objet suivant.
 
 Ce texte est une **représentation** du bon : une copie de son état, pas le bon lui-même. Le « R » de REST vient de là.
 
+::: facile
+Le message est un petit texte bien rangé.
+Chaque donnée a un nom et une valeur.
+Par exemple : `"minutes": 120`.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Une requête a quatre parties, on les range dans un objet-valeur
+## Règle 1 : Une requête a quatre parties, on les range dans un objet-valeur
 
 Sur le réseau, une requête est un texte. La première ligne donne la méthode et le chemin ; les en-têtes suivent, une ligne chacun ; une ligne vide sépare le corps.
 
@@ -120,29 +154,43 @@ class Request:
 
 Les en-têtes sont rangés dans un tuple de paires. Un dictionnaire se modifie, or un objet figé ne doit contenir que des valeurs qu'on ne peut pas changer. `Request` et `Response` appartiennent à l'infrastructure ; le domaine ne les importe jamais.
 
-## Règle 2 — Choisir la méthode : sûre, idempotente ou non
+::: facile
+Une demande a 4 parties.
+Le verbe, l'adresse, les étiquettes et le contenu.
+C'est comme une lettre dans son enveloppe.
+:::
+
+## Règle 2 : Choisir la méthode : sûre, idempotente ou non
 
 Notons $s$ l'état du serveur et $r(s)$ l'état après une requête $r$. La RFC 9110 (sections 9.2.1 et 9.2.2) définit deux propriétés.
 
 - **Méthode sûre.** Elle ne modifie pas l'état : $r(s) = s$. `GET` est sûre : lire un bon ne le change pas.
 - **Méthode idempotente.** La répéter a le même effet qu'une fois : $r(r(s)) = r(s)$. `PUT` et `DELETE` le sont.
 
-**Propriété.** Toute méthode sûre est idempotente. Démonstration directe :
+Une méthode sûre est toujours idempotente. La preuve tient en une ligne.
 
-:::: calcul Une méthode sûre est idempotente
-- [3] Hypothèse : la méthode est sûre, donc pour tout état $x$ du serveur :
+::: demonstration Une méthode sûre est idempotente
 
-  $$r(x) = x$$
+**Données.** Une requête $r$ sûre : pour tout état $x$ du serveur, $r(x) = x$.
 
-- [4] Cette égalité vaut pour **tout** état $x$. On peut donc la lire avec l'état particulier $x = r(s)$, celui que laisse une première requête.
-- [2] On remplace $x$ par $r(s)$ dans l'hypothèse :
+**On cherche.** Une preuve que $r(r(s)) = r(s)$ pour tout état $s$.
+
+**Raisonnement.** Démonstration directe : on applique l'hypothèse à un état bien choisi.
+
+:::: calcul Choisir le bon état
+- [3] L'hypothèse vaut pour tout état $x$ : $r(x) = x$.
+- [4] On la lit avec $x = r(s)$, l'état que laisse une première requête.
+- [1] On obtient :
 
   $$r(r(s)) = r(s)$$
 
-- [4] L'état $s$ étant quelconque, c'est exactement la définition d'une méthode idempotente.
-- [1] Résultat : une méthode sûre vérifie $r(r(s)) = r(s)$, elle est idempotente.
-
 ::::
+
+**Conclusion.** Une requête qui ne change rien peut être répétée autant de fois qu'on veut.
+
+**Source.** [Massachusetts Institute of Technology (MIT), *Mathematics for Computer Science* (Lehman, Leighton, Meyer, 2018)](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : démonstrations et propriétés vraies pour tout élément. Les deux définitions viennent de la RFC 9110.
+
+:::
 
 La réciproque est fausse : `PUT` est idempotente, mais pas sûre, puisqu'elle remplace la ressource.
 
@@ -181,7 +229,13 @@ print(f"Après un POST : {once} min ; après deux POST : {twice} min")
 print(f"POST idempotente ici : {once == twice}")
 ```
 
-## Règle 3 — Le code d'état dit qui a raison
+::: facile
+Lire 2 fois laisse tout en place.
+Remplacer 2 fois donne le même résultat.
+Ajouter 2 fois ajoute 2 choses.
+:::
+
+## Règle 3 : Le code d'état dit qui a raison
 
 Le premier chiffre du code donne sa **classe** : $c = \lfloor n / 100 \rfloor$, où $n$ est le code et $\lfloor \; \rfloor$ la partie entière : $\lfloor 422 / 100 \rfloor = \lfloor 4{,}22 \rfloor = 4$.
 
@@ -210,7 +264,7 @@ Le code 400 dit : le message est illisible.
 Le code 422 dit : l'atelier refuse la demande.
 :::
 
-## Règle 4 — JSON se lit avec `json.loads` et s'écrit avec `json.dumps`
+## Règle 4 : JSON se lit avec `json.loads` et s'écrit avec `json.dumps`
 
 Le module [`json`](https://docs.python.org/fr/3/library/json.html) de la bibliothèque standard fait la traduction. `json.dumps` transforme un objet Python en texte JSON ; `json.loads` fait l'inverse, et lève `json.JSONDecodeError` sur un texte mal formé.
 
@@ -235,7 +289,13 @@ def read_minutes(body: str) -> int:
 
 Le test `isinstance(minutes, bool)` a sa raison d'être. En Python, `True` est un `int` : sans ce test, `{"minutes": true}` passerait pour 1 min.
 
-## Règle 5 — L'API est un adaptateur primaire : elle traduit, le domaine décide
+::: facile
+`dumps` écrit le message.
+`loads` lit le message.
+Un message mal écrit donne le code 400.
+:::
+
+## Règle 5 : L'API est un adaptateur primaire : elle traduit, le domaine décide
 
 L'API web est un **adaptateur primaire**, au sens du cours [L'architecture hexagonale](../conception-logicielle/architecture-hexagonale.md). Une **route** associe une méthode et un chemin à une fonction, le **gestionnaire** (*handler*). Chaque gestionnaire suit trois temps.
 
@@ -261,7 +321,7 @@ def post_intervention(service: RecordIntervention, order_id: str,
 
 Ici, le service rend le reste en minutes, un entier, que la réponse JSON écrit tel quel. Les fonctions `error_response` et `json_response` fabriquent une `Response` dont le corps est un objet JSON.
 
-Le **routeur** est un dictionnaire : sa clé est la paire (méthode, motif du chemin), sa valeur est le gestionnaire. Il parcourt ses routes et garde la première qui reconnaît la requête. Si aucune ne convient, il répond 404. L'exercice 3 l'écrit en entier.
+Le **routeur** est un dictionnaire : sa clé est la paire (méthode, motif du chemin), sa valeur est le gestionnaire. Il parcourt ses routes et garde la première qui reconnaît la requête. Si aucune ne convient, il répond 404. L'exercice 7 l'écrit en entier.
 
 Le motif du chemin est une **expression régulière** du module [`re`](https://docs.python.org/fr/3/library/re.html). Dans `/api/work-orders/([A-Z0-9-]+)`, les parenthèses capturent l'identifiant du bon (majuscules, chiffres, tirets) ; `re.fullmatch` exige que tout le chemin corresponde.
 
@@ -295,11 +355,19 @@ Ce cours relie la page au domaine. Le formulaire envoie un `POST`. L'API appelle
 
 Le bon `WO-2026-014` (budget 480 min, interventions de 90, 150 et 120 min) reçoit trois échanges.
 
-**Échange 1 — Lire le bon.** La tablette envoie `GET /api/work-orders/WO-2026-014`. Cette méthode sûre ne change pas le bon. Réponse 200 : total 360 min, reste 120 min.
+**Échange 1, lire le bon.** La tablette envoie `GET /api/work-orders/WO-2026-014`. Cette méthode sûre ne change pas le bon. Réponse 200 : total 360 min, reste 120 min.
 
-**Échange 2 — Enregistrer 180 min.** La tablette envoie `POST …/interventions` avec `{"minutes": 180}`. Le corps est bien formé : pas de 400. Le service charge le bon, le domaine calcule $360 + 180 = 540$ min et lève `DomainError`. Réponse 422, le bon garde 360 min.
+**Échange 2, enregistrer 180 min.** La tablette envoie `POST …/interventions` avec `{"minutes": 180}`. Le corps est bien formé : pas de 400. Le service charge le bon, le domaine calcule $360 + 180 = 540$ min et lève `DomainError`. Réponse 422, le bon garde 360 min.
 
-**Échange 3 — Enregistrer 120 min.** Même requête avec `{"minutes": 120}`. Le domaine calcule $360 + 120 = 480$ min, accepte, et le service enregistre. Réponse 201, avec `{"remaining_minutes": 0}`.
+**Échange 3, enregistrer 120 min.** Même requête avec `{"minutes": 120}`. Le domaine calcule $360 + 120 = 480$ min, accepte, et le service enregistre. Réponse 201, avec `{"remaining_minutes": 0}`.
+
+![Les échanges 2 et 3 entre la tablette, l'API, le service et le bon : 180 minutes sont refusées par le bon et donnent 422, 120 minutes sont acceptées et donnent 201](img/hap-echange.svg)
+
+**Sur le schéma.**
+
+- **Vers la droite.** La demande traverse l'API et le service sans être jugée.
+- **Colonne de droite.** Le bon compare au budget : lui seul dit oui ou non.
+- **Interprétation.** Vers la gauche, l'API change la décision en code : 422 ou 201.
 
 **Ce que cela représente.**
 
@@ -347,74 +415,113 @@ for minutes in REQUESTS_MIN:
 
 # Pièges classiques
 
-> **Piège classique** : répondre 200 à tout, avec `{"error": "budget dépassé"}` dans le corps. Le client, les journaux et les outils de supervision lisent le code d'abord. Un script qui vérifie « code de classe 2 » croit que l'intervention est enregistrée.
->
-> Moyen de détection : chaque ligne du tableau des codes a son test, qui vérifie le code et non seulement le corps.
+> **Piège classique** : répondre 200 à tout. **Copie fautive :** code 200, avec `{"error": "budget dépassé"}` dans le corps. **Diagnostic :** la tablette et les journaux lisent d'abord le code ; ils croient l'intervention enregistrée. **Correction :** 422 pour ce refus, et un test par code (exercice 3).
 
-> **Piège n°2** : mettre la règle du budget dans le gestionnaire HTTP. Un `if total + minutes > 480` dans `post_intervention` donne le bon code 422. Mais la règle existe alors à deux endroits : la ligne de commande ou un second écran l'oublieront.
->
-> Moyen de détection : le gestionnaire ne contient aucune condition sur des minutes ; il n'attrape que `DomainError`.
+> **Piège n°2** : copier la règle du budget dans l'API. **Copie fautive :** `if total + minutes > 480` dans le gestionnaire. **Diagnostic :** la règle existe à deux endroits ; un second écran l'oubliera. **Correction :** le gestionnaire attrape `DomainError`, sans jamais comparer des minutes.
 
-> **Piège n°3** : renvoyer 500 pour un refus métier. Une `DomainError` non attrapée remonte jusqu'au serveur, qui répond « erreur interne ». Le technicien croit à une panne, alors que l'atelier a seulement refusé 180 min de trop.
->
-> Moyen de détection : un refus prévu par le domaine donne 422 ; un 500 dans les journaux signale toujours un défaut à corriger.
+> **Piège n°3** : renvoyer 500 pour un refus de l'atelier. **Copie fautive :** laisser `DomainError` remonter jusqu'au serveur. **Diagnostic :** le technicien croit à une panne, alors que 180 min dépassent le budget. **Correction :** 422 pour un refus prévu ; un 500 signale toujours un défaut à corriger.
+
+> **Piège n°4** : renvoyer un `POST` sans précaution. **Copie fautive :** « pas de réponse ? on renvoie. » **Diagnostic :** la première demande est peut-être arrivée ; seule la réponse s'est perdue. L'intervention compte alors deux fois. **Correction :** joindre un numéro unique à la demande (exercice 5).
+
+> **Piège n°5** : confondre caractères et octets. **Copie fautive :** « 52 caractères, donc `Content-Length: 52`. » **Diagnostic :** chaque « é » occupe 2 octets ; le serveur lirait un corps coupé. **Correction :** compter après l'encodage, avec `len(body.encode("utf-8"))` (exercice 4).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Prévoir le code d'état de six échanges
+## Exercice 1 — Le comptoir de la bibliothèque
 
-Le bon `WO-2026-014` a un total de 360 min pour un budget de 480 min ; le bon `WO-2026-099` n'existe pas. Le gestionnaire du `POST` lit d'abord le corps, puis appelle le service.
+**Difficulté : 1/5**
 
-| Échange | Requête | Corps |
-|---|---|---|
-| a | `GET /api/work-orders/WO-2026-014` | aucun |
-| b | `POST /api/work-orders/WO-2026-014/interventions` | `{"minutes": 120}` |
-| c | `POST /api/work-orders/WO-2026-014/interventions` | `{"minutes": 180}` |
-| d | `GET /api/work-orders/WO-2026-099` | aucun |
-| e | `POST /api/work-orders/WO-2026-014/interventions` | `{"minutes": "deux heures"}` |
-| f | `POST /api/work-orders/WO-2026-099/interventions` | `{"minutes": 120}` |
+**Énoncé.** Une bibliothèque a une API. Pour chaque action, donnez la méthode, puis dites si l'on peut répéter la demande sans risque.
 
-1. Donnez le code d'état de chaque échange, chacun étant envoyé seul sur le bon à 360 min.
-2. Comptez les réponses de chaque classe.
+1. Lire la fiche du livre 42.
+2. Ajouter un avis sur le livre 42.
+3. Remplacer son adresse par une nouvelle, écrite en entier.
+4. Supprimer sa réservation n° 7.
 
 **Solution**
 
-Les codes sont : a 200, b 201, c 422, d 404, e 400, f 404. Deux réponses sont de classe 2 (réussite) et quatre de classe 4 (erreur du client). Aucune n'est de classe 5 : chaque cas est prévu.
+| Action | Méthode | Répéter sans risque ? |
+|---|---|---|
+| lire la fiche | `GET` | oui : lire ne change rien |
+| ajouter un avis | `POST` | non : deux demandes, deux avis |
+| remplacer l'adresse | `PUT` | oui : la même adresse, écrite deux fois |
+| supprimer la réservation | `DELETE` | oui : elle est déjà supprimée |
 
-::: demonstration
+**La méthode.** Imaginez que vous appuyez deux fois sur le bouton. Si le résultat final est le même qu'avec un seul appui, la demande est idempotente.
 
-**Données.** Six requêtes ; total $T = 360$ min, budget $B = 480$ min ; `WO-2026-099` inconnu.
+## Exercice 2 — De bonnes adresses
 
-**On cherche.** Le code de chaque réponse, puis le nombre de réponses par classe.
+**Difficulté : 2/5**
 
-**Raisonnement.** Raisonnement par disjonction de cas : le gestionnaire teste dans l'ordre la lecture du corps, l'existence du bon, puis la règle du domaine ; ces cas couvrent toutes les requêtes.
+**Énoncé.** Un stagiaire propose ces cinq requêtes pour une API de recettes de cuisine.
 
-**Étape 1, les cas.** D'après la règle 5, une requête tombe dans le premier cas qui la concerne.
+| Requête proposée | Ce qu'elle fait |
+|---|---|
+| `GET /getAllRecipes` | lire toutes les recettes |
+| `POST /recipes/12/delete` | supprimer la recette 12 |
+| `GET /recipes/12/addComment?text=miam` | ajouter un commentaire |
+| `POST /updateRecipe` | remplacer la recette 12 |
+| `GET /recipe-ingredients-of-12` | lire les ingrédients de la recette 12 |
 
-:::: calcul Code de chaque échange
-- [3] Cas 1, corps illisible : le gestionnaire répond 400 avant tout appel du service.
-- [3] Cas 2, bon inconnu : le dépôt lève `KeyError`, le gestionnaire répond 404.
-- [3] Cas 3, refus du domaine si $T + d > B$ : 422. Cas 4, sinon : 201 pour un `POST`, 200 pour un `GET`.
-- [3] Échange a : `GET` d'un bon connu, cas 4, code 200. Échange d : `GET` d'un bon inconnu, cas 2, code 404.
-- [4] Un `GET` n'a pas de corps : le cas 1 ne le concerne pas.
-- [3] Échange b : $360 + 120 = 480 \leq 480$, cas 4, code 201.
-- [4] L'égalité $T + d = B$ est permise : le domaine ne refuse que si $T + d > B$, au sens strict.
-- [3] Échange c : $360 + 180 = 540 > 480$, cas 3, code 422.
-- [3] Échange e : `"deux heures"` est une chaîne JSON, pas un entier, cas 1, code 400.
-- [4] Le corps de l'échange e est du JSON bien formé : c'est le contrôle `isinstance(minutes, int)` de `read_minutes` qui le refuse.
-- [3] Échange f : corps lisible, bon inconnu, cas 2, code 404.
-- [2] Codes : 200, 201, 422, 404, 400, 404.
-- [1] Résultat : classe 2, deux réponses ; classe 4, quatre réponses ; $2 + 4 = 6$ échanges.
+1. Corrigez chaque requête.
+2. Laquelle est la plus dangereuse ? Pourquoi ?
 
-::::
+**Solution**
 
-**Étape 2, les classes.** D'après la règle 3, la classe est $c = \lfloor n / 100 \rfloor$. Or $\lfloor 200 / 100 \rfloor = \lfloor 201 / 100 \rfloor = 2$, et les quatre autres codes sont entre 400 et 499, donc de classe 4.
+| Requête corrigée | Ce qui change |
+|---|---|
+| `GET /recipes` | un nom au pluriel, sans verbe |
+| `DELETE /recipes/12` | le verbe passe dans la méthode |
+| `POST /recipes/12/comments` | on crée un commentaire, avec le texte dans le corps |
+| `PUT /recipes/12` | l'adresse dit quelle recette |
+| `GET /recipes/12/ingredients` | l'adresse suit l'ordre : la recette, puis ses ingrédients |
 
-**Conclusion.** Les codes sont 200, 201, 422, 404, 400 et 404 : 2 réponses de classe 2 et 4 de classe 4.
+2. **La troisième.** Un `GET` promet de ne rien changer. Un navigateur ou un moteur de recherche peut donc l'appeler tout seul, et chaque visite ajouterait un commentaire.
 
-:::
+## Exercice 3 — Prévoir le code de six échanges
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le bon `WO-2026-014` a un total de 360 min pour un budget de 480 min. Le bon `WO-2026-099` n'existe pas. Chaque échange part seul, sur le bon à 360 min.
+
+| Échange | Requête | Corps |
+|---|---|---|
+| a | `GET …/WO-2026-014` | aucun |
+| b | `POST …/WO-2026-014/interventions` | `{"minutes": 120}` |
+| c | `POST …/WO-2026-014/interventions` | `{"minutes": 180}` |
+| d | `GET …/WO-2026-099` | aucun |
+| e | `POST …/WO-2026-014/interventions` | `{"minutes": "deux heures"}` |
+| f | `POST …/WO-2026-099/interventions` | `{"minutes": 120}` |
+
+1. Donnez le code de chaque échange.
+2. Combien de réponses dans chaque classe ?
+3. Le corps de l'échange e est du JSON correct. Pourquoi est-il refusé ?
+
+**Solution**
+
+On pose trois questions, toujours dans le même ordre : le message est-il lisible, le bon existe-t-il, l'atelier accepte-t-il ?
+
+![Arbre des codes : message illisible, 400 ; bon inconnu, 404 ; budget dépassé, 422 ; sinon 200 pour une lecture ou 201 pour une création](img/hap-codes.svg)
+
+**Sur le schéma.**
+
+- **Vers la droite.** La première réponse « non » arrête tout et donne le code.
+- **Vers le bas.** On passe à la question suivante.
+- **Interprétation.** Les deux premières questions sont pour l'API et le dépôt ; la troisième est pour le domaine seul.
+
+| Échange | Ce qui se passe | Code |
+|---|---|---|
+| a | bon connu, simple lecture | 200 |
+| b | $360 + 120 = 480 \leq 480$ | 201 |
+| c | $360 + 180 = 540 > 480$ | 422 |
+| d | bon inconnu | 404 |
+| e | `minutes` n'est pas un entier | 400 |
+| f | message lisible, bon inconnu | 404 |
+
+2. **Deux et quatre.** Deux réponses de classe 2, quatre de classe 4. Aucune de classe 5 : chaque cas est prévu.
+3. **Le sens manque.** `"deux heures"` est une chaîne. Le JSON se lit, mais `read_minutes` attend un entier.
 
 ```python run
 import json
@@ -463,47 +570,33 @@ classes = Counter(code // STATUS_CLASS_SIZE for code in codes.values())
 print(f"Classe 2 : {classes[SUCCESS_CLASS]} ; "
       f"classe 4 : {classes[CLIENT_ERROR_CLASS]}")
 ```
+## Exercice 4 — Écrire et relire le corps d'un `POST`
 
-## Exercice 2 — Écrire et relire le corps JSON d'un `POST`
+**Difficulté : 3/5**
 
-Le technicien enregistre 120 min avec le commentaire « Joint de vérin changé ». L'en-tête `Content-Length` d'une requête donne la longueur du corps en **octets**, dans l'encodage `UTF-8`.
+**Énoncé.** Le technicien enregistre 120 min avec le commentaire « Joint de vérin changé ». L'en-tête `Content-Length` donne la longueur du corps en **octets**.
 
-1. Écrivez le corps avec `json.dumps(…, ensure_ascii=False)` et comptez ses caractères.
-2. Calculez la valeur de `Content-Length`, sachant que « é » occupe 2 octets en `UTF-8` et que chaque caractère ASCII en occupe 1.
-3. Relisez le corps avec `json.loads` et vérifiez qu'on retrouve l'objet de départ.
+En `UTF-8`, « é » occupe 2 octets et une lettre sans accent 1 octet.
+
+1. Écrivez le corps avec `json.dumps(…, ensure_ascii=False)`, puis comptez ses caractères.
+2. On note $N$ le nombre de caractères et $e$ le nombre de « é ». Écrivez le nombre d'octets $L$, puis calculez-le.
+3. Relisez le corps avec `json.loads`. Que retrouve-t-on ?
 
 **Solution**
 
-Le corps est `{"minutes": 120, "comment": "Joint de vérin changé"}`. Il compte 52 caractères, dont 2 « é », donc 54 octets : `Content-Length: 54`. La relecture redonne le même dictionnaire.
+Le corps est `{"minutes": 120, "comment": "Joint de vérin changé"}`.
 
-::: demonstration
+:::: calcul Nombre d'octets du corps
+- [3] Les $N - e$ caractères sans accent valent 1 octet, les $e$ autres 2 octets : $L = (N - e) + 2e$.
+- [4] On réduit : $L = N + e$. Chaque « é » ajoute un octet au nombre de caractères.
+- [2] Le début, jusqu'à la virgule exclue, a 15 caractères ; la suite en a 37. Donc $N = 15 + 37 = 52$, et $e = 2$.
+- [1] On obtient :
 
-**Données.** Objet $\{\texttt{minutes} : 120,\ \texttt{comment} : \text{« Joint de vérin changé »}\}$ ; « é » vaut 2 octets, un caractère ASCII 1 octet.
-
-**On cherche.** Le nombre $N$ de caractères du corps et le nombre $L$ d'octets.
-
-**Raisonnement.** Démonstration directe : on compte les caractères morceau par morceau, puis on ajoute un octet par « é ».
-
-**Étape 1, les caractères.** On découpe le texte produit par `json.dumps`, avec son séparateur par défaut `", "` entre deux paires et `": "` entre un nom et sa valeur.
-
-:::: calcul Longueur du corps
-- [4] `{` vaut 1 caractère ; `"minutes"` vaut $7 + 2 = 9$ caractères avec ses guillemets ; `": "` vaut 2 ; `120` vaut 3.
-- [3] Première paire et accolade : $1 + 9 + 2 + 3 = 15$ caractères.
-- [4] Le séparateur `", "` vaut 2 ; `"comment"` vaut $7 + 2 = 9$ ; `": "` vaut 2.
-- [4] Le commentaire « Joint de vérin changé » a $5 + 1 + 2 + 1 + 5 + 1 + 6 = 21$ caractères, soit $21 + 2 = 23$ avec ses guillemets.
-- [3] Seconde paire et accolade fermante : $2 + 9 + 2 + 23 + 1 = 37$ caractères.
-- [2] Total : $N = 15 + 37 = 52$ caractères.
-- [3] Notons $e$ le nombre de « é » : $e = 2$. Les $N - e = 52 - 2 = 50$ caractères ASCII valent 1 octet chacun, les $e$ « é » valent 2 octets chacun.
-- [2] Donc $L = (N - e) \times 1 + e \times 2 = N + e$.
-- [1] Résultat : $L = 52 + 2 = 54$ octets.
+  $$L = 52 + 2 = 54 \text{ octets}$$
 
 ::::
 
-**Étape 2, la relecture.** D'après la règle 4, l'objet JSON redevient un `dict`, le nombre un `int` et la chaîne une `str`. Donc `json.loads(json.dumps(objet))` redonne un dictionnaire égal à l'objet de départ.
-
-**Conclusion.** Le corps fait 52 caractères et 54 octets : l'en-tête vaut `Content-Length: 54`, et la relecture redonne l'objet de départ.
-
-:::
+3. **Le même dictionnaire.** Le nombre redevient un `int`, la chaîne une `str`, accents compris.
 
 ```python run
 import json
@@ -520,45 +613,150 @@ print(f"Caractères : {len(body)} ; octets : {len(body.encode(ENCODING))}")
 print(f"Sans ensure_ascii=False : {len(escaped)} caractères")
 print(f"Relecture identique : {json.loads(body) == payload}")
 ```
+## Exercice 5 — Appuyer cinq fois sans doublon
 
-## Exercice 3 — Un routeur en mémoire et ses tests (exercice pivot : API REST de la GMAO)
+**Difficulté : 4/5**
 
-On assemble l'API de bout en bout, sans réseau, et on la teste comme au cours [Tests d'abord](../conception-logicielle/tests-d-abord.md). Les pièces sont : domaine (`Duration`, `WorkOrder`), service d'application (`RecordIntervention`), dépôt en mémoire, et un routeur en dictionnaire qui reçoit une `Request` et rend une `Response`.
+**Énoncé.** Le Wi-Fi coupe. Le technicien appuie cinq fois sur « Enregistrer » pour une intervention de 60 min. Le bon est à 360 min, pour un budget de 480 min.
 
-1. Écrivez le routeur, qui répond à `GET /api/work-orders/<id>` et à `POST /api/work-orders/<id>/interventions`.
-2. Écrivez trois tests : 120 min sur `WO-2026-014` donne 201 et un reste de 0 min ; 180 min donne 422 et le bon garde 360 min ; un bon inconnu donne 404.
-3. Démontrez que la réponse 201 n'est rendue que si le bon enregistré respecte son budget.
+1. Les cinq `POST` arrivent. Que contient le bon à la fin ?
+2. La tablette joint maintenant un numéro unique à la demande, le même aux cinq envois. Le serveur garde les numéros déjà traités. Que contient le bon ?
+3. Démontrez qu'une requête idempotente, envoyée $n$ fois, a le même effet qu'une seule fois, pour tout $n \geq 1$.
+4. Où ranger la liste des numéros déjà vus ?
 
 **Solution**
 
-Les trois tests passent. Le gestionnaire du `POST` ne rend 201 qu'après le retour normal du service, donc après `add_intervention` et `save`. Or `add_intervention` lève `DomainError` dès que $T + d > B$.
+1. **480 min, donc 60 de trop.** Les deux premiers passent : 420, puis 480. Les trois suivants dépassent le budget et reçoivent 422.
+2. **420 min.** Le premier envoi est traité. Pour les quatre autres, le serveur reconnaît le numéro et renvoie la première réponse.
+
+![Minutes du bon après chaque envoi : sans numéro, 420 puis 480 ; avec un numéro, 420 à chaque fois](img/hap-repeter.svg)
+
+**Sur le graphique.**
+
+- **Barres rouges.** Sans numéro, le deuxième envoi compte comme une nouvelle intervention.
+- **Barres vertes.** Avec le numéro, plus rien ne bouge après le premier envoi.
+- **Interprétation.** Sans numéro, le budget a limité les dégâts, mais il ne les a pas empêchés.
 
 ::: demonstration
 
-**Données.** Budget $B = 480$ min ; total $T = 360$ min ; demandes de 120 et 180 min ; bon inconnu `WO-2026-099`.
+**Données.** Une requête $r$ idempotente : $r(r(s)) = r(s)$ pour tout état $s$. On note $r^n(s)$ l'état après $n$ envois.
 
-**On cherche.** Les trois codes, et la preuve que 201 implique $T' \leq B$, où $T'$ est le total enregistré.
+**On cherche.** Une preuve que $r^n(s) = r(s)$ pour tout entier $n \geq 1$.
 
-**Raisonnement.** Démonstration par contraposée : pour « si la réponse est 201, alors $T + d \leq B$ », on démontre « si $T + d > B$, alors la réponse n'est pas 201 ».
+**Raisonnement.** Démonstration par récurrence sur le nombre $n$ d'envois.
 
-**Étape 1, le chemin du 201.** Dans `_post_intervention`, l'instruction qui rend 201 est la dernière. On l'atteint seulement si `read_minutes` et l'appel du service n'ont levé aucune exception. Le service a alors ajouté la durée $d$ et enregistré le bon par `save`, donc $T' = T + d$.
+:::: calcul Un envoi de plus ne change rien
+- [3] Initialisation, pour $n = 1$ : $r^1(s) = r(s)$.
+- [3] Hérédité : on suppose $r^n(s) = r(s)$. Un envoi de plus donne $r^{n+1}(s) = r(r^n(s))$.
+- [4] On remplace $r^n(s)$ par $r(s)$, puis on utilise l'idempotence : $r^{n+1}(s) = r(r(s)) = r(s)$.
+- [1] La propriété est vraie pour tout $n \geq 1$ :
 
-**Étape 2, la contraposée.** Supposons $T + d > B$. Le service appelle `add_intervention`, qui teste cette inégalité et lève `DomainError` avant l'ajout. Le gestionnaire l'attrape et rend 422 : la dernière instruction n'est pas atteinte, donc la réponse n'est pas 201.
-
-**Étape 3, le total enregistré.** Par contraposée, une réponse 201 donne $T + d \leq B$. Or, d'après l'étape 1, $T' = T + d$ ; ainsi $T' \leq B$.
-
-**Étape 4, les demandes de l'énoncé.** On applique ce résultat aux trois tests.
-
-:::: calcul Les trois réponses
-- [4] La condition de refus du domaine est $T + d > B$, testée avant tout ajout et avant `save`.
-- [3] Demande de 120 min : $T + d = 360 + 120 = 480 \leq 480$, pas de refus, réponse 201 et reste $B - (T + d) = 480 - 480 = 0$ min.
-- [3] Demande de 180 min : $T + d = 360 + 180 = 540 > 480$, `DomainError`, réponse 422 ; le bon garde $T = 360$ min, soit un reste $B - T = 120$ min.
-- [4] Bon `WO-2026-099` : le dépôt lève `KeyError` avant tout calcul de minutes, le gestionnaire rend 404.
-- [1] Résultat : codes 201, 422 et 404 ; restes enregistrés 0 min et 120 min.
+  $$r^n(s) = r(s)$$
 
 ::::
 
-**Conclusion.** Par contraposée, une réponse 201 garantit $T' \leq 480$ min ; les tests obtiennent 201 (reste 0 min), 422 (le bon garde 360 min) et 404.
+**Conclusion.** Deux envois sans effet supplémentaire suffisent à garantir que mille n'en auront pas non plus.
+
+:::
+
+4. **Avec le bon, dans la même écriture.** Si le serveur s'arrêtait entre les deux, il garderait l'intervention sans se souvenir du numéro.
+
+```python run
+BUDGET_MIN, START_MIN, REQUEST_MIN, CLICKS = 480, 360, 60, 5
+
+
+def send(total, seen, key):
+    if key is not None and key in seen:
+        return total, seen[key]
+    status = 201 if total + REQUEST_MIN <= BUDGET_MIN else 422
+    total += REQUEST_MIN if status == 201 else 0
+    if key is not None:
+        seen[key] = status
+    return total, status
+
+
+for label, key in (("sans numéro", None), ("avec numéro", "a7f3")):
+    total, seen, history = START_MIN, {}, []
+    for _ in range(CLICKS):
+        total, status = send(total, seen, key)
+        history.append(f"{status}/{total}")
+    print(f"{label} : {' '.join(history)}")
+```
+
+## Exercice 6 — Attendre de plus en plus longtemps
+
+**Difficulté : 4/5**
+
+**Énoncé.** Le serveur redémarre. Chaque tablette lui demande par un `GET` s'il est revenu. Elle attend $a$ secondes, demande, attend le double, demande encore, et ainsi de suite.
+
+1. Montrez que la durée totale de $n$ attentes vaut $S_n = a\,(2^n - 1)$.
+2. Avec $a = 2$ s, combien de demandes part-il en 5 minutes ?
+3. Combien en partirait-il avec une attente fixe de 2 s ?
+4. L'atelier a 40 tablettes. Comparez le nombre total de demandes.
+
+**Solution**
+
+:::: calcul Somme des attentes
+- [3] Les attentes sont $a$, $2a$, $4a$, jusqu'à $2^{n-1}a$, donc $S_n = a + 2a + \dots + 2^{n-1}a$.
+- [4] On double : $2S_n = 2a + 4a + \dots + 2^n a$. En soustrayant $S_n$, tous les termes du milieu disparaissent.
+- [1] Il reste le dernier moins le premier :
+
+  $$S_n = 2^n a - a = a\,(2^n - 1)$$
+
+::::
+
+Il reste à compter les demandes en 5 minutes, soit 300 s.
+
+:::: calcul Nombre de demandes en 300 s
+- [3] On cherche le plus grand $n$ tel que $a\,(2^n - 1) \leq D$, où $D$ est la durée.
+- [4] On isole la puissance : $2^n \leq D / a + 1$.
+- [2] Ici, $2^n \leq 300 / 2 + 1 = 151$. Or $2^7 = 128$ et $2^8 = 256$.
+- [1] Le plus grand entier est :
+
+  $$n = 7$$
+
+::::
+
+3. **150 demandes**, car $300 / 2 = 150$.
+4. **6 000 contre 280.** $40 \times 150 = 6\,000$ et $40 \times 7 = 280$. Le serveur qui redémarre reçoit 21 fois moins de demandes.
+
+![Instants des demandes d'une tablette pendant 5 minutes : une ligne serrée de 150 traits pour l'attente fixe, 7 traits de plus en plus espacés pour l'attente doublée](img/hap-attente.svg)
+
+**Sur le graphique.**
+
+- **Ligne du haut.** Une demande toutes les 2 secondes, même quand rien ne change.
+- **Ligne du bas.** Des demandes à 2, 6, 14, 30, 62, 126 et 254 s.
+- **Interprétation.** Le prix à payer est un peu de retard : si le serveur revient à 130 s, la tablette ne le voit qu'à 254 s.
+
+Le serveur peut aussi donner lui-même le délai, avec l'en-tête `Retry-After`.
+
+## Exercice 7 — Un routeur et ses tests (exercice pivot : API REST de la GMAO)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On assemble l'API de bout en bout, sans réseau. Les pièces sont le domaine, le service `RecordIntervention`, un dépôt en mémoire et un routeur, qui reçoit une `Request` et rend une `Response`.
+
+**Rappel.** Comme dans le cours [Tests d'abord](../conception-logicielle/tests-d-abord.md), chaque test prépare, agit, puis vérifie.
+
+1. Écrivez le routeur, qui répond à `GET /api/work-orders/<id>` et à `POST /api/work-orders/<id>/interventions`.
+2. Testez trois cas : 120 min donne 201 et un reste de 0 ; 180 min donne 422 et le bon garde 360 min ; un bon inconnu donne 404.
+3. Démontrez qu'une réponse 201 garantit un total enregistré qui respecte le budget.
+
+**Solution**
+
+::: demonstration
+
+**Données.** Un budget $B$, un total $T$ avant la demande, une durée $d$. On note $T'$ le total enregistré.
+
+**On cherche.** Une preuve que la réponse 201 entraîne $T' \leq B$.
+
+**Raisonnement.** Démonstration par contraposée : on suppose $T + d > B$, et l'on montre que la réponse n'est pas 201.
+
+**Étape 1, le refus.** Si $T + d > B$, `add_intervention` lève `DomainError` avant l'ajout. Le gestionnaire l'attrape et rend 422. L'instruction qui rend 201, la dernière, n'est jamais atteinte.
+
+**Étape 2, le total enregistré.** Une réponse 201 donne donc $T + d \leq B$. Or le service a ajouté $d$ puis enregistré le bon : $T' = T + d$, d'où $T' \leq B$.
+
+**Conclusion.** Un code 201 garantit toujours un bon dans son budget (minutes).
 
 :::
 
@@ -776,39 +974,77 @@ reading = demo_api.handle(Request("GET", f"/api/work-orders/{ORDER_ID}"))
 print(f"GET {ORDER_ID} : {reading.status} {reading.body}")
 print(f"{len(TESTS)} tests réussis")
 ```
+**Ce que cela représente.**
+
+- **Données.** $T = 360$ min, $B = 480$ min, demandes de 120 et de 180 min.
+- **Méthode.** Le domaine calcule $T' = T + d$, puis le compare à $B$ ; le routeur ne fait que traduire.
+- **Résultat.** $360 + 120 = 480$ donne 201 ; $360 + 180 = 540 > 480$ donne 422 ; le bon inconnu donne 404.
+- **Interprétation.** Les tests passent sans réseau, car toute la décision est dans le domaine.
 
 # Ce qu'il faut retenir
 
-- HTTP échange des requêtes (méthode, chemin, en-têtes, corps) et des réponses (code d'état, en-têtes, corps) entre un client et un serveur ; la RFC 9110 en fixe le sens.
-- Une méthode sûre ne modifie pas l'état ; une méthode idempotente a le même effet répétée qu'une fois. `GET` est sûre ; `PUT` et `DELETE` sont idempotentes ; `POST` n'est ni l'une ni l'autre.
-  - $\boldsymbol{r(s) = s}$ (sûre) ; $\boldsymbol{r(r(s)) = r(s)}$ (idempotente)
-- Le code d'état dit qui a raison : 2xx réussite, 4xx erreur du client, 5xx erreur du serveur. 400 : message illisible ; 422 : message lu, refusé par le domaine.
-- Une API REST nomme des ressources par des URL faites de noms ; le verbe est porté par la méthode. Le corps est en JSON (RFC 8259), lu par `json.loads` et écrit par `json.dumps`.
-- L'API est un adaptateur primaire : elle lit, appelle le service d'application, traduit. La règle métier reste dans l'agrégat.
-- En production, l'API ne s'expose qu'en HTTPS.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelles sont les quatre parties d'une requête ?
+2. Une réponse porte le code 404. Qui s'est trompé ?
+3. Pourquoi un `PUT` peut-il être répété sans risque ?
+4. `{"minutes": true}` doit-il être accepté ?
+5. L'atelier change le budget maximal de tous les bons.
+   - **Question a.** Quel fichier faut-il modifier ?
+   - **Question b.** Et dans l'API ?
+
+**Solution**
+
+1. **Méthode, chemin, en-têtes et corps.** À revoir : [Règle 1](#regle-1-une-requete-a-quatre-parties-on-les-range-dans-un-objet-valeur).
+2. **Le client : il demande une chose qui n'existe pas.** À revoir : [Règle 3](#regle-3-le-code-d-etat-dit-qui-a-raison).
+3. **Il remplace la ressource entière : la deuxième fois écrit la même chose.** À revoir : [Règle 2](#regle-2-choisir-la-methode-sure-idempotente-ou-non).
+4. **Non : ce n'est pas un nombre, même si Python le croit.** À revoir : [Règle 4](#regle-4-json-se-lit-avec-json-loads-et-s-ecrit-avec-json-dumps).
+5. **La règle vit à un seul endroit.** À revoir : [Règle 5](#regle-5-l-api-est-un-adaptateur-primaire-elle-traduit-le-domaine-decide).
+   - **Réponse a.** Celui du domaine, avec `WorkOrder`.
+   - **Réponse b.** Rien : elle traduit seulement la décision.
+
+## L'essentiel
+
+- Le client demande, le serveur répond : une requête, puis une réponse avec un code.
+- `GET` lit, `POST` crée, `PUT` remplace, `DELETE` supprime.
+- Une requête idempotente se répète sans risque :
+  - $\boldsymbol{r(r(s)) = r(s)}$
+- Le premier chiffre du code dit tout : 2 réussi, 4 erreur du client, 5 erreur du serveur.
+- 400 : message illisible. 422 : message lu, refusé par l'atelier.
+- Une adresse est faite de noms ; le verbe est dans la méthode.
+- L'API lit, appelle, traduit. Elle ne décide jamais.
+- Image mentale : le serveur d'un restaurant. Il note la commande, la porte en cuisine et rapporte la réponse. Il ne cuisine pas.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Outil / règle | Section |
+| Ce que je veux faire | Outil ou règle | Section |
 |---|---|---|
-| Représenter une requête dans l'adaptateur | objet-valeur `Request` figé | Règle 1 |
-| Choisir la méthode | lire : `GET` ; créer : `POST` ; remplacer : `PUT` | Règle 2 |
-| Savoir si répéter une requête est sans risque | idempotente : $r(r(s)) = r(s)$ | Règle 2 |
-| Choisir le code d'état | 200, 201, 204, 400, 404, 422, 500 | Règle 3, exercice 1 |
-| Lire et écrire le corps | `json.loads`, `json.dumps(…, ensure_ascii=False)` | Règle 4, exercice 2 |
-| Calculer `Content-Length` | octets en `UTF-8`, pas caractères | Exercice 2 |
-| Brancher l'API sur le domaine | gestionnaire : lire, appeler le service, traduire | Règle 5 |
-| Tester l'API sans réseau | routeur en dictionnaire et fonctions `test_…` | Exercice 3 |
+| Représenter une requête | objet-valeur `Request` figé | Règle 1 |
+| Choisir la méthode | lire : `GET` ; créer : `POST` ; remplacer : `PUT` | Règle 2, exercice 1 |
+| Nommer une ressource | des noms au pluriel, sans verbe | Exercice 2 |
+| Choisir le code | illisible 400, inconnu 404, refusé 422, créé 201 | Règle 3, exercice 3 |
+| Lire et écrire le corps | `json.loads`, `json.dumps(…, ensure_ascii=False)` | Règle 4 |
+| Calculer `Content-Length` | $L = N + e$ quand seuls des « é » ont un accent | Exercice 4 |
+| Répéter un `POST` sans doublon | un numéro unique par demande | Exercice 5 |
+| Ménager un serveur qui redémarre | attentes doublées, $S_n = a\,(2^n - 1)$ | Exercice 6 |
+| Brancher l'API sur le domaine | lire, appeler le service, traduire | Règle 5, exercice 7 |
 
 # Ressources et liens
 
-- [RFC 9110, *HTTP Semantics* (IETF, 2022)](https://www.rfc-editor.org/rfc/rfc9110)
+## Sources du cours
+
+- [RFC 9110, *HTTP Semantics* (IETF, 2022)](https://www.rfc-editor.org/rfc/rfc9110) : méthodes, parties 9.2.1 et 9.2.2 ; codes, partie 15 ; `Retry-After`, partie 10.2.3.
 - [RFC 8259, *The JavaScript Object Notation (JSON) Data Interchange Format* (IETF, 2017)](https://www.rfc-editor.org/rfc/rfc8259)
-- [MDN (documentation web de Mozilla), codes de statut de réponse HTTP](https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status)
 - [Roy Fielding, thèse, chapitre 5 : *Representational State Transfer* (2000)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
+- [MIT, *Mathematics for Computer Science* (Lehman, Leighton, Meyer, 2018)](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : récurrence, p. 147 ; sommes géométriques, p. 618.
+
+## Vidéos et liens
+
+- [Vidéo — Cookie connecté : HTTP en 4 minutes](https://youtu.be/WGdOWtKL5nA)
+- [Vidéo — Kodaps : c'est quoi une API REST ?](https://youtu.be/SC4sEiBje1Q)
+- [MDN (documentation web de Mozilla), codes de statut de réponse HTTP](https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status)
 - [Martin Fowler, *Richardson Maturity Model* (2010)](https://martinfowler.com/articles/richardsonMaturityModel.html)
 - [Alistair Cockburn, *Hexagonal Architecture* (2005)](https://alistair.cockburn.us/hexagonal-architecture/)
-- [Eric Evans, *DDD Reference* (Domain Language)](https://www.domainlanguage.com/ddd/reference/)
-- [Vaughn Vernon, *Implementing Domain-Driven Design* (Addison-Wesley, 2013)](https://www.informit.com/store/implementing-domain-driven-design-9780321834577)
 - [Documentation Python : `json`, encodeur et décodeur JSON](https://docs.python.org/fr/3/library/json.html)
-- [Documentation Python : `dataclasses`, instances figées](https://docs.python.org/fr/3/library/dataclasses.html)
