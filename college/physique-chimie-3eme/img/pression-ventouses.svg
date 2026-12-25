@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L&#x27;air pousse la vitre</title>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="150.0" y="40.0" width="520.0" height="18.0" rx="3" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="208.0" y="58.0" width="14.0" height="38.0" rx="0" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M171,138 Q181,96 215,96 Q249,96 259,138 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="215.0" y1="222.0" x2="215.0" y2="162.0" stroke="#2563eb" stroke-width="4.5" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="215.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">471 N</text>
+<rect x="338.0" y="58.0" width="14.0" height="38.0" rx="0" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M301,138 Q311,96 345,96 Q379,96 389,138 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="345.0" y1="222.0" x2="345.0" y2="162.0" stroke="#2563eb" stroke-width="4.5" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="331.0" y="215.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">471 N</text>
+<rect x="468.0" y="58.0" width="14.0" height="38.0" rx="0" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M431,138 Q441,96 475,96 Q509,96 519,138 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="475.0" y1="222.0" x2="475.0" y2="162.0" stroke="#2563eb" stroke-width="4.5" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="489.0" y="215.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">471 N</text>
+<rect x="598.0" y="58.0" width="14.0" height="38.0" rx="0" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/>
+<path d="M561,138 Q571,96 605,96 Q639,96 649,138 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="605.0" y1="222.0" x2="605.0" y2="162.0" stroke="#2563eb" stroke-width="4.5" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="619.0" y="215.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">471 N</text>
+<rect x="120.0" y="139.0" width="580.0" height="16.0" rx="2" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="712.0" y="153.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">vitre</text>
+<line x1="410.0" y1="155.0" x2="410.0" y2="262.0" stroke="#dc2626" stroke-width="5" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="426.0" y="262.0" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">poids : 392 N</text>
+</svg>

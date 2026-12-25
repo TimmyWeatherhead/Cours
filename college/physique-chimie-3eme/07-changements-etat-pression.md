@@ -6,362 +6,456 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, changements d'état, température, pression, p = F/S, pascal, bar, modèle particulaire]
 ordre: 7
-resume: La matière existe sous trois états (solide, liquide, gaz) ; les changements d'état (fusion, vaporisation…) se font à température constante pour un corps pur (eau : 0 °C, 100 °C à 1 bar). La pression p = F/S se mesure en pascals (1 Pa = 1 N/m²) ; le compresseur de la cellule fournit de l'air à 6 bar. La température se mesure en °C (usuel) ou en kelvin (K, SI).
+resume: Pourquoi une bouteille d'eau éclate-t-elle au congélateur ? Pourquoi marche-t-on sur la neige avec des raquettes ? Et pourquoi une ventouse ne marcherait-elle pas dans l'espace ? Une seule idée relie ces questions. La matière est faite de particules qui bougent, se serrent, s'éloignent et cognent.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Vient de** : [matière et masse volumique](01-constitution-matiere-masse-volumique.md) · **Sert à** : [mélanges et solutions](08-melanges-solutions-concentration.md), [transformations chimiques](09-transformations-chimiques-bilan.md) → pression et température (2de) · [chaîne d'énergie](../technologie-3eme/02-chaine-energie.md) (air comprimé à 6 bar)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [matière et masse volumique](01-constitution-matiere-masse-volumique.md), [forces et poids](03-forces-poids-equilibre.md) · **Sert à** : [mélanges et solutions](08-melanges-solutions-concentration.md), [transformations chimiques](09-transformations-chimiques-bilan.md), [la chaîne d'énergie](../technologie-3eme/02-chaine-energie.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et transformations de la matière : états de la matière, changements d'état, température, pression, modèle particulaire
 
+**À la fin de ce cours, vous saurez :**
+
+- nommer et expliquer les changements d'état (exercices 1 et 4) ;
+- lire une courbe de température (exercice 3) ;
+- calculer une pression (exercices 2 et 6) ;
+- prévoir ce que devient un gaz que l'on comprime (exercice 5) ;
+- choisir des ventouses pour porter une charge (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Trois états, et des passages entre eux
+## Trois façons de se tenir
 
-L'eau existe à l'état **solide** (glace), **liquide** ou **gaz** (vapeur). Les **changements d'état** : fusion (solide → liquide), vaporisation (liquide → gaz), condensation (gaz → liquide), solidification (liquide → solide). Pour un corps pur comme l'eau, ils se produisent à **température constante** : fusion à 0 °C, ébullition à 100 °C (à la pression atmosphérique, 1 bar ≈ 1013 hPa).
+Imaginez des élèves. Assis en classe, ils sont rangés et bougent sur place : c'est un **solide**. Dans un couloir bondé, ils se touchent, mais glissent les uns contre les autres : c'est un **liquide**. Dans la cour, ils courent partout, loin les uns des autres : c'est un **gaz**.
 
-::: facile
-Trois états : **solide**, **liquide**, **gaz**.
-Fusion à 0 °C et ébullition à 100 °C pour l'eau (à 1 bar).
-Un changement d'état se fait à température constante (corps pur).
-:::
+![Trois boîtes : des particules rangées et serrées, des particules serrées en désordre, des particules très espacées](img/particules-etats.svg)
 
-![1. Les trois états de l'eau et les changements d'état : glace → eau liquide → vapeur. 2. Le palier de fusion à 0 °C et le palier d'ébullition à 100 °C sur un graphique température en fonction du temps](img/etats-changements.svg)
+**Sur le schéma.**
 
-## Le modèle particulaire
-
-La matière est faite de particules (atomes, molécules) en **agitation permanente**. Dans un solide, elles sont serrées et vibrent sur place ; dans un liquide, elles glissent les unes sur les autres ; dans un gaz, elles sont très espacées et vont dans tous les sens. Chauffer augmente l'agitation.
-
-## La température
-
-La **température** mesure l'agitation des particules. Unité usuelle : le **degré Celsius (°C)**. Unité SI : le **kelvin (K)** :
-
-$$T(K) = \theta(\degree C) + 273{,}15$$
-
-(0 °C = 273,15 K ; on écrit souvent 273 K en simplifié). La température ne se mesure pas « en degrés » au sens du SI : le kelvin est une unité de base.
-
-## La pression : une force répartie sur une surface
-
-Un gaz exerce sur les parois de son récipient une **pression** $p$ : une force $F$ répartie sur une surface $S$ :
-
-$$p = \frac{F}{S}$$
-
-Unité SI : le **pascal (Pa)**, avec $1\,\text{Pa} = 1\,\text{N/m}^2$. Usuelles : le **bar** ($1\,bar = 10^5\,Pa$) et l'hectopascal ($1\,hPa = 100\,Pa$, météo). La pression atmosphérique normale vaut environ $1\,bar = 1013\,hPa$. Le compresseur de la cellule de palettisation fournit de l'air comprimé à **6 bar**.
-
-**Ce que cela représente.** La ventouse du robot tient le carton grâce à la **différence de pression** : l'air extérieur (1 bar) pousse plus fort que l'air raréfié sous la ventouse.
+- **Solide.** Particules serrées et rangées : il garde sa forme.
+- **Liquide.** Serrées, mais en désordre : il coule, et son volume ne change pas.
+- **Interprétation.** Dans un gaz, il y a surtout du vide entre les particules. C'est pourquoi on peut le comprimer.
 
 ::: facile
-**Pression** : p = F / S. Unité : le pascal (Pa) = N/m².
-1 bar = 10⁵ Pa. Air comprimé de la cellule : 6 bar.
-Température : en °C ou en kelvins (T(K) = θ(°C) + 273,15).
+Solide : les particules sont rangées.
+Liquide : elles glissent.
+Gaz : elles volent partout, loin les unes des autres.
 :::
 
-```mermaid
-flowchart TB
-    P["Particules en agitation<br/>(modèle particulaire)"] --> E["Trois états :<br/>solide, liquide, gaz"]
-    E --> C["Changements d'état<br/>à température constante"]
-    F["Force F sur une surface S"] --> PR["Pression<br/>p = F / S (Pa)"]
-    C --> T["Température θ (°C)<br/>T (K) = θ + 273,15"]
-```
+## Passer d'un état à l'autre
 
-> **À retenir** : $p = F/S$ en pascals (1 bar = 10⁵ Pa) ; l'eau fond à 0 °C et bout à 100 °C à 1 bar ; le kelvin est l'unité SI de température.
+| Passage | Nom | Exemple |
+|---|---|---|
+| solide vers liquide | fusion | un glaçon fond |
+| liquide vers solide | solidification | l'eau gèle |
+| liquide vers gaz | vaporisation | le linge sèche |
+| gaz vers liquide | liquéfaction | la buée sur la vitre |
+| solide vers gaz | sublimation | la glace carbonique fume |
+| gaz vers solide | condensation solide | le givre du matin |
+
+Pendant un changement d'état, la **masse** reste la même : ce sont les mêmes particules. Le **volume**, lui, change.
+
+::: facile
+On chauffe la glace : elle fond.
+On chauffe encore : l'eau devient de la vapeur.
+La quantité de matière reste la même.
+:::
+
+## Le thermomètre s'arrête
+
+Chauffons des glaçons. Tant qu'il reste de la glace, la température reste à 0 °C. L'énergie reçue sert à détacher les particules, pas à les agiter davantage. Ce **palier** n'existe que pour un **corps pur**. Avec de l'eau salée, la température change pendant la fusion.
+
+![Température de glaçons que l'on chauffe : elle monte jusqu'à zéro degré, reste à zéro tant qu'il y a de la glace, puis monte de nouveau](img/palier-glace.svg)
+
+**Sur le graphique.**
+
+- **Partie plate.** La glace fond : il y a du solide et du liquide.
+- **Après.** Il n'y a plus que de l'eau, elle se réchauffe.
+- **Interprétation.** Un palier est une signature : il prouve que le corps est pur.
+
+::: facile
+La glace fond à 0 °C.
+Pendant qu'elle fond, on lit toujours 0.
+Une fois fondue, l'eau se réchauffe.
+:::
+
+## La pression : la même force, étalée ou concentrée
+
+Marchez dans la neige avec des chaussures : vous vous enfoncez. Avec des raquettes, non. Votre poids n'a pas changé. Il est réparti sur une plus grande surface : la **pression** est plus faible.
+
+L'air aussi appuie, sur tout et de tous les côtés, car ses particules cognent sans cesse. C'est la **pression atmosphérique**.
+
+::: facile
+Petite surface : on s'enfonce.
+Grande surface : on reste au-dessus.
+L'air appuie aussi, partout autour de nous.
+:::
 
 # Les formules
 
-## Pression et température
+## La pression
 
-$$p = \frac{F}{S} \qquad F = p \times S \qquad S = \frac{F}{p}$$
+On divise la force $F$, en newtons, par la surface $S$, en mètres carrés :
 
-$$T(K) = \theta(\degree C) + 273{,}15$$
+$$p = \frac{F}{S}$$
+
+Le résultat est en **pascals** (Pa). Un pascal est tout petit, alors on utilise souvent le **bar** :
+
+| Unité | En pascals |
+|---|---|
+| 1 hPa (météo) | 100 |
+| 1 bar | 100 000 |
+| pression de l'air au niveau de la mer | environ 101 300 |
 
 **Ce que cela représente.**
 
-- **Données.** La ventouse du robot de la cellule a une surface $S = 20\,cm^2 = 2\times 10^{-3}\,m^2$. La différence de pression avec l'extérieur est $\Delta p = 0{,}6\,bar = 6\times 10^4\,Pa$ (air à 0,4 bar sous la ventouse, extérieur à 1 bar).
-- **Méthode.** On convertit la surface en m² **avant** le calcul, puis $F = \Delta p \times S$.
-- **Résultat.**
+- **Données.** Une personne de 500 N porte des raquettes de 0,2 m² au total.
+- **Résultat.** $p = 500 \div 0{,}2 = 2\,500$ Pa.
+- **Interprétation.** Debout sur un talon aiguille de 1 cm², elle appuierait 2 000 fois plus fort sur chaque centimètre carré.
 
-  $$F = 6\times 10^4 \times 2\times 10^{-3} = 120\,N$$
+![À gauche, une personne en raquettes qui reste sur la neige ; à droite, un talon fin qui s'enfonce](img/pression-neige.svg)
 
-- **Interprétation.** La ventouse exerce 120 N sur le carton : assez pour soulever le carton de 12 kg (poids ≈ 118 N, [chapitre 3](03-forces-poids-equilibre.md)) — c'est juste, d'où l'intérêt d'une ventouse un peu plus grande en pratique.
+**Sur le schéma.**
 
-| Symbole | Signification | Unité SI | Usuel |
-|---|---|---|---|
-| $p$ | pression | Pa | bar, hPa |
-| $F$ | force pressante | N | — |
-| $S$ | surface | m² | cm² |
-| $\theta$ | température | — | °C |
-| $T$ | température absolue | K | — |
+- **Même flèche.** Le poids est identique.
+- **Petites flèches.** La force reçue par chaque morceau de neige.
+- **Interprétation.** Ce qui compte pour la neige, c'est la force **par** morceau de surface.
 
-## Le regard du Système international
+::: demonstration Diviser la surface par deux double la pression
 
-- Unités de base : **kelvin (K)** pour la température, **mètre (m)**, **seconde (s)**, **kilogramme (kg)** (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Unité dérivée : $1\,\text{Pa} = 1\,\text{N/m}^2 = 1\,\text{kg·m}^{-1}\text{·s}^{-2}$.
-- Conversions avant le calcul : $1\,bar = 10^5\,Pa$ ; $1\,cm^2 = 10^{-4}\,m^2$ ; $20\,cm^2 = 2\times 10^{-3}\,m^2$ ; $0\,\degree C = 273{,}15\,K$ ; $100\,\degree C = 373{,}15\,K$.
+**Données.** Une force $F$ appuie d'abord sur une surface $S$, puis sur la moitié de cette surface.
 
-**Tableau d'homogénéité.**
+**On cherche.** Le nombre par lequel la pression est multipliée.
 
-| Formule | Vérification |
-|---|---|
-| $p = \dfrac{F}{S}$ | $N / m^2 = Pa$ ✓ |
-| $F = p \times S$ | $Pa \times m^2 = N$ ✓ |
-| $T = \theta + 273{,}15$ | K = °C + constante (les échelles ont le même pas : 1 °C = 1 K en différence) ✓ |
+**Raisonnement.** Démonstration directe : on écrit la seconde pression et on la compare à la première.
+
+**Étape 1, la première.** Elle vaut $F \div S$.
+
+**Étape 2, la seconde.** Elle vaut $F \div (S \div 2)$.
+
+**Étape 3, simplifier.** Diviser par une moitié revient à multiplier par 2 :
+
+$$\frac{F}{S \div 2} = 2 \times \frac{F}{S}$$
+
+**Conclusion.** La pression, en pascals, est multipliée par deux. Avec une surface cent fois plus petite, elle serait cent fois plus grande : c'est le secret d'une aiguille.
+
+**Source.** [Manon Leconte, *Description d'un fluide au repos*, École normale supérieure de Lyon, 2020, « Force pressante et pression »](https://perso.ens-lyon.fr/manon.leconte/pedago/fichiers/LP/description_fluide_repos.pdf) : la définition de la pression.
+
+:::
+
+## Une surface en mètres carrés
+
+Un mètre carré contient 10 000 cm². Pour passer des cm² aux m², on **divise par 10 000**. Ainsi, 20 cm² font 0,002 m².
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    M["Modèle particulaire<br/>(ch. 1)"] --> E["États et changements<br/>d'état (0 °C, 100 °C)"]
-    F["Forces (ch. 3)"] --> P["Pression p = F/S"]
-    P --> V["Ventouse du robot,<br/>air comprimé 6 bar (techno ch. 2)"]
-    E --> R["Réactions chimiques<br/>(ch. 9) : la température agit"]
+    M["Atomes et molécules<br/>chapitre 1"] --> E["États et pression<br/>ce cours"]
+    F["Forces<br/>chapitre 3"] --> E
+    E --> S["Mélanges et solutions<br/>chapitre 8"]
+    E --> T["Air comprimé, ventouses<br/>technologie, chapitre 2"]
 ```
 
-La pression $p = F/S$ relie les forces du [chapitre 3](03-forces-poids-equilibre.md) aux surfaces ; c'est le principe de la ventouse et du vérin pneumatique de la [chaîne d'énergie](../technologie-3eme/02-chaine-energie.md). Les changements d'état expliquent la vapeur d'eau dans l'air comprimé (sécheur d'air).
+- **Avant.** Le [chapitre 1](01-constitution-matiere-masse-volumique.md) a présenté les molécules, le [chapitre 3](03-forces-poids-equilibre.md) les forces.
+- **Après.** Au [chapitre 8](08-melanges-solutions-concentration.md), les particules de deux corps se mélangent.
 
 # Exemple travaillé
 
-**Quelle force exerce l'air comprimé sur le piston d'un vérin ?** Le vérin de la cellule a un piston de diamètre $d = 40\,mm$, soit une surface $S = \pi r^2$ avec $r = 20\,mm = 0{,}02\,m$. L'air comprimé est à $p = 6\,bar = 6\times 10^5\,Pa$.
+**La situation.** Une ventouse de salle de bains a une surface de 20 cm². On chasse une partie de l'air : à l'intérieur, la pression tombe à 0,4 bar. L'air de la pièce est à 1 bar. Quelle masse peut-elle porter, accrochée au plafond ?
 
-**Étape 1, calculer la surface.**
+**Étape 1, comprendre.** L'air du dessous pousse la ventouse vers le plafond plus fort que l'air enfermé ne la repousse.
 
-$$S = \pi \times r^2 = \pi \times (0{,}02)^2 = \pi \times 4\times 10^{-4} \approx 1{,}26\times 10^{-3}\,m^2$$
+**Étape 2, la différence de pression.** $1 - 0{,}4 = 0{,}6$ bar, soit 60 000 Pa.
 
-**Étape 2, calculer la force.**
+**Étape 3, la surface.** $20 \div 10\,000 = 0{,}002$ m².
 
-$$F = p \times S = 6\times 10^5 \times 1{,}26\times 10^{-3} \approx 754\,N$$
+**Étape 4, la force.** On multiplie la pression par la surface :
 
-**Étape 3, vérifier.** En unités usuelles : $F \approx 754\,N$, soit un poids d'environ $754/9{,}8 \approx 77\,kg$ : un vérin de 40 mm à 6 bar soulève environ 77 kg — cohérent avec les abaques des fabricants.
+$$F = 60\,000 \times 0{,}002 = 120 \text{ N}$$
+
+**Étape 5, la masse.** $120 \div 9{,}8 \approx 12$ kg, au mieux.
+
+**Étape 6, interpréter.** L'air rentre peu à peu, et la ventouse finit par tomber. On ne lui confie donc qu'une petite partie de cette masse.
 
 ```python run
-import math
-p = 6e5
-r = 0.02
-S = math.pi * r**2
-F = p * S
-print(f"S = π r² = {S:.4e} m² ; F = p S = {F:.0f} N (≈ {F/9.8:.0f} kg)")
+area = 20 / 10000
+for inside in (0.8, 0.6, 0.4, 0.2):
+    force = (1 - inside) * 100000 * area
+    text = f"air enfermé à {inside} bar : {force:.0f} N, {force / 9.8:.1f} kg"
+    print(text.replace(".", ","))
 ```
-
-![Le vérin : piston de diamètre 40 mm (S ≈ 12,6 cm²) sous 6 bar → F ≈ 754 N](img/etats-exemple-verin.svg)
-
-**Sur le graphe.** La surface du piston est coloriée ; la flèche résultante représente les 754 N exercés par l'air comprimé.
-
-**Étape 4, interpréter.** C'est cette force qui pousse le carton sur le convoyeur de la cellule de palettisation.
 
 # Pièges classiques
 
-> **Piège 1** : calculer p = F/S avec des cm². $S = 20\,cm^2$, $F = 120\,N$ : $p = 120/20 = 6$ « Pa » est faux de 4 ordres de grandeur ; il faut $S = 2\times 10^{-3}\,m^2$, donc $p = 6\times 10^4\,Pa$ **Détection :** convertir la surface en m² avant.
+> **Piège classique** : croire que la fumée blanche d'une casserole est de la vapeur.
+>
+> **Copie fautive.** « Je vois la vapeur d'eau. »
+>
+> **Diagnostic.** La vapeur d'eau est un gaz **invisible**.
+>
+> **Correction.** On voit de fines gouttes d'eau **liquide** : la vapeur s'est refroidie dans l'air.
 
-> **Piège 2** : confondre bar et Pa. $1\,bar = 10^5\,Pa$, pas 1 Pa ni 100 Pa **Détection :** retenir « 1 bar ≈ la pression atmosphérique ≈ 10⁵ Pa ».
+> **Piège n°2** : confondre fusion et dissolution.
+>
+> **Copie fautive.** « Le sucre fond dans le café. »
+>
+> **Diagnostic.** Fondre, c'est passer à l'état liquide en chauffant, sans rien ajouter.
+>
+> **Correction.** Le sucre se **dissout**. Il fond dans une casserole, pour faire du caramel.
 
-> **Piège 3** : croire que l'ébullition est toujours à 100 °C. À 1 bar oui ; en altitude (pression plus faible), l'eau bout plus tôt (vers 90 °C à 3000 m) ; dans une cocotte-minute (2 bar), vers 120 °C **Détection :** la température de changement d'état dépend de la pression.
+> **Piège n°3** : croire que la température monte tant que l'on chauffe.
+>
+> **Copie fautive.** « Avec un feu plus fort, l'eau des pâtes dépasse 100 °C. »
+>
+> **Diagnostic.** Pendant l'ébullition, l'énergie sert à fabriquer de la vapeur.
+>
+> **Correction.** Elle reste à 100 °C. Un feu fort ne fait que vider la casserole plus vite.
 
-> **Piège 4** : confondre °C et K. 0 °C = 273,15 K, mais une différence de 10 °C = 10 K. On ne convertit que les températures absolues : $T(K) = \theta + 273{,}15$ ; on ne convertit jamais une différence en ajoutant 273 **Détection :** « 25 °C » en kelvin vaut 298 K, pas 25 K.
+> **Piège n°4** : diviser des cm² par 100.
+>
+> **Copie fautive.** « 20 cm² = 0,2 m². »
+>
+> **Diagnostic.** 0,2 m², c'est plus grand qu'une feuille de papier.
+>
+> **Correction.** On divise par **10 000** : 0,002 m².
 
-> **Piège 5** : penser que la pression se « perd ». Dans un circuit pneumatique, la pression baisse à cause des pertes de charge (frottements dans les tuyaux), pas par magie **Détection :** un compresseur maintient 6 bar en amont, les vérins reçoivent un peu moins.
+> **Piège n°5** : dire qu'une ventouse « aspire ».
+>
+> **Copie fautive.** « Le vide tire sur le mur. »
+>
+> **Diagnostic.** Le vide n'a pas de particules : il ne peut rien tirer.
+>
+> **Correction.** C'est l'air **extérieur** qui pousse la ventouse contre le mur.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Conversions de pression et de température (×1)
+## Exercice 1 — Nommer le passage
 
-1. Convertir $2\,bar$ en Pa. 2. Convertir $1013\,hPa$ en bar. 3. Convertir $25\,\degree C$ en K. 4. Convertir $373\,K$ en °C.
+**Difficulté : 1/5**
+
+**Énoncé.** Donnez le nom de chaque changement d'état.
+
+1. Une flaque disparaît au soleil.
+2. Un miroir se couvre de buée pendant la douche.
+3. Du chocolat coule dans la poche.
+4. De la lave devient de la roche.
 
 **Solution**
 
-1. $2\,bar = 2\times 10^5\,Pa = 200\,000\,Pa$.
-2. $1013\,hPa = 1013 \times 100\,Pa = 101\,300\,Pa = 1{,}013\,bar$.
-3. $T = 25 + 273{,}15 = 298{,}15\,K \approx 298\,K$.
-4. $\theta = 373 - 273{,}15 = 99{,}85\,\degree C \approx 100\,\degree C$ (l'ébullition de l'eau à 1 bar ✓).
+1. **Vaporisation** : c'est une évaporation, sans ébullition.
+2. **Liquéfaction.**
+3. **Fusion.**
+4. **Solidification.**
 
-::: demonstration
+## Exercice 2 — Talon, chaussure, raquette
 
-**Données.** $1\,bar = 10^5\,Pa$, $1\,hPa = 10^2\,Pa$, $T(K) = \theta(\degree C) + 273{,}15$.
+**Difficulté : 2/5**
 
-**On cherche.** Les conversions.
+**Énoncé.** Une personne pèse 600 N. Calculez la pression sous ses pieds :
 
-**Raisonnement.** Par définition des préfixes et de l'échelle absolue :
+1. avec deux raquettes de 1 500 cm² chacune ;
+2. avec deux chaussures de 150 cm² chacune ;
+3. en équilibre sur un talon de 1 cm².
+4. Un éléphant de 40 000 N repose sur quatre pieds de 1 000 cm². Qui abîme le plus un parquet ?
 
-$$1\,bar = 10^5\,Pa \qquad T = \theta + 273{,}15$$
+**Solution**
 
-**Conclusion.** Conversions directes ; l'échelle Celsius et l'échelle kelvin ont le même pas (1 °C = 1 K en différence), seul le zéro change ✓.
+1. $S = 3\,000 \div 10\,000 = 0{,}3$ m². $p = 600 \div 0{,}3 = 2\,000$ Pa.
+2. $S = 0{,}03$ m². $p = 20\,000$ Pa.
+3. $S = 0{,}0001$ m². $p = 6\,000\,000$ Pa, soit 60 bars.
+4. $40\,000 \div 0{,}4 = 100\,000$ Pa. **Le talon** : il appuie 60 fois plus que l'éléphant.
 
-:::
+## Exercice 3 — Quel verre est le verre salé ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** On refroidit deux verres, l'un d'eau pure et l'autre d'eau salée. Voici les températures, en °C.
+
+| Temps (min) | 0 | 5 | 10 | 15 | 20 | 25 |
+|---|---|---|---|---|---|---|
+| Verre A | 10 | 4 | 0 | 0 | 0 | −5 |
+| Verre B | 10 | 4 | −1 | −4 | −6 | −9 |
+
+1. Quel verre contient de l'eau pure ? Justifiez.
+2. Dans quel état est l'eau du verre A à 5 min, à 15 min et à 25 min ?
+3. Pourquoi répand-on du sel sur les routes en hiver ?
+
+**Solution**
+
+1. **Le verre A** : la température reste à 0 °C entre 10 et 20 minutes. Un palier est la signature d'un corps pur.
+2. À 5 min : **liquide**. À 15 min : **liquide et solide** à la fois. À 25 min : **solide**.
+3. L'eau salée gèle au-dessous de 0 °C. La route reste donc mouillée au lieu de se couvrir de glace, sauf s'il fait très froid.
+
+## Exercice 4 — La bouteille au congélateur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une bouteille en verre contient 1 kg d'eau, soit 1 000 cm³. Elle est pleine. On l'oublie au congélateur. La masse volumique de la glace est de 0,92 g/cm³.
+
+1. Quelle est la masse de la glace obtenue ?
+2. Quel est son volume ? De combien a-t-il augmenté ?
+3. Que se passe-t-il ?
+4. Un glaçon flotte. Est-ce normal ?
+
+**Solution**
+
+1. **1 kg** : la masse se conserve.
+2. $1\,000 \div 0{,}92 \approx 1\,087$ cm³, soit environ **87 cm³** de plus, ou 8,7 %.
+3. La glace pousse sur le verre, et la bouteille **éclate**. Il fallait laisser de la place.
+4. **Oui** : 0,92 est plus petit que 1. L'eau est une exception : la plupart des solides coulent dans leur propre liquide.
+
+## Exercice 5 — Le ballon du plongeur
+
+**Difficulté : 3/5**
+
+**Énoncé.** À la surface de la mer, la pression est de 1 bar. Elle augmente d'environ 1 bar tous les 10 m. Un ballon souple contient 6 L d'air à la surface. Quand la pression est multipliée par 2, le volume du gaz est divisé par 2, et ainsi de suite.
+
+1. Quelle est la pression à 10 m, à 20 m et à 50 m ?
+2. Quel est le volume du ballon à ces profondeurs ?
+3. Expliquez ce résultat avec les particules.
+4. Un plongeur remplit ses poumons à 20 m, puis remonte en bloquant sa respiration. Quel est le danger ?
+
+**Solution**
+
+1. **2 bars, 3 bars et 6 bars.**
+2. $6 \div 2 = 3$ L, $6 \div 3 = 2$ L et $6 \div 6 = 1$ L.
+3. Il y a toujours autant de particules, mais elles sont plus **serrées**. Elles cognent donc plus souvent contre la paroi.
+4. L'air prendrait trois fois plus de place en arrivant à la surface : ses poumons pourraient se **déchirer**. La règle est de toujours souffler en remontant.
+
+## Exercice 6 — L'autocuiseur
+
+**Difficulté : 4/5**
+
+**Énoncé.** La température d'ébullition de l'eau dépend de la pression.
+
+| Pression (bar) | 0,7 | 1 | 1,8 |
+|---|---|---|---|
+| Ébullition (°C) | 90 | 100 | 117 |
+
+1. En haute montagne, la pression est de 0,7 bar. Pourquoi les pâtes y cuisent-elles mal ?
+2. Un autocuiseur monte à 1,8 bar. Quel est son intérêt ?
+3. Une petite soupape bouche un trou de 0,2 cm². Dehors, il y a 1 bar. Quelle force la vapeur exerce-t-elle en plus de l'air ?
+4. Quelle masse doit avoir la soupape pour se soulever juste à cette pression ?
+5. Que risque-t-on si le trou est bouché par de la nourriture ?
+
+**Solution**
+
+1. L'eau y bout à 90 °C et n'ira pas plus haut : la cuisson est plus **lente**.
+2. L'eau atteint 117 °C : la cuisson est plus **rapide**.
+3. Différence : 0,8 bar, soit 80 000 Pa. Surface : $0{,}2 \div 10\,000 = 0{,}00002$ m². $F = 80\,000 \times 0{,}00002 = 1{,}6$ N.
+4. $1{,}6 \div 9{,}8 \approx 0{,}163$ kg, soit **163 g**.
+5. La pression continuerait de monter, jusqu'à l'**explosion**. On vérifie donc la soupape avant chaque usage.
+
+## Exercice 7 — Porter une vitre (exercice pivot : conception)
+
+**Difficulté : 5/5**
+
+**Rappel.** Le poids, en newtons, vaut la masse multipliée par 9,8. Et l'on garde toujours une marge. Voir [forces et poids](03-forces-poids-equilibre.md).
+
+**Énoncé.** Un appareil porte une vitre à plat avec des ventouses de 10 cm de diamètre. Une pompe crée une différence de pression de 0,6 bar. La vitre pèse 40 kg. Par sécurité, la force totale doit valoir au moins **quatre fois** le poids. L'aire d'un disque est $\pi$ multiplié par le rayon, puis encore par le rayon.
+
+1. Quelle force totale faut-il ?
+2. Quelle force une ventouse exerce-t-elle ?
+3. Combien de ventouses faut-il ?
+4. L'une d'elles se décolle. Les autres suffisent-elles à porter la vitre ? Avec quelle marge ?
+5. En montagne, la même pompe ne donne plus que 0,42 bar de différence. Combien de ventouses faut-il ?
+6. Et dans l'espace ?
+
+**Solution**
+
+1. Poids : $40 \times 9{,}8 = 392$ N. Force : $4 \times 392 = 1\,568$ N.
+
+2. Rayon : 0,05 m. Aire : $\pi \times 0{,}05 \times 0{,}05 \approx 0{,}00785$ m². Force : $60\,000 \times 0{,}00785 \approx 471$ N.
+
+3. $1\,568 \div 471 \approx 3{,}3$ : il en faut **4**.
+
+4. $3 \times 471 = 1\,413$ N, soit 3,6 fois le poids : la vitre **tient**, mais la règle des quatre fois n'est plus respectée. On la pose et l'on répare.
+
+5. $42\,000 \times 0{,}00785 \approx 330$ N. $1\,568 \div 330 \approx 4{,}8$ : il en faut **5**.
+
+6. Il n'y a pas d'air pour pousser : la force est **nulle**. Aucune ventouse ne tient dans le vide.
+
+![Une vitre portée par quatre ventouses : l'air pousse la vitre vers le haut, le poids tire vers le bas](img/pression-ventouses.svg)
+
+**Sur le schéma.**
+
+- **Flèches bleues.** L'air pousse par-dessous.
+- **Flèche rouge.** Le poids de la vitre.
+- **Interprétation.** La vitre n'est pas tirée par les ventouses : elle est poussée par l'air de la pièce.
 
 ```python run
-print("2 bar =", 2e5, "Pa")
-print("1013 hPa =", 1013*100/1e5, "bar")
-print("25 °C =", 25 + 273.15, "K")
-print("373 K =", 373 - 273.15, "°C")
+from math import ceil, pi
+
+area = pi * 0.05 ** 2
+needed = 4 * 40 * 9.8
+for place, difference in (("en ville", 0.6), ("en montagne", 0.42)):
+    force = difference * 100000 * area
+    print(place, ": une ventouse donne", round(force), "N, il en faut",
+          ceil(needed / force))
 ```
 
-## Exercice 2 — Pression d'un pneu (×2)
-
-Un pneu de chariot est gonflé à $p = 2{,}5\,bar$ (pression relative, au-dessus de l'atmosphérique). La surface de contact au sol est $S = 50\,cm^2$ par pneu, 4 pneus. Quelle force totale le sol exerce-t-il sur le chariot chargé ?
-
-**Solution.** Convertir : $p = 2{,}5\times 10^5\,Pa$ (relative) et $S_{tot} = 4 \times 50\,cm^2 = 200\,cm^2 = 2\times 10^{-2}\,m^2$.
-
-$$F = p \times S_{tot} = 2{,}5\times 10^5 \times 2\times 10^{-2} = 5000\,N$$
-
-Le poids du chariot chargé vaut donc environ 5000 N, soit une masse d'environ $\frac{5000}{9{,}8} \approx 510\,kg$.
-
-::: demonstration
-
-**Données.** $p$ en Pa, $S$ en m².
-
-**On cherche.** $F$.
-
-**Raisonnement.** De $p = \dfrac{F}{S}$, on multiplie par $S$ :
-
-$$F = p \times S$$
-
-**Conclusion.** $F = p\,S$, homogène : $Pa \times m^2 = N$ ✓.
-
-:::
-
-```python run
-p, S = 2.5e5, 4 * 50e-4
-F = p * S
-print(f"F = {p} × {S} = {F:.0f} N ; masse ≈ {F/9.8:.0f} kg")
-```
-
-## Exercice 3 — Force sur une ventouse (×3)
-
-Une ventouse de surface $S = 10\,cm^2$ est collée sur une vitre ; l'air extérieur pousse à $p_{atm} = 1\,bar = 10^5\,Pa$ et l'air intérieur est pompé à $p_{int} = 0{,}2\,bar$. Calculer la force qui maintient la ventouse.
-
-**Solution.** $S = 10\,cm^2 = 10^{-3}\,m^2$. La différence de pression : $\Delta p = 10^5 - 2\times 10^4 = 8\times 10^4\,Pa$.
-
-$$F = \Delta p \times S = 8\times 10^4 \times 10^{-3} = 80\,N$$
-
-::: demonstration
-
-**Données.** $p_{ext}$, $p_{int}$, $S$.
-
-**On cherche.** La force résultante $F$.
-
-**Raisonnement.** Chaque côté exerce $F = p\,S$ ; la résultante vaut $(
- p_{ext} - p_{int})\,S$ :
-
-$$F = (p_{ext} - p_{int}) \times S = \Delta p \times S$$
-
-**Conclusion.** C'est la **différence** de pression qui compte ✓.
-
-:::
-
-```python run
-S = 10e-4
-dp = 1e5 - 0.2e5
-F = dp * S
-print(f"Δp = {dp:.0e} Pa ; F = Δp × S = {F:.0f} N")
-```
-
-![Deux flèches de part et d'autre de la ventouse : 100 000 Pa à l'extérieur, 20 000 Pa à l'intérieur ; résultante 80 N vers l'intérieur](img/etats-ex3-ventouse.svg)
-
-**Sur le graphe.** La flèche extérieure est plus longue : la résultante pousse la ventouse contre la vitre.
-
-## Exercice 4 — Vérin de la cellule de palettisation (×4, exercice pivot : chaîne d'énergie)
-
-Un vérin de la cellule ([chaîne d'énergie](../technologie-3eme/02-chaine-energie.md)) a un piston de diamètre $d = 50\,mm$ et reçoit de l'air à $p = 6\,bar$. La tige a un diamètre de $10\,mm$.
-
-1. Calculer la surface du piston $S$ (en m²).
-2. Calculer la force $F$ exercée par l'air comprimé.
-3. Cette force suffit-elle pour déplacer une caisse de 40 kg sur le convoyeur (on suppose un frottement nul pour le calcul) ?
-
-**Solution.**
-
-1. $r = 25\,mm = 0{,}025\,m$ ; $S = \pi r^2 = \pi \times 6{,}25\times 10^{-4} \approx 1{,}96\times 10^{-3}\,m^2$.
-2. $F = p \times S = 6\times 10^5 \times 1{,}96\times 10^{-3} \approx 1178\,N$.
-3. Le poids de la caisse : $P = 40 \times 9{,}8 = 392\,N$. Comme $1178 > 392$, **oui**, le vérin peut déplacer la caisse (même en tenant compte d'un frottement raisonnable).
-
-::: demonstration
-
-**Données.** $p$, $r$ du piston.
-
-**On cherche.** $F$.
-
-**Raisonnement.** $S = \pi r^2$ puis $F = p\,S$ :
-
-$$F = p \times \pi r^2$$
-
-**Conclusion.** $F = p\,\pi r^2$ ; comparaison avec le poids $P = m\,g$ du chapitre 3 ✓.
-
-:::
-
-```python run
-import math
-p, d = 6e5, 0.050
-r = d / 2
-S = math.pi * r**2
-F = p * S
-P = 40 * 9.8
-print(f"S = {S:.4e} m² ; F = {F:.0f} N ; poids caisse = {P} N ; F > P : {F > P}")
-```
-
-![Le vérin de 50 mm sous 6 bar : S ≈ 19,6 cm², F ≈ 1178 N, capable de déplacer une caisse de 40 kg (392 N)](img/etats-ex4-verin.svg)
-
-**Sur le graphe.** La flèche de 1178 N dépasse largement la flèche de poids de 392 N.
-
-## Exercice 5 — Pression en lettres, loi des gaz simplifiée (×5, synthèse)
-
-Un gaz est enfermé dans un cylindre par un piston de surface $S$ qui peut coulisser. La pression du gaz est $p$, sa force sur le piston $F$.
-
-1. Exprimer $p$ en fonction de $F$ et $S$, puis $F$ en fonction de $p$ et $S$.
-2. Le piston est poussé par une masse $m = 20\,kg$ posée dessus (son poids). La surface vaut $S = 4\,cm^2$. Calculer la pression du gaz à l'équilibre (on néglige la pression atmosphérique). ($g = 9{,}8\,N/kg$.)
-3. Généralisation : si on double la masse, que devient la pression ? Justifier en lettres.
-
-**Solution.**
-
-1. $p = \dfrac{F}{S}$ et $F = p \times S$.
-2. $F = m\,g = 20 \times 9{,}8 = 196\,N$ ; $S = 4\,cm^2 = 4\times 10^{-4}\,m^2$.
-
-   $$p = \frac{196}{4\times 10^{-4}} = 4{,}9\times 10^5\,Pa = 4{,}9\,bar$$
-
-3. Si $m' = 2m$, alors $F' = 2F$ et $p' = \dfrac{2F}{S} = 2p$ : la pression **double** (proportionnalité, fil 1).
-
-::: demonstration
-
-**Théorème.** À l'équilibre, la pression d'un gaz sous un piston de surface $S$ portant une masse $m$ vaut :
-
-$$p = \frac{m\,g}{S}$$
-
-**Démonstration.** Le piston est en équilibre : la force du gaz $F = p\,S$ compense le poids $P = m\,g$, donc $p\,S = m\,g$, d'où :
-
-$$p = \frac{m\,g}{S}$$
-
-Si la masse double, $p$ double : $p$ est proportionnelle à $m$ à $S$ fixée. **Analyse d'unités** : $\dfrac{kg \times N/kg}{m^2} = \dfrac{N}{m^2} = Pa$ ✓.
-
-:::
-
-```python run
-g, m, S = 9.8, 20, 4e-4
-p = m * g / S
-print(f"p = {m}×{g}/{S} = {p:.3e} Pa = {p/1e5} bar ; si m double : {2*p/1e5} bar")
-```
+**La leçon.** Avant d'utiliser un outil, on se demande **ce qui pousse**. Si cette chose manque, l'outil ne marche plus.
 
 # Ce qu'il faut retenir
 
-- Trois états (solide, liquide, gaz) ; changements d'état à température constante pour un corps pur : eau, fusion 0 °C, ébullition 100 °C à 1 bar.
-- **Pression** :
-  - $\boldsymbol{p = \dfrac{F}{S}}$ (Pa = N/m²), $\boldsymbol{F = p \times S}$
-- $1\,bar = 10^5\,Pa$ ; pression atmosphérique ≈ 1 bar = 1013 hPa ; cellule : 6 bar.
-- Température : °C usuel, **K** dans le SI : $\boldsymbol{T(K) = \theta(\degree C) + 273{,}15}$.
-- Convertir cm² → m² et bar → Pa **avant** le calcul.
-- Image mentale : le gaz pousse sur toute la paroi, comme un poids réparti.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Dans quel état les particules sont-elles serrées, mais en désordre ?
+2. Que devient la masse d'un glaçon qui fond ?
+3. Une force de 200 N appuie sur 0,5 m². Quelle est la pression ?
+4. Pendant l'ébullition de l'eau pure, que fait la température ?
+5. Cette question vient du chapitre 6. Un son a une période de 0,005 s. Quelle est sa fréquence ?
+
+**Solution**
+
+1. **L'état liquide.** À revoir : [Trois façons de se tenir](#trois-facons-de-se-tenir).
+2. **Elle reste la même.** À revoir : [Passer d'un état à l'autre](#passer-d-un-etat-a-l-autre).
+3. **400 Pa**, car $200 \div 0{,}5 = 400$. À revoir : [La pression](#la-pression).
+4. **Elle reste constante.** À revoir : [Le thermomètre s'arrête](#le-thermometre-s-arrete).
+5. **200 Hz**, car $1 \div 0{,}005 = 200$. À revoir : [ondes et signaux](06-ondes-signaux-lumiere.md).
+
+## L'essentiel
+
+- Solide : serré et rangé. Liquide : serré et en désordre. Gaz : espacé.
+- Un changement d'état conserve la masse, mais change le volume.
+- Pour un corps pur, la température reste constante pendant le changement d'état.
+- La pression est une force répartie sur une surface :
+  - $\boldsymbol{p = \dfrac{F}{S}}$
+- Quand on comprime un gaz, ses particules se serrent et cognent plus souvent.
+- Image mentale : des raquettes sur la neige. Même poids, plus de surface, moins de pression.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une pression | $p = \frac{F}{S}$ (S en m² !) | Les formules |
-| Trouver la force pressante | $F = p \times S$ | Exemple travaillé |
-| Convertir bar → Pa | × 10⁵ | Exercice 1 |
-| Convertir °C → K | + 273,15 | Exercice 1 |
-| Force d'un vérin pneumatique | $F = p \times \pi r^2$ | Exercice 4 |
+| Nommer un changement | état de départ, état d'arrivée | Exercice 1 |
+| Calculer une pression | newtons ÷ mètres carrés | Exercice 2 |
+| Reconnaître un corps pur | chercher un palier | Exercice 3 |
+| Prévoir un volume | la masse ne change pas | Exercice 4 |
+| Comprimer un gaz | pression × 2, volume ÷ 2 | Exercice 5 |
+| Trouver la force d'une ventouse | différence de pression × surface | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [YouTube — états de la matière, changements d'état, 3e](https://www.youtube.com/results?search_query=%C3%A9tats+mati%C3%A8re+changements+%C3%A9tat+3%C3%A8me+cours)
-- [YouTube — pression p = F/S, pascal, bar, 3e](https://www.youtube.com/results?search_query=pression+p%3DF%2FS+pascal+bar+3%C3%A8me+cours)
-- [Chaîne d'énergie et air comprimé (technologie 3e, ch. 2)](../technologie-3eme/02-chaine-energie.md)
+## Sources du cours
+
+- [Manon Leconte, *Description d'un fluide au repos*, École normale supérieure de Lyon, 2020](https://perso.ens-lyon.fr/manon.leconte/pedago/fichiers/LP/description_fluide_repos.pdf) : pression et force pressante.
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : pascal et degré Celsius.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : changement d'état et palier de température](https://youtu.be/PresIFG0-vQ)
+- [Vidéo — Physique Efficace : eau pure et eau salée](https://youtu.be/dn2k6DcxFmE)
+- [Vidéo — LE PROF : pression exercée sur un solide](https://youtu.be/S91F4_3xJuE)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
