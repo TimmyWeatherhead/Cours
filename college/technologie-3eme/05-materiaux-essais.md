@@ -6,315 +6,485 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, technologie, cycle-4, matériaux, essai de traction, contrainte, module de Young, dureté Brinell, masse volumique]
 ordre: 5
-resume: Pour choisir un matériau, on le soumet à des essais : traction (contrainte de rupture Rm, allongement A%, module de Young E), dureté (essai Brinell HB) et masse volumique ρ. Toutes les grandeurs se calculent en unités SI : Pa (N/m²), MPa = N/mm², kg/m³, N. Fil rouge : l'acier de la palette et du châssis de la cellule de palettisation.
+resume: Pourquoi une casserole est-elle en métal, et son manche en plastique ? Pourquoi un vélo de course n'est-il pas en plomb ? Ce cours apprend à poser les bonnes questions à un matériau, à le tester honnêtement, à lire les résultats, et à choisir. Le plus léger au kilo ne donne pas toujours la pièce la plus légère.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Vient de** : [la chaîne d'énergie](02-chaine-energie.md) · **Sert à** : [le projet technique](10-projet-technique-cdcf-maquettage.md)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [la chaîne d'énergie](02-chaine-energie.md) · **Sert à** : [le projet technique](10-projet-technique-cdcf-maquettage.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · matériaux et procédés : caractéristiques des matériaux, choix d'un matériau, tenue mécanique
 
-> **Au-delà du programme** · L'essai de dureté et la courbe de traction préparent le lycée. Le programme de 3ème cite la flexion, la torsion et les conductibilités électrique et thermique.
+> **Au-delà du programme** · Le calcul d'une contrainte et la courbe de traction préparent le lycée. Le programme de 3e cite la flexion, la torsion et les conductibilités électrique et thermique.
+
+**À la fin de ce cours, vous saurez :**
+
+- choisir la propriété qui compte pour un objet (exercice 1) ;
+- reconnaître comment une pièce est sollicitée (exercice 2) ;
+- lire un essai et repérer un matériau (exercices 3 à 5) ;
+- calculer la section d'une pièce avec une sécurité (exercice 6) ;
+- choisir un matériau avec plusieurs critères (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
-## Pourquoi caractériser un matériau ?
+## Les questions à poser
 
-La palette et le châssis de la cellule de palettisation sont en **acier**. Pourquoi pas en plastique ou en aluminium ? Parce qu'un matériau se choisit sur des **propriétés mesurées** : résistance (essai de traction), dureté (essai de Brinell), masse volumique. Ces propriétés se mesurent en laboratoire sur des **éprouvettes** normalisées.
+Une casserole est en métal, car le métal conduit bien la chaleur. Son manche est en plastique, car le plastique la conduit mal. Le même objet demande deux matériaux, parce qu'il pose deux questions différentes.
+
+| Question | Propriété |
+|---|---|
+| Laisse-t-il passer la chaleur ? | conductibilité thermique |
+| Laisse-t-il passer l'électricité ? | conductibilité électrique |
+| Est-il lourd pour sa taille ? | masse volumique |
+| Quelle force faut-il pour le casser ? | résistance |
+| Se laisse-t-il rayer ? | dureté |
+| Peut-on le recycler ? | recyclabilité |
 
 ::: facile
-Un matériau se choisit sur des **propriétés mesurées**.
-L'essai de **traction** donne la résistance (Rm, E, A%).
-L'essai de **dureté** donne la dureté Brinell (HB).
-La **masse volumique** ρ dit si le matériau est lourd.
+Le métal chauffe vite : c'est bien pour le fond.
+Le plastique chauffe lentement : c'est bien pour le manche.
+On choisit selon l'usage.
 :::
 
-## L'essai de traction
+## Résistant, rigide, dur : trois mots différents
 
-On étire une éprouvette de section initiale $S_0$ et de longueur utile $L_0$ jusqu'à rupture, en traçant la courbe **contrainte σ = F/S** en fonction de **l'allongement relatif ε = ΔL/L₀**. On en déduit :
+- **Résistant** : il faut une grande force pour le casser.
+- **Rigide** : il se déforme peu.
+- **Dur** : il se laisse mal rayer ou marquer.
 
-- la **contrainte de rupture** $R_m = F_m / S_0$ ;
-- l'**allongement à la rupture** $A = \dfrac{\Delta L}{L_0} \times 100$ (en %) ;
-- le **module de Young** $E = \dfrac{\sigma}{\varepsilon}$ dans la zone élastique (pente de la droite initiale).
-
-![Courbe de traction de l'acier : zone élastique de pente E = 200 GPa jusqu'à 400 MPa (0,2 %), puis zone plastique, Rm = 630 MPa, rupture à A = 13,0 %](img/05-courbe-traction.svg)
+Une corde de nylon est résistante, mais pas rigide. Le verre est rigide et dur, mais il casse au moindre choc : on dit qu'il est **fragile**. L'acier s'étire avant de casser : il est **ductile**, et il prévient avant l'accident.
 
 ::: facile
-Contrainte σ = F/S, en Pa (N/m²).
-Rm = contrainte de rupture (MPa = N/mm²).
-E = σ/ε dans la zone élastique seulement.
-A = allongement à la rupture, en %.
+La corde est solide et souple.
+Le verre est dur, mais il casse d'un coup.
+L'acier plie d'abord : il prévient.
 :::
 
-## L'essai de dureté Brinell et la masse volumique
+## Tirer, pousser, plier, tordre, couper
 
-L'essai **Brinell** enfonce une bille de diamètre $D$ sous une force $F$ et mesure le diamètre $d$ de l'empreinte :
+Une même barre peut résister quand on tire dessus, et céder quand on la plie. Il faut donc savoir **comment** la pièce travaille.
 
-$$HB = \frac{2F}{\pi D \left(D - \sqrt{D^2 - d^2}\right)}$$
+![Cinq dessins : une barre que l'on tire, que l'on écrase, que l'on plie, que l'on tord, que l'on coupe](img/materiau-efforts.svg)
 
-(avec $F$ en kgf ; en newtons, on multiplie par $0{,}102 \approx 1/9{,}81$). HB est **sans unité**.
+**Sur le schéma.**
 
-![Essai de dureté Brinell : bille de D = 10 mm, empreinte de d = 4,27 mm sous F = 29 430 N (3 000 kgf), dureté HB = 200](img/05-durete-brinell.svg)
-
-La **masse volumique** $\rho = m / V$ compare la masse au volume : un acier de $\rho = 7{,}85\,g/cm^3 = 7850\,kg/m^3$ (conversion par puissances de 10 : [chapitre maths 3](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md)) est presque trois fois plus lourd que l'aluminium ($2700\,kg/m^3$).
-
-![Trois matériaux comparés : acier (Rm = 630 MPa, rho = 7 850 kg/m³), aluminium (Rm = 270 MPa, rho = 2 700 kg/m³), PVC (Rm = 50 MPa, rho = 1 400 kg/m³)](img/05-materiaux.svg)
+- **Traction et compression.** La force suit la longueur de la barre.
+- **Flexion et torsion.** La barre se courbe, ou se vrille.
+- **Interprétation.** Essayez avec une craie : elle résiste bien quand on l'écrase, et casse aussitôt quand on la plie.
 
 ::: facile
-Brinell : dureté Brinell (HB) = 2F / (π D (D − √(D² − d²))), sans unité.
-Masse volumique ρ = m/V, en kg/m³.
-ρ acier = 7,85 g/cm³ = 7850 kg/m³.
+On tire : traction.
+On écrase : compression.
+On plie : flexion.
+On tord : torsion.
+On coupe : cisaillement.
+:::
+
+## Un essai honnête
+
+Pour comparer deux coureurs, on les fait partir de la même ligne. Pour comparer deux matériaux, on prend des échantillons de **même forme**, et l'on ne change qu'une chose à la fois. L'échantillon s'appelle une **éprouvette**.
+
+::: facile
+Même longueur, même épaisseur.
+On change 1 seule chose : le matériau.
+Ainsi, la comparaison est juste.
 :::
 
 # Les formules
 
-| Grandeur | Symbole | Formule | Unité SI |
+## La contrainte
+
+Une grosse barre résiste mieux qu'une fine, même si elles sont en même matériau. Pour comparer les **matériaux**, et non les pièces, on divise la force $F$ par la surface coupée $S$. C'est la **contrainte**, notée $\sigma$ (« sigma ») :
+
+$$\sigma = \frac{F}{S}$$
+
+Avec des newtons et des millimètres carrés, le résultat est en **mégapascals** (MPa). La plus grande contrainte supportée avant la rupture se note $R_m$ : c'est la **résistance à la traction**.
+
+::: demonstration Un newton par millimètre carré vaut un mégapascal
+
+**Données.** Un pascal est une force de 1 newton répartie sur 1 mètre carré. Un mégapascal vaut un million de pascals.
+
+**On cherche.** La valeur en pascals de 1 newton sur 1 millimètre carré.
+
+**Raisonnement.** Démonstration directe : on compte les millimètres carrés d'un mètre carré.
+
+**Étape 1, compter.** Un mètre fait 1 000 mm. Un mètre carré contient $1\,000 \times 1\,000 = 1\,000\,000$ mm².
+
+**Étape 2, répartir.** Si chaque millimètre carré reçoit 1 newton, le mètre carré en reçoit 1 000 000.
+
+**Étape 3, conclure.** Un million de newtons sur 1 m² font un million de pascals.
+
+**Conclusion.** 1 N/mm² = 1 MPa. On divise donc des newtons par des mm², et l'on obtient directement des MPa.
+
+**Source.** [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : le pascal est un newton par mètre carré, méga veut dire un million.
+
+:::
+
+## L'allongement à la rupture
+
+On mesure de combien l'éprouvette s'est allongée, puis on divise par sa longueur de départ :
+
+$$A = \frac{\text{allongement}}{\text{longueur de départ}} \times 100$$
+
+Le résultat est un pourcentage. Un grand $A$ annonce un matériau ductile, un $A$ proche de 0 un matériau fragile.
+
+## La masse volumique
+
+C'est la masse de 1 cm³ de matière :
+
+$$\rho = \frac{m}{V}$$
+
+La lettre $\rho$ se lit « rô ». Voici quelques valeurs arrondies :
+
+| Matériau | Masse volumique (g/cm³) | Résistance $R_m$ (MPa) | Conduit l'électricité ? |
 |---|---|---|---|
-| Contrainte | $\sigma$ | $\sigma = F/S$ | Pa = N/m² (1 MPa = 10⁶ Pa = 1 N/mm²) |
-| Contrainte de rupture | $R_m$ | $R_m = F_m/S_0$ | Pa ou MPa |
-| Allongement relatif | $A$ | $A = \dfrac{\Delta L}{L_0} \times 100$ | % |
-| Module de Young | $E$ | $E = \dfrac{\sigma}{\varepsilon}$ | Pa (GPa) |
-| Dureté Brinell | $HB$ | $HB = \dfrac{2F}{\pi D(D - \sqrt{D^2-d^2})}$ | sans unité |
-| Masse volumique | $\rho$ | $\rho = \dfrac{m}{V}$ | kg/m³ |
+| acier | 7,85 | 400 à 800 | oui |
+| aluminium (alliage) | 2,7 | 200 à 350 | oui |
+| PVC (un plastique) | 1,4 | 50 | non |
 
-## Le regard du Système international
-
-- Le pascal est l'unité SI de contrainte : $1\,Pa = 1\,N/m^2$. Pratique en mécanique : $1\,MPa = 10^6\,Pa = 1\,N/mm^2$ — donc diviser une force en N par une section en **mm²** donne directement des MPa. Le GPa vaut $10^9\,Pa$ (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Sections : $1\,mm^2 = 10^{-6}\,m^2$, donc $20\,mm^2 = 20 \times 10^{-6} = 2{,}0 \times 10^{-5}\,m^2$. Volumes : $1\,mm^3 = 10^{-9}\,m^3$, $1\,cm^3 = 10^{-6}\,m^3$. Masses volumiques : $1\,g/cm^3 = 1000\,kg/m^3$.
-- Tableau d'homogénéité :
-
-| Formule | Vérification | Résultat |
-|---|---|---|
-| $\sigma = F/S$ | N / m² | Pa ✓ |
-| $R_m = F_m/S_0$ | N / mm² | MPa ✓ |
-| $E = \sigma/\varepsilon$ | Pa / (sans unité) | 1 GPa = 10⁹ Pa ✓ |
-| $\rho = m/V$ | kg / m³ | kg/m³ ✓ |
-| $HB$ | kgf / mm² (convention) | sans unité ✓ |
+Ces valeurs changent d'une nuance à l'autre. Pour un vrai projet, on lit la fiche du fournisseur.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Chaîne d'énergie<br/>(ch. 2)"] --> B["Matériaux des<br/>pièces (acier, alu)"]
-    B --> C["Choix du matériau<br/>dans le CdCF (ch. 10)"]
-    B --> D["Masse déplacée m<br/>→ poids P = m g (ch. 2)"]
+    P["Masse volumique<br/>physique-chimie"] --> M["Matériaux et essais<br/>ce cours"]
+    E["Forces et puissance<br/>chapitre 2"] --> M
+    M --> T["Projet technique<br/>chapitre 10"]
 ```
 
-La chaîne d'énergie (chapitre 2) déplace des masses : le poids $P = m g$ dépend du matériau choisi (via ρ) ; le choix du matériau se fait dans le CdCF du projet (chapitre 10).
+- **Avant.** Le [chapitre 2](02-chaine-energie.md) a calculé des forces : la pièce doit les supporter.
+- **Après.** Au [chapitre 10](10-projet-technique-cdcf-maquettage.md), le choix du matériau devient une ligne du cahier des charges. Au lycée et après, on étudie en détail [contrainte et déformation](../../resistance-des-materiaux/fil-1-bases/contrainte-deformation-essai-traction.md).
 
 # Exemple travaillé
 
-**Caractériser l'acier de la palette.** Une éprouvette d'acier de section $S_0 = 20\,mm^2$ et de longueur utile $L_0 = 50\,mm$ casse sous $F_m = 12{,}6\,kN$ après un allongement $\Delta L = 6{,}5\,mm$. La limite élastique est $400\,MPa$ à $\varepsilon = 0{,}2\,\%$. Calculer $R_m$ (en MPa et en Pa), $A$ (en %), $E$ (en GPa).
+**La situation.** On tire sur une éprouvette d'acier. Sa section est de 20 mm², et sa partie utile mesure 50 mm. La force monte jusqu'à 12 600 N, puis l'éprouvette casse. Elle s'est allongée de 6,5 mm. On veut utiliser cet acier pour une barre d'attelage qui tire 3 000 N.
 
-**Étape 1, contrainte de rupture en MPa.** Comme $1\,N/mm^2 = 1\,MPa$, on divise directement avec $S_0$ en mm² :
+**Étape 1, la résistance.**
 
-$$R_m = \frac{F_m}{S_0} = \frac{12\,600}{20} = 630\,N/mm^2 = 630\,MPa$$
+$$R_m = \frac{12\,600}{20} = 630 \text{ MPa}$$
 
-**Étape 2, en pascals (SI).** On convertit la section : $S_0 = 20\,mm^2 = 20 \times 10^{-6}\,m^2 = 2{,}0 \times 10^{-5}\,m^2$ :
+**Étape 2, l'allongement.** $6{,}5 \div 50 \times 100 = 13$ %. L'acier s'étire nettement avant de casser : il est ductile.
 
-$$R_m = \frac{12\,600}{2{,}0 \times 10^{-5}} = 630 \times 10^6\,Pa = 630\,000\,000\,Pa \;✓$$
+![Courbe de l'essai : la contrainte monte très vite jusqu'à 400 mégapascals, puis lentement jusqu'à 630, et l'éprouvette casse à 13 pour cent](img/materiau-traction.svg)
 
-Les deux chemins coïncident : $630\,MPa = 6{,}30 \times 10^8\,Pa$.
+**Sur le graphique.**
 
-**Étape 3, allongement.** $A = \dfrac{6{,}5}{50} \times 100 = 13{,}0\,\%$.
+- **Début presque vertical.** L'acier s'allonge très peu. Si l'on relâche, il reprend sa longueur.
+- **Suite de la courbe.** Il s'étire pour de bon : la déformation reste.
+- **Interprétation.** Une pièce doit travailler dans la première partie, loin du sommet.
 
-**Étape 4, module de Young.** Dans la zone élastique, $E = \sigma/\varepsilon$ :
+**Étape 3, prévoir une sécurité.** On veut une barre cinq fois plus solide que nécessaire, à cause des secousses. La contrainte autorisée est donc $630 \div 5 = 126$ MPa.
 
-$$E = \frac{400\,MPa}{0{,}002} = 200\,000\,MPa = 200\,GPa$$
+**Étape 4, trouver la section.** $S = 3\,000 \div 126 \approx 23{,}8$ mm².
 
-**Étape 5, interpréter.** Acier mi-dur : $R_m = 630\,MPa$, $E = 200\,GPa$, $A = 13{,}0\,\%$ — il résiste bien et se déforme avant de casser (sécurité). La palette en acier tiendra les $720\,kg$ du chapitre 1.
+**Étape 5, conclure.** Une barre de 6 mm sur 4 mm, soit 24 mm², suffirait. On choisira plutôt une taille courante du commerce, un peu plus grande.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-S0_mm2, Fm, L0, DL = 20.0, 12600.0, 50.0, 6.5
-Rm_MPa = Fm / S0_mm2
-Rm_Pa = Fm / (S0_mm2 * 1e-6)
-A = DL / L0 * 100
-print("Rm = Fm/S0 =", fr(Fm, 0), "N /", fr(S0_mm2, 0), "mm2 =", fr(Rm_MPa, 0), "MPa =", fr(Rm_Pa / 1e6, 0), "MPa (Pa:", format(int(Rm_Pa), ",d").replace(",", " "), "Pa)")
-print("A% = DL/L0 x 100 =", fr(A, 1), "% ; E = 400 MPa / 0,002 =", fr(400 / 0.002 / 1000, 0), "GPa")
+strength = 12600 / 20
+stretch = 6.5 / 50 * 100
+allowed = strength / 5
+print("résistance        :", round(strength), "MPa")
+print("allongement       :", round(stretch), "%")
+print("contrainte permise :", round(allowed), "MPa")
+print("section           :", str(round(3000 / allowed, 1)).replace(".", ","), "mm²")
 ```
 
 # Pièges classiques
 
-> **Piège 1 — Section en mm², résultat en Pa.** $F_m/S_0$ avec $S_0$ en mm² donne des N/mm² = MPa, pas des Pa. Pour des Pa, convertir $S_0$ en m². **Détection** : $1\,mm^2 = 10^{-6}\,m^2$.
+> **Piège classique** : confondre la pièce et le matériau.
+>
+> **Copie fautive.** « Le câble d'acier a cassé à 1 000 N, la poutre en bois à 5 000 N : le bois est plus résistant. »
+>
+> **Diagnostic.** La poutre est beaucoup plus grosse que le câble.
+>
+> **Correction.** On compare des **contraintes** : la force divisée par la surface.
 
-> **Piège 2 — Oublier le ×100 dans A%.** $A = \Delta L / L_0$ est un rapport (0,13), pas un pourcentage : $A = 0{,}13 \times 100 = 13\,\%$. **Détection** : le % est une unité d'affichage, le calcul reste sans unité.
+> **Piège n°2** : confondre dur et résistant.
+>
+> **Copie fautive.** « Le verre est dur, donc il ne casse pas. »
+>
+> **Diagnostic.** Dur veut dire difficile à rayer.
+>
+> **Correction.** Le verre est dur **et** fragile.
 
-> **Piège 3 — Calculer E hors de la zone élastique.** $E = \sigma/\varepsilon$ n'est valable que sur la partie **linéaire** initiale ; au-delà, la pente change. **Détection** : prendre un point de la droite de départ (ex. 400 MPa à 0,2 %).
+> **Piège n°3** : mélanger millimètres carrés et mètres carrés.
+>
+> **Copie fautive.** « $12\,600 \div 20 = 630$ pascals. »
+>
+> **Diagnostic.** La section est en mm², donc le résultat est en MPa.
+>
+> **Correction.** 630 **mégapascals**, un million de fois plus.
 
-> **Piège 4 — Confondre masse volumique et poids.** $\rho$ en kg/m³ est une masse par volume ; le poids est une force $P = m g$ en N (proportionnalité masse ↔ poids : [maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md)). **Détection** : kg/m³ ≠ N.
+> **Piège n°4** : calculer sans sécurité.
+>
+> **Copie fautive.** « La barre casse à 3 000 N, je tire 3 000 N, c'est bon. »
+>
+> **Diagnostic.** Une secousse, une rayure ou un peu de rouille suffisent pour la casser.
+>
+> **Correction.** On divise la résistance par un coefficient de sécurité, avant tout calcul.
 
-> **Piège 5 — Unités mélangées dans Brinell.** D et d en mm, F en kgf (ou N avec le facteur 0,102) : sinon HB est faux d'un facteur 9,81. **Détection** : écrire les unités de chaque donnée avant le calcul.
+> **Piège n°5** : croire que le matériau le plus léger donne la pièce la plus légère.
+>
+> **Copie fautive.** « Le PVC est plus léger que l'acier, donc la pièce en PVC sera plus légère. »
+>
+> **Diagnostic.** Il est aussi bien moins résistant : il en faut beaucoup plus.
+>
+> **Correction.** On calcule la section, **puis** la masse. C'est l'exercice 7.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de lire la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 (×1) — Contrainte de rupture
+## Exercice 1 — La propriété qui compte
 
-Une éprouvette de section $S_0 = 25\,mm^2$ casse sous $F_m = 10\,kN$. Calculer $R_m$ en MPa.
+**Difficulté : 1/5**
 
-**Solution.** $R_m = 10\,000 / 25 = 400\,N/mm^2 = 400\,MPa$ (car 1 N/mm² = 1 MPa).
+**Énoncé.** Pour chaque objet, quelle propriété compte le plus ?
+
+1. le manche d'une poêle ;
+2. le cœur d'un câble électrique ;
+3. la gaine autour de ce câble ;
+4. la pointe d'un foret ;
+5. l'aile d'un avion.
+
+**Solution**
+
+1. Il doit **mal conduire la chaleur**.
+2. Il doit **bien conduire l'électricité** : on prend du cuivre.
+3. Elle doit **ne pas conduire l'électricité**, et rester souple.
+4. Elle doit être **dure**, plus que le matériau percé.
+5. Elle doit être **légère et résistante** à la fois.
+
+## Exercice 2 — Comment la pièce travaille-t-elle ?
+
+**Difficulté : 2/5**
+
+**Énoncé.** Associez chaque objet à une sollicitation : traction, compression, flexion, torsion, cisaillement.
+
+1. le câble d'une grue ;
+2. le pied d'une table ;
+3. une étagère chargée de livres ;
+4. la tige d'un tournevis ;
+5. une feuille entre les lames de ciseaux.
+
+**Solution**
+
+1. **Traction** : la charge tire.
+2. **Compression** : la table appuie.
+3. **Flexion** : la planche se courbe.
+4. **Torsion** : on tourne le manche, la vis résiste.
+5. **Cisaillement** : deux lames glissent l'une contre l'autre.
+
+## Exercice 3 — Deux essais de traction
+
+**Difficulté : 2/5**
+
+**Énoncé.** On teste deux métaux avec la même éprouvette : 25 mm² de section, 80 mm de long.
+
+| Métal | Force à la rupture | Allongement |
+|---|---|---|
+| X | 10 000 N | 12 mm |
+| Y | 12 500 N | 1,6 mm |
+
+1. Calculez la résistance de chacun.
+2. Calculez l'allongement en pourcentage.
+3. Lequel choisir pour un crochet de levage ?
+
+**Solution**
+
+1. **X :** $10\,000 \div 25 = 400$ MPa. **Y :** $12\,500 \div 25 = 500$ MPa.
+2. **X :** $12 \div 80 = 15$ %. **Y :** $1{,}6 \div 80 = 2$ %.
+3. **X**, bien qu'il soit moins résistant. S'il est trop chargé, il s'ouvre lentement, et on le voit. Y casserait d'un coup, sans prévenir.
+
+## Exercice 4 — Quel est ce métal ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Deux petites pièces grises ont le même volume : 3 cm³. La première pèse 23,55 g, la seconde 8,1 g.
+
+1. Calculez leurs masses volumiques. De quels métaux s'agit-il sans doute ?
+2. Comment mesurer le volume d'une pièce de forme compliquée ?
+3. Un capot demande 400 cm³ de métal. Combien pèse-t-il dans chaque métal ?
+4. Donnez un essai simple qui permet aussi de les distinguer.
+
+**Solution**
+
+1. $23{,}55 \div 3 = 7{,}85$ g/cm³ : **acier**. $8{,}1 \div 3 = 2{,}7$ g/cm³ : **aluminium**.
+2. On la plonge dans une éprouvette graduée remplie d'eau : l'eau monte d'autant.
+3. Acier : $400 \times 7{,}85 = 3\,140$ g. Aluminium : $400 \times 2{,}7 = 1\,080$ g, presque **trois fois moins**.
+4. **Un aimant** : il attire la plupart des aciers, jamais l'aluminium.
+
+## Exercice 5 — La règle qui plie
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une règle est posée sur deux appuis. On accroche des masses au milieu, et l'on mesure de combien elle descend.
+
+| Force (N) | 1 | 2 | 3 | 4 | 8 |
+|---|---|---|---|---|---|
+| Descente (mm) | 2 | 4 | 6 | 8 | 23 |
+
+1. Les quatre premières mesures sont-elles proportionnelles ? Quelle descente attend-on pour 5 N ?
+2. Quelle descente attendait-on pour 8 N ? Que s'est-il passé ?
+3. On retire tout. La règle reprend-elle sa forme ?
+4. Un camarade teste une règle en métal, mais deux fois plus épaisse, et conclut : « le métal est plus rigide ». Que lui répondre ?
+
+**Solution**
+
+1. **Oui** : 2 mm par newton. Pour 5 N, on attend **10 mm**.
+2. On attendait 16 mm, on mesure 23. La règle a dépassé sa limite : elle s'est déformée pour de bon, ou commence à se fendre.
+3. **Pas tout à fait** : elle reste un peu courbée.
+4. Il a changé **deux choses** à la fois, le matériau et l'épaisseur. On ne sait pas laquelle explique le résultat. Il faut recommencer avec la même épaisseur.
+
+![Descente de la règle selon la force : quatre points alignés, puis un cinquième bien au-dessus de la droite](img/materiau-flexion.svg)
+
+**Sur le graphique.**
+
+- **Droite bleue.** La proportionnalité : 2 mm par newton.
+- **Point rouge.** La mesure à 8 N sort de la droite.
+- **Interprétation.** Quand les points quittent la droite, la pièce est en danger.
+
+## Exercice 6 — Suspendre un lustre
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une tige suspend un lustre de 40 kg. On prend 9,8 N par kilogramme. Comme des personnes passent dessous, on veut une sécurité de 10.
+
+- **Acier :** 400 MPa, 7,85 g/cm³.
+- **Nylon :** 60 MPa, 1,15 g/cm³.
+
+1. Quel est le poids du lustre ?
+2. Quelle contrainte est permise dans chaque matériau ?
+3. Quelle section faut-il ?
+4. Combien pèse une tige de 1 m dans chaque matériau ?
+5. Lequel choisir ?
+
+**Solution**
+
+1. $40 \times 9{,}8 = 392$ N.
+2. **Acier :** $400 \div 10 = 40$ MPa. **Nylon :** $60 \div 10 = 6$ MPa.
+3. **Acier :** $392 \div 40 = 9{,}8$ mm². **Nylon :** $392 \div 6 \approx 65{,}3$ mm².
+4. Une section de 1 mm² sur 1 m fait 1 cm³. **Acier :** $9{,}8 \times 7{,}85 \approx 77$ g. **Nylon :** $65{,}3 \times 1{,}15 \approx 75$ g. C'est presque pareil !
+5. **L'acier.** Près des lampes, il fait chaud, et le nylon ramollit. Il s'allonge aussi peu à peu sous une charge permanente.
+
+## Exercice 7 — Le bras du robot (exercice pivot : choix d'un matériau)
+
+**Difficulté : 5/5**
+
+**Rappel.** Un robot plus léger s'arrête plus court et use moins d'énergie. Voir [programmation et robotique](09-programmation-robotique.md).
+
+**Énoncé.** Une tige de 500 mm, dans le bras d'un robot, subit une traction de 12 000 N. On veut une sécurité de 4.
+
+| Matériau | $R_m$ (MPa) | Masse volumique (g/cm³) | Prix (€/kg) | Recyclage |
+|---|---|---|---|---|
+| acier | 400 | 7,85 | 1,5 | facile |
+| aluminium | 270 | 2,7 | 4 | facile |
+| PVC | 50 | 1,4 | 2 | possible |
+| fibre de carbone | 1 000 | 1,6 | 40 | difficile |
+
+Le cahier des charges demande : moins de 300 g, une section de moins de 400 mm², et une pièce facile à recycler.
+
+1. Calculez la section nécessaire pour chaque matériau.
+2. Calculez la masse et le prix de matière de chaque tige.
+3. Classez les tiges de la plus légère à la plus lourde. Qu'est-ce qui surprend ?
+4. Quel matériau respecte tout le cahier des charges ?
+5. Dans quel cas choisirait-on la fibre de carbone ?
+
+**Solution**
+
+1. La contrainte permise est $R_m \div 4$. Pour l'acier : $400 \div 4 = 100$ MPa, donc $S = 12\,000 \div 100 = 120$ mm².
+
+2. Pour l'acier, le volume est $120 \times 500 = 60\,000$ mm³, soit 60 cm³. La masse est $60 \times 7{,}85 = 471$ g. On fait de même pour les autres :
+
+| Matériau | Section (mm²) | Masse (g) | Prix (€) |
+|---|---|---|---|
+| acier | 120 | 471 | 0,71 |
+| aluminium | 178 | 240 | 0,96 |
+| PVC | 960 | 672 | 1,34 |
+| fibre de carbone | 48 | 38 | 1,54 |
+
+3. Carbone, aluminium, acier, PVC. Le PVC, l'un des plus légers au centimètre cube, donne la tige **la plus lourde** : il en faut huit fois plus que d'acier.
+
+4. **L'aluminium.** L'acier et le PVC sont trop lourds, la fibre de carbone se recycle mal.
+
+5. Quand chaque gramme compte plus que le recyclage et le prix de fabrication : un drone de course ou un satellite. Façonner cette fibre coûte aussi bien plus que la matière seule.
+
+![Masse de la tige : fibre de carbone 38 grammes, aluminium 240, acier 471, PVC 672 ; la limite est de 300 grammes](img/materiau-masses.svg)
+
+**Sur le graphique.**
+
+- **Trait orange.** La limite de 300 g.
+- **Barres vertes.** Les deux tiges assez légères.
+- **Interprétation.** Pour une pièce tirée, on cherche un matériau à la fois résistant **et** léger, et non l'un des deux seulement.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("Rm =", fr(10000 / 25, 0), "N/mm2 =", fr(10000 / 25, 0), "MPa (1 N/mm2 = 1 MPa)")
+materials = {"acier": (400, 7.85, 1.5), "aluminium": (270, 2.7, 4),
+             "PVC": (50, 1.4, 2), "carbone": (1000, 1.6, 40)}
+for name, (strength, density, price) in materials.items():
+    section = 12000 / (strength / 4)          # mm²
+    mass = section * 500 / 1000 * density     # g
+    cost = f"{mass / 1000 * price:.2f}".replace(".", ",")
+    print(f"{name} : {section:.0f} mm², {mass:.0f} g, {cost} €")
 ```
-
-::: demonstration
-**Données.** $F_m$ (N), $S_0$ (mm²).
-**On cherche.** $R_m$.
-**Raisonnement.** Définition $R_m = F_m/S_0$ ; équivalence $1\,N/mm^2 = 1\,MPa$.
-**Conclusion.** $R_m = F_m/S_0$ en MPa. Analyse d'unités : N/mm² = 10⁶ N/m² = MPa ✓.
-:::
-
-## Exercice 2 (×2) — Allongement à la rupture
-
-Une éprouvette de $L_0 = 80\,mm$ s'allonge de $\Delta L = 12\,mm$ avant rupture. Calculer $A$ en %.
-
-**Solution.** $A = \dfrac{12}{80} \times 100 = 15{,}0\,\%$.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("A% = 12/80 x 100 =", fr(12 / 80 * 100, 1), "%")
-```
-
-::: demonstration
-**Données.** $L_0$, $\Delta L$ (même unité).
-**On cherche.** $A$ en %.
-**Raisonnement.** $A = \dfrac{\Delta L}{L_0} \times 100$.
-**Conclusion.** $A = \dfrac{100 \, \Delta L}{L_0}$ %. Analyse d'unités : mm/mm = sans unité, × 100 = % ✓.
-:::
-
-## Exercice 3 (×2) — Module de Young
-
-Dans la zone élastique, on mesure $\sigma = 250\,MPa$ pour $\varepsilon = 0{,}00125$. Calculer $E$ en GPa.
-
-**Solution.** $E = 250 \times 10^6 / 0{,}00125 = 200 \times 10^9\,Pa = 200\,GPa$.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("E = sigma/epsilon =", fr(250e6 / 0.00125 / 1e9, 0), "GPa")
-```
-
-::: demonstration
-**Données.** $\sigma$ (Pa), $\varepsilon$ (sans unité), zone élastique.
-**On cherche.** $E$.
-**Raisonnement.** Loi de Hooke dans la zone élastique : $\sigma = E \varepsilon$.
-**Conclusion.** $E = \sigma/\varepsilon$ (Pa). Analyse d'unités : Pa / 1 = Pa ✓.
-:::
-
-## Exercice 4 (×3) — Dureté Brinell
-
-Essai Brinell : bille $D = 10\,mm$, force $F = 29\,430\,N$, empreinte $d = 4{,}27\,mm$. Calculer HB par les deux chemins (F en N avec le facteur 0,102, puis F en kgf).
-
-**Solution.** $D^2 - d^2 = 100 - 18{,}23 = 81{,}77$, $\sqrt{81{,}77} = 9{,}04$, donc $D - \sqrt{\dots} = 0{,}96\,mm$. Dénominateur : $\pi \times 10 \times 0{,}96 \approx 30{,}1\,mm^2$. Chemin 1 : $HB = 0{,}102 \times 2 \times 29\,430 / 30{,}1 \approx 199{,}5$. Chemin 2 : $F = 3000\,kgf$, $HB = 2 \times 3000 / 30{,}1 \approx 199{,}5$ ✓. Valeur approchée : **HB ≈ 200**.
-
-```python run
-import math
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-F, D, d = 29430.0, 10.0, 4.27
-den = math.pi * D * (D - math.sqrt(D * D - d * d))
-print("HB (F en N, facteur 1/9,81) =", fr((1 / 9.81) * 2 * F / den, 1))
-print("chemin 2 (F = 3000 kgf) =", fr(2 * 3000 / den, 1))
-```
-
-::: demonstration
-**Données.** $F$, $D$, $d$ (mm pour $D$ et $d$).
-**On cherche.** HB.
-**Raisonnement.** Définition $HB = \dfrac{2F}{\pi D (D - \sqrt{D^2 - d^2})}$ ; conversions $F_{kgf} = F_N / 9{,}81$ et facteur $0{,}102 \approx 1/9{,}81$.
-**Conclusion.** $HB = \dfrac{2 F_{kgf}}{\pi D(D-\sqrt{D^2-d^2})}$ sans unité. Analyse d'unités : kgf/mm² est la convention Brinell (nombre sans unité).
-:::
-
-## Exercice 5 (×3) — Masse volumique
-
-Une éprouvette d'acier a une masse $m = 23{,}55\,g$ et un volume $V = 3{,}0\,cm^3$. Calculer ρ en g/cm³ puis en kg/m³.
-
-**Solution.** $\rho = 23{,}55 / 3{,}0 = 7{,}85\,g/cm^3$. Conversion : $1\,g/cm^3 = 1000\,kg/m^3$, donc $\rho = 7850\,kg/m^3$.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-m, V = 23.55, 3.0
-print("rho =", fr(m / V, 2), "g/cm3 =", fr(m / 1000 / (V * 1e-6), 0), "kg/m3")
-```
-
-::: demonstration
-**Données.** $m$ (kg ou g), $V$ (m³ ou cm³).
-**On cherche.** $\rho$.
-**Raisonnement.** $\rho = m/V$ ; conversion $1\,g/cm^3 = 10^{-3}\,kg / 10^{-6}\,m^3 = 10^3\,kg/m^3$.
-**Conclusion.** $\rho = m/V$ (kg/m³). Analyse d'unités : kg/m³ ✓.
-:::
-
-## Exercice 6 (×4) — Pivot SI : tout en pascals et en m²
-
-Reprendre l'exemple : $R_m = 630\,MPa$. Convertir en Pa ; convertir $S_0 = 20\,mm^2$ en m² ; revérifier $R_m = F_m/S_0$ en unités SI ; calculer le poids de l'éprouvette ($m = 7{,}85\,g$, $g = 9{,}81\,m/s^2$) en N.
-
-**Solution.** $630\,MPa = 630 \times 10^6 = 6{,}3 \times 10^8\,Pa$. $S_0 = 20\,mm^2 = 2{,}0 \times 10^{-5}\,m^2$. Vérification : $R_m = 12\,600 / (2{,}0 \times 10^{-5}) = 6{,}3 \times 10^8\,Pa$ ✓. Poids : $P = 0{,}00785 \times 9{,}81 = 0{,}0770\,N$ (valeur approchée).
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("630 MPa =", format(int(630e6), ",d").replace(",", " "), "Pa ; 20 mm2 = 2,0 x 10^-5 m2")
-print("P = m g =", fr(0.00785 * 9.81, 4), "N")
-```
-
-::: demonstration
-**Données.** $R_m$ en MPa, $S_0$ en mm², $m$ en g.
-**On cherche.** Tout en SI.
-**Raisonnement.** $1\,MPa = 10^6\,Pa$ ; $1\,mm^2 = 10^{-6}\,m^2$ ; $1\,g = 10^{-3}\,kg$ ; $P = m g$.
-**Conclusion.** Conversions d'abord, calcul ensuite. Analyse d'unités : N/m² = Pa ; kg × m/s² = N ✓.
-:::
-
-## Exercice 7 (×5) — Généralisation : choisir un matériau
-
-On donne les formules littérales $R_m = F_m/S_0$, $A = 100\,\Delta L/L_0$, $E = \sigma/\varepsilon$, $\rho = m/V$. Un cahier des charges impose $R_m \geq R_{min}$ et $\rho \leq \rho_{max}$. Donner le critère de choix littéral, puis l'appliquer : faut-il prendre l'acier ($630\,MPa$, $7850\,kg/m^3$) ou le PVC ($50\,MPa$, $1400\,kg/m^3$) si $R_{min} = 500\,MPa$ et $\rho_{max} = 8000\,kg/m^3$ ? Ouvrir vers le chapitre 10 (choix matériau au CdCF).
-
-**Solution.** Critère : $R_m \geq R_{min}$ **et** $\rho \leq \rho_{max}$. Acier : $630 \geq 500$ ✓ et $7850 \leq 8000$ ✓ → retenu. PVC : $50 < 500$ ✗ → rejeté. **Ouverture** : ce critère entrera dans le CdCF du projet (chapitre 10), avec une marge sur chaque contrainte.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-def critere(Rm, rho, Rm_min, rho_max):
-    return Rm >= Rm_min and rho <= rho_max
-print("acier (630 MPa, 7 850 kg/m3) avec Rm_min = 500 MPa, rho_max = 8000 :", critere(630, 7850, 500, 8000))
-print("PVC (50 MPa, 1 400 kg/m3) avec Rm_min = 500 MPa :", critere(50, 1400, 500, 8000))
-```
-
-::: demonstration
-**Données.** $R_m$, $\rho$, $R_{min}$, $\rho_{max}$.
-**On cherche.** Le critère de choix.
-**Raisonnement.** Un matériau convient si toutes les contraintes sont satisfaites : $R_m \geq R_{min}$ et $\rho \leq \rho_{max}$.
-**Conclusion.** Critère : $R_m \geq R_{min} \wedge \rho \leq \rho_{max}$. Analyse d'unités : MPa et kg/m³ comparés à des seuils de même unité.
-:::
 
 # Ce qu'il faut retenir
 
-- Essai de **traction** : $R_m = F_m/S_0$ (MPa), $A = 100\,\Delta L/L_0$ (%), $E = \sigma/\varepsilon$ (GPa).
-- Essai de **dureté Brinell** : $HB = \dfrac{2F}{\pi D(D-\sqrt{D^2-d^2})}$ (sans unité).
-- **Masse volumique** : $\rho = m/V$ (kg/m³) ; $1\,g/cm^3 = 1000\,kg/m^3$.
-- Conversions SI : $1\,MPa = 10^6\,Pa = 1\,N/mm^2$ ; $1\,mm^2 = 10^{-6}\,m^2$ ; poids $P = m g$ (N).
-- Choisir un matériau = vérifier des critères chiffrés ($R_m \geq R_{min}$, $\rho \leq \rho_{max}$) avec des marges.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelle différence y a-t-il entre dur et résistant ?
+2. Une barre de 10 mm² casse à 3 000 N. Quelle est la résistance du matériau ?
+3. Une poutre porte un plancher. Quelle sollicitation subit-elle ?
+4. Un objet de 50 cm³ pèse 135 g. Quelle est sa masse volumique ?
+5. Cette question vient du chapitre 2. Un moteur absorbe 500 W et fournit 400 W. Quel est son rendement ?
+
+**Solution**
+
+1. **Dur** : difficile à rayer. **Résistant** : difficile à casser. À revoir : [Résistant, rigide, dur](#resistant-rigide-dur-trois-mots-differents).
+2. **300 MPa**, car $3\,000 \div 10 = 300$. À revoir : [La contrainte](#la-contrainte).
+3. **La flexion.** À revoir : [Tirer, pousser, plier](#tirer-pousser-plier-tordre-couper).
+4. **2,7 g/cm³** : c'est sans doute de l'aluminium. À revoir : [La masse volumique](#la-masse-volumique).
+5. **0,8**, car $400 \div 500 = 0{,}8$. À revoir : [la chaîne d'énergie](02-chaine-energie.md).
+
+## L'essentiel
+
+- On choisit un matériau d'après l'usage : chaleur, électricité, masse, résistance, dureté, recyclage.
+- Une pièce peut être tirée, écrasée, pliée, tordue ou cisaillée.
+- La contrainte permet de comparer des matériaux, quelle que soit la taille des pièces :
+  - $\boldsymbol{\sigma = \dfrac{F}{S}}$
+- La masse volumique est la masse de 1 cm³ de matière :
+  - $\boldsymbol{\rho = \dfrac{m}{V}}$
+- On ne change qu'une chose à la fois dans un essai, et l'on calcule toujours avec une sécurité.
+- Image mentale : une casserole. Deux matériaux, deux questions, un seul bon objet.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux mesurer | Formule | Unité | Section |
-|---|---|---|---|
-| Contrainte de rupture | $R_m = F_m/S_0$ | MPa (= N/mm²) | Exemple, ex. 1 |
-| Allongement à rupture | $A = 100 \Delta L/L_0$ | % | Ex. 2 |
-| Module de Young | $E = \sigma/\varepsilon$ | GPa | Ex. 3 |
-| Dureté Brinell | $HB = 2F/(\pi D(D-\sqrt{D^2-d^2}))$ | — | Ex. 4 |
-| Masse volumique | $\rho = m/V$ | kg/m³ | Ex. 5 |
-| Conversion SI | MPa→Pa (×10⁶), mm²→m² (×10⁻⁶) | — | Ex. 6 (pivot) |
-| Critère de choix | $R_m \geq R_{min}$ et $\rho \leq \rho_{max}$ | — | Ex. 7 |
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Choisir une propriété | se demander ce que l'objet doit supporter | Exercice 1 |
+| Trouver une résistance | force ÷ section, en N et mm² | Exercice 3 |
+| Reconnaître un métal | masse ÷ volume | Exercice 4 |
+| Repérer un danger | les points quittent la droite | Exercice 5 |
+| Trouver une section | force ÷ (résistance ÷ sécurité) | Exercice 6 |
+| Comparer des matériaux | section, puis masse, puis prix | Exercice 7 |
 
 # Ressources et liens
 
-- [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [Unités dérivées du SI : Pa, MPa (BIPM)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Cours de technologie — essai de traction, dureté (recherche YouTube)](https://www.youtube.com/results?search_query=technologie+3eme+essai+de+traction+Rm+module+de+Young+duret%C3%A9)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : propriétés et choix des matériaux.
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : le pascal et ses multiples.
+
+## Vidéos et liens
+
+- [Vidéo — CEA : les différentes familles de matériaux](https://youtu.be/VevQyq3kzGQ)
+- [Vidéo — Qu'est-ce qu'on fabrique ? : les propriétés mécaniques](https://youtu.be/0jpM9z2ROxU)
+- [Vidéo — Sciences et Techno de Monsieur B : quels matériaux choisir ?](https://youtu.be/pQtqo7MGcJY)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

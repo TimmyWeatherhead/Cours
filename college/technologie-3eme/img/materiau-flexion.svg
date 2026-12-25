@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La règle qui plie</title>
+<rect x="1" y="1" width="818" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="265.0" x2="790.0" y2="265.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="265.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="98.0" y="36.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">descente (mm)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="790.0" y="310.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">force (N)</text>
+<line x1="85.0" y1="265.0" x2="85.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="163.0" y1="265.0" x2="163.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="163.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">1</text>
+<line x1="241.0" y1="265.0" x2="241.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="241.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="319.0" y1="265.0" x2="319.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="319.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="397.0" y1="265.0" x2="397.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="397.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="475.0" y1="265.0" x2="475.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="553.0" y1="265.0" x2="553.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="553.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="631.0" y1="265.0" x2="631.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="631.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">7</text>
+<line x1="709.0" y1="265.0" x2="709.0" y2="271.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="709.0" y="288.0" font-size="14" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="79.0" y1="265.0" x2="85.0" y2="265.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="270.0" font-size="14" fill="#1f2937" text-anchor="end">0</text>
+<line x1="79.0" y1="220.0" x2="85.0" y2="220.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="end">5</text>
+<line x1="79.0" y1="175.0" x2="85.0" y2="175.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="end">10</text>
+<line x1="79.0" y1="130.0" x2="85.0" y2="130.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="end">15</text>
+<line x1="79.0" y1="85.0" x2="85.0" y2="85.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="end">20</text>
+<line x1="85.0" y1="265.0" x2="709.0" y2="121.0" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="163.0" cy="247.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="241.0" cy="229.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="319.0" cy="211.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="397.0" cy="193.0" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<line x1="709.0" y1="121.0" x2="709.0" y2="58.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="709.0" cy="58.0" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="695.0" y="63.0" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">mesuré : 23</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="719.0" y="126.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">16</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.6" y="193.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">2 mm par newton</text>
+</svg>

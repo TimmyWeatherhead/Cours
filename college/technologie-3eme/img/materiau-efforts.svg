@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" width="820" height="220" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cinq façons de travailler</title>
+<rect x="1" y="1" width="818" height="218" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">traction</text>
+<rect x="49.0" y="85.0" width="70.0" height="24.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="46.0" y1="97.0" x2="14.0" y2="97.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<line x1="122.0" y1="97.0" x2="154.0" y2="97.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="247.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">compression</text>
+<rect x="212.0" y="85.0" width="70.0" height="24.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="175.0" y1="97.0" x2="208.0" y2="97.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<line x1="319.0" y1="97.0" x2="286.0" y2="97.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">flexion</text>
+<path d="M345,85 Q410,125 475,85 L475,101 Q410,141 345,101 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="410.0" y1="58.0" x2="410.0" y2="100.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<line x1="352.0" y1="140.0" x2="352.0" y2="107.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<line x1="468.0" y1="140.0" x2="468.0" y2="107.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="573.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">torsion</text>
+<rect x="528.0" y="85.0" width="90.0" height="24.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="533.0" y1="109.0" x2="548.0" y2="85.0" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="555.0" y1="109.0" x2="570.0" y2="85.0" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="577.0" y1="109.0" x2="592.0" y2="85.0" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="599.0" y1="109.0" x2="614.0" y2="85.0" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M517,73 A10,24 0 0 0 517,121" fill="none" stroke="#dc2626" stroke-width="3"/>
+<line x1="517.0" y1="119.0" x2="523.0" y2="124.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<path d="M629,121 A10,24 0 0 0 629,73" fill="none" stroke="#dc2626" stroke-width="3"/>
+<line x1="629.0" y1="75.0" x2="623.0" y2="70.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="736.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">cisaillement</text>
+<rect x="678.0" y="78.0" width="58.0" height="24.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="736.0" y="92.0" width="58.0" height="24.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="728.0" y1="145.0" x2="728.0" y2="106.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<line x1="744.0" y1="48.0" x2="744.0" y2="88.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+</svg>
