@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 190" width="820" height="190" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La trame de l&#x27;automate</title>
+<rect x="1" y="1" width="818" height="188" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="22.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="45.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="69.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="92.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="116.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="139.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="163.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="186.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="48.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">adresse</text>
+<rect x="216.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="239.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="263.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="286.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="310.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="333.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="357.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="298.2" y="48.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">7 capteurs</text>
+<rect x="380.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<rect x="404.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<rect x="427.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<rect x="451.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="427.5" y="48.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">compteur</text>
+<rect x="474.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="498.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="521.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="545.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="568.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="533.2" y="48.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">libres</text>
+<rect x="598.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="621.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="645.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="668.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="692.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="715.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="739.0" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<rect x="762.5" y="60.0" width="23.5" height="44.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="692.0" y="48.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">contrôle</text>
+<line x1="24.0" y1="118.0" x2="208.0" y2="118.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1 octet</text>
+<line x1="218.0" y1="118.0" x2="590.0" y2="118.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="404.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 octets de données</text>
+<line x1="600.0" y1="118.0" x2="784.0" y2="118.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="692.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1 octet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="172.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">4 octets = 32 bits</text>
+</svg>
