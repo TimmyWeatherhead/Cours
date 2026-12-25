@@ -6,399 +6,509 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, nsi, recherche linéaire, tri par sélection, complexité, nombre d'opérations, boucle]
 ordre: 7
-resume: Rechercher un élément dans un tableau : on balaie les cases une par une (recherche linéaire), au pire n comparaisons. Trier un tableau : le tri par sélection échange le plus petit élément restant avec la première case non triée. On compte le nombre d'opérations pour comparer les algorithmes (complexité).
+resume: Retrouver un contact, classer des scores, chercher un mot : un ordinateur passe son temps à chercher et à trier. Il existe plusieurs façons de faire, et certaines sont des milliers de fois plus rapides. Ce cours en compare trois, avec des cartes, un jeu de devinette et un compteur de comparaisons.
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [boucles et variables](04-boucles-variables.md), [données structurées](06-donnees-structurees-csv-tableaux.md) · **Sert à** : [objets programmables](08-objets-programmables-capteurs-actionneurs.md) (détection de carton), [réseaux](09-reseaux-web-objets-communicants.md) → NSI 1re/tle (tri fusion, complexité, Dijkstra) · [maths ch. 14](../mathematiques-3eme/14-algorithmique-programmation.md) (dichotomie en 2de)
+> **Fil rouge 5 (logique et algorithmique)** · **Vient de** : [boucles et variables](04-boucles-variables.md), [données et tableaux](06-donnees-structurees-csv-tableaux.md) · **Sert à** : [objets programmables](08-objets-programmables-capteurs-actionneurs.md), [réseaux et objets communicants](09-reseaux-web-objets-communicants.md), [algorithmique en mathématiques](../mathematiques-3eme/14-algorithmique-programmation.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · algorithmique et programmation : parcourir et traiter une liste, instructions conditionnelles et itératives
 
 > **Au-delà du programme** · Le tri par sélection et le comptage des opérations préparent le lycée. En 3ème, on trie avec un tableur et on parcourt une liste.
 
+**À la fin de ce cours, vous saurez :**
+
+- chercher dans une liste, une case à la fois (exercice 1) ;
+- trier à la main par sélection, et trouver la valeur du milieu (exercices 2 et 4) ;
+- reconnaître quand on peut chercher en coupant en deux (exercices 3 et 7) ;
+- compter les comparaisons pour choisir une méthode (exercices 5 et 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Rechercher : la recherche linéaire
+## Chercher une case à la fois
 
-Pour trouver un carton de masse 12,2 kg dans un relevé non trié, on balaie les lignes une par une, de la première à la dernière, jusqu'à trouver (ou atteindre la fin). C'est la **recherche linéaire** (ou séquentielle) : simple, et au pire $n$ comparaisons pour $n$ éléments.
+Vous avez un trousseau de dix clés, et une seule ouvre la porte. Vous essayez la première, puis la deuxième, et ainsi de suite. Avec de la chance, c'est la première. Au pire, c'est la dernière.
 
-```python run
-releve = [12.0, 12.1, 11.9, 12.2, 12.0]
-cible = 12.2
-trouve = -1
-for i in range(len(releve)):
-    if releve[i] == cible:
-        trouve = i
-        break
-print("12,2 kg trouvé à l'index", trouve, "(ligne", trouve + 1, ")")
-```
-
-## Trier : le tri par sélection
-
-Le **tri par sélection** : à chaque tour, on cherche le plus petit élément de la partie non triée et on l'échange avec la première case non triée. Exemple avec [4, 1, 3] :
-
-- tour 1 : plus petit = 1 (index 1), échange avec index 0 → [1, 4, 3]
-- tour 2 : plus petit de [4, 3] = 3 (index 2), échange avec index 1 → [1, 3, 4] ✓
-
-```python run
-def tri_selection(t):
-    t = t[:]                      # copie
-    n = len(t)
-    for i in range(n - 1):
-        i_min = i
-        for j in range(i + 1, n):
-            if t[j] < t[i_min]:
-                i_min = j
-        t[i], t[i_min] = t[i_min], t[i]   # échange
-    return t
-
-print(tri_selection([4, 1, 3, 2, 5]))
-print("vérification :", sorted([4, 1, 3, 2, 5]))
-```
+Cette méthode s'appelle la **recherche linéaire**. Elle marche toujours, même si tout est en désordre. Chaque essai est une **comparaison** : « est-ce la bonne ? ».
 
 ::: facile
-**Recherche linéaire** : on balaie, au pire n comparaisons.
-**Tri par sélection** : on échange le plus petit restant avec la case courante.
+On regarde les cases 1 par 1.
+On s'arrête quand on a trouvé.
+Avec 10 clés, il faut 10 essais au pire.
 :::
 
-## Compter les opérations (complexité)
+## Chercher en coupant en deux
 
-Pour comparer les algorithmes, on compte les **opérations élémentaires** (comparaisons, échanges) en fonction de la taille $n$ :
+Cherchez « lapin » dans un dictionnaire en papier. Vous n'allez pas lire chaque page depuis le début. Vous ouvrez au milieu. Le mot est avant ? Vous oubliez toute la seconde moitié. Puis vous recommencez avec ce qui reste.
 
-- recherche linéaire : au pire $n$ comparaisons, soit de l'ordre de $n$ ;
-- tri par sélection : environ $\frac{n(n-1)}{2}$ comparaisons, soit de l'ordre de $n^2$.
+C'est la **recherche dichotomique**, un mot grec qui veut dire « couper en deux ». Elle a une condition : la liste doit être **triée**. Sans ordre, « avant » et « après » ne veulent rien dire.
 
-Un tri de 1000 éléments demande donc environ 500 000 comparaisons : 100 fois plus que 100 éléments (qui en demandent 4 950). C'est la **complexité** de l'algorithme.
+::: facile
+On regarde au milieu.
+On garde la bonne moitié.
+On recommence.
+La liste doit être **triée**.
+:::
 
-```mermaid
-flowchart TB
-    R["Recherche linéaire<br/>n comparaisons max"] --> C["Complexité en O(n)"]
-    T["Tri par sélection<br/>≈ n²/2 comparaisons"] --> C2["Complexité en O(n²)"]
-    C --> E["Assez rapide même pour<br/>de grands tableaux"]
-    C2 --> F["Devient lent quand n grandit<br/>(1000 éléments = 500 000 opérations)"]
-```
+## Trier comme un joueur de cartes
 
-> **À retenir** : recherche linéaire = balayer (O(n)) ; tri par sélection = échanger le plus petit (O(n²)) ; on compte les opérations pour comparer.
+Vous avez des cartes en désordre sur la table. Vous cherchez la plus petite et vous la mettez en premier. Puis vous cherchez la plus petite parmi celles qui restent, et vous la mettez en deuxième. C'est le **tri par sélection**.
+
+![Quatre étapes du tri de 7, 3, 9, 2, 5 : à chaque étape, la plus petite carte restante échange sa place avec la première carte non triée](img/tri-cartes.svg)
+
+**Sur le schéma.**
+
+- **Cartes vertes.** Elles sont à leur place, et ne bougeront plus.
+- **Carte orange.** La plus petite de celles qui restent.
+- **Interprétation.** À chaque étape, une carte de plus est rangée. Après quatre étapes, la cinquième est forcément à sa place.
+
+::: facile
+On cherche la plus petite carte.
+On la met devant.
+On recommence avec les autres cartes.
+:::
+
+## Compter le travail
+
+Quelle méthode est la plus rapide ? On pourrait prendre un chronomètre. Mais le résultat dépendrait de l'ordinateur. On compte donc les **comparaisons**, comme on compte les pas pour comparer deux chemins.
+
+Avec dix éléments, la différence est minuscule. Avec un million, elle devient énorme.
+
+::: facile
+On compte les comparaisons.
+Moins de comparaisons, c'est plus rapide.
+La différence se voit sur les longues listes.
+:::
 
 # Les formules
 
-## Nombre d'opérations
+## Une case à la fois : n comparaisons au pire
 
-- Recherche linéaire, pire cas : $C_{max} = n$ comparaisons.
-- Tri par sélection : comparaisons $= (n-1) + (n-2) + \dots + 1 = \dfrac{n(n-1)}{2}$.
+Dans une liste de $n$ éléments, la recherche linéaire fait au plus $n$ comparaisons. Pour 1 000 noms, c'est 1 000 au pire.
+
+## Couper en deux : dix questions pour mille
+
+Avec $q$ questions, la recherche dichotomique retrouve un élément dans une liste triée de $n$ éléments, où :
+
+$$n = 2^q - 1$$
+
+| Questions | Taille de la liste |
+|---|---|
+| 1 | 1 |
+| 3 | 7 |
+| 7 | 127 |
+| 10 | 1 023 |
+| 20 | 1 048 575 |
 
 **Ce que cela représente.**
 
-- **Données.** Un relevé de $n = 1000$ masses de cartons.
-- **Méthode.** Recherche linéaire du carton 12,2 kg : au pire 1000 comparaisons. Tri par sélection : $\frac{1000 \times 999}{2} = 499\,500$ comparaisons.
-- **Résultat.** Le tri coûte environ 500 fois plus cher que la recherche.
-- **Interprétation.** Sur de grandes données, le choix de l'algorithme change tout (d'où les algorithmes rapides du lycée : tri fusion en O(n log n), dichotomie en O(log n)).
+- **Données.** On cherche un nom dans une liste triée de $n = 1\,000$ noms.
+- **Résultat.** Avec 9 questions, on couvre 511 noms : pas assez. Avec 10, on couvre $2^{10} - 1 = 1\,023$ noms. Il faut **10 questions** au pire.
+- **Interprétation.** Une question de plus, et la liste peut doubler. C'est la même force que dans la feuille pliée du [chapitre 4](04-boucles-variables.md).
 
-| Algorithme | Opérations (pire cas) | Ordre de grandeur |
-|---|---|---|
-| Recherche linéaire | $n$ | $n$ |
-| Tri par sélection | $\dfrac{n(n-1)}{2}$ | $n^2$ |
+::: demonstration La taille que l'on peut fouiller avec q questions
 
-## Le regard du Système international
+**Données.** Une liste triée. Chaque question porte sur l'élément du milieu. La réponse est « trouvé », « avant » ou « après ».
 
-- Les « opérations » sont des unités abstraites (pas d'unité SI) ; les données du tableau portent leurs unités (kg, s…) dans l'en-tête du CSV (BIPM pour les grandeurs SI : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Le temps d'exécution se mesure en secondes (s, unité SI) : sur un ordinateur, 500 000 comparaisons prennent une fraction de seconde, mais 10⁹ éléments ne tiendraient pas en mémoire.
+**On cherche.** La plus grande taille de liste possible avec $q$ questions.
+
+**Raisonnement.** Démonstration directe : on ajoute une question à la fois.
+
+**Étape 1, une question.** Elle suffit pour une liste d'un seul élément : $2^1 - 1 = 1$.
+
+**Étape 2, une question de plus.** La première question traite l'élément du milieu. Il reste une moitié à gauche et une à droite. Chacune doit pouvoir être fouillée avec les questions qui restent. La nouvelle taille est donc deux fois l'ancienne, plus 1.
+
+**Étape 3, dérouler.** On obtient 1, puis $2 \times 1 + 1 = 3$, puis $2 \times 3 + 1 = 7$, puis 15, 31, 63, 127. Ajoutons 1 à chaque nombre : 2, 4, 8, 16, 32, 64, 128. Ce sont les puissances de 2, car doubler puis ajouter 1 fait doubler le nombre suivant :
+
+$$n + 1 = 2^q$$
+
+**Conclusion.** $n = 2^q - 1$, un nombre d'éléments, sans unité.
+
+**Source.** [Pierre-Alain Fouque, *Design and Analysis of Algorithm*, université de Rennes 1, partie « Recherche dichotomique », p. 53 et 54](https://www.di.ens.fr/~fouque/PolyAlgo.pdf) : la recherche dichotomique et son nombre de comparaisons.
+
+:::
+
+## Trier par sélection
+
+Pour trier $n$ éléments, le tri par sélection fait toujours $C$ comparaisons :
+
+$$C = \frac{n \times (n - 1)}{2}$$
+
+**Ce que cela représente.**
+
+- **Données.** Un jeu de $n = 32$ cartes.
+- **Résultat.** $C = \dfrac{32 \times 31}{2} = 496$ comparaisons.
+- **Interprétation.** Pour deux fois plus de cartes, il faut environ quatre fois plus de comparaisons.
+
+::: demonstration Le nombre de comparaisons du tri par sélection
+
+**Données.** Une liste de $n$ éléments, triée par sélection.
+
+**On cherche.** Le nombre $C$ de comparaisons.
+
+**Raisonnement.** Démonstration directe : on additionne les comparaisons de chaque étape.
+
+**Étape 1, la première étape.** Pour trouver le plus petit de $n$ éléments, on garde le premier en main et on le compare aux $n - 1$ autres.
+
+**Étape 2, les suivantes.** Il reste un élément de moins à chaque fois : $n - 2$ comparaisons, puis $n - 3$, jusqu'à 1. Donc :
+
+$$C = (n - 1) + (n - 2) + \dots + 2 + 1$$
+
+**Étape 3, compter avec un dessin.** On dessine cette somme en escalier. Deux escaliers identiques s'emboîtent et forment un rectangle de $n$ cases sur $n - 1$. Un seul escalier en est la moitié :
+
+$$C = \frac{n \times (n - 1)}{2}$$
+
+![Deux escaliers de 4, 3, 2 et 1 cases s'emboîtent en un rectangle de 5 sur 4](img/tri-escalier.svg)
+
+**Conclusion.** Le nombre de comparaisons dépend seulement de $n$, et non du désordre de départ. C'est un nombre sans unité.
+
+**Source.** [Claude Bocage et Frédéric Boulanger, *Structures de données et algorithmes*, CentraleSupélec, p. 15 et 16](https://wdi.centralesupelec.fr/boulanger/downloads/FISDA/PolyFISDA.pdf) : le tri par sélection et son nombre de comparaisons.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    B["Boucles (ch. 4)"] --> R["Recherche linéaire<br/>(balayer)"]
-    B --> T["Tri par sélection<br/>(échanger)"]
-    T --> C["Complexité : compter<br/>les opérations en n"]
-    C --> D["Dichotomie (2de, maths ch. 6)<br/>O(log n)"]
-    R --> A["Détection de carton<br/>(ch. 8)"]
+    B["Boucles<br/>chapitre 4"] --> R["Rechercher et trier<br/>ce cours"]
+    D["Tableaux<br/>chapitre 6"] --> R
+    R --> O["Objets programmables<br/>chapitre 8"]
+    R --> L["Algorithmes plus rapides<br/>lycée"]
 ```
 
-Les boucles du [chapitre 4](04-boucles-variables.md) sont le moteur de ces algorithmes. En 2de, la [dichotomie](../mathematiques-3eme/06-equations-calcul-litteral.md) (fil 5) fait une recherche en O(log n) dans un tableau **trié** — d'où l'intérêt de savoir trier.
+- **Avant.** Au [chapitre 6](06-donnees-structurees-csv-tableaux.md), le tableur triait pour vous. Ici, on regarde comment il peut s'y prendre.
+- **Après.** Au lycée, vous verrez des tris bien plus rapides, et la preuve qu'ils ne se trompent jamais.
 
 # Exemple travaillé
 
-**Trier le relevé des 5 masses et trouver la médiane.** Masses : [12,0 ; 12,1 ; 11,9 ; 12,2 ; 12,0].
+**La situation.** Sami pense à un nombre entre 1 et 100. À chaque proposition, il répond « plus grand », « plus petit » ou « gagné ». Son nombre est 42. Trouvons-le en coupant toujours en deux.
 
-**Étape 1, trier.** Tri par sélection (ou `sorted`) : [11,9 ; 12,0 ; 12,0 ; 12,1 ; 12,2].
+**Étape 1, choisir le milieu.** Entre 1 et 100, le milieu est 50. On prend toujours $(\text{début} + \text{fin}) \div 2$, sans la partie après la virgule.
 
-**Étape 2, médiane.** Avec 5 valeurs, la médiane est la 3ᵉ valeur triée : **12,0 kg**.
+**Étape 2, jouer.**
+
+| Question | Il reste | Je propose | Réponse |
+|---|---|---|---|
+| 1 | 1 à 100 | 50 | plus petit |
+| 2 | 1 à 49 | 25 | plus grand |
+| 3 | 26 à 49 | 37 | plus grand |
+| 4 | 38 à 49 | 43 | plus petit |
+| 5 | 38 à 42 | 40 | plus grand |
+| 6 | 41 à 42 | 41 | plus grand |
+| 7 | 42 | 42 | gagné |
+
+![Sept barres de plus en plus courtes : l'intervalle passe de 1 à 100, puis 1 à 49, 26 à 49, 38 à 49, 38 à 42, 41 à 42, et enfin 42](img/tri-moities.svg)
+
+**Sur le schéma.**
+
+- **Barre bleue.** Les nombres encore possibles.
+- **Trait orange.** Le nombre proposé, au milieu de la barre.
+- **Interprétation.** À chaque question, plus de la moitié des nombres disparaît.
+
+**Étape 3, vérifier que c'est normal.** Avec 7 questions, on peut fouiller jusqu'à $2^7 - 1 = 127$ nombres. Pour 100 nombres, 7 questions suffisent donc toujours.
+
+**Étape 4, comparer.** En essayant 1, puis 2, puis 3, il aurait fallu 42 questions.
 
 ```python run
-masses = [12.0, 12.1, 11.9, 12.2, 12.0]
-trie = sorted(masses)
-print("trié :", trie)
-mediane = trie[len(trie) // 2]
-print("médiane (3e valeur sur 5) :", mediane, "kg")
+def halving_search(secret, start, end):
+    questions = 0
+    while start <= end:
+        middle = (start + end) // 2
+        questions = questions + 1
+        if middle == secret:
+            return questions
+        if middle < secret:
+            start = middle + 1
+        else:
+            end = middle - 1
+    return questions
+
+
+print("pour 42 :", halving_search(42, 1, 100), "questions")
+worst = max(halving_search(number, 1, 100) for number in range(1, 101))
+print("au pire, de 1 à 100 :", worst, "questions")
 ```
-
-![1. Les 5 masses triées : 11,9 ; 12,0 ; 12,0 ; 12,1 ; 12,2. 2. La médiane = 3e valeur = 12,0 kg](img/tri-exemple-mediane.svg)
-
-**Sur le graphe.** Après tri, la médiane se lit au milieu du tableau.
-
-**Étape 3, interpréter.** La moitié des cartons pèse moins de 12,0 kg, l'autre moitié plus : la médiane résume le relevé (avec la moyenne, [maths ch. 8](../mathematiques-3eme/08-statistiques.md)).
 
 # Pièges classiques
 
-> **Piège 1** : chercher dans un tableau non trié avec la dichotomie. La dichotomie exige un tableau **trié** ; sinon le résultat est faux **Détection :** trier d'abord, ou utiliser la recherche linéaire.
+> **Piège classique** : couper en deux une liste en désordre.
+>
+> **Copie fautive.** On cherche 3 dans 8, 3, 5, 9, 1. Le milieu est 5, donc on part à gauche.
+>
+> **Diagnostic.** Ici, on trouve 3 par chance. Mais si l'on cherche 1, on part aussi à gauche, alors qu'il est à droite.
+>
+> **Correction.** On trie d'abord, ou l'on cherche une case à la fois.
 
-> **Piège 2** : oublier le pire cas. « La recherche linéaire trouve vite » : oui si l'élément est au début, non s'il est en dernier (n comparaisons) **Détection :** compter le pire cas pour comparer les algorithmes.
+> **Piège n°2** : juger une méthode sur un coup de chance.
+>
+> **Copie fautive.** « J'ai trouvé du premier coup, ma méthode est la meilleure. »
+>
+> **Diagnostic.** Un seul essai ne prouve rien.
+>
+> **Correction.** On compare les méthodes dans le **pire** des cas.
 
-> **Piège 3** : croire que O(n²) est « toujours lent ». Pour n = 10, n² = 100 : instantané. C'est quand n grandit (10⁶) que n² explose **Détection :** calculer n² pour n = 10, 100, 1000, 10⁶.
+> **Piège n°3** : écraser une valeur au lieu de l'échanger.
+>
+> **Copie fautive.** On copie la plus petite carte à la première place.
+>
+> **Diagnostic.** La carte qui s'y trouvait est perdue, et la plus petite est là deux fois.
+>
+> **Correction.** On **échange** les deux cartes.
 
-> **Piège 4** : modifier le tableau en triant (perte de l'ordre initial). `sorted(t)` renvoie une copie ; `t.sort()` modifie sur place **Détection :** choisir selon qu'on veut garder l'original.
+> **Piège n°4** : croire que deux fois plus long prend deux fois plus de temps.
+>
+> **Copie fautive.** « 10 cartes demandent 45 comparaisons, donc 20 cartes en demandent 90. »
+>
+> **Diagnostic.** Il y a deux fois plus d'étapes, et chacune est plus longue.
+>
+> **Correction.** $20 \times 19 \div 2 = 190$, soit environ quatre fois plus.
 
-> **Piège 5** : confondre complexité (nombre d'opérations) et temps réel. La complexité est théorique ; le temps dépend de la machine **Détection :** mesurer avec `time` pour le temps réel, compter les opérations pour la théorie.
+> **Piège n°5** : trier pour une seule recherche.
+>
+> **Copie fautive.** On trie 1 000 photos pour en retrouver une.
+>
+> **Diagnostic.** Le tri coûte près de 500 000 comparaisons. Une recherche simple en coûte 1 000 au pire.
+>
+> **Correction.** On trie seulement si l'on va chercher souvent. Voir l'exercice 6.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Recherche linéaire (×1)
+## Exercice 1 — Une case à la fois
 
-Dans [5, 3, 8, 1], à quel index trouve-t-on 8 ? Combien de comparaisons ?
+**Difficulté : 1/5**
 
-**Solution.**
+**Énoncé.** On cherche dans la liste 5, 3, 8, 1, en partant de la gauche.
 
-```python run
-t = [5, 3, 8, 1]
-for i in range(len(t)):
-    if t[i] == 8:
-        print("8 trouvé à l'index", i, "en", i + 1, "comparaisons")
-        break
-```
+1. Combien de comparaisons pour trouver 8 ?
+2. Et pour trouver 1 ?
+3. Et pour savoir que 7 n'y est pas ?
 
-Index 2, en 3 comparaisons.
+**Solution**
 
-::: demonstration
+1. On compare avec 5, 3, puis 8 : **3 comparaisons**.
+2. Il est en dernier : **4 comparaisons**.
+3. Il faut tout regarder : **4 comparaisons**. L'absence est toujours le pire cas.
 
-**Données.** Tableau de n éléments, valeur cherchée v.
+## Exercice 2 — Trier quatre cartes
 
-**On cherche.** L'index de v et le nombre de comparaisons.
+**Difficulté : 2/5**
 
-**Raisonnement.** On compare v à chaque élément dans l'ordre ; on s'arrête au premier égal. Pire cas (v absent ou en dernier) : n comparaisons.
+**Énoncé.** Triez 7, 3, 9, 2 par sélection.
 
-**Conclusion.** Recherche linéaire : au plus n comparaisons ✓.
+1. Écrivez la liste après chaque étape.
+2. Comptez les comparaisons.
+3. Combien en faudrait-il si les cartes étaient déjà triées ?
 
-:::
+**Solution**
 
-## Exercice 2 — Tri par sélection à la main (×2)
+1. Étape 1 : le plus petit est 2, on l'échange avec 7. On obtient 2, 3, 9, 7. Étape 2 : le plus petit du reste est 3, déjà en place. Étape 3 : le plus petit de 9 et 7 est 7. On obtient **2, 3, 7, 9**.
+2. $3 + 2 + 1 = 6$, et la formule donne bien $4 \times 3 \div 2 = 6$.
+3. **6 aussi.** Le tri par sélection ne remarque pas que tout est déjà rangé.
 
-Trier [3, 1, 2] par sélection. Détailler les échanges.
+## Exercice 3 — Peut-on couper en deux ?
 
-**Solution.** Tour 1 : plus petit = 1 (index 1), échange avec index 0 → [1, 3, 2]. Tour 2 : plus petit de [3, 2] = 2 (index 2), échange avec index 1 → [1, 2, 3] ✓.
+**Difficulté : 2/5**
 
-::: demonstration
+**Énoncé.** Dites si l'on peut utiliser la recherche dichotomique. Sinon, que faire ?
 
-**Données.** Tableau [a, b, c].
+1. Trouver le numéro 57 dans une rue, côté impair.
+2. Retrouver une chaussette bleue dans un tiroir.
+3. Retrouver la page 212 d'un livre.
+4. Retrouver la page d'un livre où l'on a vu un certain dessin.
 
-**On cherche.** Le tableau trié.
+**Solution**
 
-**Raisonnement.** À chaque tour i, on échange t[i] avec le minimum de t[i:]. Après le tour i, les i+1 premières cases sont triées.
+1. **Oui.** Les numéros se suivent dans l'ordre.
+2. **Non.** Le tiroir est en désordre : on regarde une chaussette à la fois.
+3. **Oui.** Les pages sont numérotées dans l'ordre.
+4. **Non.** Une page au hasard ne dit pas si le dessin est avant ou après. Il faut feuilleter.
 
-**Conclusion.** Après n−1 tours, le tableau est trié ✓.
+## Exercice 4 — La valeur du milieu
 
-:::
+**Difficulté : 3/5**
 
-```python run
-def tri_selection(t):
-    t = t[:]
-    for i in range(len(t) - 1):
-        i_min = min(range(i, len(t)), key=lambda j: t[j])
-        t[i], t[i_min] = t[i_min], t[i]
-        print(f"tour {i+1} : {t}")
-    return t
-print("résultat :", tri_selection([3, 1, 2]))
-```
+**Énoncé.** Cinq amis comparent leur argent de poche du mois : 5 €, 20 €, 8 €, 10 €, 50 €.
 
-## Exercice 3 — Compter les comparaisons (×3)
+1. Triez ces sommes. Quelle est la **médiane**, c'est-à-dire la valeur du milieu ?
+2. Calculez la moyenne.
+3. Laquelle décrit le mieux un ami ordinaire ?
 
-Combien de comparaisons fait le tri par sélection sur un tableau de n = 10 éléments ? Et la recherche linéaire dans le pire cas ?
+**Solution**
 
-**Solution.** Tri : $\frac{10 \times 9}{2} = 45$ comparaisons. Recherche linéaire, pire cas : 10 comparaisons.
+1. 5, 8, **10**, 20, 50. La médiane est 10 € : deux amis ont moins, deux ont plus.
+2. $5 + 20 + 8 + 10 + 50 = 93$, et $93 \div 5 = 18{,}60$ €.
+3. **La médiane.** La moyenne est tirée vers le haut par un seul ami qui reçoit 50 €. Trois amis sur cinq ont bien moins que 18,60 €.
 
-::: demonstration
+Voir les [statistiques](../mathematiques-3eme/08-statistiques.md).
 
-**Données.** n = 10.
+## Exercice 5 — Le tournoi
 
-**On cherche.** C_tri et C_rech.
+**Difficulté : 3/5**
 
-**Raisonnement.** C_tri = (n−1) + (n−2) + … + 1 = n(n−1)/2 = 45. C_rech = n = 10.
+**Énoncé.** Dans un tournoi, chaque équipe rencontre toutes les autres une seule fois.
 
-**Conclusion.** Le tri coûte ici 4,5 fois plus de comparaisons que la recherche ✓.
+1. Combien de matchs y a-t-il avec 5 équipes ?
+2. Expliquez pourquoi la formule du tri par sélection donne la réponse.
+3. Combien de matchs avec 10 équipes ? Avec 20 ? Par combien le nombre est-il multiplié ?
 
-:::
+**Solution**
 
-```python run
-n = 10
-print("tri par sélection :", n * (n - 1) // 2, "comparaisons")
-print("recherche linéaire pire cas :", n, "comparaisons")
-```
-
-## Exercice 4 — Recherche d'un carton défectueux (×4, exercice pivot : cellule de palettisation)
-
-La cellule relève les masses de 1000 cartons dans un tableau (simulé ici par 10). Un carton est déclaré défectueux si sa masse dépasse 12,5 kg. Écrire le programme qui trouve le premier carton défectueux (recherche linéaire) et compte combien il y en a au total.
-
-**Solution.**
+1. La première équipe joue 4 matchs. La deuxième en joue 3 nouveaux, puis 2, puis 1 : $4 + 3 + 2 + 1 = 10$ matchs.
+2. C'est la même somme. Dans le tri, chaque élément est « rencontré » par les autres de la même façon.
+3. $10 \times 9 \div 2 = 45$ et $20 \times 19 \div 2 = 190$. Avec deux fois plus d'équipes, il y a $190 \div 45 \approx 4{,}2$ fois plus de matchs.
 
 ```python run
-# simulation déterministe : 10 masses, seuil 12,5 kg
-import random
-random.seed(1)
-masses = [round(12 + random.uniform(-0.3, 0.8), 2) for _ in range(10)]
-print("relevé simulé :", masses)
-premier, nb = -1, 0
-for i, m in enumerate(masses):
-    if m > 12.5:
-        nb += 1
-        if premier == -1:
-            premier = i
-print("premier défectueux : index", premier, "; total :", nb, "sur", len(masses))
+for teams in (5, 10, 20, 40):
+    matches = teams * (teams - 1) // 2
+    print(teams, "équipes :", matches, "matchs")
 ```
 
-::: demonstration
+## Exercice 6 — Faut-il trier d'abord ?
 
-**Données.** Tableau de n masses, seuil s = 12,5 kg.
+**Difficulté : 4/5**
 
-**On cherche.** Le premier index avec m > s, et le compte total.
+**Énoncé.** Une bibliothèque a 1 000 fiches en désordre. Une recherche une par une coûte jusqu'à 1 000 comparaisons. Dans des fiches triées, elle en coûte 10.
 
-**Raisonnement.** Balayage linéaire : si m_i > s, incrémenter le compte ; si c'est le premier, retenir i. Complexité : n comparaisons.
+1. Combien coûte le tri par sélection ?
+2. On fait une seule recherche. Vaut-il mieux trier ?
+3. Combien de comparaisons gagne-t-on à chaque recherche si les fiches sont triées ?
+4. À partir de combien de recherches le tri devient-il rentable, dans le pire des cas ?
 
-**Conclusion.** Recherche linéaire en O(n), compteur d'occurrences ✓.
+**Solution**
 
-:::
+1. $1\,000 \times 999 \div 2 = 499\,500$ comparaisons.
+2. **Non.** On ferait 499 510 comparaisons au lieu de 1 000.
+3. $1\,000 - 10 = 990$ comparaisons gagnées à chaque fois.
+4. $499\,500 \div 990 \approx 504{,}5$. À partir de **505 recherches**, le tri est rentable. Une bibliothèque les fait en quelques jours.
 
 ```python run
-# version déterministe pour le cours
-masses = [12.0, 12.6, 12.1, 12.8, 12.0, 11.9, 12.7, 12.2, 12.0, 12.1]
-premier, nb = -1, 0
-for i, m in enumerate(masses):
-    if m > 12.5:
-        nb += 1
-        if premier == -1:
-            premier = i
-print("premier défectueux : index", premier, "(masse", masses[premier], "kg) ; total :", nb)
+sorting = 1000 * 999 // 2
+searches = 0
+unsorted_cost, sorted_cost = 0, sorting
+while sorted_cost >= unsorted_cost:
+    searches = searches + 1
+    unsorted_cost = unsorted_cost + 1000
+    sorted_cost = sorted_cost + 10
+print("coût du tri :", sorting)
+print("rentable à partir de", searches, "recherches")
 ```
 
-![Le relevé de 10 masses ; les cartons > 12,5 kg (12,6 ; 12,8 ; 12,7) sont marqués ; le premier est à l'index 1](img/tri-ex4-defaut.svg)
+## Exercice 7 — Le premier carton trop lourd (exercice pivot : contrôle de qualité)
 
-**Sur le graphe.** Les masses dépassant le seuil 12,5 kg sont surlignées en rouge.
+**Difficulté : 5/5**
 
-## Exercice 5 — Complexité en lettres (×5, synthèse)
+**Rappel.** On peut couper en deux dès que la réponse à une question permet d'éliminer une moitié. Pour les puissances de 2, voir [le binaire et l'octet](01-binaire-octet-conversions.md) : $2^{10} = 1\,024$.
 
-1. Montrer que $1 + 2 + \dots + (n-1) = \dfrac{n(n-1)}{2}$ (indice : écrire la somme S dans les deux sens et additionner).
-2. En déduire le nombre de comparaisons du tri par sélection pour n éléments.
-3. Comparer : pour n = 1000, combien de comparaisons pour le tri ? Si chaque comparaison prend 1 µs (10⁻⁶ s), quel temps total ?
+**Énoncé.** Une machine remplit 1 000 cartons, numérotés dans l'ordre. À un moment, elle se dérègle. Avant, tous les cartons sont bons. À partir de ce moment, tous sont trop lourds. On sait que le dernier est trop lourd. Une pesée prend 30 secondes.
 
-**Solution.**
+1. On pèse les cartons un par un depuis le premier. Le premier mauvais est le numéro 640. Combien de temps faut-il ?
+2. On pèse le carton 500 : il est bon. Que sait-on ? Quel carton peser ensuite ?
+3. Combien de pesées suffisent, quel que soit le numéro cherché ?
+4. Combien de temps gagne-t-on ?
+5. Un collègue dit : « il y a parfois un carton lourd par hasard, au milieu des bons ». La méthode marche-t-elle encore ?
 
-1. $S = 1 + 2 + \dots + (n-1)$ et $S = (n-1) + (n-2) + \dots + 1$. En additionnant membre à membre : $2S = n + n + \dots + n$ ($n-1$ fois) $= n(n-1)$, donc $S = \frac{n(n-1)}{2}$.
-2. Le tri par sélection fait S comparaisons : $\frac{n(n-1)}{2}$.
-3. Pour n = 1000 : $S = \frac{1000 \times 999}{2} = 499\,500$ comparaisons. Temps : $499\,500 \times 10^{-6}\,s \approx 0{,}5\,s$.
+**Solution**
 
-::: demonstration
+1. On fait 640 pesées : $640 \times 30 = 19\,200$ secondes, soit **5 heures et 20 minutes**.
 
-**Théorème (somme de Gauss).** $\sum_{k=1}^{n-1} k = \dfrac{n(n-1)}{2}$.
+2. Si le 500 est bon, tous ceux d'avant le sont aussi. Le premier mauvais est entre **501 et 1 000**. On pèse le milieu : le **750**.
 
-**Démonstration.** Soit $S = \sum_{k=1}^{n-1} k$. Alors $2S = \sum_{k=1}^{n-1} (k + (n-k)) = \sum_{k=1}^{n-1} n = n(n-1)$, donc $S = \frac{n(n-1)}{2}$ ✓.
+3. Chaque pesée répond « bon » ou « trop lourd » et divise par 2 le nombre de cartons possibles. Après 10 pesées, on peut distinguer $2^{10} = 1\,024$ cas. **10 pesées** suffisent pour 1 000 cartons.
 
-**Interprétation.** Le tri par sélection est en O(n²) : le temps croît comme le carré de la taille. **Analyse d'unités** : comparaisons sans unité ; µs = 10⁻⁶ s (unité SI) ✓.
+4. $10 \times 30 = 300$ secondes, soit **5 minutes** au lieu de 5 heures et 20 minutes.
 
-:::
+![Les 1 000 cartons sur une ligne : verts jusqu'à 639, rouges à partir de 640 ; les pesées se rapprochent du 640 en quelques essais](img/tri-pesees.svg)
+
+**Sur le schéma.**
+
+- **Zone verte.** Les cartons bons. **Zone rouge.** Les cartons trop lourds.
+- **Points numérotés.** Les premières pesées : 500, 750, 625, 688, 657.
+- **Interprétation.** Les pesées encadrent la limite, de plus en plus près. Les suivantes sont trop proches pour être dessinées.
+
+5. **Non.** La méthode suppose une seule limite, avec tous les bons d'un côté. Un carton lourd isolé pourrait nous envoyer du mauvais côté. Il faudrait alors tout peser, ou peser plusieurs cartons voisins à chaque essai.
 
 ```python run
-n = 1000
-S = n * (n - 1) // 2
-print(f"n = {n} : comparaisons = {S} ; temps à 1 µs/comparaison = {S*1e-6:.3f} s")
-print(f"formule de Gauss : 1+...+{n-1} = {S}")
+FIRST_BAD = 640
+
+
+def is_too_heavy(number):
+    return number >= FIRST_BAD
+
+
+start, end = 1, 1000
+weighed = []
+while start < end:
+    middle = (start + end) // 2
+    weighed.append(middle)
+    if is_too_heavy(middle):
+        end = middle
+    else:
+        start = middle + 1
+print("premier carton trop lourd :", start)
+print("pesées :", len(weighed), weighed)
 ```
 
-## Exercice 6 — Recherche dans un tableau trié, comparaison (×3)
-
-On a trié le relevé : [11,9 ; 12,0 ; 12,0 ; 12,1 ; 12,2]. On cherche 12,1.
-
-1. Par recherche linéaire, combien de comparaisons faut-il ?
-2. En remarquant que le tableau est trié, proposer une méthode plus rapide (la dichotomie, vue en maths) : couper l'intervalle en deux à chaque étape. Combien d'étapes au pire pour 5 éléments ?
-3. Comparer avec la recherche linéaire.
-
-**Solution.**
-
-1. 12,1 est à l'index 3 : 4 comparaisons (pire cas : 5).
-2. Dichotomie : on teste le milieu (index 2 : 12,0 < 12,1), on garde la moitié droite [12,1 ; 12,2], on teste le milieu (12,1) : trouvé en 2 comparaisons. Au pire pour n éléments : environ $\log_2 n$ étapes.
-3. Linéaire : jusqu'à n comparaisons ; dichotomie : $\log_2 n$ — bien plus rapide sur de grands tableaux triés.
-
-::: demonstration
-
-**Données.** Tableau trié de n éléments, valeur cherchée v.
-
-**On cherche.** Le nombre d'étapes de la dichotomie.
-
-**Raisonnement.** À chaque étape, l'intervalle restant est divisé par 2. Après k étapes, il reste au plus $rac{n}{2^k}$ éléments. On s'arrête quand il en reste 1 : $rac{n}{2^k} \leq 1$, soit $2^k \geq n$, donc $k \geq \log_2 n$.
-
-**Conclusion.** La dichotomie demande au plus $\lceil \log_2 n 
-ceil$ comparaisons, contre n pour la linéaire (tableau trié obligatoire) ✓.
-
-:::
-
-```python run
-import math
-n = 5
-print("recherche linéaire pire cas :", n, "comparaisons")
-print("dichotomie : ⌈log2(5)⌉ =", math.ceil(math.log2(n)), "comparaisons")
-```
-
-## Exercice 7 — Complexité en lettres, somme des échanges (×5, synthèse)
-
-Le tri par sélection échange deux éléments à chaque tour (au plus).
-
-1. Combien d'échanges au total pour un tableau de n éléments ?
-2. En déduire le nombre total d'opérations (comparaisons + échanges) du tri par sélection, en fonction de n.
-3. Application : pour n = 100, calculer les comparaisons et les échanges. Pourquoi dit-on que le tri par sélection est « en O(n²) » ?
-
-**Solution.**
-
-1. Un échange par tour, et il y a $n - 1$ tours : $n - 1$ échanges.
-2. Comparaisons : $rac{n(n-1)}{2}$ ; échanges : $n - 1$. Total : $rac{n(n-1)}{2} + (n-1) = rac{(n-1)(n+2)}{2}$, qui est de l'ordre de $rac{n^2}{2}$.
-3. Pour n = 100 : comparaisons = 4 950 ; échanges = 99 ; total = 5 049. Quand n est grand, le terme en $n^2$ domine : d'où la notation O(n²).
-
-::: demonstration
-
-**Théorème.** Le tri par sélection effectue $rac{n(n-1)}{2}$ comparaisons et $n-1$ échanges.
-
-**Démonstration.** Au tour i (de 0 à n−2), on balaie les $n - i - 1$ éléments restants : comparaisons totales $= \sum_{i=0}^{n-2} (n-i-1) = (n-1) + (n-2) + \dots + 1 = rac{n(n-1)}{2}$ (Gauss). Un échange par tour : $n - 1$ échanges. Le total $rac{(n-1)(n+2)}{2} \sim rac{n^2}{2}$ quand n est grand, d'où O(n²) ✓.
-
-:::
-
-```python run
-n = 100
-comp = n * (n - 1) // 2
-ech = n - 1
-print(f"n = {n} : comparaisons = {comp}, échanges = {ech}, total = {comp + ech}")
-print(f"terme dominant : n²/2 = {n*n//2} -> O(n²)")
-```
+Changez `FIRST_BAD` : le nombre de pesées ne dépasse jamais 10.
 
 # Ce qu'il faut retenir
 
-- **Recherche linéaire** : balayer les cases ; au pire $\boldsymbol{n}$ comparaisons (O(n)).
-- **Tri par sélection** : échanger le plus petit restant avec la case courante ; $\boldsymbol{\frac{n(n-1)}{2}}$ comparaisons (O(n²)).
-- **Complexité** : on compte les opérations en fonction de n pour comparer les algorithmes.
-- Somme de Gauss : $\boldsymbol{1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}}$.
-- La dichotomie (2de) recherche en O(log n) **dans un tableau trié**.
-- Image mentale : trier, c'est choisir le plus petit, encore et encore.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelle condition faut-il pour chercher en coupant en deux ?
+2. Une liste triée contient 60 noms. Combien de questions suffisent ?
+3. Triez 4, 1, 3 par sélection. Quelle est la liste après la première étape ?
+4. Combien de comparaisons pour trier 6 éléments par sélection ?
+5. Cette question vient du chapitre 6. Quelle formule de tableur compte les cellules égales à 0, de C2 à C9 ?
+
+**Solution**
+
+1. **La liste doit être triée.** À revoir : [Chercher en coupant en deux](#chercher-en-coupant-en-deux).
+2. **6**, car $2^6 - 1 = 63$ et 63 dépasse 60. À revoir : [Couper en deux](#couper-en-deux-dix-questions-pour-mille).
+3. **1, 4, 3.** Le plus petit, 1, échange sa place avec 4. À revoir : [Trier comme un joueur de cartes](#trier-comme-un-joueur-de-cartes).
+4. **15**, car $6 \times 5 \div 2 = 15$. À revoir : [Trier par sélection](#trier-par-selection).
+5. `=NB.SI(C2:C9;0)`. À revoir : [données et tableaux](06-donnees-structurees-csv-tableaux.md).
+
+## L'essentiel
+
+- La recherche linéaire regarde une case à la fois. Elle marche sur toutes les listes.
+- La recherche dichotomique coupe en deux. Elle demande une liste triée. Avec $q$ questions, elle fouille jusqu'à :
+  - $\boldsymbol{n = 2^q - 1}$
+- Le tri par sélection place le plus petit, puis recommence avec le reste :
+  - $\boldsymbol{C = \dfrac{n \times (n - 1)}{2}}$
+- On compare les méthodes en comptant les comparaisons, dans le pire des cas.
+- Image mentale : le dictionnaire. On ne le lit pas, on l'ouvre au milieu.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Algorithme | Coût (pire cas) |
+| Ce que je veux faire | Méthode | Comparaisons pour 1 000 éléments |
 |---|---|---|
-| Trouver une valeur | recherche linéaire | n comparaisons |
-| Trier un tableau | tri par sélection | n(n−1)/2 comparaisons |
-| Compter les opérations | formule en n | complexité |
-| Somme 1+…+(n−1) | Gauss | n(n−1)/2 |
+| Chercher dans une liste en désordre | une case à la fois | 1 000 au pire |
+| Chercher dans une liste triée | couper en deux | 10 au pire |
+| Trier une petite liste | sélection | 499 500 |
+| Trouver la valeur du milieu | trier, puis regarder au centre | celles du tri |
+| Compter les rencontres de $n$ équipes | $n \times (n - 1) \div 2$ | 499 500 matchs |
+| Trouver le début d'un dérèglement | couper en deux | 10 pesées |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programmes de mathématiques et de technologie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [YouTube — recherche linéaire et tri par sélection, collège](https://www.youtube.com/results?search_query=recherche+lin%C3%A9aire+tri+par+s%C3%A9lection+algorithme+cours)
-- [YouTube — complexité, O(n), O(n²) expliqué simplement](https://www.youtube.com/results?search_query=complexit%C3%A9+O%28n%29+O%28n%C2%B2%29+expliqu%C3%A9+simplement)
-- [Données structurées (NSI 3e, ch. 6)](06-donnees-structurees-csv-tableaux.md)
+## Sources du cours
+
+- [Pierre-Alain Fouque, *Design and Analysis of Algorithm*, université de Rennes 1, 2020](https://www.di.ens.fr/~fouque/PolyAlgo.pdf) : recherche linéaire et recherche dichotomique, p. 53 et 54.
+- [Claude Bocage et Frédéric Boulanger, *Structures de données et algorithmes*, CentraleSupélec, 2012](https://wdi.centralesupelec.fr/boulanger/downloads/FISDA/PolyFISDA.pdf) : tri par sélection, p. 15 et 16.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
+
+## Vidéos et liens
+
+- [Vidéo — mrjaillet1 : le tri par sélection](https://youtu.be/8u3Yq-5DTN8)
+- [Vidéo — Bouillon de culture numérique : la recherche dichotomique](https://youtu.be/p-r_7UMwPTo)
+- [Vidéo — Yvan Monka : comprendre la dichotomie (lycée)](https://youtu.be/V7mlMCSrq1U)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

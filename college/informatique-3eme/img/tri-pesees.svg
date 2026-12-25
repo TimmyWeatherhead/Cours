@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" width="820" height="220" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Dix pesées au plus</title>
+<rect x="1" y="1" width="818" height="218" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="50.0" y="110.0" width="460.8" height="46.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<rect x="510.8" y="110.0" width="259.2" height="46.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.0" y="139.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">bons</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="676.4" y="139.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">trop lourds</text>
+<line x1="410.0" y1="82.0" x2="410.0" y2="110.0" stroke="#059669" stroke-width="1.8"/>
+<rect x="398.0" y="70.0" width="24.0" height="24.0" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="87.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">1</text>
+<line x1="590.0" y1="82.0" x2="590.0" y2="110.0" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="578.0" y="70.0" width="24.0" height="24.0" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="87.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">2</text>
+<line x1="500.0" y1="50.0" x2="500.0" y2="110.0" stroke="#059669" stroke-width="1.8"/>
+<rect x="488.0" y="38.0" width="24.0" height="24.0" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="500.0" y="55.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<line x1="545.4" y1="82.0" x2="545.4" y2="110.0" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="533.4" y="70.0" width="24.0" height="24.0" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="545.4" y="87.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">4</text>
+<line x1="523.0" y1="50.0" x2="523.0" y2="110.0" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="511.0" y="38.0" width="24.0" height="24.0" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="523.0" y="55.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">5</text>
+<line x1="50.0" y1="156.0" x2="50.0" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="230.0" y1="156.0" x2="230.0" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle">250</text>
+<line x1="410.0" y1="156.0" x2="410.0" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle">500</text>
+<line x1="510.8" y1="156.0" x2="510.8" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.8" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">640</text>
+<line x1="590.0" y1="156.0" x2="590.0" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle">750</text>
+<line x1="770.0" y1="156.0" x2="770.0" y2="163.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="770.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle">1000</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">numéro du carton</text>
+</svg>
