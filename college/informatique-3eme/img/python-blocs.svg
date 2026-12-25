@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Des blocs aux lignes</title>
+<rect x="1" y="1" width="818" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Scratch</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Python</text>
+<rect x="40.0" y="50.0" width="300.0" height="42.0" rx="6" fill="#ffedd5" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="77.0" font-size="16" fill="#b45309" text-anchor="start" font-weight="bold">mettre total à 0</text>
+<path d="M46 96 H334 Q340 96 340 102 V132 Q340 138 334 138 H70 V186 H334 Q340 186 340 192 V200 Q340 206 334 206 H46 Q40 206 40 200 V102 Q40 96 46 96 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="123.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">répéter 5 fois</text>
+<rect x="74.0" y="141.0" width="266.0" height="42.0" rx="6" fill="#ffedd5" stroke="#b45309" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="88.0" y="168.0" font-size="16" fill="#b45309" text-anchor="start" font-weight="bold">ajouter 2 à total</text>
+<rect x="40.0" y="210.0" width="300.0" height="42.0" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="237.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">dire total</text>
+<rect x="450.0" y="46.0" width="330.0" height="210.0" rx="6" fill="#f8fafc" stroke="#6b7280" stroke-width="1.5"/>
+<text x="468" y="77" font-family="Consolas, monospace" font-size="17" font-weight="600" fill="#b45309" xml:space="preserve">total = 0</text>
+<text x="468" y="123" font-family="Consolas, monospace" font-size="17" font-weight="600" fill="#2563eb" xml:space="preserve">for turn in range(5):</text>
+<text x="508" y="168" font-family="Consolas, monospace" font-size="17" font-weight="600" fill="#b45309" xml:space="preserve">total = total + 2</text>
+<text x="468" y="237" font-family="Consolas, monospace" font-size="17" font-weight="600" fill="#7c3aed" xml:space="preserve">print(total)</text>
+<line x1="348.0" y1="71.0" x2="440.0" y2="71.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<line x1="348.0" y1="117.0" x2="440.0" y2="117.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<line x1="348.0" y1="162.0" x2="440.0" y2="162.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<line x1="348.0" y1="231.0" x2="440.0" y2="231.0" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<line x1="468.0" y1="178.0" x2="504.0" y2="178.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="468.0" y1="173.0" x2="468.0" y2="183.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="504.0" y1="173.0" x2="504.0" y2="183.0" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="201.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">décalage de 4 espaces</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="285.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les deux programmes affichent 10.</text>
+</svg>
