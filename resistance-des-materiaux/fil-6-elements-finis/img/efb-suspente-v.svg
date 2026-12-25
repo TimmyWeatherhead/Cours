@@ -59,10 +59,10 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.3" y="436.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">P = 4 905 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="250.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">élément 1 : ℓ = 1 000 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="270.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">c = 0,8 ; s = −0,6</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="290.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">N1 = +3 504 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="290.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">N<tspan font-size="12" baseline-shift="sub">1</tspan> = +3 504 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="250.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">élément 2 : ℓ = 848,5 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="270.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">c = s = −0,7071</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="290.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">N2 = +3 964 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="290.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">N<tspan font-size="12" baseline-shift="sub">2</tspan> = +3 964 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : la suspente en V dissymétrique</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="470.0" font-size="12" fill="#6b7280" text-anchor="middle">tirets : nœud déplacé, × 1 000 (u2 = +0,0058 mm ; v2 = −0,0651 mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="470.0" font-size="12" fill="#6b7280" text-anchor="middle">tirets : nœud déplacé, × 1 000 (u<tspan font-size="12" baseline-shift="sub">2</tspan> = +0,0058 mm ; v<tspan font-size="12" baseline-shift="sub">2</tspan> = −0,0651 mm)</text>
 </svg>
