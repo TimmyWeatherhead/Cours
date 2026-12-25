@@ -6,779 +6,439 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, racines carrées, carrés parfaits, simplification, aires SI, encadrement]
 ordre: 4
-resume: La racine carrée est la réciproque du carré : elle fait redescendre une aire en longueur (m² → m), une section en diamètre (mm² → mm). On apprend à la calculer exactement quand c'est possible (carrés parfaits, simplification k√(b)), à l'encadrer sinon, et à ne jamais la casser en somme. Les calculs conservent les valeurs exactes de bout en bout.
+resume: Pliez une feuille A4 en deux. Vous obtenez une feuille plus petite, mais qui a exactement la même forme. Une seule longueur permet ce tour, et elle cache un nombre étonnant, que l'on ne peut pas écrire jusqu'au bout. Ce cours apprend à le reconnaître, à le calculer et à l'approcher avec un simple rectangle.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures, SI) et fil 3 (géométrie)** · **Vient de** : [fractions](02-nombres-rationnels-calcul-fractionnaire.md) et [puissances](03-puissances-prefixes-si-ecriture-scientifique.md) (chapitres 2-3) · **Sert à** : [Thalès](10-theoreme-de-thales.md) et [cosinus](11-trigonometrie-cosinus.md) (ch. 10-11) → [géométrie dans l'espace](12-geometrie-dans-l-espace.md) (ch. 12) → racines de polynômes (2de-1re)
+> **Fil rouge 2 (grandeurs et mesures) et 3 (géométrie)** · **Vient de** : [fractions](02-nombres-rationnels-calcul-fractionnaire.md), [puissances](03-puissances-prefixes-si-ecriture-scientifique.md) · **Sert à** : [équations](06-equations-calcul-litteral.md), [cosinus](11-trigonometrie-cosinus.md), [géométrie dans l'espace](12-geometrie-dans-l-espace.md)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · carrés parfaits, racine carrée d'un nombre positif, racines et opérations (produit, quotient), valeur approchée, équations $x^2 = a$
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer ou encadrer une racine carrée (exercices 1 et 2) ;
+- multiplier et simplifier des racines (exercice 3) ;
+- résoudre une équation avec un carré (exercice 4) ;
+- déjouer les fausses règles (exercice 5) ;
+- expliquer la forme d'une feuille A4 et approcher $\sqrt{2}$ (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Le carré et sa réciproque : de l'aire au côté
+## Du carré à son côté
 
-Élever au carré, c'est calculer une **aire** : un carré de côté $a$ a pour aire $a^2$. La **racine carrée** fait le chemin en sens inverse : si un carré a pour aire $A$, son côté vaut $\sqrt{A}$.
+Un tapis carré a une aire de 9 m². Quel est son côté ? 3 m, car $3 \times 3 = 9$. On dit que 3 est la **racine carrée** de 9, et on écrit $\sqrt{9} = 3$.
 
-$$7^2 = 49 \qquad\Longleftrightarrow\qquad \sqrt{49} = 7$$
+La racine carrée d'un nombre positif est donc le nombre **positif** dont le carré redonne ce nombre. Elle fait le chemin inverse du carré.
 
-C'est exactement le geste de « remonter la formule » du [chapitre 6](06-equations-calcul-litteral.md), appliqué au carré. Les **unités du SI** suivent le même mouvement : l'aire est en m², le côté en m — la racine carrée fait « descendre d'un cran » l'exposant de l'unité : $\sqrt{49\ \text{m}^2} = 7\ \text{m}$. De même pour les sections de pièces mécaniques : une section en mm² donne un diamètre en mm.
+![Trois carrés d'aire 9, 10 et 16 : leurs côtés mesurent 3, un peu plus de 3, et 4](img/racine-tapis.svg)
 
-**Carrés parfaits.** Un **carré parfait** est le carré d'un entier : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144… Pour ces nombres, la racine carrée est **exacte** : $\sqrt{144} = 12$. Pour les autres, $\sqrt{a}$ existe toujours (dès que $a \geq 0$) mais n'est pas un entier — on l'**encadre** ou on l'approche.
+**Sur le schéma.**
 
-::: facile
-Le carré : côté × côté = aire.
-La racine carrée : de l'aire, retrouver le côté.
-$\sqrt{49} = 7$ parce que $7 \times 7 = 49$.
-49 est un carré parfait : la racine est exacte.
-Sinon, on encadre $\sqrt{a}$ entre deux nombres.
-:::
-
-## La racine carrée est le côté positif
-
-L'équation $x^2 = 49$ a **deux solutions** : $x = 7$ et $x = -7$, car $(-7)^2 = 49$. Mais le symbole $\sqrt{\phantom{a}}$ désigne **uniquement la solution positive** :
-
-$$x^2 = a \quad (a > 0) \quad\Longleftrightarrow\quad x = \sqrt{a} \ \ \text{ou} \ \ x = -\sqrt{a}$$
-
-C'est une **définition**, pas un calcul : $\sqrt{49} = 7$, jamais $-7$. Et pour $a < 0$, l'équation $x^2 = a$ n'a **aucune solution**, car un carré n'est jamais négatif : $\sqrt{-4}$ n'existe pas (au programme de 3e ; les nombres complexes sont une autre histoire, pour bien plus tard).
-
-![Demi-droite graduée : les deux points −7 et 7, solutions de x² = 49, marqués ; seul 7 est entouré et étiqueté « √49 » : la racine carrée désigne le côté positif](img/racines-demi-droite.svg)
+- **Aire 9 et aire 16.** Les côtés sont des nombres entiers.
+- **Aire 10.** Le côté existe bien, on peut le dessiner. Il mesure un peu plus de 3.
+- **Interprétation.** La racine carrée d'une aire est une longueur.
 
 ::: facile
-$x^2 = a$ a deux solutions : $\sqrt{a}$ et $-\sqrt{a}$.
-Le symbole $\sqrt{a}$ veut dire : la solution **positive**.
-Si $a$ est négatif : pas de solution du tout.
+Un carré a une aire de 9.
+Son côté est 3, car 3 × 3 = 9.
+La racine carrée de 9 est donc 3.
 :::
 
-## Multiplier et diviser des racines
+## Quand le résultat ne tombe pas juste
 
-Les racines carrées se **multiplient et se divisent** terme à terme :
+Les nombres 1, 4, 9, 16, 25, 36, 49, 64, 81 et 100 sont des **carrés parfaits** : leur racine est un entier. Mais $\sqrt{10}$ n'est ni un entier, ni une fraction. Ses décimales continuent sans fin et sans se répéter.
 
-$$\sqrt{a} \times \sqrt{b} = \sqrt{a \times b} \qquad\qquad \frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} \quad (b \neq 0)$$
+On peut alors :
 
-**Pourquoi ?** Parce que $\left(\sqrt{a} \times \sqrt{b}\right)^2 = \left(\sqrt{a}\right)^2 \times \left(\sqrt{b}\right)^2 = a \times b$ (règle $(uv)^2 = u^2v^2$ du [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md)) : le produit $\sqrt{a}\sqrt{b}$ est donc **un** nombre positif dont le carré vaut $ab$ — et le seul, car le positif est unique. C'est exactement $\sqrt{ab}$.
-
-**Mais attention, la somme ne passe pas sous la racine** : $\sqrt{a} + \sqrt{b} \neq \sqrt{a + b}$. Contre-exemple à retenir : $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$, alors que $\sqrt{9 + 16} = \sqrt{25} = 5$. La racine carrée « distribue » sur les produits, **jamais sur les sommes**.
+- **l'encadrer** : 9 < 10 < 16, donc $\sqrt{10}$ est entre 3 et 4 ;
+- **l'approcher** avec la calculatrice : environ 3,16 ;
+- **la garder** telle quelle, $\sqrt{10}$, pour un calcul exact.
 
 ::: facile
-$\sqrt{a} \times \sqrt{b} = \sqrt{a \times b}$ : oui.
-$\sqrt{a} \div \sqrt{b} = \sqrt{a/b}$ : oui.
-$\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ : **non, jamais**.
-Test : $\sqrt{9} + \sqrt{16} = 7$, mais $\sqrt{25} = 5$.
+10 est entre 9 et 16.
+Sa racine est donc entre 3 et 4.
+La calculatrice affiche 3,16.
+Elle a coupé la suite des chiffres.
 :::
 
-## Simplifier : sortir les carrés de la racine
+## Un carré n'est jamais négatif
 
-Simplifier $\sqrt{a}$, c'est l'écrire $k\sqrt{b}$ avec $b$ le plus petit possible. La méthode : chercher dans $a$ un **facteur carré parfait**, puis le sortir :
+$5 \times 5 = 25$, et $(-5) \times (-5) = 25$ aussi. Aucun nombre ne donne −25. On ne peut donc pas prendre la racine carrée d'un nombre négatif.
 
-$$\sqrt{50} = \sqrt{25 \times 2} = \sqrt{25} \times \sqrt{2} = 5\sqrt{2}$$
-
-La valeur ne change pas : $5\sqrt{2} \approx 7{,}071 = \sqrt{50}$ (égalité exacte, l'approximation n'est là que pour le contrôle). Cette écriture $5\sqrt{2}$ est **exacte**, là où 7,07 est un arrondi — c'est toute la différence entre simplifier et arrondir.
-
-![Rectangle de côtés √2 et √8, d'aire √2 × √8 = √16 = 4, posé à côté du carré 2 × 2 de même aire : le produit des racines recompose la racine du produit](img/racines-produits.svg)
-
-```mermaid
-flowchart TB
-    D["Définition<br/>√a : côté positif de x² = a"] --> P["Carrés parfaits<br/>racine exacte"]
-    D --> E["Encadrement<br/>si a n'est pas un carré parfait"]
-    D --> R["Produit et quotient<br/>√a·√b = √(ab)"]
-    R --> S["Simplification<br/>√(k²·b) = k√b"]
-    S --> G["Géométrie et SI<br/>m² → m, mm² → mm"]
-```
-
-> **À retenir** : la racine carrée est une opération, avec ses règles propres — elle passe sous le produit et le quotient, jamais sous la somme ; elle rend le côté positif ; et elle abaisse d'un cran l'exposant des unités du SI. Quand la racine n'est pas exacte, on garde l'écriture exacte $k\sqrt{b}$ et on n'arrondit qu'à la fin.
+::: facile
+5 fois 5 font 25.
+Moins 5 fois moins 5 font aussi 25.
+Un carré est toujours positif ou nul.
+:::
 
 # Les formules
 
-| Je veux | Formule | Condition | Remarque |
-|---|---|---|---|
-| retrouver le côté d'un carré | $c = \sqrt{A}$ | $A \geq 0$, en unités d'aire | m² → m |
-| résoudre $x^2 = a$ | $x = \sqrt{a}$ ou $x = -\sqrt{a}$ | $a > 0$ | deux solutions |
-| carré d'une racine | $\left(\sqrt{a}\right)^2 = a$ | $a \geq 0$ | les opérations se défaisent |
-| racine d'un carré | $\sqrt{a^2} = a$ | $a \geq 0$ | le positif est unique |
-| produit | $\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$ | $a, b \geq 0$ | distribue sur × |
-| quotient | $\sqrt{\dfrac{a}{b}} = \dfrac{\sqrt{a}}{\sqrt{b}}$ | $a \geq 0$, $b > 0$ | distribue sur ÷ |
-| somme | $\sqrt{a} + \sqrt{b} \neq \sqrt{a+b}$ | — | **piège majeur** |
-| simplifier | $\sqrt{k^2 \times b} = k\sqrt{b}$ | $k \geq 0$, $b \geq 0$ | sortir le carré parfait |
+## La définition
 
-## Le regard du Système international
+Pour un nombre $a$ positif ou nul :
 
-**La racine fait descendre les unités d'un cran.** Une grandeur en unité au carré (m², mm²) a sa racine en unité simple (m, mm) :
+$$(\sqrt{a})^2 = a$$
 
-| Grandeur de départ | Racine | Unités SI |
-|---|---|---|
-| aire d'un carré | côté | $\sqrt{\text{m}^2} = \text{m}$ |
-| section d'un cylindre | diamètre (via $\sqrt{4A/\pi}$) | $\sqrt{\text{mm}^2} = \text{mm}$ |
-| aire massique inversée | épaisseur × racine | $\sqrt{\text{m}^2} = \text{m}$ |
+## Multiplier et diviser
 
-**Homogénéité.** Les formules du tableau se vérifient comme au [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md) : dans $c = \sqrt{A}$, le membre de gauche est une longueur (m) et la racine d'une aire donne $\sqrt{\text{m}^2} = \text{m}$ ✓. De même la **masse volumique surfacique** d'une tôle : $q = \rho \times e$ (kg/m³ × m = kg/m²) ; on l'inverse en $e = \dfrac{q}{\rho}$ puis le côté en $c = \sqrt{A}$ — chaque étape recompose correctement ses unités (exercice 7).
+Pour $a$ et $b$ positifs :
 
-| Symbole | Signification | Unité SI | Exemple atelier |
-|---|---|---|---|
-| $\sqrt{a}$ | côté positif dont le carré vaut $a$ | même unité, exposant − 1 | $\sqrt{500\ \text{mm}^2}$ : section → diamètre |
-| $A$ | aire, section | m², mm² | section de piston |
-| $q$ | masse par unité d'aire (aire massique) | kg/m² | tôle : masse par m² |
-| $c$ | côté | m | côté de la tôle |
+$$\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$$
+
+La même règle vaut pour un quotient, si $b$ n'est pas nul. En revanche, il n'y a **aucune** règle pour une addition.
+
+**Simplifier.** On cherche un carré parfait caché dans le nombre :
+
+$$\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$$
+
+::: demonstration La racine d'un produit est le produit des racines
+
+**Données.** Deux nombres $a$ et $b$, positifs ou nuls.
+
+**On cherche.** À comparer $\sqrt{a} \times \sqrt{b}$ et $\sqrt{a \times b}$.
+
+**Raisonnement.** Démonstration directe : on calcule le carré du premier nombre.
+
+**Étape 1, le signe.** Le nombre $\sqrt{a} \times \sqrt{b}$ est positif ou nul, comme produit de deux nombres positifs ou nuls.
+
+**Étape 2, le carré.** On change l'ordre des multiplications :
+
+$$(\sqrt{a} \times \sqrt{b})^2 = (\sqrt{a})^2 \times (\sqrt{b})^2 = a \times b$$
+
+**Étape 3, reconnaître.** Un nombre positif dont le carré vaut $a \times b$ est, par définition, la racine carrée de $a \times b$.
+
+**Conclusion.** Les deux nombres sont égaux. Si $a$ et $b$ sont des aires en m², chaque racine est une longueur en m.
+
+**Source.** [Kevin Tanguy, *Rappels sur les racines carrées*, université de Toulouse, 2020, proposition 2](https://perso.math.univ-toulouse.fr/ktanguy/files/2020/03/Fiche-rappels-sur-les-racines-carre%CC%81es.pdf) : la même preuve, et un contre-exemple pour l'addition.
+
+:::
+
+## L'équation « un carré est égal à »
+
+L'équation $x^2 = a$ a :
+
+- **deux** solutions si $a$ est positif : $\sqrt{a}$ et $-\sqrt{a}$ ;
+- **une** solution si $a$ est nul : 0 ;
+- **aucune** solution si $a$ est négatif.
+
+**Ce que cela représente.**
+
+- **Données.** On cherche les nombres dont le carré vaut 36.
+- **Résultat.** $x = 6$ ou $x = -6$.
+- **Interprétation.** Si $x$ est une longueur, on ne garde que 6.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    R["Racines carrées<br/>(ce chapitre)"] --> T["Thalès et cosinus<br/>(ch. 10-11)"]
-    R --> G["Géométrie dans l'espace<br/>(ch. 12) : m³ → m"]
-    R --> EQ["Remonter une formule<br/>(ch. 6, fil 5)"]
-    R --> PY["Théorème de Pythagore<br/>diagonales et distances"]
-    G --> PY2["Pythagore dans l'espace<br/>et racines cubiques (2de)"]
+    P["Puissances<br/>chapitre 3"] --> R["Racines carrées<br/>ce cours"]
+    T["Pythagore<br/>classe de 4e"] --> R
+    R --> E["Équations<br/>chapitre 6"]
+    R --> S["Espace<br/>chapitre 12"]
 ```
 
-Ce chapitre complète la boîte à outils des inverses : fractions ([chapitre 2](02-nombres-rationnels-calcul-fractionnaire.md)) pour diviser, puissances ([chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md)) pour les exposants, racines pour les **carrés**. Le [Pythagore : la justification au chapitre 11](11-trigonometrie-cosinus.md) en sera le grand consommateur (une diagonale vaut $\sqrt{a^2 + b^2}$), et la [géométrie dans l'espace](12-geometrie-dans-l-espace.md) prolongera avec $\sqrt{\text{m}^3} = \text{m}$ — la racine cubique, cousine de la racine carrée.
+- **Avant.** Le [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md) a présenté le carré d'un nombre. En 4e, vous avez utilisé la racine carrée avec le théorème de Pythagore.
+- **Après.** Elle sert à calculer une longueur dans un [solide](12-geometrie-dans-l-espace.md).
 
 # Exemple travaillé
 
-**La plaque passe-t-elle au four ?** Une plaque d'acier carrée de côté $c = 850$ mm doit entrer dans un four d'ouverture $1200$ mm (test de marge exigé − mesuré ≥ 0, comme à la [recette du CdCF](../technologie-3eme/10-projet-technique-cdcf-maquettage.md)). Le chargement se fait **par la diagonale**. La plaque passe-t-elle ?
+**La situation.** Un terrain de jeu carré a une aire de 50 m². On veut l'entourer d'une corde, puis tracer une diagonale. Quelles longueurs faut-il ?
 
-**Étape 1, la formule.** La diagonale d'un carré de côté $c$ vaut $d = c\sqrt{2}$ (on l'admet ici ; le [Pythagore : la justification au chapitre 11](11-trigonometrie-cosinus.md) la justifiera : $d^2 = c^2 + c^2 = 2c^2$, donc $d = \sqrt{2c^2} = c\sqrt{2}$).
+**Étape 1, le côté.** C'est $\sqrt{50}$ m. Comme 49 < 50 < 64, il est entre 7 et 8, très près de 7.
 
-**Étape 2, la valeur exacte.** On garde l'écriture exacte :
+**Étape 2, simplifier.** $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$, soit environ 7,07 m.
 
-$$d = 850\sqrt{2}\ \text{mm}$$
+**Étape 3, le tour.** Quatre côtés font $4 \times 5\sqrt{2} = 20\sqrt{2}$, soit environ 28,3 m.
 
-**Étape 3, l'encadrement de $\sqrt{2}$.** On cherche deux carrés qui encadrent 2, de plus en plus près :
+**Étape 4, la diagonale.** Avec le théorème de Pythagore, son carré est la somme des carrés de deux côtés :
 
-$$1{,}41^2 = 1{,}9881 < 2 \qquad 1{,}42^2 = 2{,}0164 > 2 \quad\Longrightarrow\quad 1{,}41 < \sqrt{2} < 1{,}42$$
+$$50 + 50 = 100$$
 
-En resserrant : $1{,}414^2 = 1{,}999396 < 2 < 2{,}002225 = 1{,}415^2$, donc $1{,}414 < \sqrt{2} < 1{,}415$.
+La diagonale mesure donc $\sqrt{100} = 10$ m, exactement.
 
-**Étape 4, la diagonale, arrondie seulement à la fin.** Avec les deux bornes :
+**Étape 5, interpréter.** Le côté ne tombe pas juste, mais la diagonale, si. En gardant $\sqrt{50}$ au lieu de 7,07, on a évité un résultat comme 9,998.
 
-$$850 \times 1{,}414 = 1201{,}9\ \text{mm} \qquad 850 \times 1{,}415 = 1202{,}75\ \text{mm}$$
+![Un terrain carré de 50 mètres carrés : côté 5 racine de 2, diagonale 10 mètres](img/racine-terrain.svg)
 
-donc $1201{,}9 < 850\sqrt{2} < 1202{,}75$, et l'encadrement resserré donne $d \approx 1202{,}1$ mm (valeur exacte : $850\sqrt{2}$).
+**Sur le schéma.**
 
-**Étape 5, la décision.** L'ouverture du four est de $1200$ mm et $1201{,}9 > 1200$ même avec l'encadrement le plus bas : **la plaque ne passe pas**, même par la diagonale. Décision : charger par le côté ($850$ mm $< 1200$ mm ✓, ça passe à plat), ou commander une plaque moins grande — mais la diagonale, non. Le contrôle du signe de l'écart ($1201{,}9 - 1200 = 1{,}9$ mm) évite de se tromper de sens dans la comparaison.
+- **Côtés.** Environ 7,07 m.
+- **Diagonale.** 10 m.
+- **Interprétation.** La diagonale partage le carré en deux triangles rectangles.
 
 ```python run
-c = 850                    # mm, exact
-d = c * 2 ** 0.5           # 2 ** 0.5 = √2, calcul en double précision
-print(f"diagonale exacte : 850√2 mm")
-print(f"encadrement : {850*1.414:.1f} < d < {850*1.415:.1f}")
-print(f"valeur : d ≈ {d:.1f} mm ; four : 1200 mm ; passe : {d < 1200}")
+from math import sqrt
+
+side = sqrt(50)
+rounded = 7.07
+print(f"côté : {side:.4f} m".replace(".", ","))
+print(f"tour : {4 * side:.2f} m".replace(".", ","))
+print(f"diagonale : {sqrt(side**2 + side**2):.4f} m".replace(".", ","))
+print(f"avec 7,07 : {sqrt(2 * rounded**2):.4f} m".replace(".", ","))
 ```
-
-![Carré de côté 850 mm avec sa diagonale tracée en violet, comparée à l'ouverture du four de 1200 mm dessinée en dessous : la diagonale (≈ 1202,1 mm) dépasse l'ouverture de 2,1 mm](img/racines-diagonale.svg)
-
-**Sur le graphe.**
-
-- **Carré.** La diagonale traverse du coin au coin : elle est plus longue que le côté, et même que l'ouverture du four.
-- **Échelle.** Le dessin est à l'échelle : l'écart de 2 mm entre diagonale et ouverture se voit à peine — d'où l'importance du calcul, un coup d'œil ne suffit pas.
-- **Interprétation.** La valeur exacte $850\sqrt{2}$ a servi de référence ; les arrondis ne sont intervenus qu'à la comparaison finale.
-
-**Interprétation.** Ce réflexe — garder l'exact, encadrer la racine, comparer à la fin — est celui des contrôles de cotes : un arrondi trop tôt aurait pu donner $1202$ mm « arrondi » en $1200$, et faire passer la plaque par erreur.
 
 # Pièges classiques
 
-> **Piège 1 — Casser la somme.** $\sqrt{9 + 16} = \sqrt{25} = 5$, mais $\sqrt{9} + \sqrt{16} = 7$. La racine se distribue sur les **produits** ($\sqrt{a\times b} = \sqrt{a}\sqrt{b}$), jamais sur les sommes ni les différences : $\sqrt{a + b} \neq \sqrt{a} + \sqrt{b}$ et $\sqrt{a - b} \neq \sqrt{a} - \sqrt{b}$ **Détection :** la racine ne se distribue que sur un produit ou un quotient, jamais sur une somme.
+> **Piège classique** : couper une racine dans une addition.
+>
+> **Copie fautive.** « $\sqrt{9 + 16} = 3 + 4 = 7$. »
+>
+> **Diagnostic.** $\sqrt{9 + 16} = \sqrt{25}$, et 25 n'est pas 49.
+>
+> **Correction.** On calcule d'abord **sous** la racine : 5.
 
-> **Piège 2 — Oublier la solution négative de $x^2 = a$. L'équation $x^2 = 36$ a deux solutions : $x = 6$ et $x = -6$. Écrire « $x = \sqrt{36}$ » n'en donne qu'une. Mais attention au sens inverse : $\sqrt{36}$ **vaut** 6, jamais $-6$ — le symbole désigne le positif **Détection :** l'équation $x^2 = a$ a deux solutions $\pm\sqrt{a}$ ; le symbole $\sqrt{a}$ seul désigne le positif.
+> **Piège n°2** : diviser par deux.
+>
+> **Copie fautive.** « $\sqrt{16} = 8$. »
+>
+> **Diagnostic.** $8 \times 8 = 64$.
+>
+> **Correction.** On cherche le nombre qui, multiplié par **lui-même**, donne 16 : c'est 4.
 
-> **Piège 3 — Arrondir la racine avant de finir le calcul. Avec $c = 850$ mm, remplacer $\sqrt{2}$ par $1{,}41$ **avant** de multiplier, puis « arrondir » $1198{,}5$ en $1200$ mm, ferait conclure que la plaque passe — deux arrondis d'affilée ont mangé les 2 mm qui décidaient de tout. Règle du fil : **valeur exacte jusqu'au bout, un seul arrondi final** **Détection :** valeur exacte jusqu'au bout, un seul arrondi final, annoncé.
+> **Piège n°3** : oublier la solution négative.
+>
+> **Copie fautive.** « $x^2 = 81$, donc $x = 9$. »
+>
+> **Diagnostic.** $(-9) \times (-9) = 81$ aussi.
+>
+> **Correction.** $x = 9$ **ou** $x = -9$.
 
-> **Piège 4 — Mélanger les unités au carré.** $\sqrt{500\ \text{cm}^2}$ est une longueur en cm ($\approx 22{,}4$ cm), pas en m. Si la formule veut des m, on convertit **l'aire d'abord** ($500\ \text{cm}^2 = 0{,}05\ \text{m}^2$), puis on prend la racine ($\sqrt{0{,}05} \approx 0{,}224$ m) — et non l'inverse : $\sqrt{500} \approx 22{,}4$ pris pour des mètres serait cent fois trop grand **Détection :** on convertit l'aire avant de prendre la racine, jamais l'inverse.
+> **Piège n°4** : écrire une racine négative.
+>
+> **Copie fautive.** « $\sqrt{81} = 9$ ou $-9$. »
+>
+> **Diagnostic.** Le symbole désigne un **seul** nombre, le positif.
+>
+> **Correction.** $\sqrt{81} = 9$. C'est l'équation $x^2 = 81$ qui a deux solutions.
 
-> **Piège 5 — Simplifier une somme de racines comme un produit.** $3\sqrt{2} + 5\sqrt{2} = 8\sqrt{2}$ (on compte des « $\sqrt{2}$ », comme des quarts), mais $3\sqrt{2} + 5\sqrt{3}$ ne se simplifie **pas** : les unités de compte sont différentes. Seuls les produits et quotients passent sous la racine **Détection :** une somme de racines ne se simplifie que si les radicandes sont égaux.
+> **Piège n°5** : arrondir trop tôt.
+>
+> **Copie fautive.** « $\sqrt{2} \approx 1{,}4$, donc $100 \times \sqrt{2} \approx 140$. »
+>
+> **Diagnostic.** L'erreur a été multipliée par 100.
+>
+> **Correction.** On garde $100\sqrt{2}$, et l'on arrondit à la fin : environ 141,4.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Carrés parfaits et racines exactes (×1)
+## Exercice 1 — De tête
 
-1. Calculer : $\sqrt{49}$, $\sqrt{144}$, $\left(\sqrt{6}\right)^2$, $\sqrt{10^4}$.
-2. Résoudre $x^2 = 81$.
-3. Résoudre $x^2 = 0{,}25$.
+**Difficulté : 1/5**
 
-**Solution**
-
-1. **Chercher le côté.**
-
-   $$\sqrt{49} = 7 \quad (\text{car } 7 \times 7 = 49) \qquad \sqrt{144} = 12 \quad (\text{car } 12 \times 12 = 144)$$
-
-   $$\left(\sqrt{6}\right)^2 = 6 \quad (\text{le carré défait la racine}) \qquad \sqrt{10^4} = \sqrt{(10^2)^2} = 10^2 = 100$$
-
-2. **Deux solutions.** $x^2 = 81 \iff x = 9$ ou $x = -9$, car $9^2 = 81$ et $(-9)^2 = 81$. Le symbole $\sqrt{81}$ vaut 9 ; l'**équation** a, elle, deux solutions.
-
-3. **Avec des décimaux.** $0{,}5^2 = 0{,}25$, donc $x = 0{,}5$ ou $x = -0{,}5$. Contrôle : $0{,}25 = \frac{1}{4}$, et $\sqrt{\frac{1}{4}} = \frac{1}{2}$ (le quotient passe sous la racine : $\sqrt{1/4} = \sqrt{1}/\sqrt{4} = 1/2$ ✓).
-
-::: demonstration
-
-**Données.** Un nombre $a \geq 0$ et l'équation $x^2 = a$.
-
-**On cherche.** Toutes les solutions de l'équation, et la valeur de $\sqrt{a}$.
-
-**Raisonnement.** Démonstration par disjonction de cas sur le signe de $a$, en utilisant l'unicité du positif.
-
-**Étape 1, si $a > 0$.** Le nombre $\sqrt{a}$ est, **par définition**, l'unique nombre **positif** dont le carré vaut $a$. Alors $-\sqrt{a}$ est aussi solution, car :
-
-$$(-\sqrt{a})^2 = (-1)^2 \times \left(\sqrt{a}\right)^2 = 1 \times a = a$$
-
-(règle $(uv)^2 = u^2v^2$). Et il n'y en a pas d'autres : si $x > 0$ vérifie $x^2 = a$, alors $x = \sqrt{a}$ par unicité du positif ; si $x < 0$, alors $-x > 0$ vérifie $(-x)^2 = x^2 = a$, donc $-x = \sqrt{a}$, soit $x = -\sqrt{a}$.
-
-**Étape 2, si $a = 0$.** $x^2 = 0 \iff x = 0$ : une seule solution, et $\sqrt{0} = 0$.
-
-**Étape 3, si $a < 0$.** Pour tout $x$, $x^2 \geq 0 > a$ : aucune solution.
-
-**Conclusion.** $x^2 = a$ a exactement deux solutions opposées quand $a > 0$, une seule quand $a = 0$, aucune quand $a < 0$. Le symbole $\sqrt{a}$ désigne toujours **la positive**.
-
-:::
-
-```python run
-import math
-print(math.sqrt(49), math.sqrt(144), math.sqrt(10**4))
-print([x for x in (9, -9) if x**2 == 81], [x for x in (0.5, -0.5) if x**2 == 0.25])
-```
-
-![Deux demi-droites : x² = 81 avec ses deux solutions 9 et −9, la positive entourée « √81 » ; x² = 0,25 avec 0,5 et −0,5, la positive entourée « √0,25 »](img/racines-graphe-ex1.svg)
-
-**Sur le graphe.**
-
-- **Points.** Les solutions sont symétriques par rapport à 0 : le carré gomme le signe.
-- **Entourage.** Seul le point positif porte le nom $\sqrt{a}$ : le symbole, lui, est à valeur unique.
-- **Interprétation.** Résoudre une équation et calculer une racine sont deux questions différentes — ne pas confondre les réponses.
-
-## Exercice 2 — Encadrer une racine (×1)
-
-1. Encadrer $\sqrt{50}$ entre deux entiers consécutifs, puis entre deux décimaux au dixième.
-2. Encadrer $\sqrt{90}$ entre deux décimaux au dixième.
-3. Sans calculatrice, dire si $\sqrt{95}$ est plus proche de 9 ou de 10.
+**Énoncé.** Calculez $\sqrt{49}$, $\sqrt{144}$, $\sqrt{0{,}25}$, $(\sqrt{6})^2$ et $\sqrt{10^4}$.
 
 **Solution**
 
-1. **Comparer les carrés, pas les racines.** $7^2 = 49$ et $8^2 = 64$ : comme 50 est entre 49 et 64, $\sqrt{50}$ est entre 7 et 8 (la fonction carré range les positifs dans le même ordre que leurs carrés). Pour le dixième :
+7 ; 12 ; 0,5 ; 6 ; et $10^2 = 100$, car $10^2 \times 10^2 = 10^4$.
 
-   $$7{,}0^2 = 49 \qquad 7{,}1^2 = 50{,}41$$
+## Exercice 2 — Entre deux entiers
 
-   $49 < 50 < 50{,}41$, donc :
+**Difficulté : 2/5**
 
-   $$7 < \sqrt{50} < 7{,}1$$
+**Énoncé.** Sans calculatrice :
 
-2. **Même méthode.** $9{,}4^2 = 88{,}36$ et $9{,}5^2 = 90{,}25$ :
-
-   $$88{,}36 < 90 < 90{,}25 \quad\Longrightarrow\quad 9{,}4 < \sqrt{90} < 9{,}5$$
-
-3. **Comparer aux carrés des deux candidats.** $9{,}5^2 = 90{,}25 < 95$ : donc $\sqrt{95} > 9{,}5$, il est plus près de 10 que de 9. (Précision : $9{,}7^2 = 94{,}09 < 95 < 96{,}04 = 9{,}8^2$, donc $9{,}7 < \sqrt{95} < 9{,}8$ : encore plus près de 10.)
-
-::: demonstration
-
-**Données.** Deux nombres positifs $u < v$.
-
-**On cherche.** La comparaison de leurs racines carrées, et la méthode d'encadrement.
-
-**Raisonnement.** Démonstration directe : la fonction carré conserve l'ordre sur les positifs.
-
-**Étape 1, la croissance du carré.** Pour $0 \leq u < v$, on montre $u^2 < v^2$ :
-
-$$v^2 - u^2 = (v - u)(v + u)$$
-
-Or $v - u > 0$ et $v + u > 0$, donc $v^2 - u^2 > 0$ : le carré d'un positif plus grand est plus grand.
-
-**Étape 2, la réciproque.** Contraposée : si $u^2 < v^2$ avec $u, v \geq 0$, alors $u < v$. En appliquant cela à $u = $ entier inférieur et $v = \sqrt{a}$ : si $n^2 < a$, alors $n < \sqrt{a}$.
-
-**Étape 3, l'encadrement.** Chercher un encadrement de $\sqrt{a}$, c'est chercher des carrés **encadrant $a$** :
-
-$$n^2 < a < (n+1)^2 \quad\Longrightarrow\quad n < \sqrt{a} < n+1$$
-
-**Conclusion.** On n'encadre jamais la racine directement : on encadre **le carré**. Plus les carrés sont proches de $a$, plus l'encadrement est serré — c'est la dichotomie du fil 5 qui formalisera ce resserrement.
-
-:::
-
-```python run
-for a in (50, 90, 95):
-    n = int(a ** 0.5)
-    print(f"√{a} : {n} < √{a} < {n+1}   (valeur ≈ {a**0.5:.4f})")
-```
-
-![Droite graduée de 7 à 8 : √50 repéré très près de 7 (49 en dessous, 50,41 au-dessus), avec les carrés des bornes écrits sous la droite](img/racines-encadrement.svg)
-
-**Sur le graphe.**
-
-- **Graduations.** Les carrés des bornes (49, 50,41) sont écrits : c'est **leur** comparaison qui place $\sqrt{50}$.
-- **Position.** $\sqrt{50} \approx 7{,}071$ est bien plus près de 7 que de 7,1 : l'encadrement au dixième est large mais sûr.
-- **Interprétation.** Un encadrement est une **garantie**, pas une valeur : il dit « entre », jamais « égal ».
-
-## Exercice 3 — Produits et quotients de racines (×2)
-
-Calculer exactement :
-
-1. $\sqrt{2} \times \sqrt{8}$
-2. $\dfrac{\sqrt{27}}{\sqrt{3}}$
-3. $\sqrt{3} \times \sqrt{12}$
-4. $\sqrt{\dfrac{4}{9}}$
+1. encadrez $\sqrt{50}$, puis $\sqrt{90}$, entre deux entiers qui se suivent ;
+2. $\sqrt{95}$ est-il plus proche de 9 ou de 10 ?
+3. avec $7{,}1^2 = 50{,}41$, encadrez $\sqrt{50}$ au dixième.
 
 **Solution**
 
-1. **Tout sous la racine, puis carré parfait.**
+1. 49 < 50 < 64 : entre **7 et 8**. 81 < 90 < 100 : entre **9 et 10**.
+2. $9{,}5^2 = 90{,}25$, et 95 est plus grand : $\sqrt{95}$ dépasse 9,5. Il est plus proche de **10**.
+3. $7^2 = 49$ est plus petit que 50, et $7{,}1^2$ est plus grand : entre **7,0 et 7,1**.
 
-   $$\sqrt{2} \times \sqrt{8} = \sqrt{2 \times 8} = \sqrt{16} = 4$$
+## Exercice 3 — Multiplier, simplifier
 
-2. **Le quotient descend sous la racine.**
+**Difficulté : 2/5**
 
-   $$\frac{\sqrt{27}}{\sqrt{3}} = \sqrt{\frac{27}{3}} = \sqrt{9} = 3$$
+**Énoncé.**
 
-3. **Produit qui tombe juste.**
-
-   $$\sqrt{3} \times \sqrt{12} = \sqrt{36} = 6$$
-
-4. **Haut et bas séparément** (comme une conversion du [chapitre 2](02-nombres-rationnels-calcul-fractionnaire.md)) :
-
-   $$\sqrt{\frac{4}{9}} = \frac{\sqrt{4}}{\sqrt{9}} = \frac{2}{3}$$
-
-::: demonstration
-
-**Données.** Des nombres $a \geq 0$ et $b \geq 0$, et $b > 0$ pour le quotient.
-
-**On cherche.** Les règles du produit et du quotient des racines carrées.
-
-**Raisonnement.** Démonstration directe : on montre que le produit proposé est un positif dont le carré vaut $ab$, puis on invoque l'unicité du positif.
-
-**Étape 1, le produit est un candidat.** Posons $u = \sqrt{a} \times \sqrt{b}$. C'est un produit de positifs, donc positif. Son carré :
-
-$$u^2 = \left(\sqrt{a} \times \sqrt{b}\right)^2 = \left(\sqrt{a}\right)^2 \times \left(\sqrt{b}\right)^2 = a \times b$$
-
-(règle $(uv)^2 = u^2v^2$, [chapitre 3](03-puissances-prefixes-si-ecriture-scientifique.md)).
-
-**Étape 2, l'unicité conclut.** $u$ est **le** nombre positif dont le carré vaut $ab$ ; or cette description est exactement celle de $\sqrt{ab}$. Deux nombres positifs de même carré sont égaux, donc :
-
-$$\sqrt{a} \times \sqrt{b} = \sqrt{ab}$$
-
-**Étape 3, le quotient.** Même raisonnement avec $v = \dfrac{\sqrt{a}}{\sqrt{b}}$ (positif dès que $a > 0$) :
-
-$$v^2 = \frac{\left(\sqrt{a}\right)^2}{\left(\sqrt{b}\right)^2} = \frac{a}{b} \quad\Longrightarrow\quad v = \sqrt{\frac{a}{b}}$$
-
-**Conclusion.** Produit et quotient passent sous la racine, par unicité du positif. La somme n'a pas d'équivalent : $(\sqrt{a} + \sqrt{b})^2 = a + b + 2\sqrt{ab} \neq a + b$ — le terme croisé $2\sqrt{ab}$ empêche tout.
-
-:::
-
-```python run
-import math
-print(math.sqrt(2)*math.sqrt(8), math.sqrt(27)/math.sqrt(3), math.sqrt(3)*math.sqrt(12), math.sqrt(4/9))
-```
-
-![Rectangle √2 × √8 d'aire 4 à côté du carré 2 × 2 de même aire : même surface, deux formes, une seule valeur](img/racines-produits.svg)
-
-**Sur le graphe.**
-
-- **Deux formes.** Le rectangle allongé et le carré ont la même aire : $\sqrt{2} \times \sqrt{8} = \sqrt{16} = 4 = 2^2$.
-- **Lecture.** Les côtés du carré (2 et 2) sont la « réponse » ; les côtés du rectangle (√2 et √8) sont les « données ».
-- **Interprétation.** Le produit des racines recompose la racine du produit : l'aire ne dépend pas de la forme du rectangle.
-
-## Exercice 4 — Simplifier les racines (×2)
-
-Écrire sous la forme $k\sqrt{b}$ avec $b$ le plus petit possible :
-
-1. $\sqrt{50}$
-2. $\sqrt{72}$
-3. $\sqrt{300}$
-4. Comparer $3\sqrt{2}$ et $2\sqrt{3}$.
+1. Calculez $\sqrt{2} \times \sqrt{8}$, puis $\sqrt{27} \div \sqrt{3}$.
+2. Simplifiez $\sqrt{72}$ et $\sqrt{300}$.
+3. Lequel est le plus grand : $3\sqrt{2}$ ou $2\sqrt{3}$ ?
 
 **Solution**
 
-1. **Sortir le carré parfait 25.**
+1. $\sqrt{16} = 4$ et $\sqrt{9} = 3$.
+2. $\sqrt{36 \times 2} = 6\sqrt{2}$ et $\sqrt{100 \times 3} = 10\sqrt{3}$.
+3. On compare les carrés : $9 \times 2 = 18$ et $4 \times 3 = 12$. **$3\sqrt{2}$** est le plus grand.
 
-   $$\sqrt{50} = \sqrt{25 \times 2} = \sqrt{25} \times \sqrt{2} = 5\sqrt{2}$$
+## Exercice 4 — Quatre équations
 
-2. **Le plus grand carré qui divise 72 est 36.**
+**Difficulté : 3/5**
 
-   $$\sqrt{72} = \sqrt{36 \times 2} = 6\sqrt{2}$$
+**Énoncé.** Résolvez :
 
-   (avec 4 seulement on aurait $\sqrt{72} = 2\sqrt{18}$, exact mais pas terminé : il reste $\sqrt{18} = 3\sqrt{2}$, d'où $6\sqrt{2}$ — mieux vaut chercher le **plus grand** carré d'entrée.)
-
-3. **100 divise 300.**
-
-   $$\sqrt{300} = \sqrt{100 \times 3} = 10\sqrt{3}$$
-
-4. **Comparer les carrés** (positifs dans le même ordre que leurs carrés, exercice 2) :
-
-   $$\left(3\sqrt{2}\right)^2 = 9 \times 2 = 18 \qquad \left(2\sqrt{3}\right)^2 = 4 \times 3 = 12$$
-
-   $18 > 12$, donc $3\sqrt{2} > 2\sqrt{3}$.
-
-::: demonstration
-
-**Données.** Un entier $a \geq 0$ qui s'écrit $a = k^2 \times b$ avec $k \geq 0$ et $b \geq 0$.
-
-**On cherche.** L'écriture $\sqrt{a} = k\sqrt{b}$, et sa validité.
-
-**Raisonnement.** Démonstration directe : la règle du produit appliquée en sens inverse.
-
-**Étape 1, la décomposition.** Si $a = k^2 \times b$, alors, par la règle du produit :
-
-$$\sqrt{a} = \sqrt{k^2 \times b} = \sqrt{k^2} \times \sqrt{b} = k\sqrt{b}$$
-
-car $\sqrt{k^2} = k$ pour $k \geq 0$ (le positif est unique).
-
-**Étape 2, le choix de $b$.** L'écriture est d'autant plus simple que $b$ est petit : on cherche donc le **plus grand carré parfait** qui divise $a$. Si $b$ contient encore un facteur carré $m^2$, on recommence : $k\sqrt{b} = km\sqrt{b/m^2}$.
-
-**Étape 3, la comparaison.** Pour comparer deux écritures $k\sqrt{b}$ et $k'\sqrt{b'}$, on compare leurs **carrés** :
-
-$$\left(k\sqrt{b}\right)^2 = k^2 b \qquad \left(k'\sqrt{b'}\right)^2 = k'^2 b'$$
-
-et, les deux nombres étant positifs, l'ordre des carrés est l'ordre des nombres (exercice 2).
-
-**Conclusion.** Simplifier, c'est sortir les carrés de la racine, un par un, jusqu'à épuisement ; comparer deux racines, c'est comparer leurs carrés. Toutes ces écritures sont **exactes** — aucune approximation n'a été faite.
-
-:::
-
-```python run
-import math
-for a in (50, 72, 300):
-    print(f"√{a} = {math.isqrt(a) if (math.isqrt(a))**2==a else '?'} ... simplification :")
-for k, b in ((5,2),(6,2),(10,3)):
-    print(f"{k}√{b} = √{k*k*b} = {math.sqrt(k*k*b):.6f}")
-print(f"(3√2)² = {(3*math.sqrt(2))**2} ; (2√3)² = {(2*math.sqrt(3))**2}")
-```
-
-![Arbre de factorisation : 50 = 25 × 2, le carré 25 sort de la racine sous forme 5, il reste 5√2 ; même schéma pour 72 = 36 × 2 et 300 = 100 × 3](img/racines-simplification.svg)
-
-**Sur le graphe.**
-
-- **Arbres.** Chaque nombre se décompose en **carré × reste** ; seul le carré sort de la racine.
-- **Restes.** 2, 2 et 3 ne contiennent plus aucun facteur carré : les écritures sont terminées.
-- **Interprétation.** $5\sqrt{2}$, $6\sqrt{2}$ et $10\sqrt{3}$ sont des valeurs **exactes** : on peut les comparer, les additionner entre elles, les élever au carré — sans jamais arrondir.
-
-## Exercice 5 — La section du piston (×3, exercice pivot : usinage)
-
-**Énoncé.** Un vérin hydraulique doit développer sa course sur une section de piston $S = 500\ \text{mm}^2$ (la force du vérin se calcule avec $F = p \times S$ dans la [chaîne d'énergie](../technologie-3eme/02-chaine-energie.md)).
-
-![Disque de section 500 mm² avec son diamètre cherché ; la formule S = π d²/4 écrite à côté, puis l'inversion d = √(4S/π) avec les unités mm² → mm](img/racines-piston.svg)
-
-1. Rappeler la formule de la section d'un disque de diamètre $d$, puis l'inverser pour obtenir $d$.
-2. Calculer $d$ exactement, puis en valeur approchée au dixième de millimètre (arrondi final uniquement).
-3. Vérifier en avant, avec la valeur exacte, que la section vaut bien 500 mm².
-4. Le fournisseur propose des pistons de 25 mm de diamètre. Quelle section offre-t-il, et quelle erreur relative cela fait-il sur la section ?
+1. $x^2 = 81$
+2. $x^2 = 7$
+3. $x^2 + 10 = 6$
+4. $2x^2 = 50$
 
 **Solution**
 
-1. **La formule et sa réciproque.** La section d'un disque de diamètre $d$ :
+1. $x = 9$ ou $x = -9$.
+2. $x = \sqrt{7}$ ou $x = -\sqrt{7}$, soit environ 2,65 et −2,65.
+3. $x^2 = -4$ : **aucune solution**.
+4. $x^2 = 25$ : $x = 5$ ou $x = -5$.
 
-$$S = \pi \times \frac{d^2}{4} = \frac{\pi d^2}{4}$$
+## Exercice 5 — Vrai ou faux ?
 
-On **remonte la formule** (geste du [chapitre 6](06-equations-calcul-litteral.md)) : on multiplie par 4, on divise par $\pi$, puis on prend la racine carrée — c'est un carré qu'on défait :
+**Difficulté : 3/5**
 
-$$d^2 = \frac{4S}{\pi} \quad\Longrightarrow\quad d = \sqrt{\frac{4S}{\pi}}$$
+**Énoncé.** Pour des nombres positifs, ces phrases sont-elles toujours vraies ? Si c'est faux, donnez un contre-exemple.
 
-(On ne garde que le positif : un diamètre est une longueur.)
-
-2. **Valeur exacte, puis un seul arrondi.**
-
-$$d = \sqrt{\frac{4 \times 500}{\pi}} = \sqrt{\frac{2000}{\pi}}\ \text{mm}$$
-
-C'est la valeur exacte. Pour l'affichage : $\frac{2000}{\pi} \approx 636{,}62\ \text{mm}^2$, donc :
-
-$$d \approx 25{,}23\ \text{mm} \quad\text{soit, au dixième :}\quad d \approx 25{,}2\ \text{mm}$$
-
-Unités : la section est en mm², la racine donne des mm ✓ ($\sqrt{\text{mm}^2} = \text{mm}$).
-
-3. **Vérification en avant, sans rien réarrondir.** Avec $d^2 = \frac{2000}{\pi}$ exact :
-
-$$S = \frac{\pi d^2}{4} = \frac{\pi}{4} \times \frac{2000}{\pi} = \frac{2000}{4} = 500\ \text{mm}^2 \;✓$$
-
-Le $\pi$ se simplifie **exactement** : la vérification est parfaite, parce qu'aucun arrondi n'est entré dans la chaîne.
-
-4. **La section du piston de 25 mm.**
-
-$$S' = \frac{\pi \times 25^2}{4} = \frac{625\pi}{4} \approx 490{,}87\ \text{mm}^2$$
-
-Erreur relative sur la section :
-
-$$\frac{S' - 500}{500} = \frac{490{,}87 - 500}{500} \approx -0{,}0183 \approx -1{,}8\ \%$$
-
-**Décision** : le piston de 25 mm offre environ 1,8 % de section en moins — acceptable ou non selon la tolérance du cahier des charges ; en tout cas, on l'annonce avec son écart, pas comme « équivalent ».
-
-::: demonstration
-
-**Données.** Une section imposée $S > 0$ ; la formule $S = \frac{\pi d^2}{4}$ reliant section et diamètre.
-
-**On cherche.** Le diamètre $d$, en valeur exacte puis approchée, et le contrôle de la réciproque.
-
-**Raisonnement.** Démonstration directe : on isole $d^2$, puis on prend la racine carrée positive.
-
-**Étape 1, isoler le carré.** On multiplie les deux membres par 4, puis on divise par $\pi$ (non nul) :
-
-$$S = \frac{\pi d^2}{4} \iff d^2 = \frac{4S}{\pi}$$
-
-**Étape 2, la racine positive.** $d$ est une longueur, donc positif : parmi les deux solutions de $d^2 = \frac{4S}{\pi}$, on garde :
-
-$$d = \sqrt{\frac{4S}{\pi}}$$
-
-**Étape 3, les unités.** $S$ en mm² donne $\frac{4S}{\pi}$ en mm², et la racine abaisse l'exposant : $\sqrt{\text{mm}^2} = \text{mm}$. Le résultat est bien un diamètre.
-
-**Étape 4, la réciproque exacte.** En repartant de $d^2 = \frac{4S}{\pi}$ :
-
-$$\frac{\pi d^2}{4} = \frac{\pi}{4} \times \frac{4S}{\pi} = S$$
-
-**Conclusion.** $d = \sqrt{\frac{4S}{\pi}}$ : la racine carrée est l'outil qui défait le carré, et le $\pi$ se simplifie exactement dans la vérification. L'arrondi n'intervient qu'à l'affichage, jamais dans la chaîne.
-
-:::
-
-```python run
-from math import pi, sqrt
-S = 500
-d2 = 4 * S / pi          # valeur exacte du carré du diamètre (en machine)
-d = sqrt(d2)
-print(f"d = √(2000/π) ≈ {d:.4f} mm, soit 25,2 mm au dixième")
-print(f"vérification : S = {pi*d2/4} mm²")
-Sp = pi * 25**2 / 4
-print(f"piston 25 mm : S' = {Sp:.2f} mm², écart {100*(Sp-500)/500:.1f} %")
-```
-
-![Le disque de section 500 mm², son diamètre ≈ 25,2 mm ; à côté, le piston standard de 25 mm avec sa section 490,9 mm² hachurée, l'écart de 1,8 % annoté](img/racines-piston-solution.svg)
-
-**Sur le graphe.**
-
-- **Disque.** La section imposée en bleu, le diamètre calculé en violet.
-- **Piston standard.** Légèrement plus petit : la différence de section (9,1 mm²) est invisible à l'œil, d'où le calcul d'erreur relative.
-- **Interprétation.** Un écart de 0,2 mm sur un diamètre fait 1,8 % sur une section : les écarts quadratiques s'amplifient — la racine carrée joue dans les deux sens.
-
-## Exercice 6 — Vrai ou faux : les règles à l'épreuve (×4)
-
-**Énoncé.** Pour chaque affirmation, dire si elle est vraie pour **tous** les nombres positifs ou la réfuter par un contre-exemple ; la démonstration est demandée pour les vraies.
-
-1. $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$
-2. $\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$
-3. $\left(\sqrt{a}\right)^2 = a$
-4. Si $a > b \geq 0$, alors $\sqrt{a} > \sqrt{b}$.
-5. $\sqrt{a^2 + b^2} = a + b$
+1. La racine d'une somme est la somme des racines.
+2. Si $a$ est plus grand que $b$, alors $\sqrt{a}$ est plus grand que $\sqrt{b}$.
+3. La racine d'un nombre est toujours plus petite que ce nombre.
+4. Si on multiplie l'aire d'un carré par 4, son côté est multiplié par 4.
 
 **Solution**
 
-1. **FAUX.** Contre-exemple : $a = 9$, $b = 16$ :
+1. **Faux** : $\sqrt{9 + 16} = 5$, mais $3 + 4 = 7$.
+2. **Vrai** : le carré qui a la plus grande aire a aussi le plus grand côté.
+3. **Faux** : $\sqrt{0{,}25} = 0{,}5$. C'est vrai seulement au-dessus de 1.
+4. **Faux** : le côté est multiplié par $\sqrt{4} = 2$. Un carré de côté 1 devient un carré de côté 2.
 
-   $$\sqrt{9 + 16} = \sqrt{25} = 5 \qquad \sqrt{9} + \sqrt{16} = 3 + 4 = 7 \qquad 5 \neq 7$$
+## Exercice 6 — Le secret de la feuille A4
 
-   Un seul contre-exemple suffit à réfuter une règle « pour tous ».
+**Difficulté : 4/5**
 
-2. **VRAI.** Démontrée à l'exercice 3 : $(\sqrt{a}\sqrt{b})^2 = ab$ et le positif est unique.
+**Énoncé.** Quand on coupe une feuille A4 en deux, on obtient deux feuilles A5 de même forme : le quotient « longueur ÷ largeur » reste le même. Prenons une feuille de largeur 1 et de longueur $L$.
 
-3. **VRAI.** C'est la définition même de $\sqrt{a}$ : le nombre positif dont le carré vaut $a$.
-
-4. **VRAI.** Démontrée à l'exercice 2 (étape 1-2) : sur les positifs, $v^2 - u^2 = (v-u)(v+u) > 0$ dès que $v > u$.
-
-5. **FAUX.** Contre-exemple : $a = 3$, $b = 4$ :
-
-   $$\sqrt{3^2 + 4^2} = \sqrt{25} = 5 \qquad 3 + 4 = 7 \qquad 5 \neq 7$$
-
-   (C'est exactement le triangle 3-4-5 du [Pythagore : la justification au chapitre 11](11-trigonometrie-cosinus.md) : la diagonale est plus courte que la somme des deux côtés — le chemin direct est plus court que le détour.)
-
-::: demonstration
-
-**Données.** Cinq affirmations universelles sur des nombres positifs.
-
-**On cherche.** À les établir ou les réfuter, en distinguant contre-exemple et démonstration.
-
-**Raisonnement.** Une affirmation « pour tout » se **réfute** par un seul contre-exemple ; elle se **démontre** seulement par un raisonnement général.
-
-**Étape 1, la réfutation (1 et 5).** L'affirmation 1 tombe sur $(9\,;\,16)$ : $5 \neq 7$. L'affirmation 5 tombe sur $(3\,;\,4)$ : $5 \neq 7$. Dans les deux cas, le terme qui manque est le même : développer $(\sqrt{a} + \sqrt{b})^2$ donne
-
-$$a + b + 2\sqrt{ab}$$
-
-qui dépasse $a + b$ dès que $a$ et $b$ sont non nuls — la somme des racines est **trop grande**, et $\sqrt{a+b}$ ne peut pas l'égaler.
-
-**Étape 2, la démonstration (2 et 3).** Pour 2 : le produit $\sqrt{a}\sqrt{b}$ est positif et son carré vaut $ab$ ; par unicité du positif de carré donné, il vaut $\sqrt{ab}$. Pour 3 : c'est la définition de $\sqrt{a}$.
-
-**Étape 3, la croissance (4).** Si $a > b \geq 0$, posons $u = \sqrt{b}$ et $v = \sqrt{a}$ : alors $v^2 - u^2 = a - b > 0$ et $v + u > 0$, donc $v - u = \frac{a-b}{v+u} > 0$, soit $\sqrt{a} > \sqrt{b}$.
-
-**Conclusion.** Deux réfutées par contre-exemple, trois démontrées. Le réflexe de 3e : devant une règle avec des racines, **tester** sur $9$ et $16$ (ou $3$ et $4$) avant d'y croire — puis démontrer si le test passe.
-
-:::
-
-```python run
-import math
-print("1 :", math.sqrt(9+16), "vs", math.sqrt(9)+math.sqrt(16))
-print("5 :", math.sqrt(3**2+4**2), "vs", 3+4)
-print("2 et 3 : vrais pour tout positif — testés sur 100 tirages :",
-      all(abs(math.sqrt(a*b) - math.sqrt(a)*math.sqrt(b)) < 1e-12
-          for a in range(1, 101) for b in range(1, 101)))
-```
-
-![Deux panneaux : à gauche le contre-exemple 3-4-5 (le triangle : le chemin direct √25 = 5 contre le détour 3 + 4 = 7) ; à droite le produit qui, lui, passe : √9 × √16 = √144 = 12 = 3 × 4](img/racines-vrai-faux.svg)
-
-**Sur le graphe.**
-
-- **Triangle.** Le chemin direct (5) contre le détour (7) : l'inégalité triangulaire se lit sur le dessin.
-- **Produit.** Le rectangle $3 \times 4$ et le carré $12 = \sqrt{144}$ : même aire, règle vraie.
-- **Interprétation.** La racine « aime » les produits et n'aime pas les sommes : une image à garder pour tout le lycée.
-
-## Exercice 7 — La tôle d'acier : du kilogramme au mètre (×5, synthèse)
-
-**Énoncé.** Une tôle d'acier carrée, d'épaisseur $e = 2$ mm, pèse $m = 47{,}1$ kg. Masse volumique de l'acier : $\rho = 7850$ kg/m³ (mesurée au chapitre [matériaux et essais](../technologie-3eme/05-materiaux-essais.md)).
-
-![Chaîne : masse 47,1 kg → aire 3 m² (via ρ et e) → côté √3 ≈ 1,732 m ; chaque flèche étiquetée par sa formule et son contrôle d'unités kg/m³×m = kg/m², kg/m²×m² = kg, √m² = m](img/racines-tole.svg)
-
-1. Montrer que la masse de la tôle vaut $m = \rho \times e \times A$, où $A$ est son aire. Vérifier l'homogénéité.
-2. Calculer l'aire $A$ exactement, puis le côté $c$ de la tôle en valeur exacte.
-3. Encadrer $\sqrt{3}$ au millimètre près : trouver deux décimaux au millième dont les carrés encadrent 3.
-4. Donner le côté au millimètre, puis vérifier la masse en repartant du côté arrondi : que constate-t-on ?
-5. **Synthèse.** La même tôle (même forme carrée, même épaisseur $e = 2$ mm) est fabriquée en **laiton**, de masse volumique $\rho_{\ell} = 8500$ kg/m³, et pèse $m = 42{,}5$ kg. Calculer l'aire **exacte**, puis le côté sous forme $k\sqrt{b}$ **simplifiée** (méthode de l'exercice 4), encadrer le côté au millimètre, et vérifier la cohérence physique : à masse égale, la tôle de laiton doit-elle être plus petite ou plus grande que celle d'acier ?
+1. Quelles sont les dimensions d'une demi-feuille ? Quel est son quotient ?
+2. Écrivez que les deux quotients sont égaux. Trouvez $L$.
+3. Une feuille A4 mesure 210 mm sur 297 mm. Vérifiez.
+4. La feuille A0 a une aire de 1 m². On la coupe en deux quatre fois pour obtenir une A4. Quelle est l'aire d'une feuille A4 ?
+5. Le papier pèse 80 g par m². Combien pèse une feuille A4 ? Une lettre de moins de 20 g peut-elle contenir trois feuilles et une enveloppe de 5 g ?
 
 **Solution**
 
-1. **La formule et ses unités.** La tôle est un pavé mince : volume $= A \times e$, donc :
+1. La demi-feuille mesure $L \div 2$ sur 1. Sa longueur est 1, sa largeur $L \div 2$. Le quotient vaut $1 \div (L \div 2) = 2 \div L$.
+2. $L = 2 \div L$, donc $L^2 = 2$. Une longueur est positive : $L = \sqrt{2}$.
+3. $297 \div 210 \approx 1{,}414$, et $\sqrt{2} \approx 1{,}414$.
+4. $1 \div 2^4 = 1/16$ de m², soit 0,0625 m².
+5. $80 \div 16 = 5$ g. Trois feuilles et l'enveloppe pèsent $15 + 5 = 20$ g : la limite est **atteinte**. Avec une limite « moins de 20 g », cela ne passe pas.
 
-$$m = \rho \times (A \times e)$$
+![Une feuille A4 coupée en deux donne deux A5 de même forme ; la diagonale est alignée](img/racine-a4.svg)
 
-Homogénéité : kg/m³ × m² × m = kg/m³ × m³ = kg ✓. En regroupant $\rho \times e$ : c'est une **aire massique** $q = \rho e$ en kg/m² (une grandeur quotient du [chapitre 1](01-proportionnalite-pourcentages-fonctions-lineaires.md)) : $m = q \times A$, la masse est proportionnelle à l'aire.
+**Sur le schéma.**
 
-2. **L'aire, exactement.** Avec $e = 2$ mm $= 0{,}002$ m :
+- **Grand rectangle.** La feuille A4.
+- **Rectangle bleu.** La feuille A5, tournée dans le même sens.
+- **Interprétation.** Les deux diagonales sont alignées : c'est la même forme, en plus petit.
 
-$$A = \frac{m}{\rho \times e} = \frac{47{,}1}{7850 \times 0{,}002} = \frac{47{,}1}{15{,}7} = 3\ \text{m}^2$$
+## Exercice 7 — Trouver racine de 2 sans calculatrice (exercice pivot : algorithme)
 
-La division tombe **exactement** juste ($15{,}7 \times 3 = 47{,}1$) : aucune approximation n'a été nécessaire. Le côté est la racine de l'aire :
+**Difficulté : 5/5**
 
-$$c = \sqrt{3}\ \text{m} \quad (\text{valeur exacte})$$
+**Rappel.** Pour additionner deux fractions, on les met au même dénominateur. Voir [fractions](02-nombres-rationnels-calcul-fractionnaire.md).
 
-3. **L'encadrement de $\sqrt{3}$ au millième.** On compare les carrés :
+**Énoncé.** Il y a presque 2 000 ans, Héron d'Alexandrie décrivait cette méthode. On part d'un rectangle d'aire 2. On le transforme peu à peu en carré, sans changer son aire. Le côté du carré sera $\sqrt{2}$.
 
-$$1{,}732^2 = 2{,}999824 \qquad 1{,}733^2 = 3{,}003289$$
+1. Le premier rectangle mesure 1 sur 2. Vérifiez son aire.
+2. Pour le rendre plus « carré », on choisit comme nouvelle longueur la **moyenne** des deux côtés. Calculez-la. Quelle doit être la largeur pour garder une aire de 2 ?
+3. Recommencez avec ce nouveau rectangle. Donnez les résultats en fractions.
+4. Comparez avec $\sqrt{2} \approx 1{,}414214$. Combien de décimales sont exactes ?
+5. Une étape de plus donne la longueur 577/408. Calculez son écart avec $\sqrt{2}$, à la calculatrice.
+6. Pourquoi n'obtiendra-t-on jamais un carré parfait, même après cent étapes ?
 
-Comme $2{,}999824 < 3 < 3{,}003289$ :
+**Solution**
 
-$$1{,}732 < \sqrt{3} < 1{,}733$$
+1. $1 \times 2 = 2$.
 
-4. **Le côté au millimètre, puis le retour.** $c \approx 1{,}732$ m $= 1732$ mm. **Vérification en repartant du côté arrondi** :
+2. $(1 + 2) \div 2 = 3/2$. Largeur : $2 \div 3/2 = 4/3$. Le rectangle mesure environ 1,5 sur 1,333.
 
-$$m' = \rho \times e \times c'^2 = 15{,}7 \times 1{,}732^2 = 15{,}7 \times 2{,}999824 = 47{,}0972\ \text{kg}$$
+3. Moyenne de 3/2 et 4/3 : 9/6 + 8/6 = 17/6, puis la moitié : **17/12**. Largeur : $2 \div 17/12 = 24/17$.
 
-On trouve $47{,}0972$ kg au lieu de $47{,}1$ kg : un écart de $0{,}0028$ kg, soit **2,8 g**. Ce n'est pas une erreur de méthode : c'est l'effet inévitable de l'arrondi final, et il est minuscule **parce que** l'arrondi n'a été fait qu'une fois, à la fin. (Avec un arrondi de $\sqrt{3}$ à 1,73 **en route**, on aurait trouvé $15{,}7 \times 2{,}9929 = 46{,}99$ kg : 110 g d'écart, environ quarante fois pire.)
+4. $17 \div 12 \approx 1{,}4167$ : les **deux** premières décimales sont exactes.
 
-5. **La tôle de laiton, en exact.** D'abord l'aire, avec la même formule et $e = 0{,}002$ m :
+5. $577 \div 408 \approx 1{,}4142157$. L'écart est d'environ 0,000 002.
 
-$$A_{\ell} = \frac{m}{\rho_{\ell} \times e} = \frac{42{,}5}{8500 \times 0{,}002} = \frac{42{,}5}{17} = 2{,}5\ \text{m}^2$$
+6. À chaque étape, on obtient une **fraction**. Or $\sqrt{2}$ n'est pas une fraction, comme on le démontre au lycée. On s'en approche autant que l'on veut, sans jamais l'atteindre.
 
-La division tombe **exactement** juste ($17 \times 2{,}5 = 42{,}5$). Le côté :
+![Trois rectangles d'aire 2 : 1 sur 2, puis 1,5 sur 1,33, puis 1,42 sur 1,41, presque un carré](img/racine-heron.svg)
 
-$$c_{\ell} = \sqrt{2{,}5} = \sqrt{\frac{10}{4}} = \frac{\sqrt{10}}{2}\ \text{m} \quad (\text{forme } k\sqrt{b}\text{, avec } k = \tfrac{1}{2},\ b = 10)$$
+**Sur le schéma.**
 
-**Encadrement au millimètre** : $1{,}581^2 = 2{,}499561$ et $1{,}582^2 = 2{,}502724$, donc $2{,}499561 < 2{,}5 < 2{,}502724$ et :
-
-$$1{,}581 < \frac{\sqrt{10}}{2} < 1{,}582 \qquad\text{soit}\qquad c_{\ell} \approx 1581\ \text{mm}$$
-
-**Cohérence physique.** Le laiton est plus dense que l'acier ($8500 > 7850$ kg/m³) : à masse égale, il faut **moins de volume**, donc moins d'aire et un côté plus petit. On vérifie : $A_{\ell} = 2{,}5\ \text{m}^2 < A_{\text{acier}} = 3\ \text{m}^2$ ✓, et $c_{\ell} \approx 1{,}581$ m $< \sqrt{3} \approx 1{,}732$ m ✓. Le contrôle par les grandeurs (comparer avant de calculer) a prévu le résultat — c'est lui qui détecte une erreur de conversion.
-
-::: demonstration
-
-**Données.** Une tôle d'épaisseur $e$, de masse volumique $\rho$, d'aire $A$, de masse $m = \rho e A$ ; une aire carrée $A = c^2$.
-
-**On cherche.** Le côté $c$ en fonction de $m$, $\rho$, $e$, et l'effet d'un arrondi final sur la vérification.
-
-**Raisonnement.** Démonstration directe : on remonte la chaîne $c \to A \to m$, puis on majore l'effet de l'arrondi.
-
-**Étape 1, la remontée.** On isole successivement :
-
-$$A = \frac{m}{\rho\,e} \qquad\text{puis}\qquad c = \sqrt{\frac{m}{\rho\,e}}$$
-
-(chaque étape défait une multiplication : d'abord par $\rho e$, puis le carré).
-
-**Étape 2, les unités.** $\frac{m}{\rho e}$ : kg ÷ (kg/m³ × m) = kg ÷ (kg/m²) = m² ✓ ; puis $\sqrt{\text{m}^2} = \text{m}$ ✓. La chaîne est homogène de bout en bout.
-
-**Étape 3, l'effet de l'arrondi.** Si $c' = c + \varepsilon$ (avec $\varepsilon$ petit, positif ou négatif), la masse recalculée vaut :
-
-$$m' = \rho\,e\,c'^2 = \rho\,e\,(c + \varepsilon)^2 = \rho\,e\,c^2 + 2\rho\,e\,c\,\varepsilon + \rho\,e\,\varepsilon^2 = m + \rho e(2c\varepsilon + \varepsilon^2)$$
-
-L'écart $|m' - m| = \rho e\,|2c\varepsilon + \varepsilon^2|$ est proportionnel à $\varepsilon$ : **un arrondi de la longueur se répercute au double de taux sur la masse** (ici $2c\varepsilon \approx -0{,}00018$ m, d'où environ 2,8 g).
-
-**Conclusion.** $c = \sqrt{\dfrac{m}{\rho e}}$ : deux inverses successifs — division puis racine — chaque étape homogène. Et l'identité $(c+\varepsilon)^2 = c^2 + 2c\varepsilon + \varepsilon^2$ (chapitre 5 en vue !) chiffre pourquoi un arrondi tardif coûte peu et un arrondi précoce coûte cher.
-
-:::
+- **Même aire.** Les trois rectangles ont une aire de 2.
+- **Forme.** Ils ressemblent de plus en plus à un carré.
+- **Interprétation.** Si un côté est trop long, l'autre est trop court : leur moyenne est plus proche du but.
 
 ```python run
-rho, e, m = 7850, 0.002, 47.1     # SI, exacts
-A = m / (rho * e)                 # 3.0 m², exact
-c = A ** 0.5                      # √3
-print(f"A = {A} m² ; c = √3 ≈ {c:.6f} m")
-print(f"encadrement : {1.732**2} < 3 < {1.733**2}")
-m_prime = rho * e * 1.732**2      # avec le côté arrondi
-print(f"masse recalculée avec 1,732 : {m_prime:.4f} kg (écart {abs(m_prime-m)*1000:.1f} g)")
-m_tot = rho * e * 1.73**2
-print(f"avec 1,73 (arrondi en route) : {m_tot:.2f} kg (écart {abs(m_tot-m)*1000:.0f} g)")
-# Question 5 : tôle de laiton, même épaisseur, m = 42,5 kg
-rho_l, m_l = 8500, 42.5
-A_l = m_l / (rho_l * e)           # 2.5 m², exact
-print(f"question 5 : A_laiton = {A_l} m² (exact) ; c = √2,5 = √10/2 ≈ {(A_l**0.5):.6f} m")
-print(f"encadrement : {1.581**2} < 2,5 < {1.582**2} → c ≈ {round(A_l**0.5, 3)} m = {round(A_l**0.5*1000)} mm")
+from fractions import Fraction
+
+
+def improve(area, steps):
+    length = Fraction(area)
+    for step in range(1, steps + 1):
+        length = (length + area / length) / 2
+        text = f"étape {step} : {float(length):.10f}".replace(".", ",")
+        print(text, "=", length if step < 4 else "fraction trop longue")
+
+
+improve(2, 4)
 ```
 
-![La plaque carrée de côté 1,732 m (encadrée 1,732 < √3 < 1,733) sur une balance à 47,1 kg ; en dessous, les deux vérifications : 47,0972 kg (2,8 g d'écart) avec l'arrondi final, 46,99 kg (110 g) avec l'arrondi en route](img/racines-tole-solution.svg)
-
-**Sur le graphe.**
-
-- **Chaîne.** kg → m² → m : chaque flèche descend d'un étage d'unités, la racine fait le dernier saut.
-- **Balances.** Les deux masses recalculées encadrent la vraie : plus l'arrondi est tardif, plus la balance est juste.
-- **Interprétation.** Le terme $2c\varepsilon$ de la démonstration explique les 2,8 g : c'est la marque du carré, aperçue ici, démontrée au [chapitre 5](05-developper-factoriser-identites-remarquables.md).
-
-**La racine carrée défait les carrés comme la division défait les produits — et elle fait descendre les unités du SI d'un cran : m² → m, mm² → mm.**
+**La leçon.** On peut trouver un nombre inconnu en partant d'une mauvaise réponse, à condition de savoir l'**améliorer** à chaque étape. Beaucoup de programmes fonctionnent ainsi.
 
 # Ce qu'il faut retenir
 
-- $\sqrt{a}$ est le nombre **positif** dont le carré vaut $a$ ; $x^2 = a$ ($a>0$) a deux solutions : $\pm\sqrt{a}$ ; $\sqrt{a}$ n'existe pas si $a < 0$.
-- Carrés parfaits : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144… racines exactes.
-- $\boldsymbol{\left(\sqrt{a}\right)^2 = a}$ et $\boldsymbol{\sqrt{a^2} = a}$ (pour $a \geq 0$).
-- Produit et quotient passent sous la racine : $\boldsymbol{\sqrt{a} \times \sqrt{b} = \sqrt{ab}}$ · $\boldsymbol{\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}}$ ; **jamais la somme**.
-- Simplifier : sortir les carrés parfaits — $\boldsymbol{\sqrt{k^2 b} = k\sqrt{b}}$ (ex. $\sqrt{50} = 5\sqrt{2}$, $\sqrt{300} = 10\sqrt{3}$).
-- Encadrer $\sqrt{a}$ : encadrer **le carré** ($7^2 < 50 < 7{,}1^2$).
-- SI : la racine abaisse l'unité d'un cran ($\sqrt{\text{m}^2} = \text{m}$, $\sqrt{\text{mm}^2} = \text{mm}$) ; section ↔ diamètre : $d = \sqrt{\frac{4S}{\pi}}$.
-- Jamais d'arrondi intermédiaire : valeur exacte ($k\sqrt{b}$) jusqu'au bout, un seul arrondi final.
-- Image mentale : le carré et sa diagonale — la racine redescend de l'aire au côté.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Quelle est la racine carrée de 64 ?
+2. Entre quels entiers qui se suivent se trouve $\sqrt{30}$ ?
+3. Simplifiez $\sqrt{12}$.
+4. Combien de solutions l'équation $x^2 = 5$ a-t-elle ?
+5. Cette question vient du chapitre 3. Calculez $2 \times 10^3 \times 3 \times 10^4$.
+
+**Solution**
+
+1. **8.** À revoir : [Du carré à son côté](#du-carre-a-son-cote).
+2. **Entre 5 et 6**, car 25 < 30 < 36. À revoir : [Quand le résultat ne tombe pas juste](#quand-le-resultat-ne-tombe-pas-juste).
+3. **$2\sqrt{3}$**, car $12 = 4 \times 3$. À revoir : [Multiplier et diviser](#multiplier-et-diviser).
+4. **Deux.** À revoir : [L'équation « un carré est égal à »](#l-equation-un-carre-est-egal-a).
+5. **$6 \times 10^7$.** À revoir : [puissances](03-puissances-prefixes-si-ecriture-scientifique.md).
+
+## L'essentiel
+
+- La racine carrée d'un nombre positif est le nombre positif dont le carré redonne ce nombre.
+- Elle se partage dans une multiplication, jamais dans une addition :
+  - $\boldsymbol{\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}}$
+- Pour l'encadrer, on cherche les carrés parfaits voisins.
+- L'équation $x^2 = a$ a deux solutions si $a$ est positif.
+- On garde la racine exacte pendant le calcul, on arrondit à la fin.
+- Image mentale : un tapis carré. On connaît sa surface, on cherche son côté.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Retrouver un côté depuis une aire | $c = \sqrt{A}$ | Ce que la notion représente |
-| Résoudre $x^2 = a$ | $x = \pm\sqrt{a}$ | Exercice 1 |
-| Encadrer une racine | encadrer le carré | Exercice 2 |
-| Calculer avec des racines | produit et quotient sous la racine | Exercice 3 |
-| Rendre un résultat exact | simplifier en $k\sqrt{b}$ | Exercice 4 |
-| Diamètre depuis une section | $d = \sqrt{\frac{4S}{\pi}}$ | Exercice 5 |
-| Tester une règle avec racines | contre-exemple (9, 16), puis démonstration | Exercice 6 |
-| Côté depuis une masse de tôle | $c = \sqrt{\frac{m}{\rho e}}$ | Exercice 7 |
-| Contrôler les unités | $\sqrt{\text{m}^2} = \text{m}$ | Le regard du SI |
-
-# Questions fréquentes (FAQ)
-
-**Pourquoi la racine carrée de 2 n'est-elle pas un nombre « rond » ?**
-Parce que 2 n'est pas un carré parfait : aucun rationnel au carré ne donne exactement 2. On garde $\sqrt{2}$ en valeur exacte, ou une valeur approchée annoncée comme telle.
-
-**Peut-on additionner $\sqrt{2} + \sqrt{3}$ ?**
-Non : on ne regroupe pas des racines de radicandes différents. $\sqrt{2} + \sqrt{3}$ reste tel quel ; on peut seulement en donner une valeur approchée.
-
-**Que vaut $\sqrt{-4}$ ?**
-Rien dans les réels : un carré est toujours positif ou nul, donc aucun nombre réel au carré ne vaut $-4$. $\sqrt{-4}$ n'existe pas dans $\mathbb{R}$.
-
-**Pourquoi $a$ doit-il être positif dans $\sqrt{a}$ ?**
-Par définition, la racine carrée est le nombre positif dont le carré vaut $a$. Si $a < 0$, aucun réel ne convient.
-
-**Pourquoi $\sqrt{a^2}$ ne vaut-il pas toujours $a$ ?**
-Si : $\sqrt{a^2} = |a|$. Par exemple $\sqrt{(-3)^2} = \sqrt{9} = 3$ et non $-3$. C'est le piège classique de la valeur absolue.
-
-**À quoi sert de simplifier $\sqrt{75}$ en $5\sqrt{3}$ ?**
-À écrire le résultat sous la forme exacte la plus courte, avec la plus petite racine possible. C'est exigé dans les contrôles et au brevet.
-
-# Glossaire
-
-| Terme | Définition |
-|---|---|
-| Carré parfait | entier qui est le carré d'un entier, ex. $9 = 3^2$ |
-| Racine carrée | nombre positif dont le carré vaut $a$, noté $\sqrt{a}$ |
-| Radicande | nombre $a$ placé sous le signe racine |
-| Valeur exacte | écriture avec la racine, ex. $5\sqrt{3}$ |
-| Valeur approchée | nombre décimal arrondi, ex. $8{,}66$ |
-| Simplifier une racine | écrire $k\sqrt{b}$ avec $b$ le plus petit possible |
-| Produit de racines | $\sqrt{a} \times \sqrt{b} = \sqrt{ab}$ pour $a, b \geq 0$ |
-| Quotient de racines | $\dfrac{\sqrt{a}}{\sqrt{b}} = \sqrt{\dfrac{a}{b}}$ pour $a \geq 0, b > 0$ |
+| Reconnaître un carré parfait | table de 1 à 12 | Exercice 1 |
+| Encadrer une racine | carrés voisins | Exercice 2 |
+| Simplifier | faire apparaître 4, 9, 25, 36, 100 | Exercice 3 |
+| Résoudre avec un carré | isoler le carré, puis deux solutions | Exercice 4 |
+| Tester une règle | essayer 9 et 16 | Exercice 5 |
+| Approcher une racine | moyenne des deux côtés du rectangle | Exercice 7 |
 
 # Ressources et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Racines carrées, cours](https://www.youtube.com/results?search_query=yvan+monka+racines+carr%C3%A9es+3%C3%A8me)
-- [Vidéo — Yvan Monka : Simplifier des racines carrées](https://www.youtube.com/results?search_query=yvan+monka+simplifier+racines+carr%C3%A9es)
-- [Mathovore — Racines carrées 3e](https://mathovore.fr/la-racine-carree-cours-maths-29)
-- [BIPM — Les unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Annuaire des sites de maths (cours, exercices, annales)](../../mathematiques/parcours/ressources.md)
+## Sources du cours
+
+- [Kevin Tanguy, *Rappels sur les racines carrées*, université de Toulouse, 2020](https://perso.math.univ-toulouse.fr/ktanguy/files/2020/03/Fiche-rappels-sur-les-racines-carre%CC%81es.pdf) : définition et propriétés.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4) : nombres et calculs.
+
+## Vidéos et liens
+
+- [Vidéo — Les Bons Profs : racines carrées, définition](https://youtu.be/6Wvvn00aX5E)
+- [Vidéo — Yvan Monka : appliquer le théorème de Pythagore](https://youtu.be/M9sceJ8gzNc)
+- [Vidéo — Yvan Monka : les racines carrées, le cours](https://youtu.be/8Atxa6iMVsw) (niveau seconde)
+- [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
