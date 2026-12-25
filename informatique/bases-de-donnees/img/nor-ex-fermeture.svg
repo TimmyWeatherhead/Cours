@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La fermeture grandit pas à pas</title>
+<rect x="1" y="1" width="738" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="20.0" y="90.0" width="145.0" height="84.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="92.5" y="126.5" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">au début</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="92.5" y="149.5" font-size="15.5" fill="#1f2937" text-anchor="middle">billet</text>
+<rect x="205.0" y="90.0" width="145.0" height="84.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="277.5" y="126.5" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">+ train, date</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="277.5" y="149.5" font-size="15.5" fill="#1f2937" text-anchor="middle">+ siège</text>
+<line x1="169.0" y1="132.0" x2="201.0" y2="132.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="390.0" y="90.0" width="145.0" height="84.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.5" y="126.5" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">+ ligne</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.5" y="149.5" font-size="15.5" fill="#1f2937" text-anchor="middle">par le train</text>
+<line x1="354.0" y1="132.0" x2="386.0" y2="132.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="575.0" y="90.0" width="145.0" height="84.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="647.5" y="126.5" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">+ 2 gares</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="647.5" y="149.5" font-size="15.5" fill="#1f2937" text-anchor="middle">par la ligne</text>
+<line x1="539.0" y1="132.0" x2="571.0" y2="132.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="48.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">colonnes connues à partir du billet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="236.0" font-size="18.5" fill="#059669" text-anchor="middle" font-weight="bold">tout est atteint : billet est une clé</text>
+</svg>

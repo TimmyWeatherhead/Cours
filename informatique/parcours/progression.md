@@ -77,8 +77,9 @@ Ranger les données, puis les retrouver.
 | 1 | [Bases relationnelles et SQL : tables, clés et jointures](../bases-de-donnees/bases-relationnelles-sql.md) | Terminale | Créer des tables et les interroger en SQL |
 | 2 | [Concevoir une base de données, du besoin aux tables](../bases-de-donnees/concevoir-une-base.md) | BAC+1 | Dessiner le besoin, puis en déduire les tables |
 | 3 | [Jointures SQL : interne, externes, auto-jointure et anti-jointure](../bases-de-donnees/jointures-sql.md) | BAC+1 | Choisir la bonne jointure |
-| 4 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
-| 5 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 4 | [Normaliser une base, ranger chaque information une seule fois](../bases-de-donnees/normaliser-une-base.md) | BAC+2 | Découper une table sans perdre ni inventer de ligne |
+| 5 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 6 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
 
 # Développement web
 
