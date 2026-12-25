@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Écrire vite : mémoire, fichiers, fusion</title>
+<rect x="1" y="1" width="738" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="20.0" y="110.0" width="125.0" height="80.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="82.5" y="145.0" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">mesures</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="82.5" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle">en continu</text>
+<rect x="205.0" y="110.0" width="140.0" height="80.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="275.0" y="145.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">mémoire</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="275.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle">petite table triée</text>
+<rect x="415.0" y="48.0" width="120.0" height="54.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="70.0" font-size="16.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">fichier 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="middle">trié</text>
+<rect x="415.0" y="120.0" width="120.0" height="54.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="142.0" font-size="16.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">fichier 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle">trié</text>
+<rect x="415.0" y="192.0" width="120.0" height="54.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="214.0" font-size="16.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">fichier 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="236.0" font-size="15" fill="#1f2937" text-anchor="middle">trié</text>
+<rect x="610.0" y="100.0" width="115.0" height="100.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.5" y="134.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">fusion</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.5" y="156.0" font-size="15" fill="#1f2937" text-anchor="middle">un seul</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="667.5" y="178.0" font-size="15" fill="#1f2937" text-anchor="middle">grand fichier</text>
+<line x1="147.0" y1="150.0" x2="201.0" y2="150.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<line x1="347.0" y1="150.0" x2="411.0" y2="150.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<line x1="537.0" y1="75.0" x2="606.0" y2="130.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="537.0" y1="147.0" x2="606.0" y2="150.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="537.0" y1="219.0" x2="606.0" y2="170.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="275.0" y="222.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">pleine : on la vide</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="475.0" y="290.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">écrits d’un trait</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="232.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">plus tard</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="324.0" font-size="16" fill="#1f2937" text-anchor="middle">chaque écriture se fait à la suite, sans chercher une place</text>
+</svg>

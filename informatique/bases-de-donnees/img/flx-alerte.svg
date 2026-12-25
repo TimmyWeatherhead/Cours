@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 410" width="740" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Valeur et moyenne glissante</title>
+<rect x="1" y="1" width="738" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="75.0" y1="298.0" x2="700.0" y2="298.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="303.0" font-size="13" fill="#374151" text-anchor="end">75</text>
+<line x1="75.0" y1="218.0" x2="700.0" y2="218.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="223.0" font-size="13" fill="#374151" text-anchor="end">80</text>
+<line x1="75.0" y1="138.0" x2="700.0" y2="138.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="143.0" font-size="13" fill="#374151" text-anchor="end">85</text>
+<line x1="75.0" y1="58.0" x2="700.0" y2="58.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="63.0" font-size="13" fill="#374151" text-anchor="end">90</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="145.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="205.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="265.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="325.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="385.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">6</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">7</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">8</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">9</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="685.0" y="352.0" font-size="13.5" fill="#374151" text-anchor="middle">10</text>
+<line x1="75.0" y1="218.0" x2="700.0" y2="218.0" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="82.0" y="208.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">seuil : 80 °C</text>
+<line x1="145.0" y1="282.0" x2="205.0" y2="266.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="205.0" y1="266.0" x2="265.0" y2="90.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="265.0" y1="90.0" x2="325.0" y2="282.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="325.0" y1="282.0" x2="385.0" y2="298.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="385.0" y1="298.0" x2="445.0" y2="234.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="445.0" y1="234.0" x2="505.0" y2="186.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="505.0" y1="186.0" x2="565.0" y2="154.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="565.0" y1="154.0" x2="625.0" y2="122.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="625.0" y1="122.0" x2="685.0" y2="90.0" stroke="#2563eb" stroke-width="2"/>
+<line x1="385.0" y1="243.6" x2="445.0" y2="234.0" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="445.0" y1="234.0" x2="505.0" y2="218.0" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="505.0" y1="218.0" x2="565.0" y2="230.8" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="565.0" y1="230.8" x2="625.0" y2="198.8" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="625.0" y1="198.8" x2="685.0" y2="157.2" stroke="#ea580c" stroke-width="3.4"/>
+<circle cx="145.0" cy="282.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="205.0" cy="266.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="265.0" cy="90.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="325.0" cy="282.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="385.0" cy="298.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="445.0" cy="234.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="505.0" cy="186.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="565.0" cy="154.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="625.0" cy="122.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="685.0" cy="90.0" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="385.0" cy="243.6" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="445.0" cy="234.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="505.0" cy="218.0" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="565.0" cy="230.8" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="625.0" cy="198.8" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="685.0" cy="157.2" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="279.0" y="93.0" font-size="16.5" fill="#2563eb" text-anchor="start" font-weight="bold">pic isolé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="631.0" y="242.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">alerte</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="36.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">mesure</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="36.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">moyenne sur 5 min</text>
+<line x1="75.0" y1="330.0" x2="712.0" y2="330.0" stroke="#1f2937" stroke-width="1.6" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="388.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">temps (min)</text>
+</svg>

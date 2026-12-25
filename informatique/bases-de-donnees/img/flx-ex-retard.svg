@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 330" width="740" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mesure arrivée en retard</title>
+<rect x="1" y="1" width="738" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="30.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">heure de la mesure</text>
+<line x1="40.0" y1="90.0" x2="715.0" y2="90.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="188.0" font-size="16.5" fill="#1f2937" text-anchor="start" font-weight="bold">heure d’arrivée</text>
+<line x1="40.0" y1="220.0" x2="715.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="60.0" y="65.0" width="570.0" height="50.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="155.0" y1="98.0" x2="174.0" y2="212.0" stroke="#059669" stroke-width="2.4" marker-end="url(#m059669)"/>
+<circle cx="155.0" cy="90.0" r="8" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.0" cy="220.0" r="8" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="155.0" y="58.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">A</text>
+<line x1="345.0" y1="98.0" x2="373.5" y2="212.0" stroke="#059669" stroke-width="2.4" marker-end="url(#m059669)"/>
+<circle cx="345.0" cy="90.0" r="8" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="373.5" cy="220.0" r="8" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="58.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">B</text>
+<line x1="582.5" y1="98.0" x2="696.5" y2="212.0" stroke="#dc2626" stroke-width="2.4" marker-end="url(#mdc2626)"/>
+<circle cx="582.5" cy="90.0" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="696.5" cy="220.0" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="582.5" y="58.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">C</text>
+<line x1="630.0" y1="40.0" x2="630.0" y2="250.0" stroke="#ea580c" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="622.0" y="252.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">fin de la minute</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="726.0" y="252.0" font-size="16" fill="#dc2626" text-anchor="end" font-weight="bold">C, 7 s après</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="304.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">C appartient à la première minute, malgré son retard</text>
+</svg>
