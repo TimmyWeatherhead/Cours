@@ -3,16 +3,32 @@ id: Timmy-INF-WEB-CMIS-001
 titre: "CSS : sélecteurs, cascade et mise en page"
 niveau: debutant
 classe: BAC+1
+filiere: [BUT]
 tags: [but-informatique, web, css, cascade, specificite, flexbox, grid, conception-adaptative]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 2
-resume: Une feuille de style CSS dit comment afficher les éléments d'une page HTML. La cascade et la spécificité décident quelle règle gagne, le modèle de boîte fixe la taille de chaque élément, Flexbox et Grid les placent. Appliqué à la page du bon de travail WO-2026-014, ce cours calcule la largeur de chaque colonne sur la tablette de 800 px de l'atelier.
+resume: Le même bon de travail doit se lire sur un téléphone et sur une tablette, avec des gants et en pleine lumière. Ce cours apprend à habiller une page web : choisir quelle consigne gagne quand deux se contredisent, prévoir la largeur de chaque bloc au pixel près, et faire que la page se range seule sur tous les écrans.
 ---
 
-> **Fil rouge (développement web)** · **Référentiel : W3C CSS, Selectors Level 4, CSS Grid Layout Module Level 1, CSS Flexible Box Layout Module Level 1, Media Queries Level 4** · **Vient de** : [HTML sémantique](html-semantique.md), [Architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) · **Sert à** : [Accessibilité et RGAA (référentiel général d'amélioration de l'accessibilité)](accessibilite-rgaa.md), [HTTP (protocole de transfert hypertexte) et API (interface de programmation) REST (transfert d'état de représentation)](http-api-rest.md)
+> **Fil rouge Développement web** · **Vient de** : [structurer une page web](html-semantique.md) · **Sert à** : [accessibilité](accessibilite-rgaa.md), [échanges avec le serveur](http-api-rest.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 1 « Développer des applications informatiques simples » ; apprentissage critique « AC11.04 : Développer des interfaces utilisateurs » ; ressource R1.02 « Développement d'interfaces web » (semestre 1) ; référentiel du métier : W3C, Selectors Level 4 et CSS Grid Layout Module Level 1
 
-# Ce que la méthode représente
+**À la fin de ce cours, vous saurez :**
+
+- convertir des longueurs et calculer la place d'une boîte (exercices 1, 2 et 4) ;
+- prévoir quelle règle gagne (exercice 3) ;
+- partager une largeur entre des colonnes (exercices 4 et 5) ;
+- choisir un seuil par le calcul (exercice 6) ;
+- écrire une page qui s'adapte à deux écrans, et la tester (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+# Ce que la notion représente
 
 ## Le problème : une page juste, mais illisible sur la tablette
 
@@ -23,6 +39,12 @@ Sur la tablette de l'atelier, large de 800 px, tout s'empile en une longue colon
 Le HTML dit **ce que sont** les éléments : un titre, une liste, un formulaire. Le **CSS** (Cascading Style Sheets, « feuilles de style en cascade ») dit **comment les afficher** : couleurs, tailles, marges, place sur l'écran.
 
 Les deux langages vivent dans deux fichiers. La page relie sa feuille de style par la balise `<link rel="stylesheet" href="work-order.css">`, placée dans son `<head>`.
+
+::: facile
+Le **HTML** (HyperText Markup Language) est le squelette de la page.
+Le **CSS** (Cascading Style Sheets) est son habit.
+On change l'habit sans toucher au squelette.
+:::
 
 ## Une règle CSS : sélecteur, propriété, valeur
 
@@ -40,16 +62,17 @@ Une feuille de style est une suite de **règles**. Chaque règle a deux parties.
 
 Plusieurs règles peuvent viser le même élément et se contredire. La **cascade** est l'algorithme du W3C (World Wide Web Consortium, organisme qui normalise le Web) qui choisit alors la déclaration appliquée. Son critère principal, entre règles d'une même feuille, est la **spécificité** du sélecteur.
 
+::: facile
+Une règle dit qui et comment.
+Qui : tous les boutons.
+Comment : en rouge et en gras.
+:::
+
 ## Chaque élément est une boîte
 
 Le navigateur dessine chaque élément comme un rectangle, la **boîte**. Elle a quatre zones emboîtées ; le schéma les montre de l'extérieur vers l'intérieur.
 
-```mermaid
-flowchart TB
-    A["margin<br/>marge externe"] --> B["border<br/>bordure"]
-    B --> C["padding<br/>marge interne"]
-    C --> D["content<br/>contenu"]
-```
+![Quatre rectangles emboîtés, de l'extérieur vers l'intérieur : marge externe, bordure, marge interne, contenu ; le contenu fait 144 pixels et la boîte avec bordure 180](img/csm-boite.svg)
 
 **Sur le schéma.**
 
@@ -58,6 +81,12 @@ flowchart TB
 - **Bordure.** Le trait qui entoure l'élément.
 - **Marge externe.** L'espace transparent qui écarte l'élément de ses voisins.
 - **Interprétation.** La place occupée par un élément est la somme de ces zones, et non seulement sa largeur déclarée.
+
+::: facile
+Pense à une photo dans un cadre.
+La photo est le contenu.
+Autour, il y a du carton, puis le bois du cadre.
+:::
 
 ## Placer les boîtes : Flexbox et Grid
 
@@ -68,9 +97,15 @@ Par défaut, les boîtes de bloc s'empilent de haut en bas. Deux modes de mise e
 
 Enfin, la **conception adaptative** (*responsive design*) change la mise en page selon la largeur de l'écran. La même page sert sur un téléphone de 360 px et sur la tablette de 800 px.
 
+::: facile
+**Flexbox** range des boîtes sur 1 ligne.
+**Grid** range des boîtes en lignes et en colonnes.
+La page change de forme selon l'écran.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — La spécificité se calcule comme un triplet
+## Règle 1 : La spécificité se calcule comme un triplet
 
 Selectors Level 4 définit la **spécificité** d'un sélecteur par trois nombres $(a\,;\,b\,;\,c)$.
 
@@ -107,7 +142,13 @@ class Specificity:
 
 L'option `order=True` compare les champs dans l'ordre $a$, $b$, $c$, celui du dictionnaire. L'exercice 1 programme le comptage. Il ne traite pas `:is()`, `:not()` ni `:where()`, qui ont leurs propres règles.
 
-## Règle 2 — Le modèle de boîte : `box-sizing`
+::: facile
+2 règles se contredisent.
+La règle la plus précise gagne.
+À égalité, la dernière gagne.
+:::
+
+## Règle 2 : Le modèle de boîte : `box-sizing`
 
 Par défaut (`box-sizing: content-box`), la propriété `width` ne règle que le contenu. La largeur occupée $L$ d'une boîte, sans ses marges externes, vaut alors :
 
@@ -130,7 +171,13 @@ On écrit donc, en tête de toute feuille de style :
 }
 ```
 
-## Règle 3 — Les unités : `px`, `rem` et `%`
+::: facile
+Sans réglage, le cadre s'ajoute à la largeur.
+Avec `border-box`, le cadre est compris dedans.
+On préfère `border-box`.
+:::
+
+## Règle 3 : Les unités : `px`, `rem` et `%`
 
 Une longueur CSS a toujours une unité. Trois suffisent pour ce cours.
 
@@ -151,7 +198,13 @@ $$x_{\text{px}} = x_{\text{rem}} \times f_r$$
 
 On écrit les tailles de texte et les espacements en `rem`, les largeurs relatives en `%` ou en `fr` (règle 5). Le `px` reste pour les bordures fines.
 
-## Règle 4 — Flexbox : une ligne qui partage la place restante
+::: facile
+`px` : une taille fixe.
+`rem` : une taille qui suit celle du texte.
+`%` : une part de la boîte autour.
+:::
+
+## Règle 4 : Flexbox : une ligne qui partage la place restante
 
 On déclare `display: flex` sur le **conteneur**. Ses enfants deviennent des **éléments flexibles**, rangés sur une ligne. La propriété `gap` fixe l'écart entre deux éléments. Un élément avec `flex: 1` prend la place qui reste.
 
@@ -178,13 +231,45 @@ $$L_{\text{flex}} = W - \sum L_{\text{fixes}} - (n - 1)\,g$$
 - **Résultat.** Le champ commentaire mesure $L_{\text{flex}} = 192$ px.
 - **Interprétation.** Si la ligne rétrécit, seul le commentaire perd de la place ; sous sa largeur minimale, `flex-wrap` l'envoie à la ligne.
 
-## Règle 5 — Grid : des colonnes en fractions `fr`
+::: facile
+On met les boîtes de taille fixe.
+La dernière boîte prend la place qui reste.
+:::
+
+## Règle 5 : Grid : des colonnes en fractions `fr`
 
 On déclare `display: grid` sur le conteneur, puis ses colonnes avec `grid-template-columns`. L'unité **`fr`** (fraction) partage l'**espace libre** : la largeur du conteneur, moins les écarts et les colonnes de taille fixe.
 
 $$1\,\text{fr} = \frac{W - (k - 1)\,g - \sum L_{\text{fixes}}}{\sum f_i}$$
 
 Ici $k$ est le nombre de colonnes et $f_i$ le nombre de fractions de la colonne $i$. Cette formule vaut quand le contenu de chaque colonne tient dans sa part.
+
+::: demonstration Largeur d'une fraction
+
+**Données.** Un conteneur de largeur $W$, $k$ colonnes et $k - 1$ écarts $g$. Les colonnes fixes occupent en tout $F = \sum L_{\text{fixes}}$. Une colonne de $f_i$ fractions mesure $f_i\,x$, où $x$ est la largeur de 1 fr.
+
+**On cherche.** La largeur $x$ d'une fraction.
+
+**Raisonnement.** Démonstration directe : on additionne tout ce qui remplit le conteneur, puis on isole $x$.
+
+:::: calcul Remplir le conteneur
+- [3] Colonnes fixes, colonnes en fractions et écarts remplissent toute la largeur :
+
+  $$F + \sum f_i\,x + (k - 1)\,g = W$$
+
+- [4] On met $x$ en facteur dans la somme : $x \sum f_i = W - (k - 1)\,g - F$.
+- [4] Il y a au moins une fraction, donc $\sum f_i > 0$ : on peut diviser.
+- [1] On obtient :
+
+  $$x = \frac{W - (k - 1)\,g - F}{\sum f_i}$$
+
+::::
+
+**Conclusion.** On retire d'abord les écarts et les colonnes fixes, puis on partage le reste (en pixels).
+
+**Source.** [Exo7, *Systèmes linéaires*, d'après Eva Bayer-Fluckiger et Sophie Chemla, révisé par Arnaud Bodin, partie 1](https://exo7.emath.fr/cours/ch_syslin.pdf) : résolution d'une équation linéaire. La mise en équation suit la norme du W3C.
+
+:::
 
 ```css
 .work-order-page {
@@ -198,9 +283,17 @@ Ici $k$ est le nombre de colonnes et $f_i$ le nombre de fractions de la colonne 
 **Ce que cela représente.**
 
 - **Données.** Tablette de 800 px, marge interne de 16 px de chaque côté : $W = 800 - 2 \times 16 = 768$ px ; $g = 24$ px (`1.5rem`) ; colonnes `2fr 1fr`.
-- **Méthode.** $1\,\text{fr} = \dfrac{768 - 24}{2 + 1} = \dfrac{744}{3} = 248$ px.
+- **Méthode.** $1\,\text{fr} = (768 - 24) / (2 + 1) = 744 / 3 = 248$ px.
 - **Résultat.** Colonne principale : $2 \times 248 = 496$ px ; encadré du budget : $248$ px.
 - **Interprétation.** La ligne du formulaire de la règle 4 dispose donc de 496 px : les deux calculs s'enchaînent.
+
+![La page de 800 pixels vue de dessus : marges de 16, colonne principale de 496, écart de 24, encadré de 248 ; dans la colonne principale, durée 128, commentaire 192, bouton 144](img/csm-grille.svg)
+
+**Sur le schéma.**
+
+- **Première ligne.** Le partage de Grid : 2 fractions, 1 écart, 1 fraction.
+- **Deuxième ligne.** Le partage de Flexbox, à l'intérieur de la colonne principale.
+- **Interprétation.** Chaque ligne se contrôle par une addition : on doit retrouver la largeur de départ.
 
 ```python run
 from dataclasses import dataclass
@@ -236,7 +329,13 @@ print(f"Largeur utile : {content_width} px")
 print(f"Colonne principale : {main_width} px ; encadré : {aside_width} px")
 ```
 
-## Règle 6 — Mobile d'abord, `@media` et variables CSS
+::: facile
+On enlève d'abord les espaces.
+On partage le reste en parts égales.
+Une colonne `2fr` reçoit 2 parts.
+:::
+
+## Règle 6 : Mobile d'abord, `@media` et variables CSS
 
 Une **requête média** `@media (min-width: …)` applique ses règles seulement si l'écran est assez large. En **mobile d'abord** (*mobile first*), on commence par le petit écran : une colonne. Puis on enrichit la mise en page pour les écrans plus larges.
 
@@ -260,7 +359,43 @@ Une **variable CSS** (propriété personnalisée) commence par deux tirets et se
 - **Données.** Seuil de `37.5rem`, avec $f_r = 16$ px dans une requête média ; téléphone de 360 px, tablette de 800 px.
 - **Méthode.** Le seuil vaut $37{,}5 \times 16 = 600$ px ; or $360 < 600 \leq 800$.
 - **Résultat.** Une colonne de $360 - 2 \times 16 = 328$ px sur le téléphone ; deux colonnes, $496$ et $248$ px, sur la tablette.
-- **Interprétation.** Une seule feuille de style sert aux deux écrans ; changer une couleur de la charte se fait sur une ligne.
+- **Interprétation.** Une seule feuille de style sert aux deux écrans ; changer une couleur de la charte se fait sur une ligne. L'exercice 6 montre comment mieux choisir le seuil.
+
+**Sans requête média.** Pour une liste de cartes, Grid peut choisir seul le nombre de colonnes, avec `repeat(auto-fill, minmax(m, 1fr))` : chaque colonne mesure au moins $m$. Quand $W \geq m$, le nombre de colonnes est :
+
+$$k = E\left(\frac{W + g}{m + g}\right)$$
+
+Ici, $E$ désigne la **partie entière** : le plus grand entier qui ne dépasse pas le nombre.
+
+::: demonstration Nombre de colonnes qui tiennent
+
+**Données.** Une largeur $W$, des colonnes d'au moins $m$, un écart $g$, avec $W \geq m > 0$ et $g \geq 0$.
+
+**On cherche.** Le plus grand nombre $k$ de colonnes qui tiennent sur une ligne.
+
+**Raisonnement.** Démonstration directe : on écrit la place demandée par $k$ colonnes, puis on isole $k$.
+
+:::: calcul Place demandée par k colonnes
+- [3] $k$ colonnes et $k - 1$ écarts tiennent si $k\,m + (k - 1)\,g \leq W$.
+- [4] On développe et l'on regroupe : $k\,(m + g) - g \leq W$, donc $k\,(m + g) \leq W + g$.
+- [4] Comme $m + g > 0$, on divise sans changer le sens : $k \leq (W + g) / (m + g)$.
+- [1] Le plus grand entier qui convient est la partie entière :
+
+  $$k = E\left(\frac{W + g}{m + g}\right)$$
+
+::::
+
+**Conclusion.** Ajouter un écart fictif à la largeur suffit pour compter les colonnes (nombre entier, sans unité).
+
+**Source.** [Exo7, *Les nombres réels*, partie sur la partie entière](https://exo7.emath.fr/cours/ch_reels.pdf) : existence et définition de $E(x)$.
+
+:::
+
+::: facile
+On commence par le petit écran : 1 colonne.
+Sur un grand écran, on ajoute des colonnes.
+Les couleurs sont écrites 1 seule fois.
+:::
 
 ## Tableau des termes
 
@@ -276,6 +411,12 @@ Une **variable CSS** (propriété personnalisée) commence par deux tirets et se
 | Requête média | règles réservées à une largeur d'écran | `@media (min-width: 37.5rem)` |
 | Variable CSS | valeur nommée, lue par `var()` | `--color-accent` |
 
+::: facile
+Sélecteur : qui est visé.
+Écart : l'espace entre 2 boîtes.
+Requête média : une règle pour certains écrans.
+:::
+
 # Le lien dans le fil rouge
 
 ```mermaid
@@ -289,26 +430,26 @@ flowchart TB
 
 La page HTML est un **adaptateur primaire** de l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) : elle appelle le service `RecordIntervention`, jamais l'agrégat directement. La feuille de style appartient à cet adaptateur. Le domaine ne connaît ni les couleurs ni les colonnes.
 
-En sens inverse, le CSS ne contient aucune règle métier. La jauge du budget affiche `width: 75%`, mais ce pourcentage vient du bon de travail, $\frac{360}{480} = 0{,}75$, calculé par le code Python de l'adaptateur.
+En sens inverse, le CSS ne contient aucune règle métier. La jauge du budget affiche `width: 75%`, mais ce pourcentage vient du bon de travail, $360 / 480 = 0{,}75$, calculé par le code Python de l'adaptateur.
 
-Le cours suivant, [Accessibilité et RGAA](accessibilite-rgaa.md), vérifiera les couleurs de la charte. Le gris `#9CA3AF`, absent des variables ci-dessus, y échouera au contraste.
+Le cours suivant, [accessibilité et référentiel général d'amélioration de l'accessibilité (RGAA)](accessibilite-rgaa.md), vérifiera les couleurs de la charte. Le gris `#9CA3AF`, absent des variables ci-dessus, y échouera au contraste.
 
 # Exemple travaillé
 
 Le service informatique de la PME (petite et moyenne entreprise) met en page le bon `WO-2026-014` pour la tablette de 800 px. On suit la feuille de style dans l'ordre où elle s'écrit.
 
-**Étape 1 — Les fondations.** On déclare les variables de la charte et `box-sizing: border-box` pour toutes les boîtes (règles 2 et 6). La police racine reste à 16 px.
+**Étape 1, Les fondations.** On déclare les variables de la charte et `box-sizing: border-box` pour toutes les boîtes (règles 2 et 6). La police racine reste à 16 px.
 
-**Étape 2 — La grille de la page.** La requête média s'applique, car $800 \geq 600$ px. La grille `2fr 1fr` donne une colonne principale de 496 px et un encadré de 248 px (règle 5).
+**Étape 2, La grille de la page.** La requête média s'applique, car $800 \geq 600$ px. La grille `2fr 1fr` donne une colonne principale de 496 px et un encadré de 248 px (règle 5).
 
-**Étape 3 — La rangée du formulaire.** Dans les 496 px, Flexbox range le champ durée (128 px), le commentaire et le bouton (144 px). Le commentaire reçoit $496 - 128 - 144 - 32 = 192$ px (règle 4).
+**Étape 3, La rangée du formulaire.** Dans les 496 px, Flexbox range le champ durée (128 px), le commentaire et le bouton (144 px). Le commentaire reçoit $496 - 128 - 144 - 32 = 192$ px (règle 4).
 
-**Étape 4 — La jauge du budget.** L'encadré a une marge interne de 16 px ; en `border-box`, son contenu mesure $248 - 32 = 216$ px. La jauge pleine fait 100 % de ce contenu, sa partie colorée 75 %.
+**Étape 4, La jauge du budget.** L'encadré a une marge interne de 16 px ; en `border-box`, son contenu mesure $248 - 32 = 216$ px. La jauge pleine fait 100 % de ce contenu, sa partie colorée 75 %.
 
 **Ce que cela représente.**
 
 - **Données.** Encadré de 248 px, marge interne de 16 px ; budget de 480 min, interventions de 90, 150 et 120 min.
-- **Méthode.** Total $90 + 150 + 120 = 360$ min, puis $\frac{360}{480} = 0{,}75$ et $0{,}75 \times 216 = 162$ px.
+- **Méthode.** Total $90 + 150 + 120 = 360$ min, puis $360 / 480 = 0{,}75$ et $0{,}75 \times 216 = 162$ px.
 - **Résultat.** La partie colorée de la jauge mesure $162$ px ; il reste $480 - 360 = 120$ min.
 - **Interprétation.** Le technicien voit d'un coup d'œil qu'un quart du budget reste disponible.
 
@@ -375,31 +516,85 @@ print(f"Reste : {view.remaining_minutes()} min")
 
 # Pièges classiques
 
-> **Piège classique** : gagner la cascade avec un identifiant ou `!important`. Le sélecteur `#record-form button`, de spécificité $(1\,;\,0\,;\,1)$, bat toutes les classes de la feuille.
->
-> Pour changer le bouton ensuite, il faudra un autre identifiant ou un `!important`, et la feuille devient une course à la surenchère.
->
-> Moyen de détection : calculer la spécificité de chaque sélecteur (règle 1) ; dans une feuille saine, $a = 0$ partout.
+> **Piège classique** : gagner la cascade avec un identifiant. **Copie fautive :** `#record-form button { … }`. **Diagnostic :** ce sélecteur bat toutes les classes ; pour changer le bouton ensuite, il faudra un autre identifiant ou un `!important`. **Correction :** des classes seulement, donc $a = 0$ partout (exercice 3).
 
-> **Piège n°2** : oublier `box-sizing: border-box`. Le bouton déclaré à 144 px en occupe 180, et la rangée du formulaire déborde ou passe à la ligne.
->
-> Sur un grand écran, rien ne se voit. Le défaut apparaît sur la tablette de 800 px.
->
-> Moyen de détection : l'inspecteur du navigateur affiche la boîte de chaque élément ; comparer sa largeur à la valeur déclarée.
+> **Piège n°2** : oublier `box-sizing: border-box`. **Copie fautive :** « `width: 9rem`, donc 144 px à l'écran. » **Diagnostic :** le bouton en occupe 180, et la rangée déborde sur la tablette. **Correction :** `border-box` sur toutes les boîtes (exercice 4).
 
-> **Piège n°3** : écrire la mise en page du grand écran d'abord, puis la défaire avec `@media (max-width: …)`. Les règles s'annulent les unes les autres.
->
-> Chaque nouvel écran demande de nouvelles exceptions. Et le téléphone hérite de la grille `2fr 1fr` : un encadré de $\frac{328 - 24}{3} \approx 101$ px, trop étroit pour la jauge.
->
-> Moyen de détection : sans aucune requête média, la page doit déjà se lire en une colonne sur 360 px.
+> **Piège n°3** : commencer par le grand écran. **Copie fautive :** la grille d'abord, puis `@media (max-width: …)` pour la défaire. **Diagnostic :** chaque nouvel écran demande une exception. **Correction :** une colonne par défaut, puis `min-width` pour enrichir.
+
+> **Piège n°4** : choisir un seuil au hasard. **Copie fautive :** « 600 px, comme tout le monde. » **Diagnostic :** à 600 px, l'encadré du budget n'a plus que 181 px et la jauge devient illisible. **Correction :** calculer le seuil à partir du contenu (exercice 6).
+
+> **Piège n°5** : oublier les écarts en partageant la largeur. **Copie fautive :** « $768 / 3 = 256$ px par fraction. » **Diagnostic :** on a partagé aussi les 24 px d'écart. **Correction :** on retire d'abord les écarts : $(768 - 24) / 3 = 248$ px.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Quelle règle colore le bouton ?
+## Exercice 1 — Lire une règle
 
-La feuille de style de la page contient ces quatre règles, dans cet ordre. Toutes visent le bouton `<button type="submit" class="btn-primary">` du formulaire `<form id="record-form" class="record-form">`.
+**Difficulté : 1/5**
+
+**Énoncé.** Voici une règle de la page du bon.
+
+```css
+.btn-primary {
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 2px solid #1F2937;
+}
+```
+
+1. Quels éléments vise-t-elle ? Quelles propriétés règle-t-elle ?
+2. Convertissez les longueurs en pixels, avec une police racine de 16 px.
+3. Une personne malvoyante règle sa police racine à 24 px. Que deviennent ces longueurs ?
+
+**Solution**
+
+1. **Les éléments de classe `btn-primary`.** La règle fixe la hauteur minimale, la marge interne et la bordure.
+
+:::: calcul Conversions
+- [3] Une longueur en `rem` se multiplie par la police racine : $x_{\text{px}} = x_{\text{rem}} \times f_r$. Une longueur en `px` ne change pas.
+- [2] Avec $f_r = 16$ px : hauteur $2{,}75 \times 16 = 44$ px, marge interne $1{,}25 \times 16 = 20$ px.
+- [4] Avec $f_r = 24$ px, tout ce qui est en `rem` grandit de moitié : $1{,}25 \times 24 = 30$ px pour la marge interne. La bordure reste à 2 px.
+- [1] La hauteur minimale devient :
+
+  $$2{,}75 \times 24 = 66 \text{ px}$$
+
+::::
+
+**L'intérêt du `rem`.** Le texte grandit, et le bouton grandit avec lui. En `px`, le texte déborderait.
+
+## Exercice 2 — Trois cadres au mur
+
+**Difficulté : 2/5**
+
+**Énoncé.** On accroche côte à côte trois photos de 40 cm de large. Chacune a un carton blanc de 5 cm autour d'elle, puis un cadre en bois de 2 cm. On laisse 10 cm entre deux cadres.
+
+1. À quelles zones du modèle de boîte correspondent la photo, le carton, le bois et l'espace entre les cadres ?
+2. Quelle largeur de mur faut-il ?
+3. Le mur mesure 170 cm. Quelle largeur de photo choisir, sans rien changer d'autre ?
+
+**Solution**
+
+1. **Les zones.** La photo est le contenu, le carton la marge interne, le bois la bordure. L'espace entre les cadres est l'écart, `gap`.
+
+:::: calcul Largeur de mur
+- [3] Un cadre occupe $L = w + 2p + 2e$. Trois cadres et deux écarts demandent $M = 3L + 2g$.
+- [2] Ici, $L = 40 + 2 \times 5 + 2 \times 2 = 54$ cm, puis $M = 3 \times 54 + 2 \times 10 = 182$ cm.
+- [4] Dans l'autre sens, on isole $L$ : $L = (M - 2g) / 3 = (170 - 20) / 3 = 50$ cm.
+- [1] On retire le carton et le bois :
+
+  $$w = 50 - 10 - 4 = 36 \text{ cm}$$
+
+::::
+
+**Le lien avec la page.** La deuxième question est `content-box` : on part du contenu. La troisième est `border-box` : on part de la place disponible.
+
+## Exercice 3 — Quelle règle colore le bouton ?
+
+**Difficulté : 2/5**
+
+**Énoncé.** La feuille contient ces quatre règles, dans cet ordre. Toutes visent le bouton `<button type="submit" class="btn-primary">` du formulaire `<form id="record-form" class="record-form">`.
 
 ```css
 #record-form button       { background: var(--color-text); }
@@ -409,44 +604,28 @@ form button[type="submit"] { background: var(--color-alert); }
 ```
 
 1. Calculez la spécificité de chaque sélecteur.
-2. Dites quelle couleur prend le bouton, puis comment obtenir l'accent `#2563EB` sans `!important`.
+2. Quelle couleur prend le bouton ?
+3. Comment obtenir l'accent `#2563EB` sans `!important` ?
 
 **Solution**
 
-Les spécificités valent $(1\,;\,0\,;\,1)$, $(0\,;\,0\,;\,1)$, $(0\,;\,2\,;\,0)$ et $(0\,;\,1\,;\,2)$. Le premier sélecteur a seul un identifiant : il gagne, et le bouton prend la couleur du texte `#1F2937`.
+| Sélecteur | Identifiants $a$ | Classes et attributs $b$ | Types $c$ | Rang |
+|---|---|---|---|---|
+| `#record-form button` | 1 | 0 | 1 | 1er |
+| `.record-form .btn-primary` | 0 | 2 | 0 | 2e |
+| `form button[type="submit"]` | 0 | 1 | 2 | 3e |
+| `button` | 0 | 0 | 1 | 4e |
 
-On remplace `#record-form button` par `.record-form button`, de spécificité $(0\,;\,1\,;\,1)$. La règle `.record-form .btn-primary`, en $(0\,;\,2\,;\,0)$, l'emporte alors, et le bouton prend l'accent.
+2. **La couleur du texte, `#1F2937`.** Seul le premier sélecteur a $a = 1$. On n'a même pas besoin de regarder les autres colonnes.
+3. **Retirer l'identifiant.** On écrit `.record-form button`, de spécificité $(0\,;\,1\,;\,1)$. La règle `.record-form .btn-primary`, avec $b = 2$, passe devant, où qu'elle soit dans la feuille.
 
-::: demonstration
+![Les quatre sélecteurs classés comme au podium : la colonne des identifiants décide d'abord, puis celle des classes, puis celle des types](img/csm-cascade.svg)
 
-**Données.** Quatre sélecteurs ; ordre de comparaison de la règle 1 : $a$, puis $b$, puis $c$.
+**Sur le schéma.**
 
-**On cherche.** Le sélecteur de plus grande spécificité.
-
-**Raisonnement.** Démonstration directe : on calcule chaque triplet, puis on les compare dans l'ordre du dictionnaire.
-
-**Étape 1, les triplets.** On compte identifiants, classes et types dans chaque sélecteur.
-
-:::: calcul Spécificité des quatre sélecteurs
-- [4] On rappelle que l'attribut `[type="submit"]` compte comme une classe, et qu'un combinateur ne compte pas.
-- [3] `#record-form button` : un identifiant, un type, soit $(1\,;\,0\,;\,1)$.
-- [3] `button` : un type, soit $(0\,;\,0\,;\,1)$.
-- [3] `.record-form .btn-primary` : deux classes, soit $(0\,;\,2\,;\,0)$.
-- [3] `form button[type="submit"]` : deux types et un attribut, soit $(0\,;\,1\,;\,2)$.
-- [2] On compare d'abord $a$ : seul le premier sélecteur a $a = 1 > 0$.
-- [1] Résultat : le maximum est $(1\,;\,0\,;\,1)$.
-
-::::
-
-**Étape 2, la correction.** Sans identifiant, $a = 0$ pour les quatre sélecteurs. On compare alors $b$, qui vaut $2$ pour `.record-form .btn-primary`, $1$ pour `.record-form button` et `form button[type="submit"]`, $0$ pour `button` :
-
-$$2 > 1 > 0$$
-
-La règle `.record-form .btn-primary`, avec $b = 2$, gagne donc, quel que soit son rang dans la feuille.
-
-**Conclusion.** Le bouton prend `#1F2937` à cause de $(1\,;\,0\,;\,1)$ ; en remplaçant l'identifiant par la classe, il prend l'accent `#2563EB`.
-
-:::
+- **Colonne rouge.** Un seul identifiant suffit à gagner.
+- **Colonnes suivantes.** Elles ne servent qu'à départager les égalités.
+- **Interprétation.** Dix classes ne battent pas un identifiant : on compare colonne par colonne, sans additionner.
 
 ```python run
 import re
@@ -494,51 +673,29 @@ for selector, _ in before:
 print(f"Couleur appliquée : {winner(before)}")
 print(f"Après correction : {winner(after)}")
 ```
+## Exercice 4 — Le champ commentaire qui rétrécit
 
-## Exercice 2 — Le champ commentaire qui rétrécit
+**Difficulté : 3/5**
 
-La rangée du formulaire mesure 496 px. Elle contient le champ durée (128 px dans tous les cas), le champ commentaire (`flex: 1`) et le bouton, avec `gap: 1rem`. Le bouton a `width: 9rem`, `padding: 0 1rem` et une bordure de 2 px. La police racine vaut 16 px.
+**Énoncé.** La rangée du formulaire mesure 496 px. Elle contient le champ durée (128 px), le commentaire (`flex: 1`) et le bouton, avec `gap: 1rem`. Le bouton a `width: 9rem`, `padding: 0 1rem` et une bordure de 2 px. La police racine vaut 16 px.
 
-1. Calculez la largeur occupée par le bouton, avec et sans `box-sizing: border-box`.
-2. Déduisez-en la largeur du champ commentaire dans les deux cas.
+1. Calculez la largeur du bouton, sans puis avec `box-sizing: border-box`.
+2. Déduisez-en la largeur du commentaire dans les deux cas.
 
 **Solution**
 
-En `content-box`, le bouton occupe $144 + 32 + 4 = 180$ px, et le commentaire $496 - 128 - 180 - 32 = 156$ px. En `border-box`, le bouton occupe 144 px et le commentaire 192 px. L'oubli de `border-box` coûte 36 px au champ de saisie.
+:::: calcul Bouton et commentaire
+- [3] Le bouton occupe $L_b = w + 2p + 2e$ en `content-box`, et $L_b = w$ en `border-box`. Le commentaire reçoit $L_c = W - L_d - L_b - 2g$, où $L_d$ est le champ durée.
+- [2] En pixels : $w = 9 \times 16 = 144$, $p = 16$, $e = 2$, $g = 16$.
+- [2] En `content-box` : $L_b = 144 + 32 + 4 = 180$ px, puis $L_c = 496 - 128 - 180 - 32 = 156$ px.
+- [4] En `border-box`, le bouton rend $2p + 2e = 36$ px, que le commentaire récupère en entier.
+- [1] On obtient donc :
 
-::: demonstration
-
-**Données.** $W = 496$ px ; champ durée 128 px ; $w = 9$ rem, $p = 1$ rem, $e = 2$ px ; $g = 1$ rem ; $f_r = 16$ px ; $n = 3$ éléments.
-
-**On cherche.** La largeur $L_b$ du bouton et la largeur $L_c$ du commentaire.
-
-**Raisonnement.** Raisonnement par disjonction de cas : la valeur de `box-sizing` est soit `content-box`, soit `border-box` ; ces deux cas couvrent toutes les possibilités.
-
-**Étape 1, les conversions.** D'après la règle 3, on multiplie chaque longueur en `rem` par $f_r$ :
-
-$$w = 9 \times 16 = 144\ \text{px}$$
-
-De même, $p = 1 \times 16 = 16$ px et $g = 16$ px.
-
-**Étape 2, les deux cas.** On applique la règle 2 au bouton, puis la règle 4 au commentaire.
-
-:::: calcul Bouton et commentaire selon box-sizing
-- [3] Cas `content-box` : la règle 2 donne $L_b = w + 2p + 2e$.
-- [4] Application numérique : $L_b = 144 + 2 \times 16 + 2 \times 2 = 144 + 32 + 4 = 180$ px.
-- [3] La règle 4, avec $n - 1 = 2$ écarts, donne $L_c = W - 128 - L_b - 2g$.
-- [4] Application numérique : $L_c = 496 - 128 - 180 - 32 = 156$ px.
-- [3] Cas `border-box` : la bordure et la marge interne sont comprises dans $w$, donc $L_b = w = 144$ px.
-- [4] Application numérique : $L_c = 496 - 128 - 144 - 32 = 192$ px.
-- [2] Écart entre les deux cas : $192 - 156 = 36$ px, soit $2p + 2e$.
-- [1] Résultat :
-
-  $$L_c = 156\ \text{px en content-box} \qquad L_c = 192\ \text{px en border-box}$$
+  $$L_c = 156 + 36 = 192 \text{ px}$$
 
 ::::
 
-**Conclusion.** Le bouton occupe 180 px ou 144 px ; le champ commentaire mesure 156 px sans `border-box` et 192 px avec.
-
-:::
+**Ce que cela change.** Sans `border-box`, le champ de saisie perd 36 px, presque un cinquième de sa largeur.
 
 ```python run
 from dataclasses import dataclass
@@ -574,54 +731,138 @@ for border_box in (False, True):
     print(f"{label:<11} : bouton {button_px} px, "
           f"commentaire {comment_px} px")
 ```
+## Exercice 5 — Des cartes qui se rangent seules
 
-## Exercice 3 — La page du bon sur le téléphone et la tablette (exercice pivot : mise en page adaptative)
+**Difficulté : 3/5**
 
-La page `.work-order-page` a une marge interne de `1rem` de chaque côté. Elle suit la feuille mobile d'abord de la règle 6 : une colonne, puis `2fr 1fr` avec `gap: 1.5rem` à partir de `37.5rem`. L'encadré du budget doit mesurer au moins `15rem` pour que la jauge reste lisible avec des gants.
+**Énoncé.** La liste des bons affiche une carte par bon. Une carte doit mesurer au moins `15rem` pour rester lisible. On écrit :
 
-1. Donnez les largeurs des colonnes sur un téléphone de 360 px et sur la tablette de 800 px.
-2. Vérifiez la contrainte de l'encadré sur la tablette.
-3. Écrivez trois tests Python de ces résultats.
+```css
+.work-order-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.5rem;
+}
+```
+
+La liste a 16 px de marge interne de chaque côté.
+
+1. Combien de colonnes voit-on sur un téléphone de 360 px, sur la tablette de 800 px et sur un écran de 1 280 px ?
+2. Quelle largeur a chaque carte ?
+3. Quel est l'avantage par rapport à une requête média ?
 
 **Solution**
 
-Sur le téléphone, $360 < 600$ : une seule colonne de $360 - 32 = 328$ px. Sur la tablette, $800 \geq 600$ : deux colonnes de 496 px et 248 px. L'encadré exige $15 \times 16 = 240$ px, et $248 \geq 240$ : la contrainte est tenue, avec 8 px de marge.
+:::: calcul Nombre et largeur des cartes
+- [3] D'après la [formule du cours](#regle-6-mobile-d-abord-media-et-variables-css), $k$ est la partie entière de $(W + g) / (m + g)$. Chaque carte mesure ensuite $(W - (k - 1)\,g) / k$.
+- [4] En pixels, $m = 15 \times 16 = 240$ et $g = 24$, donc $m + g = 264$.
+- [2] Largeurs utiles, en retirant 32 px : 328, 768 et 1 248 px.
+- [2] Quotients : $352 / 264 \approx 1{,}3$, puis $792 / 264 = 3$, puis $1\,272 / 264 \approx 4{,}8$. On garde 1, 3 et 4 colonnes.
+- [1] Les cartes mesurent 328 px sur le téléphone, $(768 - 48) / 3 = 240$ px sur la tablette et, sur le grand écran :
 
-::: demonstration
-
-**Données.** Marge interne $m = 16$ px de chaque côté ; seuil $37{,}5$ rem ; $g = 1{,}5$ rem ; colonnes `2fr 1fr` ; minimum de l'encadré $15$ rem ; $f_r = 16$ px ; écrans de 360 et 800 px.
-
-**On cherche.** Les largeurs de colonnes sur chaque écran, puis la comparaison de l'encadré à son minimum.
-
-**Raisonnement.** Raisonnement par disjonction de cas : la largeur $E$ de l'écran est soit inférieure au seuil, soit supérieure ou égale ; ces deux cas couvrent tous les écrans.
-
-**Étape 1, le seuil.** D'après la règle 3, on convertit le seuil en pixels :
-
-$$37{,}5 \times 16 = 600\ \text{px}$$
-
-**Étape 2, les deux cas.** On calcule la largeur utile $W = E - 2m$, puis les colonnes.
-
-:::: calcul Colonnes sur le téléphone et la tablette
-- [3] Cas $E = 360 < 600$ : la requête média ne s'applique pas, la grille a une colonne.
-- [4] Largeur utile : $W = 360 - 2 \times 16 = 328$ px, et une colonne unique occupe toute la largeur utile.
-- [3] Cas $E = 800 \geq 600$ : la grille passe à `2fr 1fr`, avec $g = 1{,}5 \times 16 = 24$ px.
-- [4] Largeur utile : $W = 800 - 2 \times 16 = 768$ px ; espace libre : $768 - 24 = 744$ px.
-- [3] La règle 5 donne $1\,\text{fr} = \dfrac{744}{2 + 1} = 248$ px.
-- [2] Colonnes : $2 \times 248 = 496$ px et $1 \times 248 = 248$ px.
-- [4] Contrôle : $496 + 24 + 248 = 768$ px, la largeur utile.
-- [1] Résultat : $328$ px sur le téléphone ; $496$ et $248$ px sur la tablette.
+  $$\frac{1\,248 - 72}{4} = 294 \text{ px}$$
 
 ::::
 
-**Étape 3, la contrainte.** Le minimum de l'encadré vaut $15 \times 16 = 240$ px. Or :
+![Trois écrans : le téléphone montre une carte par ligne, la tablette trois, le grand écran quatre](img/csm-cartes.svg)
 
-$$248 - 240 = 8 > 0$$
+**Sur le schéma.**
 
-L'encadré est donc assez large sur la tablette. Sur le téléphone, il occupe toute la colonne de 328 px, plus large que 240 px.
+- **Même règle partout.** Aucune requête média n'est écrite.
+- **Sur la tablette.** Les trois cartes ont tout juste la largeur minimale, 240 px.
+- **Interprétation.** Le nombre de colonnes découle de la place disponible, pas du nom de l'appareil.
 
-**Conclusion.** Le téléphone affiche une colonne de 328 px ; la tablette, deux colonnes de 496 px et 248 px ; l'encadré dépasse son minimum de 240 px de 8 px.
+3. **Une seule règle.** Elle s'adapte à tous les écrans, même à ceux qui n'existent pas encore.
 
-:::
+```python run
+CARD_MIN_PX = 240
+GAP_PX = 24
+PAGE_PADDING_PX = 16
+
+
+def cards(screen_px):
+    """Number of columns, then width of each card."""
+    width = screen_px - 2 * PAGE_PADDING_PX
+    columns = max(1, (width + GAP_PX) // (CARD_MIN_PX + GAP_PX))
+    return columns, (width - (columns - 1) * GAP_PX) / columns
+
+
+for screen in (360, 800, 1280):
+    columns, card = cards(screen)
+    print(f"Écran de {screen} px : {columns} colonne(s) de {card:.0f} px")
+```
+
+## Exercice 6 — Le bon seuil
+
+**Difficulté : 4/5**
+
+**Énoncé.** La page du bon passe à deux colonnes `2fr 1fr` à partir de 600 px. L'encadré du budget doit mesurer au moins 240 px. La page a 16 px de marge interne de chaque côté et 24 px d'écart.
+
+1. Quelle largeur a l'encadré sur un écran de 600 px ? Est-ce suffisant ?
+2. Exprimez la largeur d'écran minimale $E_{\min}$ avec $m$ (minimum de l'encadré), $g$ et $M$ (marge interne).
+3. Donnez le seuil à écrire, en `rem`. La tablette garde-t-elle ses deux colonnes ?
+
+**Solution**
+
+:::: calcul Seuil juste
+- [3] L'encadré reçoit une fraction sur trois : $L = (E - 2M - g) / 3$.
+- [2] À 600 px : $L = (600 - 32 - 24) / 3 = 544 / 3 \approx 181$ px. C'est moins que 240 : la jauge est trop étroite.
+- [4] On veut $L \geq m$. On multiplie par 3, puis on ajoute $g$ et $2M$ des deux côtés : $E \geq 3m + g + 2M$.
+- [2] Ici, $E_{\min} = 3 \times 240 + 24 + 32 = 776$ px.
+- [1] En `rem` :
+
+  $$\frac{776}{16} = 48{,}5 \text{ rem}$$
+
+::::
+
+**Le seuil.** On écrit `@media (min-width: 48.5rem)`. La tablette fait 800 px, plus que 776 : elle garde ses deux colonnes, de 496 et 248 px.
+
+![Largeur de l'encadré selon celle de l'écran : la droite passe sous 240 pixels entre 600 et 776 pixels d'écran, zone en rouge](img/csm-seuil.svg)
+
+**Sur le graphique.**
+
+- **Droite bleue.** La largeur de l'encadré avec deux colonnes.
+- **Ligne verte.** Le minimum de 240 px.
+- **Zone rouge.** Les écrans de 600 à 776 px, où l'ancien seuil donne un encadré trop étroit.
+- **Interprétation.** Aucun appareil de l'atelier n'est dans cette zone, mais une fenêtre réduite y passe. Tester deux écrans ne suffit pas.
+
+## Exercice 7 — La page du bon sur le téléphone et la tablette (exercice pivot : mise en page adaptative)
+
+**Difficulté : 5/5**
+
+**Énoncé.** La page a une marge interne de `1rem` de chaque côté. Elle a une colonne par défaut, puis `2fr 1fr` avec `gap: 1.5rem` à partir de `48.5rem`. Dans l'encadré, la jauge du budget a une marge interne de 16 px de chaque côté.
+
+**Rappel.** Convertir des `rem` en pixels est une situation de [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md).
+
+1. Donnez les largeurs des colonnes sur un téléphone de 360 px et sur la tablette de 800 px.
+2. Le bon a 480 min de budget, dont 360 utilisées. Quelle est la largeur de la partie colorée de la jauge sur chaque écran ?
+3. Écrivez les tests de ces résultats.
+4. Où doit être calculé le pourcentage de 75 % ?
+
+**Solution**
+
+:::: calcul Colonnes
+- [3] La largeur utile vaut $W = E - 2M$. Sous le seuil, il y a une colonne de largeur $W$. Au-dessus, $1\,\text{fr} = (W - g) / 3$.
+- [2] Téléphone : $360 < 776$, donc une colonne de $360 - 32 = 328$ px.
+- [2] Tablette : $800 \geq 776$, donc $W = 768$ px et $1\,\text{fr} = (768 - 24) / 3 = 248$ px.
+- [4] On contrôle en additionnant : $496 + 24 + 248 = 768$ px.
+- [1] La colonne principale de la tablette mesure donc :
+
+  $$2 \times 248 = 496 \text{ px}$$
+
+::::
+
+:::: calcul Jauge
+- [3] La jauge occupe l'encadré moins ses marges internes, et la partie colorée la fraction utilisée $T / B$ : $J = (L - 2p)\,T / B$.
+- [2] La fraction vaut $360 / 480 = 0{,}75$.
+- [4] Sur le téléphone, l'encadré prend toute la colonne : $J = (328 - 32) \times 0{,}75 = 222$ px.
+- [1] Sur la tablette :
+
+  $$J = (248 - 32) \times 0{,}75 = 162 \text{ px}$$
+
+::::
+
+4. **Dans l'adaptateur, à partir du bon.** La feuille de style ne connaît que `width: 75%`. Le CSS place ; il ne calcule aucune règle de l'atelier.
 
 ```python run
 from dataclasses import dataclass
@@ -629,7 +870,7 @@ from fractions import Fraction
 
 ROOT_FONT_PX = 16
 PAGE_PADDING_PX = 16
-BREAKPOINT_REM = Fraction(75, 2)
+BREAKPOINT_REM = Fraction(97, 2)
 GAP_REM = Fraction(3, 2)
 ASIDE_MIN_REM = 15
 PHONE_PX = 360
@@ -677,53 +918,80 @@ print("Tablette : " + " et ".join(
     f"{width} px" for width in grid.columns(TABLET_PX)))
 print(f"{len(tests)} tests réussis")
 ```
+**Ce que cela représente.**
+
+- **Données.** Deux écrans, une grille `2fr 1fr`, un seuil de 776 px.
+- **Méthode.** On retire les marges, on compare au seuil, puis on partage : $1\,\text{fr} = (W - g) / 3$.
+- **Résultat.** Une colonne de $360 - 32 = 328$ px, ou deux de 496 et 248 px.
+- **Interprétation.** Les largeurs se prévoient sur le papier. L'inspecteur du navigateur sert ensuite à vérifier, pas à deviner.
 
 # Ce qu'il faut retenir
 
-- Le HTML dit ce que sont les éléments, le CSS comment les afficher ; une règle CSS est un sélecteur suivi de déclarations.
+## Cinq questions pour vérifier
 
-- La spécificité est un triplet (identifiants ; classes, attributs, pseudo-classes ; types), comparé dans l'ordre du dictionnaire ; à égalité, la dernière règle gagne.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-  - $\boldsymbol{(a\,;\,b\,;\,c)}$, avec $a = 0$ dans une feuille saine
+1. Quel sélecteur gagne : `.alert` ou `main article p` ?
+2. Une boîte a `width: 200px`, 10 px de marge interne et 1 px de bordure. Quelle place occupe-t-elle en `content-box` ?
+3. Combien de pixels font `1.5rem`, avec la police par défaut ?
+4. Une grille `3fr 1fr` a 20 px d'écart dans 820 px. Combien mesure chaque colonne ?
+5. On veut ranger des éléments.
+   - **Question a.** Trois champs sur une ligne : Flexbox ou Grid ?
+   - **Question b.** Une page avec une colonne principale et un encadré ?
 
-- Avec `box-sizing: border-box`, la largeur déclarée est la largeur occupée ; sinon on ajoute marges internes et bordures.
+**Solution**
 
-  - $\boldsymbol{L = w + 2p + 2e}$ en `content-box`
+1. **`.alert`, car $b = 1$ contre $b = 0$.** Trois types ne battent pas une classe. À revoir : [Règle 1](#regle-1-la-specificite-se-calcule-comme-un-triplet).
+2. **222 px, car $200 + 2 \times 10 + 2 \times 1 = 222$.** À revoir : [Règle 2](#regle-2-le-modele-de-boite-box-sizing).
+3. **24 px, car $1{,}5 \times 16 = 24$.** À revoir : [Règle 3](#regle-3-les-unites-px-rem-et).
+4. **600 et 200 px, car $(820 - 20) / 4 = 200$.** À revoir : [Règle 5](#regle-5-grid-des-colonnes-en-fractions-fr).
+5. **Une ligne ou une grille.** À revoir : [Placer les boîtes](#placer-les-boites-flexbox-et-grid).
+   - **Réponse a.** Flexbox.
+   - **Réponse b.** Grid.
 
-- `1rem` vaut la taille de police racine, 16 px par défaut ; `%` se rapporte au parent.
+## L'essentiel
 
-- Flexbox range sur une ligne, Grid en grille ; `fr` partage l'espace libre (ici, sans colonne de taille fixe).
-
-  - $\boldsymbol{1\,\text{fr} = \dfrac{W - (k - 1)\,g}{\sum f_i}}$
-
-- Mobile d'abord : une colonne sans requête média, puis `@media (min-width: …)` ; les couleurs de la charte dans des variables CSS.
+- Le HTML dit ce que sont les éléments ; le CSS dit comment les afficher.
+- La règle la plus précise gagne : identifiants, puis classes, puis types. À égalité, la dernière écrite gagne.
+- Sans `border-box`, on ajoute les marges internes et les bordures :
+  - $\boldsymbol{L = w + 2p + 2e}$
+- `1rem` vaut la taille de police racine, 16 px par défaut.
+- Flexbox range sur une ligne ; Grid découpe en colonnes. Une fraction vaut :
+  - $\boldsymbol{1\,\text{fr} = \frac{W - (k - 1)\,g}{\sum f_i}}$
+- On commence par le petit écran, et l'on calcule le seuil à partir du contenu.
+- Les couleurs de la charte sont des variables, écrites une seule fois.
+- Image mentale : une étagère. On retire d'abord les montants, puis on partage la place qui reste entre les cases.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Outil / règle / formule | Section |
+| Ce que je veux faire | Outil, règle ou formule | Section |
 |---|---|---|
-| Savoir quelle règle s'applique | spécificité $(a\,;\,b\,;\,c)$, puis ordre d'écriture | Règle 1, exercice 1 |
-| Éviter une surenchère de sélecteurs | classes seulement, pas d'identifiant ni de `!important` | Pièges |
-| Obtenir la largeur déclarée | `box-sizing: border-box` sur toutes les boîtes | Règle 2, exercice 2 |
-| Convertir une longueur | $x_{\text{px}} = x_{\text{rem}} \times f_r$ | Règle 3 |
+| Savoir quelle règle s'applique | spécificité $(a\,;\,b\,;\,c)$, puis ordre d'écriture | Règle 1, exercice 3 |
+| Obtenir la largeur déclarée | `box-sizing: border-box` | Règle 2, exercice 4 |
+| Convertir une longueur | $x_{\text{px}} = x_{\text{rem}} \times f_r$ | Règle 3, exercice 1 |
 | Ranger un formulaire sur une ligne | `display: flex`, `gap`, `flex: 1` | Règle 4 |
-| Découper la page en colonnes | `display: grid`, `grid-template-columns: 2fr 1fr` | Règle 5 |
-| Adapter la page à l'écran | mobile d'abord, `@media (min-width: 37.5rem)` | Règle 6, exercice 3 |
+| Découper la page en colonnes | `grid-template-columns: 2fr 1fr` | Règle 5 |
+| Ranger des cartes sans requête média | `repeat(auto-fill, minmax(15rem, 1fr))` | Règle 6, exercice 5 |
+| Choisir un seuil | $E_{\min} = 3m + g + 2M$ pour `2fr 1fr` | Exercice 6 |
 | Garder la charte en un seul endroit | variables `--color-…` et `var()` | Règle 6 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Exo7, *Systèmes linéaires*, d'après Eva Bayer-Fluckiger et Sophie Chemla, révisé par Arnaud Bodin](https://exo7.emath.fr/cours/ch_syslin.pdf) : résolution d'une équation linéaire.
+- [Exo7, *Les nombres réels*](https://exo7.emath.fr/cours/ch_reels.pdf) : partie entière.
 - [W3C, *Selectors Level 4*, calcul de la spécificité](https://www.w3.org/TR/selectors-4/#specificity-rules)
-- [W3C, *CSS Cascading and Inheritance Level 4*](https://www.w3.org/TR/css-cascade-4/)
-- [W3C, *CSS Grid Layout Module Level 1*](https://www.w3.org/TR/css-grid-1/)
+- [W3C, *CSS Grid Layout Module Level 1*, partie 11.7.1 « Find the Size of an fr »](https://www.w3.org/TR/css-grid-1/#algo-find-fr-size)
 - [W3C, *CSS Flexible Box Layout Module Level 1*](https://www.w3.org/TR/css-flexbox-1/)
 - [W3C, *Media Queries Level 4*](https://www.w3.org/TR/mediaqueries-4/)
-- [W3C, *CSS Custom Properties for Cascading Variables Module Level 1*](https://www.w3.org/TR/css-variables-1/)
 - [W3C, `WCAG 2.1`, critère 2.5.5 « Target Size »](https://www.w3.org/TR/WCAG21/#target-size)
+
+## Vidéos et liens
+
+- [Vidéo — Grafikart.fr : la spécificité des sélecteurs](https://youtu.be/4T4vRdhkCxw)
+- [Vidéo — Grafikart.fr : les flexbox en CSS](https://youtu.be/6I29C_6FPPA)
+- [Vidéo — Grafikart.fr : les grilles en CSS](https://youtu.be/RuhP2caU8iQ)
 - [Service de validation CSS du W3C](https://jigsaw.w3.org/css-validator/)
-- [MDN (Mozilla Developer Network), la spécificité CSS (en français)](https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Cascade/Specificity)
-- [MDN, le modèle de boîte (en français)](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics/Box_model)
-- [Martin Fowler, *Presentation Domain Data Layering*](https://martinfowler.com/bliki/PresentationDomainDataLayering.html)
-- [Alistair Cockburn, *Hexagonal Architecture*](https://alistair.cockburn.us/hexagonal-architecture/)
-- [Documentation Python : `dataclasses`, instances figées et comparaison](https://docs.python.org/fr/3/library/dataclasses.html)
-- [Documentation Python : `fractions`, nombres rationnels](https://docs.python.org/fr/3/library/fractions.html)
+- [MDN (Mozilla Developer Network) : la spécificité, en français](https://developer.mozilla.org/fr/docs/Web/CSS/Guides/Cascade/Specificity)
+- [MDN : le modèle de boîte, en français](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Styling_basics/Box_model)
