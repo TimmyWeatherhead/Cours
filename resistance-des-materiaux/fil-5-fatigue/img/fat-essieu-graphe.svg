@@ -53,5 +53,5 @@
 <circle cx="516.3" cy="192.0" r="6" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="526.3" y="216.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">53,3 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : coefficient de sécurité de l&#x27;essieu en 42CrMo4</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">D = d + 10 mm, r = 3 mm, M = 588,6 N·m ; s = σD / (Kf σnom)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">D = d + 10 mm, r = 3 mm, M = 588,6 N·m ; s = σ<tspan font-size="12" baseline-shift="sub">D</tspan> / (K<tspan font-size="12" baseline-shift="sub">f</tspan> σ<tspan font-size="12" baseline-shift="sub">nom</tspan>)</text>
 </svg>

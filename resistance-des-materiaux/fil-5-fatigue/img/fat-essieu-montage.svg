@@ -37,8 +37,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="340.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">1 000 mm entre roues</text>
 <polygon points="160,485 196.0,395 724.0,395 760.0,485" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
 <line x1="140.0" y1="485.0" x2="790.0" y2="485.0" stroke="#1f2937" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="387.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">Mf = P c = 588,6 N·m, constant entre les paliers</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="381.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">M<tspan font-size="12" baseline-shift="sub">f</tspan> = P c = 588,6 N·m, constant entre les paliers</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="794.0" y="489.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">x</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="440.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">Mf</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="528.0" font-size="12" fill="#6b7280" text-anchor="middle">échelle 0,6 px/mm ; moment exact, nul aux roues</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="440.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">M<tspan font-size="12" baseline-shift="sub">f</tspan></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="528.0" font-size="12" fill="#6b7280" text-anchor="middle">moment exact, nul aux roues</text>
 </svg>

@@ -62,5 +62,5 @@
 <circle cx="452.0" cy="173.3" r="6" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="195.3" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">14,7 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : biellette en S355 laminé à chaud, ±25 kN</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">s = σD × 30 t / 25 000, σD ≈ 113,2 MPa (largeur 30 mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">s = σ<tspan font-size="12" baseline-shift="sub">D</tspan> × 30 t / 25 000, σ<tspan font-size="12" baseline-shift="sub">D</tspan> ≈ 113,2 MPa (largeur 30 mm)</text>
 </svg>
