@@ -3,26 +3,48 @@ id: Timmy-INF-CLO-AHEX-001
 titre: "L'architecture hexagonale : ports et adaptateurs"
 niveau: avance
 classe: BAC+3
+filiere: [BUT]
 tags: [but-informatique, ddd, architecture-hexagonale, ports-et-adaptateurs, depot, inversion-des-dependances]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 4
-resume: L'architecture hexagonale place le domaine au centre de l'application et repousse la base de données, l'interface web et les tests à sa périphérie. Le domaine déclare des ports, que des adaptateurs interchangeables branchent sur le monde extérieur. Appliquée à la GMAO de l'atelier, elle permet de passer d'un dépôt en mémoire à une base SQL sans toucher au bon de travail.
+resume: Une lampe se branche sur n'importe quelle prise de la maison ; elle ignore d'où vient le courant. Un bon logiciel est construit pareil. Ce cours apprend à placer les règles du métier au centre, à les entourer de prises, puis à changer de base de données ou d'écran sans toucher au cœur du programme.
 ---
 
-> **Fil rouge (conception logicielle pilotée par le domaine)** · **Référentiel : Eric Evans, *Domain-Driven Design* (2003) ; Vaughn Vernon, *Implementing Domain-Driven Design* (2013)** · **Vient de** : [Entités, objets-valeurs et agrégats](entites-objets-valeurs-agregats.md), [Les tests d'abord](tests-d-abord.md) · **Sert à** : [Bases relationnelles et SQL (langage de requêtes structuré)](../bases-de-donnees/bases-relationnelles-sql.md), [Design patterns](../design-patterns/design-patterns.md)
+> **Fil rouge Conception logicielle** · **Vient de** : [entités, objets-valeurs et agrégats](entites-objets-valeurs-agregats.md), [les tests d'abord](tests-d-abord.md) · **Sert à** : [bases relationnelles et langage de requêtes](../bases-de-donnees/bases-relationnelles-sql.md), [patrons de conception](../design-patterns/design-patterns.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 3 « Adapter des applications sur un ensemble de supports (embarqué, web, mobile, IoT…) » ; apprentissage critique « AC31.01 : Choisir et implémenter les architectures adaptées » ; ressource R5.Real.08 « Qualité de développement » ; référentiel du métier : Alistair Cockburn, *Hexagonal Architecture* (2005)
 
-# Ce que la méthode représente
+**À la fin de ce cours, vous saurez :**
+
+- ranger une classe dans la bonne couche, et contrôler le sens des dépendances (exercices 1 et 2) ;
+- reconnaître et nommer un port (exercice 3) ;
+- compter ce que les ports font gagner (exercice 4) ;
+- rendre l'horloge remplaçable, et vérifier un adaptateur par un contrat (exercices 5 et 6) ;
+- assembler une application complète et prouver que sa règle est toujours vraie (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+# Ce que la notion représente
 
 ## Le problème : un métier collé à la base et à l'écran
 
-La PME d'usinage a maintenant un domaine qui tient debout. Le bon de travail `WorkOrder` refuse une intervention qui dépasse son budget, et les tests du [cours précédent](tests-d-abord.md) le prouvent sans base de données.
+La petite et moyenne entreprise (PME) d'usinage a maintenant un domaine solide. Le bon de travail `WorkOrder` refuse une intervention qui dépasse son budget, et les tests du [cours précédent](tests-d-abord.md) le prouvent sans base de données.
 
-Il reste à livrer l'application : une page web pour les techniciens, une base SQL pour garder les bons de travail. Le danger est connu. Si la classe `WorkOrder` écrit elle-même ses requêtes SQL, la règle des 480 min ne se teste plus sans base.
+Il reste à livrer l'application : une page web pour les techniciens, une base SQL (Structured Query Language, langage de requêtes) pour garder les bons de travail. Le danger est connu. Si la classe `WorkOrder` écrit elle-même ses requêtes SQL, la règle des 480 min ne se teste plus sans base.
 
 Pire, changer de base ou ajouter une application mobile oblige alors à modifier le cœur du métier. Le code qui vaut le plus cher, celui qui porte les règles de l'atelier, devient le plus fragile.
 
 L'**architecture hexagonale** répond à ce problème. Alistair Cockburn l'a publiée en 2005 sous le nom de **ports et adaptateurs** (*ports and adapters*). Son idée : le domaine ne dépend de rien, et la technique dépend du domaine.
+
+::: facile
+Le cœur : les règles de l'atelier.
+Autour : l'écran, la base de données.
+On change le tour, le cœur reste.
+:::
 
 ## Le domaine au centre, les techniques autour
 
@@ -33,6 +55,21 @@ On range le code en trois **couches**. Une couche est un ensemble de modules qui
 - **Infrastructure.** Tout ce qui touche le monde extérieur : la base SQL, l'interface web, l'horloge, l'envoi de courriels. Elle change quand la technique change.
 
 Le dessin en hexagone n'a rien de géométrique. Les six côtés laissent la place de dessiner plusieurs entrées et sorties, sans faire croire à un « haut » et à un « bas ». Seuls comptent l'intérieur et l'extérieur.
+
+![Un hexagone : au centre le domaine, autour l'application, et sur les côtés les adaptateurs ; à gauche la page web et les tests appellent, à droite les dépôts sont appelés](img/ahx-hexagone.svg)
+
+**Sur le schéma.**
+
+- **Au centre.** Le domaine : les règles, sans aucune technique.
+- **À gauche.** Ceux qui appellent l'application : la page web, les tests.
+- **À droite.** Ceux que l'application appelle, à travers un port.
+- **Interprétation.** Pour changer un élément du bord, on débranche une fiche et on en branche une autre.
+
+::: facile
+**Domaine** : les règles du jeu.
+**Application** : le déroulement de la partie.
+**Infrastructure** : le plateau et les pions.
+:::
 
 ## Port et adaptateur : la prise et la fiche
 
@@ -62,19 +99,67 @@ flowchart TB
 - **Adaptateurs secondaires.** Les dépôts en mémoire et SQL réalisent le port : leurs flèches en pointillés pointent vers lui.
 - **Interprétation.** Toutes les flèches vont de l'extérieur vers l'intérieur : aucune ne part du domaine ni du port, donc le centre ne connaît aucun adaptateur.
 
+::: facile
+Le **port** est la prise.
+L'**adaptateur** est la fiche.
+Même prise, plusieurs fiches possibles.
+:::
+
 ## Approfondissement : oignon et architecture propre
 
 Deux variantes reprennent la même règle. L'**architecture en oignon** de Jeffrey Palermo (2008) dessine des cercles concentriques, avec le domaine au centre. L'**architecture propre** (*Clean Architecture*) de Robert C. Martin (2012) ajoute un cercle des cas d'utilisation entre le domaine et les adaptateurs.
 
 Les trois partagent la **règle de dépendance** : une dépendance de code pointe toujours vers le centre. Les noms des cercles changent d'un auteur à l'autre, pas la direction des flèches.
 
+> **À retenir** : le centre déclare ce dont il a besoin, le bord le fournit. Les dépendances vont toujours vers le centre.
+
+::: facile
+3 dessins, 1 seule idée.
+Les flèches vont vers le centre.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Trois couches, une seule direction de dépendance
+## Règle 1 : diriger les dépendances vers le centre
 
 On dit qu'un module **dépend** d'un autre quand il l'importe. La règle est stricte : le domaine n'importe que le domaine ; l'application importe l'application et le domaine ; l'infrastructure peut importer les trois couches.
 
 Numérotons les couches de l'intérieur vers l'extérieur : domaine $r = 0$, application $r = 1$, infrastructure $r = 2$. Une dépendance d'un module source de rang $r_s$ vers un module cible de rang $r_c$ est permise si et seulement si $r_c \leq r_s$. La cible est alors dans la même couche, ou plus près du centre.
+
+![Trois couches et leurs rangs : les flèches vertes vont vers le centre ou restent dans la couche ; la flèche rouge du domaine vers l'infrastructure est barrée](img/ahx-couches.svg)
+
+**Sur le schéma.**
+
+- **Flèches vertes.** De 2 vers 1, de 1 vers 0 : le rang baisse.
+- **Flèche rouge.** De 0 vers 2 : le domaine connaîtrait la technique.
+- **Interprétation.** On contrôle la règle en comparant deux nombres : un programme peut le faire (exercice 2).
+
+::: demonstration Aucune boucle entre les couches
+
+**Données.** Chaque module a un rang. Toute dépendance d'une source vers une cible vérifie $r_c \leq r_s$. Une **boucle** est une suite de dépendances qui revient au module de départ.
+
+**On cherche.** Une preuve que tous les modules d'une boucle sont dans la même couche.
+
+**Raisonnement.** Démonstration directe : on suit les rangs le long de la boucle.
+
+:::: calcul Rangs le long d'une boucle
+- [3] Notons $r_0, r_1, \dots, r_k$ les rangs rencontrés. La boucle revient au départ, donc $r_k = r_0$.
+- [4] Chaque pas respecte la règle : le rang ne monte jamais.
+
+  $$r_0 \geq r_1 \geq \dots \geq r_k$$
+
+- [4] Pour un module quelconque de rang $r_i$, on a donc $r_0 \geq r_i \geq r_k = r_0$.
+- [1] Le rang $r_i$ est pris entre deux nombres égaux :
+
+  $$r_i = r_0$$
+
+::::
+
+**Conclusion.** Une boucle ne peut pas traverser deux couches : on peut tester et livrer le centre sans le bord (sans unité).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT (Massachusetts Institute of Technology), 2018, p. 425](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : définition d'une boucle, « cycle ». La preuve est appliquée ici aux couches.
+
+:::
 
 Le projet de la GMAO (gestion de maintenance assistée par ordinateur) range ses modules dans un dossier par couche :
 
@@ -106,12 +191,17 @@ class WorkOrder:
     interventions: list = field(default_factory=list)
     closed: bool = False
     events: list = field(default_factory=list)
-    # total(), remaining(), add_intervention(), close() : exercice 3
+    # total(), remaining(), add_intervention(), close(): see exercise 7
 ```
 
 Aucun `import sqlite3`, aucun `import flask` : ce code se teste en une fraction de seconde et ne changera pas si l'atelier change de base de données.
 
-## Règle 2 — Le domaine déclare ses ports, avec ses mots
+::: facile
+0 au centre, 1 autour, 2 au bord.
+Une flèche va vers un nombre plus petit, ou égal.
+:::
+
+## Règle 2 : déclarer les ports avec les mots du domaine
 
 Le domaine doit retrouver un bon de travail sans savoir où il est rangé. Il déclare donc un **port** : une interface qui décrit le service attendu.
 
@@ -133,7 +223,41 @@ Ce port est un **dépôt** (*Repository*) au sens d'Evans : il donne l'illusion 
 
 C'est l'**inversion des dépendances**, le « D » de SOLID (cinq principes de la conception orientée objet). Sans port, le service dépendrait du code SQL. Avec le port, le service et l'adaptateur SQL dépendent tous deux d'une abstraction qui appartient au domaine. La flèche de dépendance de l'adaptateur s'est retournée vers le centre.
 
-## Règle 3 — L'adaptateur réalise le port, dans l'infrastructure
+**Ce que l'on gagne.** Avec $n$ entrées (web, mobile, tests) et $m$ rangements (mémoire, SQL), toutes les combinaisons sont possibles. Faut-il écrire chacune ? Non : une pièce par entrée et une par rangement suffisent.
+
+::: demonstration Des pièces qui s'additionnent, des combinaisons qui se multiplient
+
+**Données.** $n$ adaptateurs primaires et $m$ adaptateurs secondaires, tous branchés sur le même port.
+
+**On cherche.** Le nombre $C$ d'applications que l'on peut assembler, et le nombre $P$ de pièces à écrire.
+
+**Raisonnement.** Démonstration directe : on compte les choix, puis les pièces.
+
+:::: calcul Choix et pièces
+- [3] Assembler une application, c'est choisir une entrée, puis un rangement.
+- [4] Pour chacune des $n$ entrées, il y a $m$ rangements possibles : on ajoute $n$ fois le nombre $m$.
+
+  $$C = n\,m$$
+
+- [4] Chaque adaptateur s'écrit une seule fois. Les deux listes n'ont aucune pièce commune.
+- [1] Le nombre de pièces est donc une somme :
+
+  $$P = n + m$$
+
+::::
+
+**Conclusion.** Grâce au port, $n + m$ pièces donnent $n\,m$ applications (sans unité).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018, p. 657](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : « Product Rule ».
+
+:::
+
+::: facile
+Le centre dit : « j'ai besoin de ranger un bon ».
+Il laisse le choix du placard.
+:::
+
+## Règle 3 : réaliser le port par un adaptateur
 
 Un adaptateur secondaire réalise le port avec une technique. Le plus simple garde les bons dans un dictionnaire ; il sert aux tests et aux démonstrations.
 
@@ -172,7 +296,13 @@ CREATE TABLE intervention (
 
 Le schéma SQL vit dans l'infrastructure. La règle des 480 min, elle, reste dans `WorkOrder` : la base garde les données et le domaine garde les règles.
 
-## Règle 4 — Le service d'application orchestre, le domaine décide
+::: facile
+Un premier placard : un simple dictionnaire.
+Un autre placard : une vraie base de données.
+Les 2 ont la même porte.
+:::
+
+## Règle 4 : orchestrer dans le service, décider dans le domaine
 
 Un **service d'application** réalise un cas d'utilisation, au sens du [diagramme de cas d'utilisation](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md). Il suit toujours la même recette, en trois temps.
 
@@ -196,7 +326,13 @@ class RecordIntervention:
 
 Le service reçoit son dépôt par son constructeur : c'est l'**injection de dépendance**, vue au cours sur l'[héritage et le polymorphisme](../python/poo-heritage-polymorphisme.md). Il ne contient aucun `if` sur le budget : s'il en contenait un, la règle existerait à deux endroits.
 
-## Règle 5 — Les adaptateurs primaires traduisent, l'assemblage branche
+::: facile
+Le service est un chef d'orchestre.
+Il dit qui joue, et quand.
+Le musicien, c'est le bon de travail.
+:::
+
+## Règle 5 : traduire à l'entrée, brancher à l'assemblage
 
 L'interface web est un adaptateur primaire. Elle lit la requête HTTP (protocole de transfert hypertexte), appelle le cas d'utilisation, puis traduit le résultat ou le refus en **code de statut HTTP**. On en emploie trois : 201 pour « créé », 404 pour « introuvable », 422 pour « requête comprise mais refusée ».
 
@@ -225,11 +361,16 @@ Reste à brancher les fiches dans les prises. Un seul endroit, le **point d'asse
 
 ```python
 def build_application() -> RecordIntervention:
-    repository = InMemoryWorkOrderRepository()  # demain : SQL
+    repository = InMemoryWorkOrderRepository()  # tomorrow: SQL
     return RecordIntervention(repository)
 ```
 
 Pour passer en production, on change une ligne de `build_application`. Le domaine, le service et la route web ne bougent pas.
+
+::: facile
+La page web traduit la demande.
+1 seul endroit choisit les pièces et les branche.
+:::
 
 ## Tableau des termes
 
@@ -263,15 +404,15 @@ Ce faux dépôt était déjà un adaptateur, sans en porter le nom. L'architectu
 
 Le technicien de maintenance travaille sur le bon `WO-2026-014`, ouvert pour la machine `PRESSE-03` avec un budget de 480 min, soit une journée de 8 h. On suit chaque appel à travers les couches.
 
-**Étape 1 — Assembler.** Le point d'assemblage crée le dépôt en mémoire et l'injecte dans `RecordIntervention`. On enregistre le bon vide par `save`.
+**Étape 1, assembler.** Le point d'assemblage crée le dépôt en mémoire et l'injecte dans `RecordIntervention`. On enregistre le bon vide par `save`.
 
-**Étape 2 — Enregistrer trois interventions.** La route web reçoit 90, 150 puis 120 min. À chaque appel, le service charge le bon, le domaine vérifie le budget, le service enregistre :
+**Étape 2, enregistrer trois interventions.** La route web reçoit 90, 150 puis 120 min. À chaque appel, le service charge le bon, le domaine vérifie le budget, le service enregistre :
 
 $$90 + 150 + 120 = 360\ \text{min}$$
 
-**Étape 3 — Tenter 180 min de plus.** Le domaine calcule le nouveau total, $360 + 180 = 540$ min, et le compare au budget. Or $540 > 480$ : il lève `DomainError`. La route web répond 422, et le bon garde 360 min.
+**Étape 3, tenter 180 min de plus.** Le domaine calcule le nouveau total, $360 + 180 = 540$ min, et le compare au budget. Or $540 > 480$ : il lève `DomainError`. La route web répond 422, et le bon garde 360 min.
 
-**Étape 4 — Clore le bon.** `close()` passe le bon à l'état clos et ajoute l'événement `WorkOrderClosed`, qui porte le total de 360 min. Une intervention de 30 min, ajoutée après coup, est refusée.
+**Étape 4, clore le bon.** `close()` passe le bon à l'état clos et ajoute l'événement `WorkOrderClosed`, qui porte le total de 360 min. Une intervention de 30 min, ajoutée après coup, est refusée.
 
 **Ce que cela représente.**
 
@@ -280,7 +421,7 @@ $$90 + 150 + 120 = 360\ \text{min}$$
 - **Résultat.** La tentative donne $T + 180 = 540 > 480$ min : elle est refusée et $T = 360$ min.
 - **Interprétation.** Trois couches ont travaillé, et seul le domaine a décidé. La route web a traduit, rien de plus.
 
-Quelques lignes de Python refont les calculs de minutes du domaine ; la chaîne complète, avec ses couches, est rejouée à l'exercice 3 :
+Quelques lignes de Python refont les calculs de minutes du domaine ; la chaîne complète, avec ses couches, est rejouée à l'exercice 7 :
 
 ```python run
 from dataclasses import dataclass
@@ -320,89 +461,97 @@ print(f"Total gardé : {total.minutes} min ; reste : {remaining.minutes} min")
 
 # Pièges classiques
 
-> **Piège classique** : mettre la règle métier dans le service d'application. Un `if total > 480` dans `RecordIntervention` paraît pratique.
->
-> Le jour où un second cas d'utilisation ajoute aussi des interventions, il oublie ce test, et un bon dépasse son budget.
->
-> Moyen de détection : le service ne contient que charger, agir, enregistrer ; toute condition sur des minutes appartient à `WorkOrder`.
+> **Piège classique** : écrire la règle du métier dans le service. **Copie fautive :** « `if total > 480` dans `RecordIntervention`. » **Diagnostic :** un second cas d'utilisation oubliera ce test, et un bon dépassera son budget. **Correction :** le service charge, demande, enregistre. Toute condition sur des minutes appartient à `WorkOrder`.
 
-> **Piège n°2** : faire importer l'infrastructure par le domaine. Une méthode `WorkOrder.save_to_sql()` semble naturelle.
->
-> Elle oblige chaque test du domaine à ouvrir une base, et elle lie le métier à un fournisseur de base de données.
->
-> Moyen de détection : lister les `import` de chaque module du domaine (exercice 1) ; aucun ne doit viser l'infrastructure.
+> **Piège n°2** : faire importer la technique par le domaine. **Copie fautive :** « une méthode `WorkOrder.save_to_sql()`. » **Diagnostic :** chaque test du domaine doit ouvrir une base. **Correction :** l'adaptateur SQL lit le bon et écrit les lignes ; le bon ignore son existence.
 
-> **Piège n°3** : écrire un port avec les mots de la technique. Un port `execute_query(sql)` n'est pas un port : il fait fuir le SQL dans l'application.
->
-> Un adaptateur en mémoire ne pourrait pas le réaliser, et les tests deviendraient impossibles sans base.
->
-> Moyen de détection : chaque méthode d'un port se lit avec le [langage omniprésent](ddd-langage-et-contextes.md) du contexte, comme `get(order_id)` et `save(order)`.
+> **Piège n°3** : nommer un port avec les mots de la technique. **Copie fautive :** « un port `execute_query(sql)`. » **Diagnostic :** un dépôt en mémoire ne pourrait pas le réaliser. **Correction :** `get(order_id)` et `save(order)`, des mots du [langage de l'atelier](ddd-langage-et-contextes.md).
+
+> **Piège n°4** : lire l'heure dans le domaine. **Copie fautive :** « `if date.today() > self.deadline`. » **Diagnostic :** le test est vert aujourd'hui et rouge dans un mois. **Correction :** la date arrive en paramètre, ou par un port `Clock` (exercice 5).
+
+> **Piège n°5** : croire qu'un adaptateur est bon parce qu'il a les bonnes méthodes. **Copie fautive :** « il a `get` et `save`, donc il réalise le port. » **Diagnostic :** il peut oublier un champ en route. **Correction :** on lance les mêmes tests de contrat sur tous les adaptateurs (exercice 6).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Contrôler le sens des dépendances
+## Exercice 1 — À chacun sa couche
 
-Un stagiaire a écrit la GMAO en six modules. Le tableau donne la couche de chaque module.
+**Difficulté : 1/5**
 
-| Module | Couche |
-|---|---|
-| `duration`, `work_order`, `repository` | domaine |
-| `record_intervention` | application |
-| `memory_repository`, `sql_repository`, `web` | infrastructure |
+**Énoncé.** Une bibliothèque écrit son logiciel de prêt. Rangez chaque élément : domaine, application ou infrastructure.
 
-Ses `import` donnent neuf dépendances : `work_order` → `duration` ; `repository` → `work_order` ; `record_intervention` → `repository` et `work_order` ; `memory_repository` → `repository` ; `sql_repository` → `work_order` ; `web` → `record_intervention` ; `work_order` → `sql_repository` ; `record_intervention` → `memory_repository`.
-
-1. Classez chaque dépendance : vers le centre, dans la même couche, ou vers l'extérieur.
-2. Comptez les dépendances interdites et proposez une correction.
+1. La règle « un lecteur emprunte cinq livres au plus ».
+2. La page web de réservation.
+3. Le cas d'utilisation « emprunter un livre » : charger, demander, enregistrer.
+4. L'envoi d'un courriel de rappel.
+5. L'interface `LoanRepository`, avec `get` et `save`.
+6. La table `loan` de la base de données.
 
 **Solution**
 
-Cinq dépendances vont vers le centre et deux restent dans la même couche : ces sept dépendances sont permises. Deux vont vers l'extérieur et sont interdites : `work_order` → `sql_repository` et `record_intervention` → `memory_repository`.
+| Élément | Couche | Question qui aide |
+|---|---|---|
+| 1 | domaine | la règle existait-elle avant le logiciel ? oui |
+| 2 | infrastructure | est-ce une technique d'affichage ? oui |
+| 3 | application | est-ce un déroulement, sans règle ? oui |
+| 4 | infrastructure | est-ce une technique d'envoi ? oui |
+| 5 | domaine | est-ce un besoin, dit avec les mots du métier ? oui |
+| 6 | infrastructure | est-ce une technique de rangement ? oui |
 
-Pour la première, on retire l'import : c'est l'adaptateur SQL qui traduit le bon en lignes. Pour la seconde, le service reçoit le port par son constructeur, et le point d'assemblage choisit l'adaptateur.
+Le port `LoanRepository` est au centre, et sa réalisation au bord. C'est ce qui surprend le plus au début.
 
-::: demonstration
+## Exercice 2 — Contrôler le sens des dépendances
 
-**Données.** Neuf dépendances ; rangs des couches : domaine $r = 0$, application $r = 1$, infrastructure $r = 2$.
+**Difficulté : 2/5**
 
-**On cherche.** Le nombre de dépendances interdites.
+**Énoncé.** Un stagiaire a écrit la GMAO en sept modules :
 
-**Raisonnement.** Raisonnement par disjonction de cas : pour chaque dépendance, le rang de la cible est inférieur, égal ou supérieur au rang de la source ; ces trois cas couvrent toutes les possibilités.
+| Module | Couche | Rang |
+|---|---|---|
+| `duration`, `work_order`, `repository` | domaine | 0 |
+| `record_intervention` | application | 1 |
+| `memory_repository`, `sql_repository`, `web` | infrastructure | 2 |
 
-**Étape 1, la règle.** D'après la règle 1, une dépendance d'une source de rang $r_s$ vers une cible de rang $r_c$ est permise si et seulement si :
+Voici ses neuf dépendances, numérotées :
 
-$$r_c \leq r_s$$
+| N° | Source | Cible |
+|---|---|---|
+| 1 | `work_order` | `duration` |
+| 2 | `repository` | `work_order` |
+| 3 | `record_intervention` | `repository` |
+| 4 | `record_intervention` | `work_order` |
+| 5 | `memory_repository` | `repository` |
+| 6 | `sql_repository` | `work_order` |
+| 7 | `web` | `record_intervention` |
+| 8 | `work_order` | `sql_repository` |
+| 9 | `record_intervention` | `memory_repository` |
 
-**Étape 2, les trois cas.** On classe les neuf dépendances.
+1. Quelles dépendances sont interdites ?
+2. Proposez une correction pour chacune.
 
-:::: calcul Classement des neuf dépendances
-- [4] On écrit chaque dépendance sous la forme $r_s \to r_c$, en lisant les rangs dans le tableau.
-- [3] Cas $r_c < r_s$, vers le centre : `record_intervention` vers `repository` et vers `work_order` ($1 \to 0$, deux fois), `memory_repository` et `sql_repository` vers le domaine ($2 \to 0$, deux fois), `web` vers `record_intervention` ($2 \to 1$). Cela fait 5 dépendances.
-- [3] Cas $r_c = r_s$, même couche : `work_order` vers `duration` et `repository` vers `work_order` ($0 \to 0$). Cela fait 2 dépendances.
-- [3] Cas $r_c > r_s$, vers l'extérieur : `work_order` vers `sql_repository` ($0 \to 2$) et `record_intervention` vers `memory_repository` ($1 \to 2$). Cela fait 2 dépendances.
-- [4] On vérifie que rien n'est oublié : $5 + 2 + 2 = 9$, le nombre de dépendances de l'énoncé.
-- [2] Les deux premiers cas sont permis : $5 + 2 = 7$ dépendances.
-- [1] Résultat : $9 - 7 = 2$ dépendances interdites.
+**Solution**
+
+:::: calcul Dépendances permises et interdites
+- [3] Une dépendance est permise si $r_c \leq r_s$. On compare les deux rangs de chaque ligne.
+- [4] Même couche : les lignes 1 et 2, de 0 vers 0. Vers le centre : les lignes 3 et 4, de 1 vers 0 ; les lignes 5 et 6, de 2 vers 0 ; la ligne 7, de 2 vers 1.
+- [4] Vers l'extérieur : la ligne 8, de 0 vers 2, et la ligne 9, de 1 vers 2.
+- [2] Permises : $2 + 2 + 2 + 1 = 7$.
+- [1] Interdites :
+
+  $$9 - 7 = 2$$
 
 ::::
 
-**Étape 3, la correction.** On supprime l'import `work_order` → `sql_repository` : la traduction en lignes revient à l'adaptateur. Le service, lui, dépend du port `WorkOrderRepository`, de rang $r_c = 0$. Or $0 \leq r_s$ pour toute source, donc cette dépendance est permise depuis toutes les couches.
+**La ligne 8.** On retire l'import : c'est l'adaptateur SQL qui traduit le bon en lignes.
 
-**Conclusion.** Sur 9 dépendances, 7 sont permises et 2 sont interdites ; le retrait d'un import, puis le port et l'injection de dépendance, les suppriment.
-
-:::
+**La ligne 9.** Le service reçoit le port par son constructeur. Le point d'assemblage choisit l'adaptateur.
 
 ```python run
-LAYER_RANK = {"domaine": 0, "application": 1, "infrastructure": 2}
-MODULE_LAYER = {
-    "duration": "domaine", "work_order": "domaine",
-    "repository": "domaine", "record_intervention": "application",
-    "memory_repository": "infrastructure",
-    "sql_repository": "infrastructure", "web": "infrastructure",
-}
-DEPENDENCIES = [
+RANK = {"duration": 0, "work_order": 0, "repository": 0,
+        "record_intervention": 1, "memory_repository": 2,
+        "sql_repository": 2, "web": 2}
+DEPENDENCIES = (
     ("work_order", "duration"), ("repository", "work_order"),
     ("record_intervention", "repository"),
     ("record_intervention", "work_order"),
@@ -410,226 +559,318 @@ DEPENDENCIES = [
     ("sql_repository", "work_order"), ("web", "record_intervention"),
     ("work_order", "sql_repository"),
     ("record_intervention", "memory_repository"),
-]
+)
 
-
-def rank(module: str) -> int:
-    return LAYER_RANK[MODULE_LAYER[module]]
-
-
-def direction(source: str, target: str) -> str:
-    if rank(target) < rank(source):
-        return "inward"
-    if rank(target) == rank(source):
-        return "same"
-    return "outward"
-
-
-by_direction = {"inward": [], "same": [], "outward": []}
-for source, target in DEPENDENCIES:
-    by_direction[direction(source, target)].append((source, target))
-allowed = len(by_direction["inward"]) + len(by_direction["same"])
-print(f"Vers le centre : {len(by_direction['inward'])} ; "
-      f"même couche : {len(by_direction['same'])}")
-print(f"Permises : {allowed} sur {len(DEPENDENCIES)}")
-print(f"Interdites : {len(by_direction['outward'])}")
-for source, target in by_direction["outward"]:
-    print(f"  {source} -> {target}")
+forbidden = [(source, target) for source, target in DEPENDENCIES
+             if RANK[target] > RANK[source]]
+print(f"Permises : {len(DEPENDENCIES) - len(forbidden)}")
+print(f"Interdites : {len(forbidden)}")
+for source, target in forbidden:
+    print(f"  {source} vers {target}")
 ```
 
-## Exercice 2 — Changer d'adaptateur sans toucher au domaine
+## Exercice 3 — Vrai port ou faux port ?
 
-On veut préparer l'adaptateur SQL. Avant de brancher une vraie base, on écrit `RowWorkOrderRepository`. Il range le bon dans deux « tables » en mémoire, `work_order` et `intervention`, avec les colonnes du schéma de la règle 3.
+**Difficulté : 2/5**
 
-1. Écrivez cet adaptateur : `save` traduit le bon en lignes, `get` reconstruit le bon à partir des lignes.
-2. Rejouez les interventions de 90, 150 et 120 min sur `WO-2026-014` avec chacun des deux adaptateurs, et comparez le reste.
-3. Comptez les lignes gardées par l'adaptateur en lignes.
+**Énoncé.** Voici quatre méthodes de ports proposées par une équipe :
+
+- **Méthode A.** `execute_query(sql)`
+- **Méthode B.** `get(order_id)`
+- **Méthode C.** `post_json(url, body)`, pour prévenir le magasin
+- **Méthode D.** `read_csv_line(number)`, pour lire la liste des machines
+
+1. Lesquelles parlent la langue de l'atelier ?
+2. Renommez les autres. Le test : « un dépôt en mémoire peut-il le faire ? »
 
 **Solution**
 
-Les deux adaptateurs donnent un total de 360 min et un reste de 120 min. L'adaptateur en lignes garde une ligne de `work_order` et trois lignes d'`intervention`, soit 4 lignes. Ni `WorkOrder` ni `RecordIntervention` n'ont changé d'un caractère.
+1. **Une seule : `get(order_id)`.** Elle dit « donne-moi ce bon », sans dire où il est.
+2. **Les trois autres.**
 
-::: demonstration
+| Méthode | Mot de la technique | Nouveau nom |
+|---|---|---|
+| A | requête SQL | `closed_orders(month)`, ou une autre question précise du métier |
+| C | adresse web, format JSON (JavaScript Object Notation, un format de texte pour échanger des données) | `notify_closing(order_id)` |
+| D | ligne d'un fichier | `find_machine(machine_id)` |
 
-**Données.** Budget $B = 480$ min ; interventions de 90, 150 et 120 min ; deux adaptateurs qui réalisent le même port.
+Les nouveaux noms disent **quoi**, jamais **comment**. Chacun se réalise en mémoire en quelques lignes, donc se teste facilement.
 
-**On cherche.** Le reste rendu par chaque adaptateur, et le nombre de lignes.
+## Exercice 4 — Combien de pièces écrire ?
 
-**Raisonnement.** Démonstration directe : le service n'appelle que `get` et `save` ; on montre que les deux adaptateurs rendent le même bon, donc le même résultat.
+**Difficulté : 3/5**
 
-**Étape 1, ce que le port promet.** Si `get` rend, après `save`, un bon qui a le même budget et les mêmes interventions, alors le domaine fait le même calcul. L'adaptateur en lignes garde `budget_min` et chaque `minutes` : il reconstruit donc le même bon.
+**Énoncé.** L'atelier veut trois entrées, une page web, une application mobile et les tests, et quatre rangements, en mémoire, en fichier, SQL et chez un hébergeur. Écrire une pièce prend 2 jours.
 
-**Étape 2, le calcul du domaine.** On refait le calcul que fait `WorkOrder` avec l'un ou l'autre adaptateur.
+1. Combien d'applications différentes peut-on assembler ?
+2. Sans port, chaque combinaison est écrite à part. Combien de jours faut-il ? Et avec un port ?
+3. On ajoute une quatrième entrée. Combien de jours de plus, dans chaque cas ?
+4. Avec une entrée et un seul rangement, le port est-il rentable en nombre de pièces ?
 
-:::: calcul Total, reste et lignes
-- [3] Le domaine additionne les objets-valeurs `Duration` : $T = 90 + 150 + 120$.
-- [4] On additionne de gauche à droite : $90 + 150 = 240$, puis $240 + 120 = 360$.
-- [4] Chaque ajout respecte l'invariant : $240 \leq 480$ et $360 \leq 480$.
-- [2] Le reste vaut $R = B - T = 480 - 360 = 120$ min.
-- [3] L'adaptateur en lignes écrit 1 ligne de `work_order` et une ligne d'`intervention` par intervention, soit $1 + 3 = 4$ lignes.
-- [1] Résultat : $T = 360$ min, $R = 120$ min et 4 lignes.
+**Solution**
+
+:::: calcul Pièces et jours
+- [3] Avec $n$ entrées, $m$ rangements et $j$ jours par pièce :
+
+  $$D_1 = n\,m\,j \qquad D_2 = (n + m)\,j$$
+
+- [2] Il y a $3 \times 4 = 12$ applications possibles.
+- [2] Sans port : $D_1 = 12 \times 2 = 24$ jours. Avec port : $D_2 = 7 \times 2 = 14$ jours.
+- [4] Une entrée de plus ajoute $m$ combinaisons sans port, soit $4 \times 2 = 8$ jours. Avec port, elle ajoute une seule pièce, soit 2 jours.
+- [1] L'écart de départ vaut :
+
+  $$D_1 - D_2 = 24 - 14 = 10 \text{ jours}$$
 
 ::::
 
-**Conclusion.** Les deux adaptateurs donnent 360 min réalisées et 120 min restantes ; l'adaptateur en lignes garde 4 lignes, sans aucune modification du domaine.
+![À gauche, trois entrées et quatre rangements reliés par douze traits ; à droite, les mêmes reliés à un port par sept traits](img/ahx-combinaisons.svg)
 
-:::
+**Sur le schéma.**
+
+- **À gauche.** Douze traits rouges, douze morceaux de code.
+- **À droite.** Sept traits verts, qui se rejoignent au port.
+- **Interprétation.** Le port transforme une multiplication en addition.
+
+**Une entrée, un rangement.** Sans port, une pièce ; avec port, deux. En nombre de pièces, le port coûte plus. Mais les tests forment déjà une deuxième entrée, et le dépôt en mémoire un deuxième rangement.
 
 ```python run
-from dataclasses import dataclass, field
+from itertools import product
+
+DAYS = 2
+ENTRIES = ["web", "mobile", "tests"]
+STORES = ["mémoire", "fichier", "SQL", "hébergeur"]
+
+
+def days(entries, stores):
+    without_port = len(list(product(entries, stores))) * DAYS
+    with_port = (len(entries) + len(stores)) * DAYS
+    return without_port, with_port
+
+
+for entries in (ENTRIES, ENTRIES + ["borne"]):
+    without_port, with_port = days(entries, STORES)
+    print(f"{len(entries)} entrées, {len(STORES)} rangements : "
+          f"sans port {without_port} jours, avec port {with_port} jours")
+```
+
+## Exercice 5 — Tester sans attendre un mois
+
+**Difficulté : 3/5**
+
+**Énoncé.** Règle de l'atelier : un bon ouvert depuis **plus de** 30 jours est en retard. Le bon `WO-2026-014` a été ouvert le 7 décembre 2026.
+
+1. Quel est le dernier jour où il est à l'heure ?
+2. Un développeur a écrit `date.today()` dans le domaine. Pourquoi le test est-il impossible à répéter ?
+3. Écrivez un port `Clock` et une fausse horloge. Quelles dates tester ?
+
+**Solution**
+
+:::: calcul Dernier jour à l'heure
+- [3] Notons $j$ le nombre de jours écoulés depuis l'ouverture. Le bon est à l'heure si :
+
+  $$j \leq 30$$
+
+- [2] Du 7 au 31 décembre, il s'écoule $31 - 7 = 24$ jours.
+- [2] Il en reste $30 - 24 = 6$ en janvier.
+- [4] On teste des deux côtés de la limite : 30 jours, puis 31 jours.
+- [1] Le dernier jour à l'heure est le :
+
+  $$6 \text{ janvier } 2027$$
+
+::::
+
+**Le défaut de `date.today()`.** Le résultat change avec le jour où l'on lance le test. Il serait vert jusqu'au 6 janvier, puis rouge.
+
+**Le port.** Le service demande la date à une horloge reçue par son constructeur. Le domaine, lui, reçoit seulement une date.
+
+![Ligne du temps : ouverture le 7 décembre, dernier jour à l'heure le 6 janvier, en retard à partir du 7 janvier ; la fausse horloge saute directement à ces deux dates](img/ahx-horloge.svg)
+
+**Sur le schéma.**
+
+- **Zone verte.** De 0 à 30 jours : à l'heure.
+- **Zone rouge.** À partir de 31 jours : en retard.
+- **Interprétation.** La fausse horloge visite les deux côtés de la limite en un instant.
+
+```python run
+from dataclasses import dataclass
+from datetime import date, timedelta
 from typing import Protocol
 
-BUDGET_MIN = 480
-INTERVENTIONS_MIN = (90, 150, 120)
-ORDER_ID = "WO-2026-014"
+LIMIT = timedelta(days=30)
 
 
-class DomainError(Exception):
-    pass
+class Clock(Protocol):
+    def today(self) -> date: ...
 
 
-@dataclass(frozen=True, order=True)
-class Duration:
-    minutes: int
+@dataclass(frozen=True)
+class FixedClock:
+    """Test double: an adapter that always answers the same day."""
 
-    def __post_init__(self) -> None:
-        if self.minutes < 0:
-            raise ValueError("une durée ne peut pas être négative")
+    day: date
 
-    def __add__(self, other: "Duration") -> "Duration":
-        return Duration(self.minutes + other.minutes)
+    def today(self) -> date:
+        return self.day
 
-    def __sub__(self, other: "Duration") -> "Duration":
-        return Duration(self.minutes - other.minutes)
+
+@dataclass(frozen=True)
+class WorkOrder:
+    opened_on: date
+
+    def is_late(self, today: date) -> bool:
+        return today - self.opened_on > LIMIT
+
+
+class LateReport:
+    def __init__(self, clock: Clock) -> None:
+        self._clock = clock
+
+    def __call__(self, order: WorkOrder) -> bool:
+        return order.is_late(self._clock.today())
+
+
+order = WorkOrder(date(2026, 12, 7))
+for day in (date(2027, 1, 6), date(2027, 1, 7)):
+    late = LateReport(FixedClock(day))(order)
+    verdict = "en retard" if late else "à l'heure"
+    print(f"{day:%d/%m/%Y} : {verdict}")
+```
+
+## Exercice 6 — L'adaptateur qui oublie
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un développeur écrit un dépôt qui range chaque bon en lignes, comme le fera la base SQL. Il range le budget et les durées. Il oublie la colonne « clos ».
+
+1. Le bon `WO-2026-014` a un budget de 480 min et un total de 360 min. On le clôt, on le sauvegarde, on le relit. Que se passe-t-il si l'on demande 30 min ?
+2. Notons $s$ la traduction du bon en lignes (`save`) et $g$ la relecture (`get`). Quelle égalité un bon adaptateur doit-il respecter pour tout bon $x$ ?
+3. Écrivez un **test de contrat** : un test unique, lancé sur tous les adaptateurs du port.
+4. Combien de bons d'exemple faut-il, au moins, pour attraper cet oubli ?
+
+**Solution**
+
+1. **Le bon se rouvre tout seul.** Après relecture, il est ouvert. Les 30 min sont acceptées, car $360 + 30 = 390 \leq 480$. Pourtant, la règle « un bon clos n'accepte plus rien » est écrite dans le domaine, et elle est juste.
+2. **L'égalité du contrat.** Ce que l'on range doit être ce que l'on retrouve.
+
+:::: calcul L'aller-retour
+- [3] Un bon $x$ est rangé en $s(x)$, puis relu en $g(s(x))$.
+- [4] Le domaine calcule avec le bon relu. Pour qu'il prenne les mêmes décisions, le bon relu doit être égal au bon rangé.
+- [1] Pour tout bon $x$ :
+
+  $$g(s(x)) = x$$
+
+::::
+
+![Aller-retour d'un bon clos : l'adaptateur fautif perd le champ clos et rend un bon ouvert, l'adaptateur correct rend le même bon](img/ahx-contrat.svg)
+
+**Sur le schéma.**
+
+- **En haut.** Le champ « clos » se perd à l'aller : le bon relu est ouvert.
+- **En bas.** Chaque champ a sa colonne : le bon relu est identique.
+- **Interprétation.** L'erreur est dans l'adaptateur, mais c'est la règle du métier qui en souffre.
+
+3. **Le test de contrat.** Il range puis relit plusieurs bons, et compare.
+4. **Un seul suffit, s'il est bien choisi : un bon clos.** Avec des bons ouverts seulement, l'oubli reste invisible. On prend donc un exemple par valeur possible de chaque champ : ouvert et clos, vide et rempli.
+
+```python run
+from dataclasses import dataclass
 
 
 @dataclass
 class WorkOrder:
     order_id: str
-    budget: Duration
-    interventions: list[Duration] = field(default_factory=list)
-
-    def total(self) -> Duration:
-        return sum(self.interventions, Duration(0))
-
-    def remaining(self) -> Duration:
-        return self.budget - self.total()
-
-    def add_intervention(self, duration: Duration) -> None:
-        if self.total() + duration > self.budget:
-            raise DomainError("budget dépassé")
-        self.interventions.append(duration)
+    budget: int
+    minutes: tuple = ()
+    closed: bool = False
 
 
-class WorkOrderRepository(Protocol):
-    def get(self, order_id: str) -> WorkOrder: ...
-
-    def save(self, order: WorkOrder) -> None: ...
-
-
-class InMemoryWorkOrderRepository:
-    def __init__(self) -> None:
-        self._orders: dict[str, WorkOrder] = {}
-
-    def get(self, order_id: str) -> WorkOrder:
-        return self._orders[order_id]
-
-    def save(self, order: WorkOrder) -> None:
-        self._orders[order.order_id] = order
-
-
-class RowWorkOrderRepository:
+class RowRepository:
     """Adapter that stores rows, as the SQL tables will."""
 
-    def __init__(self) -> None:
-        self.work_order: dict[str, int] = {}
-        self.intervention: dict[tuple[str, int], int] = {}
+    def __init__(self, keep_closed):
+        self.keep_closed = keep_closed
+        self.rows = {}
 
-    def save(self, order: WorkOrder) -> None:
-        self.work_order[order.order_id] = order.budget.minutes
-        for rank, duration in enumerate(order.interventions):
-            self.intervention[(order.order_id, rank)] = duration.minutes
+    def save(self, order):
+        closed = order.closed if self.keep_closed else False
+        self.rows[order.order_id] = (order.budget, closed, order.minutes)
 
-    def get(self, order_id: str) -> WorkOrder:
-        rows = sorted((rank, minutes)
-                      for (row_order_id, rank), minutes
-                      in self.intervention.items()
-                      if row_order_id == order_id)
-        budget = Duration(self.work_order[order_id])
-        durations = [Duration(minutes) for _, minutes in rows]
-        return WorkOrder(order_id, budget, durations)
+    def get(self, order_id):
+        budget, closed, minutes = self.rows[order_id]
+        return WorkOrder(order_id, budget, minutes, closed)
 
 
-class RecordIntervention:
-    def __init__(self, repository: WorkOrderRepository) -> None:
-        self._repository = repository
-
-    def __call__(self, order_id: str, minutes: int) -> Duration:
-        order = self._repository.get(order_id)
-        order.add_intervention(Duration(minutes))
-        self._repository.save(order)
-        return order.remaining()
+SAMPLES = (
+    WorkOrder("WO-1", 480),
+    WorkOrder("WO-2", 480, (90, 150, 120)),
+    WorkOrder("WO-3", 480, (90, 150, 120), closed=True),
+)
 
 
-row_adapter = RowWorkOrderRepository()
-for adapter in (InMemoryWorkOrderRepository(), row_adapter):
-    adapter.save(WorkOrder(ORDER_ID, Duration(BUDGET_MIN)))
-    service = RecordIntervention(adapter)
-    for minutes in INTERVENTIONS_MIN:
-        remaining = service(ORDER_ID, minutes)
-    total = adapter.get(ORDER_ID).total()
-    print(f"{type(adapter).__name__} : total {total.minutes} min, "
-          f"reste {remaining.minutes} min")
-rows = len(row_adapter.work_order) + len(row_adapter.intervention)
-print(f"Lignes gardées par l'adaptateur en lignes : {rows}")
+def broken_samples(repository):
+    """Contract test: what is saved must come back unchanged."""
+    wrong = []
+    for order in SAMPLES:
+        repository.save(order)
+        if repository.get(order.order_id) != order:
+            wrong.append(order.order_id)
+    return wrong
+
+
+for label, keep_closed in (("fautif", False), ("correct", True)):
+    wrong = broken_samples(RowRepository(keep_closed))
+    print(f"Adaptateur {label} : bons abîmés {wrong or 'aucun'}")
 ```
 
-## Exercice 3 — Enregistrer une intervention de bout en bout (exercice pivot : architecture hexagonale)
+## Exercice 7 — De la page web au domaine (exercice pivot : architecture hexagonale)
 
-On assemble toute la chaîne : route web, service `RecordIntervention`, agrégat `WorkOrder`, dépôt en mémoire. Le bon `WO-2026-014` a un budget de 480 min et déjà 90, 150 et 120 min d'interventions.
+**Difficulté : 5/5**
 
-1. Écrivez trois tests sans base de données. Le premier vérifie qu'une intervention de 120 min est acceptée, avec le code 201 et un reste de 0 min. Le deuxième attend un refus de 180 min (code 422). Le troisième clôt le bon, puis attend le refus de 30 min.
-2. Démontrez que, quel que soit l'adaptateur primaire, aucun bon enregistré ne dépasse son budget.
+**Énoncé.** On assemble toute la chaîne : route web, service `RecordIntervention`, agrégat `WorkOrder`, dépôt en mémoire. Le bon `WO-2026-014` a un budget de 480 min et un total de 360 min.
+
+**Rappel.** Un [invariant](entites-objets-valeurs-agregats.md) vrai à la création et conservé par chaque méthode est toujours vrai.
+
+1. Donnez le code HTTP et le message pour chaque demande, faite à partir du même bon : 120 min ; 180 min ; 30 min après clôture.
+2. Démontrez que, quelle que soit l'entrée, page web, mobile ou test, aucun bon enregistré ne dépasse son budget.
+3. Écrivez trois tests de la chaîne, sans base de données.
+4. Que suppose la preuve sur le dépôt ? Reliez ce point à l'exercice 6.
 
 **Solution**
 
-Les trois tests passent avec le dépôt en mémoire. Le refus de 180 min vient du domaine : $360 + 180 = 540 > 480$ min. La clôture émet `WorkOrderClosed` avec un total de 360 min, puis tout ajout est refusé.
+1. **Les réponses.**
 
-La garantie ne dépend pas de la route web : le seul chemin qui modifie les interventions passe par `add_intervention`, qui contrôle le budget avant d'ajouter.
+| Demande | Vérification du domaine | Code | Message |
+|---|---|---|---|
+| 120 min | $360 + 120 = 480 \leq 480$ | 201 | reste 0 min |
+| 180 min | $360 + 180 = 540 > 480$ | 422 | refusé : 540 min > 480 min |
+| 30 min, bon clos | bon clos | 422 | refusé : bon de travail clos |
+
+2. **La preuve.** Toutes les entrées passent par le même service, et le service par la même méthode.
 
 ::: demonstration
 
-**Données.** Budget $B = 480$ min ; total déjà enregistré $T = 360$ min ; demandes de 120, 180 et 30 min.
+**Données.** Un bon enregistré vérifie $T \leq B$. Le service charge le bon, appelle `add_intervention(d)`, puis enregistre. La méthode refuse la demande si le bon est clos ou si $T + d > B$. Le dépôt rend le bon tel qu'il l'a reçu.
 
-**On cherche.** Les réponses de la chaîne, et la preuve que l'invariant $T \leq B$ tient pour tout adaptateur primaire.
+**On cherche.** Une preuve que le total enregistré $T'$ vérifie encore $T' \leq B$ après une demande $d$.
 
-**Raisonnement.** Démonstration par l'absurde : supposons qu'un appel fasse enregistrer un bon dont le total dépasse son budget, et montrons que cela contredit le code du domaine. Une récurrence sur le nombre d'appels étend ensuite le résultat à tout bon.
+**Raisonnement.** Raisonnement par disjonction de cas : la demande est refusée ou elle est acceptée.
 
-**Étape 1, la supposition.** Avant l'appel, le bon enregistré respecte son budget : $T \leq B$, ici $360 \leq 480$. Supposons qu'après un appel de `RecordIntervention`, le dépôt garde ce bon avec un total $T' > B$.
+:::: calcul Total enregistré après une demande
+- [4] **Demande refusée.** L'erreur arrive avant l'ajout et avant `save`. Le bon enregistré n'a pas changé : $T' = T \leq B$.
+- [4] **Demande acceptée.** La méthode a vérifié $T + d \leq B$ avant d'ajouter. Le service enregistre ce bon : $T' = T + d \leq B$.
+- [3] Un bon neuf vérifie la règle, car son total est nul. Chaque demande la conserve : elle est donc vraie après toute suite de demandes.
+- [1] Dans tous les cas :
 
-**Étape 2, le seul chemin.** Or, d'après la règle de l'agrégat, on ne modifie un bon que par ses méthodes ; l'adaptateur primaire n'appelle que le service, et le service n'appelle que `add_intervention(d)`. Cette méthode n'ajoute $d$ que si la condition suivante est vraie :
-
-$$T + d \leq B$$
-
-**Étape 3, les trois demandes.** On applique cette condition aux demandes de l'énoncé.
-
-:::: calcul Contrôle du budget
-- [4] La méthode calcule le nouveau total $T + d$ avant tout ajout, puis le compare à $B$.
-- [3] Demande de 120 min : $360 + 120 = 480 \leq 480$, l'ajout est accepté, le reste vaut $480 - 480 = 0$ min.
-- [3] Demande de 180 min, sur le bon à 360 min : $360 + 180 = 540 > 480$, la méthode lève `DomainError` et la route rend 422.
-- [4] Le refus a lieu avant `append` et avant `save` : le bon enregistré garde $T = 360$ min.
-- [3] Après `close()`, la méthode refuse toute demande, même $360 + 30 = 390 \leq 480$.
-- [1] Résultat : après chaque demande, le bon enregistré vérifie $T' \leq 480$ min (480, 360 puis 360 min).
+  $$T' \leq B$$
 
 ::::
 
-**Étape 4, la contradiction.** Deux cas seulement sont possibles. Si la demande est refusée, rien n'est ajouté, donc $T' = T \leq B$. Si elle est acceptée, alors $T' = T + d \leq B$. Dans les deux cas $T' \leq B$ : cela contredit la supposition $T' > B$, donc elle est fausse.
-
-**Étape 5, tous les appels.** Initialisation : un bon neuf n'a aucune intervention, donc $T = 0 \leq B$. Hérédité : l'étape 4 montre que chaque appel conserve $T \leq B$. Ainsi, par récurrence, l'invariant tient après n'importe quel nombre d'appels.
-
-**Conclusion.** Aucun adaptateur primaire ne peut faire dépasser le budget de 480 min : la demande de 180 min est refusée, car 540 > 480 min, et le bon garde 360 min.
+**Conclusion.** La garantie vient du domaine : aucune entrée ne peut faire dépasser le budget, en min.
 
 :::
+
+3. **Les tests.** Ils jouent le rôle de la page web, avec le dépôt en mémoire.
+4. **L'hypothèse sur le dépôt.** Il doit rendre le bon tel qu'il l'a reçu : c'est l'égalité $g(s(x)) = x$ du test de contrat. Un dépôt qui oublie un champ rend la preuve fausse.
 
 ```python run
 from dataclasses import dataclass, field
@@ -778,40 +1019,78 @@ for test in TESTS:
     test()
 print(f"{len(TESTS)} tests réussis")
 ```
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min, total $T = 360$ min, trois demandes.
+- **Méthode.** Le domaine accepte la demande $d$ si $T + d \leq B$ ; la route traduit sa réponse en code HTTP.
+- **Résultat.** Un accord, 201, et deux refus, 422 ; le total ne dépasse jamais $B = 480$ min.
+- **Interprétation.** Quatre pièces ont travaillé. Une seule a décidé.
 
 # Ce qu'il faut retenir
 
-- L'architecture hexagonale, ou ports et adaptateurs (Alistair Cockburn, 2005), met le domaine au centre et la technique à la périphérie.
+## Cinq questions pour vérifier
 
-- Trois couches : domaine, application, infrastructure ; une dépendance pointe toujours vers le centre.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-  - $\boldsymbol{r_c \leq r_s}$, avec domaine $0$, application $1$, infrastructure $2$
+1. Le module `invoice`, du domaine, importe `pdf_printer`, de l'infrastructure. Est-ce permis ?
+2. Où déclare-t-on l'interface `InvoiceRepository` : au centre ou au bord ?
+3. Un service contient `if amount > 1000: refuser`. Que proposez-vous ?
+4. Une entreprise a 5 entrées et 3 rangements. Combien d'adaptateurs écrire, avec un port ?
+5. Un dépôt range un prix de 19,90 € et rend 19 €.
+   - **Question a.** Quelle égalité est fausse ?
+   - **Question b.** Quel test l'aurait montré ?
 
-- Un port est une interface déclarée par l'intérieur, avec le langage du domaine ; en Python, un `typing.Protocol`.
+**Solution**
 
-- Un adaptateur réalise un port avec une technique : dictionnaire, base SQL, page web. On le change sans toucher au domaine.
+1. **Non.** Le rang monte de 0 à 2. À revoir : [Diriger les dépendances](#regle-1-diriger-les-dependances-vers-le-centre).
+2. **Au centre.** Le domaine dit ce dont il a besoin. À revoir : [Déclarer les ports](#regle-2-declarer-les-ports-avec-les-mots-du-domaine).
+3. **Déplacer la règle dans l'agrégat.** À revoir : [Orchestrer et décider](#regle-4-orchestrer-dans-le-service-decider-dans-le-domaine).
+4. **Huit, car $5 + 3 = 8$.** Ils donnent 15 combinaisons. À revoir : l'exercice 4.
+5. **Il manque un aller-retour fidèle.** À revoir : l'exercice 6.
+   - **Réponse a.** $g(s(x)) = x$.
+   - **Réponse b.** Un test de contrat, avec un prix qui a des centimes.
 
-- Le service d'application charge l'agrégat, lui demande d'agir, l'enregistre. Les règles restent dans l'agrégat.
+## L'essentiel
 
-- Le point d'assemblage est le seul endroit qui choisit les adaptateurs et les injecte.
+- Le domaine est au centre, l'application autour, la technique au bord.
+- Une dépendance va toujours vers le centre, ou reste dans sa couche :
+  - $\boldsymbol{r_c \leq r_s}$
+- Un port est une interface déclarée par le centre, avec les mots du métier ; en Python, un `typing.Protocol`.
+- Un adaptateur réalise un port avec une technique. Avec un port, les pièces s'additionnent :
+  - $\boldsymbol{P = n + m}$
+- Un adaptateur fidèle rend ce qu'on lui confie :
+  - $\boldsymbol{g(s(x)) = x}$
+- Le service charge, demande, enregistre ; l'agrégat décide.
+- Un seul endroit choisit les adaptateurs : le point d'assemblage.
+- Image mentale : une prise murale. La lampe ignore la centrale, la centrale ignore la lampe.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle | Section |
 |---|---|---|
-| Savoir où ranger une classe | règles métier : domaine ; cas d'utilisation : application ; technique : infrastructure | Règle 1 |
-| Vérifier une dépendance | permise si $r_c \leq r_s$ | Règle 1, exercice 1 |
-| Accéder aux agrégats sans connaître la base | port `WorkOrderRepository` en `typing.Protocol` | Règle 2 |
-| Ranger les données | adaptateur secondaire : en mémoire, en lignes, SQL | Règle 3, exercice 2 |
-| Réaliser un cas d'utilisation | service d'application : charger, agir, enregistrer | Règle 4 |
-| Exposer le service sur le web | adaptateur primaire qui traduit en codes HTTP | Règle 5 |
-| Passer des tests à la production | changer l'adaptateur dans le point d'assemblage | Règle 5 |
-| Tester toute la chaîne sans base | dépôt en mémoire et fonctions `test_…` | Exercice 3 |
+| Savoir où ranger une classe | règle, déroulement ou technique ? | Règle 1, exercice 1 |
+| Vérifier une dépendance | $r_c \leq r_s$ | Règle 1, exercice 2 |
+| Accéder aux bons sans connaître la base | port `WorkOrderRepository` | Règle 2, exercice 3 |
+| Compter les adaptateurs | $P = n + m$ | Règle 2, exercice 4 |
+| Ranger les données | adaptateur en mémoire, en lignes, SQL | Règle 3 |
+| Vérifier un adaptateur | test de contrat, $g(s(x)) = x$ | Exercice 6 |
+| Réaliser un cas d'utilisation | charger, demander, enregistrer | Règle 4 |
+| Dépendre du temps sans l'attendre | port `Clock`, fausse horloge | Exercice 5 |
+| Exposer le service sur le web | adaptateur primaire, codes HTTP | Règle 5, exercice 7 |
+| Passer des tests à la production | changer le point d'assemblage | Règle 5 |
 
 # Ressources et liens
 
+## Sources du cours
+
 - [Alistair Cockburn, *Hexagonal Architecture* (article d'origine, 2005)](https://alistair.cockburn.us/hexagonal-architecture/)
+- [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : p. 425 pour les boucles, p. 657 pour le nombre de combinaisons.
 - [Martin Fowler, *Repository* (catalogue des motifs d'architecture)](https://martinfowler.com/eaaCatalog/repository.html)
+
+## Vidéos et liens
+
+- [Vidéo — SchoolDev : l'architecture hexagonale, ports et adaptateurs, avec du code](https://youtu.be/bRwnUH5Xzfo)
+- [Vidéo — Devoxx France : l'architecture hexagonale change la donne](https://youtu.be/SYQN1KnJXQo)
 - [Martin Fowler, *Inversion of Control Containers and the Dependency Injection pattern*](https://martinfowler.com/articles/injection.html)
 - [Martin Fowler, *Presentation Domain Data Layering*](https://martinfowler.com/bliki/PresentationDomainDataLayering.html)
 - [Eric Evans, *DDD Reference* (résumé des motifs, Domain Language)](https://www.domainlanguage.com/ddd/reference/)

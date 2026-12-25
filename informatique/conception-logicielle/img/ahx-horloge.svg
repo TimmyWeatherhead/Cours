@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Fausse horloge des deux côtés de la limite de 30 jours</title>
+<rect x="1" y="1" width="838" height="218" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="70.0" y="80.0" width="549.0" height="36.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+<rect x="619.0" y="80.0" width="153.0" height="36.0" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="103.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">à l&#x27;heure</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="694.6" y="103.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">en retard</text>
+<line x1="70.0" y1="70.0" x2="70.0" y2="126.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="146.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">7 décembre</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="middle">0 jour</text>
+<line x1="610.0" y1="70.0" x2="610.0" y2="126.0" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="606.0" y="146.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">6 janvier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="606.0" y="165.0" font-size="13" fill="#059669" text-anchor="end">30 jours</text>
+<line x1="628.0" y1="70.0" x2="628.0" y2="126.0" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="146.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">7 janvier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="165.0" font-size="13" fill="#dc2626" text-anchor="start">31 jours</text>
+<line x1="70.0" y1="52.0" x2="607.0" y2="52.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="42.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">la fausse horloge saute directement ici</text>
+</svg>
