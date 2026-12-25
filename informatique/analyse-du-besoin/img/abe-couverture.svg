@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre de décision des trois scénarios</title>
+<rect x="1" y="1" width="838" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="320.0" y1="75.0" x2="150.0" y2="246.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="420.0" y1="75.0" x2="545.0" y2="130.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="505.0" y1="185.0" x2="420.0" y2="246.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="605.0" y1="185.0" x2="690.0" y2="246.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="270.0" y="25.0" width="200.0" height="50.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="55.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Le bon est-il clos ?</text>
+<rect x="455.0" y="135.0" width="200.0" height="50.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="165.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">T + d ≤ B ?</text>
+<rect x="40.0" y="250.0" width="220.0" height="80.0" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="285.5" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">E1 : échec</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="304.5" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">T&#x27; = T</text>
+<rect x="310.0" y="250.0" width="220.0" height="80.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="285.5" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">nominal : enregistré</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="304.5" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T&#x27; = T + d</text>
+<rect x="580.0" y="250.0" width="220.0" height="80.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="285.5" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">A2 : refusé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="304.5" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">T&#x27; = T</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="212.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">oui</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="498.0" y="98.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">non</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="446.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">oui</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="662.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">non</text>
+</svg>
