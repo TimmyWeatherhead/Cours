@@ -11,7 +11,7 @@
 <line x1="96.0" y1="66.0" x2="96.0" y2="36.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="440.0" y1="66.0" x2="440.0" y2="36.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <line x1="97.0" y1="30.0" x2="439.0" y2="30.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="23.0" font-size="14" fill="#1f2937" text-anchor="middle">L = 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="23.0" font-size="14" fill="#1f2937" text-anchor="middle">2 m</text>
 <rect x="436.0" y="92.0" width="8.0" height="110.0" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.0" y="152.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">tige</text>
 <rect x="418.0" y="202.0" width="44.0" height="34.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>

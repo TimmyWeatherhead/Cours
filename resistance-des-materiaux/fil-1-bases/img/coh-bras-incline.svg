@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : bras AB de 2,5 m encastré en A, incliné de 30° ; charge verticale F = 4 905 N en B ; repère du bras x le long de AB, y perpendiculaire ; portée horizontale 2,165 m ; composantes −2 452,5 N selon x et ≈ −4 247,9 N selon y</title>
+<title id="t">Exercice 7 : bras AB de 2,5 m encastré en A, incliné de 30° ; charge verticale F = 4 905 N en B ; repère du bras x le long de AB, y perpendiculaire ; portée horizontale 2,165 m ; composantes −2 452,5 N selon x et ≈ −4 248 N selon y</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le bras incliné</text>
@@ -16,11 +16,11 @@
 <line x1="394.5" y1="235.0" x2="359.5" y2="174.4" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346.5" y="165.7" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">y</text>
 <line x1="641.4" y1="98.5" x2="641.4" y2="212.5" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="651.4" y="202.5" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656.0" y="222.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F = 4 905 N</text>
 <line x1="641.4" y1="92.5" x2="580.7" y2="127.5" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.1" y="154.5" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">−2 452,5 N selon x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="112.0" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">−2 452,5 N selon x</text>
 <line x1="641.4" y1="92.5" x2="691.4" y2="179.1" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="701.4" y="183.1" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">≈ −4 247,9 N selon y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="701.4" y="183.1" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">≈ −4 248 N selon y</text>
 <line x1="230.0" y1="380.0" x2="641.4" y2="380.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435.7" y="372.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">portée horizontale 2,165 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="532.0" y="189.8" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">L = 2,5 m</text>

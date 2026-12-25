@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Exercice 5 : plaque rigide de 20 kN suspendue par une tige d&#x27;acier de Ø 10 mm et une tige d&#x27;aluminium de Ø 14 mm, toutes deux de 500 mm ; même allongement ≈ 0,367 mm ; l&#x27;acier porte ≈ 12 097 N (≈ 154,0 MPa), l&#x27;aluminium ≈ 7 903 N (≈ 51,3 MPa)</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : deux tiges en parallèle</text>
 <rect x="120.0" y="70.0" width="360.0" height="22.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
 <line x1="120.0" y1="92.0" x2="142.0" y2="70.0" stroke="#6b7280" stroke-width="1"/>
@@ -11,11 +11,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="190.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">acier Ø 10</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.0" y="190.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">aluminium Ø 14</text>
 <rect x="150.0" y="280.0" width="300.0" height="26.0" fill="#1f2937" fill-opacity="0.7" stroke="#1f2937" stroke-width="2"/>
-<line x1="300.0" y1="312.0" x2="300.0" y2="372.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="300.0" y1="312.0" x2="300.0" y2="372.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.0" y="360.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">20 kN</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="400.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">même allongement ≈ 0,367 mm</text>
-<line x1="160.0" y1="110.0" x2="160.0" y2="270.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="150.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">L = 500 mm</text>
+<line x1="100.0" y1="92.0" x2="100.0" y2="280.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="190.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">L = 500 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="124.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">acier : ≈ 12 097 N</text>
 <rect x="560.0" y="140.0" width="271.8" height="20.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="827.8" y="155.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">≈ 154,0 MPa</text>

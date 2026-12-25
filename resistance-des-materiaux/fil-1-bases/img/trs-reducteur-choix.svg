@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : diamètre minimal de l&#x27;arbre de sortie selon le critère, pour Mt ≈ 247,6 N·m : résistance ≈ 24,57 mm, rigidité à 1 °/m ≈ 36,57 mm ; diamètre retenu 40 mm (τ ≈ 19,7 MPa, θ ≈ 0,699 °/m) ; clavette 12 × 8 × 18 mm à ≈ 57,3 MPa</title>
+<title id="t">Exercice 7 : diamètre minimal de l&#x27;arbre de sortie selon le critère, pour Mt ≈ 247,6 N·m : résistance ≈ 24,6 mm, rigidité à 1 °/m ≈ 36,6 mm ; diamètre retenu 40 mm (τ ≈ 19,7 MPa, θ ≈ 0,699 °/m) ; clavette 12 × 8 × 18 mm à ≈ 57,3 MPa</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : quel critère fixe le diamètre ?</text>
@@ -7,10 +7,10 @@
 <line x1="220.0" y1="80.0" x2="220.0" y2="300.0" stroke="#1f2937" stroke-width="1.5"/>
 <rect x="220.0" y="102.0" width="344.0" height="36.0" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="125.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">résistance</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="125.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">≈ 24,57 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="125.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">≈ 24,6 mm</text>
 <rect x="220.0" y="182.0" width="512.0" height="36.0" fill="#ea580c" fill-opacity="0.4" stroke="#ea580c" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="205.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">rigidité 1 °/m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.0" y="205.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">≈ 36,57 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.0" y="205.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">≈ 36,6 mm</text>
 <line x1="780.0" y1="80.0" x2="780.0" y2="270.0" stroke="#059669" stroke-width="3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="290.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">retenu : Ø 40 mm</text>
 <line x1="220.0" y1="300.0" x2="220.0" y2="308.0" stroke="#1f2937" stroke-width="1.5"/>

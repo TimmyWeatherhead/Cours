@@ -50,5 +50,5 @@
 <line x1="650.0" y1="128.0" x2="650.0" y2="172.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
 <path d="M660.3,178.2 A30,30 0 0 0 660.3,121.8" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="238.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Mt = 490,5 N·m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle">rayon du tambour 0,1 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="316.0" font-size="13" fill="#1f2937" text-anchor="middle">rayon du tambour 0,1 m</text>
 </svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : contrainte dans le tirant (N = 60 kN) pour les ronds de Ø 16, 18, 20 et 22 mm : ≈ 298,4, ≈ 235,8, ≈ 191,0 et ≈ 157,8 MPa ; résistance pratique du lot ≈ 230,2 MPa ; avec la valeur nominale, ≈ 236,7 MPa</title>
+<title id="t">Exercice 7 : contrainte dans le tirant (N = 60 kN) pour les ronds de Ø 16, 18, 20 et 22 mm : ≈ 298,4, ≈ 235,8, ≈ 191,0 et ≈ 157,8 MPa ; résistance pratique du lot ≈ 230,1 MPa ; avec la valeur nominale, ≈ 236,6 MPa</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : contrainte dans le tirant selon le diamètre</text>
@@ -17,8 +17,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="220.1" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">≈ 157,8 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="402.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 22</text>
 <line x1="140.0" y1="155.2" x2="760.0" y2="155.2" stroke="#6b7280" stroke-width="2" stroke-dasharray="4 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="149.2" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">nominal : 236,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="149.2" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">nominal : 236,6</text>
 <line x1="140.0" y1="161.3" x2="760.0" y2="161.3" stroke="#dc2626" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="175.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">lot : Rpe ≈ 230,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="175.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">lot : Rpe ≈ 230,1</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="428.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">diamètre du tirant (mm) ; N = 60 kN</text>
 </svg>

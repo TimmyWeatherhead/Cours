@@ -43,9 +43,9 @@
 <line x1="482.5" y1="90.0" x2="482.5" y2="365.5" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="489.8" y="355.8" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">guidage j ≤ 1 mm</text>
 <circle cx="120.0" cy="333.6" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132.0" y="325.6" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sans jeu : −252</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.0" y="349.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sans jeu : −252</text>
 <circle cx="398.8" cy="203.6" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.8" y="225.6" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">j ≈ 0,769 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="232.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">j ≈ 0,769 mm</text>
 <circle cx="482.5" cy="164.4" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.5" y="154.4" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">retenu : 1,0 mm, −77,0 MPa</text>
 <circle cx="642.0" cy="90.0" r="6" fill="#2563eb"/>

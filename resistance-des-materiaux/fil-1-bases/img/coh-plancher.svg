@@ -50,8 +50,8 @@
 <circle cx="405.0" cy="220.0" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.0" y="242.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Ty = 0 en x = 2 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="104.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Ty = 3x − 6</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="592.0" y="147.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Mfz = 6x − 1,5x²</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="344.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">−6 kN en A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.0" y="121.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Mfz = 6x − 1,5x²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142.0" y="353.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">−6 kN en A</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : la parabole culmine là où Ty s&#x27;annule</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">poutre de 4 m sur deux appuis, q = 3 kN/m ; Y_A = Y_B = 6 kN</text>
 </svg>

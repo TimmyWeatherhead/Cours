@@ -47,6 +47,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="658.4" y="267.5" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">Ø 30 : τ ≈ 75,5 MPa</text>
 <rect x="110.0" y="56" width="347.1" height="28" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb"/>
 <rect x="457.1" y="60" width="208.2" height="20" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le petit tronçon tord le plus</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le petit tronçon se tord le plus</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="440.0" font-size="13" fill="#374151" text-anchor="middle">Mt = 400 N·m ; G = 80 800 MPa</text>
 </svg>
