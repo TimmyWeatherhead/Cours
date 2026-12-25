@@ -38,7 +38,7 @@
 <line x1="90.0" y1="360.0" x2="664.0" y2="360.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <line x1="90.0" y1="360.0" x2="90.0" y2="46.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.0" y="382.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="40.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">σa (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="40.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">a</tspan> (MPa)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.0" y="404.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">N (cycles)</text>
 <line x1="132.1" y1="360.0" x2="132.1" y2="363.0" stroke="#6b7280" stroke-width="1"/>
 <line x1="156.8" y1="360.0" x2="156.8" y2="363.0" stroke="#6b7280" stroke-width="1"/>
@@ -77,11 +77,11 @@
 <line x1="255.1" y1="175.5" x2="255.1" y2="360.0" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5 4"/>
 <line x1="90.0" y1="175.5" x2="255.1" y2="175.5" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5 4"/>
 <circle cx="255.1" cy="175.5" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.1" y="165.5" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">σ1 = 450 ; N1 ≈ 15 120</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.1" y="165.5" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">1</tspan> = 450 ; N<tspan font-size="12" baseline-shift="sub">1</tspan> ≈ 15 120</text>
 <line x1="376.0" y1="228.5" x2="376.0" y2="360.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
 <line x1="90.0" y1="228.5" x2="376.0" y2="228.5" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
 <circle cx="376.0" cy="228.5" r="5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="218.5" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">σ2 = 380 ; N2 ≈ 110 300</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="517.0" y="277.4" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">σ′D = 315</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="111.0" y="79.9" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">567 = 0,9 Rm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="218.5" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">2</tspan> = 380 ; N<tspan font-size="12" baseline-shift="sub">2</tspan> ≈ 110 300</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="517.0" y="277.4" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">σ′<tspan font-size="12" baseline-shift="sub">D</tspan> = 315</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="111.0" y="79.9" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">567 = 0,9 R<tspan font-size="12" baseline-shift="sub">m</tspan></text>
 </svg>
