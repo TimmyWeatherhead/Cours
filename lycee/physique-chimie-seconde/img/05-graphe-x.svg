@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">CH₄ + 2 O₂ → CO₂ + 2 H₂O : quantités selon x</title>
+<rect x="1" y="1" width="638" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">CH₄ + 2 O₂ → CO₂ + 2 H₂O : quantités selon x</text>
+<line x1="74.0" y1="328.0" x2="530.0" y2="328.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="332.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="74.0" y1="288.6" x2="530.0" y2="288.6" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="292.6" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="74.0" y1="249.3" x2="530.0" y2="249.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="253.3" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<line x1="74.0" y1="209.9" x2="530.0" y2="209.9" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="213.9" font-size="12" fill="#374151" text-anchor="end">0,6</text>
+<line x1="74.0" y1="170.6" x2="530.0" y2="170.6" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="174.6" font-size="12" fill="#374151" text-anchor="end">0,8</text>
+<line x1="74.0" y1="131.2" x2="530.0" y2="131.2" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="135.2" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="74.0" y1="91.8" x2="530.0" y2="91.8" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="95.8" font-size="12" fill="#374151" text-anchor="end">1,2</text>
+<line x1="74.0" y1="328.0" x2="74.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="150.0" y1="328.0" x2="150.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0,1</text>
+<line x1="226.0" y1="328.0" x2="226.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="226.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="302.0" y1="328.0" x2="302.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="302.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0,3</text>
+<line x1="378.0" y1="328.0" x2="378.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="454.0" y1="328.0" x2="454.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+<line x1="74.0" y1="328.0" x2="552.0" y2="328.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="74.0" y1="328.0" x2="74.0" y2="62.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="333.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">x (mol)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="70.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">n (mol)</text>
+<line x1="74.0" y1="91.8" x2="454.0" y2="288.6" stroke="#059669" stroke-width="2.6"/>
+<line x1="74.0" y1="229.6" x2="454.0" y2="328.0" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="74.0" y1="328.0" x2="454.0" y2="229.6" stroke="#ea580c" stroke-width="2.6"/>
+<line x1="454.0" y1="328.0" x2="454.0" y2="82.0" stroke="#dc2626" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">x s&#x27;arrête à 0,50 mol : CH₄ est épuisé, il reste 0,20 mol de O₂</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="234.0" y="162.6" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">n(O₂) = 1,20 − 2x</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="96.8" y="227.6" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">n(CH₄) = 0,50 − x</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.0" y="233.6" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">n(CO₂) = x</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.0" y="111.5" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">x max =</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.0" y="129.5" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">0,50 mol</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Schéma de Lewis de la molécule d&#x27;eau</title>
+<rect x="1" y="1" width="558" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Schéma de Lewis de l&#x27;eau H₂O</text>
+<line x1="260.2" y1="143.5" x2="189.8" y2="191.5" stroke="#1f2937" stroke-width="2.6"/>
+<line x1="299.8" y1="143.5" x2="370.2" y2="191.5" stroke="#1f2937" stroke-width="2.6"/>
+<circle cx="280.0" cy="130.0" r="24" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="280.0" y="137.0" font-size="20" font-weight="bold" fill="#dc2626" text-anchor="middle">O</text>
+<circle cx="170.0" cy="205.0" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="170.0" y="212.0" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="middle">H</text>
+<circle cx="390.0" cy="205.0" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="390.0" y="212.0" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="middle">H</text>
+<line x1="290.7" y1="97.2" x2="307.1" y2="108.7" stroke="#7c3aed" stroke-width="3.4"/>
+<line x1="252.9" y1="108.7" x2="269.3" y2="97.2" stroke="#7c3aed" stroke-width="3.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="92.0" font-size="14" fill="#7c3aed" text-anchor="start">2 doublets non liants</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="start">doublet liant</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="266.0" font-size="14" fill="#1f2937" text-anchor="middle">Autour de O : 2 liants + 2 non liants = 4 doublets = 8 e⁻ (octet)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle">Autour de chaque H : 1 doublet liant = 2 e⁻ (duet)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="314.0" font-size="14" fill="#1f2937" text-anchor="middle">Électrons de valence : 6 + 1 + 1 = 8, soit 4 doublets</text>
+</svg>

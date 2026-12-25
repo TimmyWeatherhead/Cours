@@ -1,5 +1,5 @@
 ---
 nom: Lycée
 ordre: 7
-description: Les cours qui suivent le programme officiel du lycée, chapitre par chapitre. Pour l'instant, la technologie de première STI2D.
+description: Les cours qui suivent les programmes du lycée, chapitre par chapitre. Physique-chimie de seconde et technologie de première STI2D ; les autres classes arrivent.
 ---
