@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" width="740" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Des lignes aux groupes</title>
+<rect x="1" y="1" width="738" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="38.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">10 lignes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="38.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">GROUP BY : 3 groupes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="38.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">HAVING &gt; 100</text>
+<rect x="20.0" y="54.0" width="180.0" height="30.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="75.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="75.0" font-size="16" fill="#1f2937" text-anchor="end">30 min</text>
+<line x1="203.0" y1="69.0" x2="286.0" y2="130.0" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="20.0" y="90.0" width="180.0" height="30.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="111.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="111.0" font-size="16" fill="#1f2937" text-anchor="end">20 min</text>
+<line x1="203.0" y1="105.0" x2="286.0" y2="130.0" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="20.0" y="126.0" width="180.0" height="30.0" rx="5" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="147.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">Fraiseuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="147.0" font-size="16" fill="#1f2937" text-anchor="end">90 min</text>
+<line x1="203.0" y1="141.0" x2="286.0" y2="245.0" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="20.0" y="162.0" width="180.0" height="30.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="183.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="183.0" font-size="16" fill="#1f2937" text-anchor="end">10 min</text>
+<line x1="203.0" y1="177.0" x2="286.0" y2="130.0" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="20.0" y="198.0" width="180.0" height="30.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="219.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">Presse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="219.0" font-size="16" fill="#1f2937" text-anchor="end">15 min</text>
+<line x1="203.0" y1="213.0" x2="286.0" y2="360.0" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="20.0" y="234.0" width="180.0" height="30.0" rx="5" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="255.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">Fraiseuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="255.0" font-size="16" fill="#1f2937" text-anchor="end">30 min</text>
+<line x1="203.0" y1="249.0" x2="286.0" y2="245.0" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="20.0" y="270.0" width="180.0" height="30.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="291.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="291.0" font-size="16" fill="#1f2937" text-anchor="end">60 min</text>
+<line x1="203.0" y1="285.0" x2="286.0" y2="130.0" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="20.0" y="306.0" width="180.0" height="30.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="327.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">Presse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="327.0" font-size="16" fill="#1f2937" text-anchor="end">25 min</text>
+<line x1="203.0" y1="321.0" x2="286.0" y2="360.0" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="20.0" y="342.0" width="180.0" height="30.0" rx="5" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="363.0" font-size="16" fill="#ea580c" text-anchor="start" font-weight="bold">Fraiseuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="363.0" font-size="16" fill="#1f2937" text-anchor="end">40 min</text>
+<line x1="203.0" y1="357.0" x2="286.0" y2="245.0" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="20.0" y="378.0" width="180.0" height="30.0" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="32.0" y="399.0" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">Presse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="399.0" font-size="16" fill="#1f2937" text-anchor="end">20 min</text>
+<line x1="203.0" y1="393.0" x2="286.0" y2="360.0" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="290.0" y="90.0" width="170.0" height="82.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="116.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="138.0" font-size="16" fill="#1f2937" text-anchor="middle">4 arrêts</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="160.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">120 min</text>
+<line x1="464.0" y1="131.0" x2="546.0" y2="131.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<rect x="550.0" y="104.0" width="150.0" height="54.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="137.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">gardé</text>
+<rect x="290.0" y="205.0" width="170.0" height="82.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="231.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">Fraiseuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="253.0" font-size="16" fill="#1f2937" text-anchor="middle">3 arrêts</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="275.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">160 min</text>
+<line x1="464.0" y1="246.0" x2="546.0" y2="246.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<rect x="550.0" y="219.0" width="150.0" height="54.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="252.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">gardé</text>
+<rect x="290.0" y="320.0" width="170.0" height="82.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="346.0" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="bold">Presse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="368.0" font-size="16" fill="#1f2937" text-anchor="middle">3 arrêts</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="390.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">60 min</text>
+<line x1="464.0" y1="361.0" x2="546.0" y2="361.0" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="367.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">écarté : 60</text>
+</svg>

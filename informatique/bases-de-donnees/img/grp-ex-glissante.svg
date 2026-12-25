@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 410" width="740" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Moyenne sur trois jours</title>
+<rect x="1" y="1" width="738" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="80.0" y1="330.0" x2="690.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="80.0" y1="286.7" x2="690.0" y2="286.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="290.7" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="80.0" y1="243.3" x2="690.0" y2="243.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="247.3" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="80.0" y1="200.0" x2="690.0" y2="200.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="204.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<line x1="80.0" y1="156.7" x2="690.0" y2="156.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="160.7" font-size="12" fill="#374151" text-anchor="end">80</text>
+<line x1="80.0" y1="113.3" x2="690.0" y2="113.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="117.3" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="80.0" y1="330.0" x2="712.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="80.0" y1="330.0" x2="80.0" y2="50.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="718.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="58.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<rect x="111.6" y="221.7" width="76.8" height="108.3" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="318.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">50</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="354.0" font-size="16" fill="#1f2937" text-anchor="middle">lun. 2</text>
+<rect x="231.6" y="113.3" width="76.8" height="216.7" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="318.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">100</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="354.0" font-size="16" fill="#1f2937" text-anchor="middle">mar. 3</text>
+<rect x="351.6" y="232.5" width="76.8" height="97.5" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="318.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">45</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="354.0" font-size="16" fill="#1f2937" text-anchor="middle">mer. 4</text>
+<rect x="471.6" y="145.8" width="76.8" height="184.2" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="318.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">85</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="354.0" font-size="16" fill="#1f2937" text-anchor="middle">jeu. 5</text>
+<rect x="591.6" y="200.0" width="76.8" height="130.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="318.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">60</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="354.0" font-size="16" fill="#1f2937" text-anchor="middle">ven. 6</text>
+<polyline points="150.0,221.7 270.0,167.5 390.0,189.2 510.0,163.9 630.0,192.8" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="150.0" cy="221.7" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="209.7" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">50,0</text>
+<circle cx="270.0" cy="167.5" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="155.5" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">75,0</text>
+<circle cx="390.0" cy="189.2" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="177.2" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">65,0</text>
+<circle cx="510.0" cy="163.9" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="151.9" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">76,7</text>
+<circle cx="630.0" cy="192.8" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="180.8" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">63,3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="40.0" font-size="16.5" fill="#2563eb" text-anchor="start" font-weight="bold">minutes d&#x27;arrêt du jour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="40.0" font-size="16.5" fill="#ea580c" text-anchor="start" font-weight="bold">moyenne sur 3 jours</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="385.0" y="390.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">la moyenne lisse le pic du mardi</text>
+</svg>
