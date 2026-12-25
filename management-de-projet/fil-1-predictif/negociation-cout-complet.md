@@ -240,6 +240,27 @@ La lettre contient cinq choses :
 
 Elle ne contient ni le prix du gagnant, ni une promesse pour la prochaine fois.
 
+## Approfondissement : comment le vendeur construit son prix
+
+Un prix se construit par étages. Le vendeur additionne ses coûts, puis ajoute sa marge :
+
+$$P_v = (D + G + A) \times (1 + m)$$
+
+- $D$, les coûts directs : matières, heures de travail, sous-traitance ;
+- $G$, les frais généraux : locaux, bureaux, études. Ils se calculent souvent en pourcentage de $D$ ;
+- $A$, les aléas : une réserve pour les surprises ;
+- $m$, la marge : ce qui reste à l'entreprise, en part du total des coûts.
+
+**Ce que cela représente.**
+
+- **Données.** Matières 36 000 €, 250 heures à 64 €, frais généraux 15 %, aléas 4 200 €, marge 10 %.
+- **Résultat.** $D = 52\,000$ €, $G = 7\,800$ €, d'où $P_v = 64\,000 \times 1{,}10 = 70\,400$ €.
+- **Interprétation.** La marge vaut 6 400 €. Une remise de 5 %, soit 3 520 €, en prend plus de la moitié.
+
+Voilà pourquoi une remise « gratuite » se paie ailleurs : moins d'heures, moins de contrôle, un avenant plus tard. On gagne mieux en retirant du **travail** inutile. Une option qui demande 20 heures coûte $20 \times 64 \times 1{,}15 \times 1{,}10 \approx 1\,620$ €. La supprimer baisse le prix sans abîmer la marge.
+
+On demande donc un prix **découpé** : matières, heures, transport, montage, formation. Une ligne trop basse se voit alors avant la signature.
+
 ## Tableau des symboles et des termes
 
 | Symbole ou terme | Signification | Exemple |

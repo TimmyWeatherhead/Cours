@@ -267,6 +267,30 @@ Cette règle évite la machine conforme le jour de la réception, et shuntée le
 - **Écrire.** Fiche de poste, notice, plan de maintenance et document unique d'évaluation des risques sont mis à jour.
 - **Surveiller.** Un essai rapide des protections entre dans la ronde de l'équipe. Une protection contournée se traite comme une panne : on cherche la cause.
 
+## Approfondissement : les vérifications fixées par la loi
+
+Une fois la machine en règle, il faut vérifier qu'elle le **reste**. Il existe trois niveaux :
+
+| Vérification | Par qui | Quand |
+|---|---|---|
+| **D'usage** | l'opérateur | à la prise de poste, après un changement de fabrication |
+| **Générale périodique** | une personne qualifiée, de l'entreprise ou non | à la fréquence du texte |
+| **De mise ou remise en service** | une personne qualifiée | après installation, déménagement ou grosse réparation |
+
+La vérification générale périodique ne vise qu'une **liste** d'équipements. Voici quelques fréquences, relevées dans le guide ED 828 de l'INRS (septembre 2026) :
+
+| Équipement | Fréquence |
+|---|---|
+| certaines presses, massicots, compacteurs à déchets | 3 mois |
+| chariot élévateur, nacelle élévatrice | 6 mois |
+| pont roulant installé à demeure, élingues | 12 mois |
+
+Pour une machine absente de la liste, l'employeur fixe lui-même une fréquence, selon l'usage et la notice. L'INRS conseille au moins une fois par an.
+
+Le résultat va dans le **registre de sécurité**. Une anomalie notée sans suite prouve seulement que l'on savait. On écrit donc l'action, la date et le nom, comme à la règle 7.
+
+**Exemple.** Une presse est vérifiée le 10 janvier. Les visites suivantes tombent au plus tard les 10 avril, 10 juillet et 10 octobre. Si l'atelier est fermé du 1er au 20 avril, on vérifie **avant** la fermeture, et la date suivante avance aussi.
+
 ## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple |
@@ -683,6 +707,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - [Caractéristiques des protecteurs, article R4324-3 du Code du travail](https://code.travail.gouv.fr/code-du-travail/r4324-3) : solides, difficiles à neutraliser, placés à la bonne distance.
 - [Arrêt temporaire d'activité, article L4731-1 du Code du travail](https://code.travail.gouv.fr/code-du-travail/l4731-1) : danger grave et imminent.
 - [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : machines fournies à partir du 20 janvier 2027 (articles 3, 18 et 52).
+- [Principales vérifications périodiques, ED 828 (INRS, septembre 2026)](https://www.inrs.fr/media.html?refINRS=ED%20828) : fréquences par équipement.
+- [Vérifications initiales et périodiques des machines (INRS)](https://www.inrs.fr/accueil/risques/utilisation-machines/verifications-initiales-periodiques.html) : les trois niveaux et le registre.
 
 ## Vidéos et liens
 
