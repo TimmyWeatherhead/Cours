@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 235" width="820" height="235" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Du visible à l&#x27;invisible</title>
+<rect x="1" y="1" width="818" height="233" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<path d="M100,30 C100,30 45,95 45,125 A55,50 0 0 0 155,125 C155,95 100,30 100,30 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="310" cy="95" r="34" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<circle cx="276" cy="130" r="22" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<circle cx="344" cy="130" r="22" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="101.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="276.0" y="136.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">H</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.0" y="136.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="515" cy="105" r="62" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="515.0" cy="105.0" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="480.0" cy="75.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="550.0" cy="80.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="540.0" cy="145.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="485.0" cy="140.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="515.0" cy="58.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="560.0" cy="115.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="470.0" cy="108.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="515.0" cy="155.0" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="720" cy="82" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<circle cx="742" cy="98" r="13" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="700" cy="98" r="13" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="720" cy="112" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<circle cx="738" cy="122" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<circle cx="702" cy="122" r="13" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="720" cy="97" r="13" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<circle cx="756" cy="112" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<circle cx="686" cy="112" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<line x1="180.0" y1="105.0" x2="218.0" y2="105.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<line x1="390.0" y1="105.0" x2="428.0" y2="105.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<line x1="604.0" y1="105.0" x2="642.0" y2="105.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">goutte</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">quelques mm</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">molécule</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">H₂O</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="515.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">atome</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="515.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">électrons en bleu</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">noyau</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="720.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">protons en rouge</text>
+</svg>

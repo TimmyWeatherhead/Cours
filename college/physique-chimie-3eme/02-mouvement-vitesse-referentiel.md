@@ -6,345 +6,442 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, mouvement, référentiel, trajectoire, vitesse, m/s, km/h]
 ordre: 2
-resume: Un objet est en mouvement si sa position change par rapport à un référentiel choisi. La vitesse moyenne v = d/t se mesure en m/s (SI) ; on la convertit en km/h (× 3,6). À l'atelier, le tapis de la cellule de palettisation avance à vitesse constante : on prévoit où sera le carton.
+resume: Assis dans un train, vous êtes immobile, et pourtant vous filez à 100 km/h. Les deux sont vrais : tout dépend de qui regarde. Ce cours apprend à décrire un mouvement, à calculer une vitesse sans se tromper d'unité, à prévoir une distance d'arrêt, et à savoir si l'on arrivera à l'heure au collège.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Vient de** : [matière et masse volumique](01-constitution-matiere-masse-volumique.md) · **Sert à** : [forces, poids et équilibre](03-forces-poids-equilibre.md) (une force modifie le mouvement) → lois de Newton (2de) · [chaîne d'information](../technologie-3eme/03-chaine-information.md) (capteur de position)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [matière et masse volumique](01-constitution-matiere-masse-volumique.md) · **Sert à** : [forces, poids et équilibre](03-forces-poids-equilibre.md), [énergie, formes et transferts](04-energie-formes-transferts.md), [la chaîne d'information](../technologie-3eme/03-chaine-information.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · mouvement et interactions : décrire un mouvement (référentiel, trajectoire), vitesse moyenne, conversion m/s ↔ km/h
 
+**À la fin de ce cours, vous saurez :**
+
+- dire par rapport à quoi un objet bouge (exercices 1 et 4) ;
+- passer des m/s aux km/h (exercice 2) ;
+- reconnaître un mouvement qui accélère ou ralentit (exercice 3) ;
+- calculer une vitesse moyenne et une distance d'arrêt (exercices 5 et 6) ;
+- planifier un trajet à l'aide d'un graphique (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## « En mouvement » dépend du référentiel
+## Bouger, mais par rapport à quoi ?
 
-Le carton posé sur le tapis de la cellule de palettisation est immobile par rapport au **tapis** — mais le tapis avance, donc le carton est en mouvement par rapport au **sol de l'atelier**. Il n'y a pas de mouvement « absolu » : on décrit toujours un mouvement **par rapport à un référentiel**, c'est-à-dire un objet de référence supposé fixe. Ici, le référentiel « sol de l'atelier » est le plus naturel.
+Léa est assise dans un train qui roule. Pour son voisin de siège, elle est immobile. Pour une vache dans le pré, elle file à 100 km/h. Les deux ont raison.
 
-::: facile
-Un objet est **en mouvement** si sa position change par rapport à un **référentiel**.
-Le référentiel, c'est l'objet par rapport auquel on observe.
-Tu es assis dans un train qui roule.
-Tu es immobile par rapport au train.
-Tu es en mouvement par rapport aux arbres.
-:::
+L'objet par rapport auquel on observe s'appelle le **référentiel**. Sans lui, la phrase « Léa bouge » ne veut rien dire.
 
-## La trajectoire est la trace du mouvement
+![Un train roule vers la droite avec Léa assise à l'intérieur ; une vache la regarde passer depuis le pré](img/vitesse-train.svg)
 
-Si on photographie le carton toutes les secondes, ses positions forment une **trajectoire** : une droite si le mouvement est **rectiligne**, un cercle si le mouvement est **circulaire**, une courbe quelconque sinon.
+**Sur le schéma.**
 
-![1. Trajectoire rectiligne du carton sur le tapis (positions à 1 s d'intervalle). 2. Trajectoire circulaire d'un point de la roue du convoyeur. 3. Trajectoire curviligne d'une balle lancée](img/mouvement-trajectoires.svg)
-
-## La vitesse moyenne
-
-La **vitesse moyenne** $v$ d'un objet qui parcourt une distance $d$ pendant une durée $t$ est :
-
-$$v = \frac{d}{t}$$
-
-Unité SI : le **mètre par seconde (m/s)**. On utilise souvent le **km/h** (kilomètre par heure) :
-
-$$1\,\text{m/s} = 3{,}6\,\text{km/h} \qquad 1\,\text{km/h} = \frac{1}{3{,}6}\,\text{m/s} \approx 0{,}278\,\text{m/s}$$
-
-**Ce que cela représente.** La vitesse dit **combien de mètres sont parcourus chaque seconde**. $v = 2\,m/s$ : chaque seconde, l'objet avance de 2 m. C'est une vitesse **moyenne** : elle ne dit pas si l'objet a accéléré ou ralenti en chemin.
+- **Référentiel « train ».** Léa garde la même place : elle est immobile.
+- **Référentiel « sol ».** Elle avance en même temps que le train.
+- **Interprétation.** On commence toujours sa phrase par « par rapport à… ».
 
 ::: facile
-**Vitesse moyenne** : v = d / t.
-Unité : le m/s. 1 m/s = 3,6 km/h.
-Exemple : 100 m en 20 s donne v = 5 m/s = 18 km/h.
+Léa est assise dans le train.
+Par rapport au siège, elle est immobile.
+Par rapport au pré, elle avance.
+Il faut toujours dire « par rapport à ».
 :::
 
-```mermaid
-flowchart TB
-    R["Référentiel choisi<br/>(ex. : le sol)"] --> T["Trajectoire<br/>rectiligne, circulaire…"]
-    T --> V["Vitesse moyenne<br/>v = d / t (m/s)"]
-    V --> C["Conversion<br/>× 3,6 en km/h"]
-    V --> U["Prévoir la position<br/>d = v × t à l'atelier"]
-```
+## Le chemin suivi : la trajectoire
 
-> **À retenir** : on décrit toujours un mouvement **par rapport à un référentiel**, et la vitesse moyenne se calcule avec $v = d/t$, en m/s dans le SI.
+La **trajectoire** est la ligne que dessine un point de l'objet. Elle est :
+
+- **rectiligne** si c'est une droite, comme une bille qui tombe ;
+- **circulaire** si c'est un cercle, comme une nacelle de grande roue ;
+- **curviligne** si c'est une autre courbe, comme un ballon lancé.
+
+::: facile
+Une bille tombe : ligne droite.
+Une grande roue tourne : cercle.
+Un ballon vole : courbe.
+:::
+
+## Une photo toutes les secondes
+
+Prenons une photo à intervalles réguliers. Si l'objet avance toujours d'autant, sa vitesse est constante : le mouvement est **uniforme**. S'il avance de plus en plus, il est **accéléré**. S'il avance de moins en moins, il est **ralenti**.
+
+![Trois lignes de points : espacés régulièrement, de plus en plus éloignés, puis de plus en plus serrés](img/vitesse-photos.svg)
+
+**Sur le schéma.**
+
+- **Entre deux points.** Il s'écoule toujours la même durée.
+- **Écart entre les points.** La distance parcourue pendant cette durée.
+- **Interprétation.** Des points serrés veulent dire « lent », des points éloignés veulent dire « rapide ».
+
+::: facile
+On prend 1 photo par seconde.
+Points réguliers : vitesse constante.
+Points qui s'éloignent : il accélère.
+Points qui se serrent : il ralentit.
+:::
+
+## Décrire une vitesse en entier
+
+« 50 km/h » ne suffit pas. Deux voitures à 50 km/h sur la même route peuvent rouler l'une vers l'autre. On précise donc trois choses : la **direction** (la ligne de la route), le **sens** (vers Lyon ou vers Paris) et la **valeur** (50 km/h). On dessine souvent la vitesse avec une flèche.
+
+::: facile
+La direction : la ligne suivie.
+Le sens : vers quel côté.
+La valeur : le nombre au compteur.
+:::
 
 # Les formules
 
-## Vitesse, distance, durée
+## La vitesse moyenne
 
-$$v = \frac{d}{t} \qquad d = v \times t \qquad t = \frac{d}{v}$$
+On divise la distance $d$ par la durée $t$ :
+
+$$v = \frac{d}{t}$$
+
+Avec des mètres et des secondes, on obtient des m/s. Avec des kilomètres et des heures, on obtient des km/h.
+
+On en tire deux autres calculs : la distance vaut $v \times t$, et la durée vaut $d \div v$.
 
 **Ce que cela représente.**
 
-- **Données.** Le tapis de la cellule avance à $v = 0{,}5\,m/s$. Un carton entre sur le tapis à l'instant $t = 0$.
-- **Méthode.** Après $t = 6\,s$, la distance parcourue est $d = v \times t$.
-- **Résultat.**
+- **Données.** Une coureuse fait 100 m en 16 s.
+- **Résultat.** $v = 100 \div 16 = 6{,}25$ m/s.
+- **Interprétation.** C'est une **moyenne**. Elle était plus lente au départ, et plus rapide au milieu.
 
-  $$d = 0{,}5 \times 6 = 3\,m$$
+## Passer des m/s aux km/h
 
-- **Interprétation.** Le carton est à 3 m de l'entrée du tapis : le capteur de fin de course, placé à 3 m, le détectera 6 s après son arrivée.
-
-![La droite d = v × t avec v = 0,5 m/s : à t = 6 s, d = 3 m ; le capteur de fin de course est placé à 3 m](img/mouvement-graphe-dt.svg)
-
-| Symbole | Signification | Unité SI |
+| Conversion | Calcul | Exemple |
 |---|---|---|
-| $d$ | distance parcourue | m |
-| $t$ | durée | s |
-| $v$ | vitesse moyenne | m/s (SI), km/h usuel |
+| m/s vers km/h | multiplier par 3,6 | 10 m/s = 36 km/h |
+| km/h vers m/s | diviser par 3,6 | 90 km/h = 25 m/s |
 
-## Le regard du Système international
+::: demonstration Un mètre par seconde vaut 3,6 kilomètres par heure
 
-- Unités de base mobilisées ici : **mètre (m)** pour la distance, **seconde (s)** pour la durée (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- La vitesse SI est le **m/s** : $1\,\text{m/s} = \dfrac{1\,m}{1\,s}$. L'unité km/h est usuelle mais hors SI : $1\,\text{km/h} = \dfrac{10^3\,m}{3600\,s} = \dfrac{1}{3{,}6}\,\text{m/s}$, donc $1\,\text{m/s} = 3{,}6\,\text{km/h}$.
+**Données.** Un objet avance de 1 mètre chaque seconde. Une heure compte 3 600 secondes. Un kilomètre compte 1 000 mètres.
 
-**Tableau d'homogénéité.**
+**On cherche.** La distance parcourue en une heure, en kilomètres.
 
-| Formule | Vérification d'homogénéité |
-|---|---|
-| $v = \dfrac{d}{t}$ | $\dfrac{m}{s} = m·s^{-1}$ ✓ |
-| $d = v \times t$ | $(m·s^{-1}) \times s = m$ ✓ |
-| conversion | $\text{km/h} = \dfrac{10^3 m}{3,6\times 10^3 s} = \dfrac{1}{3{,}6} m/s$ ✓ |
+**Raisonnement.** Démonstration directe : on compte les mètres parcourus en une heure.
 
-**Règle.** Convertir les données **avant** le calcul : pour utiliser $v = d/t$ en m/s, $d$ doit être en m et $t$ en s. Exemple : $d = 3\,km = 3000\,m$, $t = 2\,min = 120\,s$, donc $v = \frac{3000}{120} = 25\,m/s = 90\,km/h$.
+**Étape 1, compter.** En 3 600 secondes, il parcourt $1 \times 3\,600 = 3\,600$ m.
+
+**Étape 2, convertir.** $3\,600 \div 1\,000 = 3{,}6$ km.
+
+**Conclusion.** 1 m/s = 3,6 km/h. Dans l'autre sens, on divise par 3,6.
+
+**Source.** [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : une heure vaut 3 600 secondes ; kilo veut dire mille ; l'unité de vitesse est le mètre par seconde.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    M["Mouvement décrit<br/>dans un référentiel"] --> V["v = d / t<br/>(m/s, puis km/h)"]
-    V --> F["Une force change<br/>ce mouvement (ch. 3)"]
-    V --> C["Capteurs de position<br/>(technologie, chaîne d'info)"]
-    F --> N["Lois de Newton<br/>(2de, physique)"]
+    M["Matière et masse<br/>chapitre 1"] --> V["Mouvement et vitesse<br/>ce cours"]
+    V --> F["Forces et équilibre<br/>chapitre 3"]
+    V --> E["Énergie cinétique<br/>chapitre 4"]
+    V --> I["Capteurs<br/>technologie, chapitre 3"]
 ```
 
-Ce chapitre pose le vocabulaire du mouvement (référentiel, trajectoire, vitesse). Le chapitre suivant montre **pourquoi** le mouvement change : les forces. En [technologie](../technologie-3eme/03-chaine-information.md), la chaîne d'information mesure des positions et des vitesses grâce aux capteurs.
+- **Avant.** Le [chapitre 1](01-constitution-matiere-masse-volumique.md) a décrit les objets au repos.
+- **Après.** Le [chapitre 3](03-forces-poids-equilibre.md) explique pourquoi un mouvement change. Le [chapitre 4](04-energie-formes-transferts.md) montre pourquoi la vitesse est si dangereuse.
 
 # Exemple travaillé
 
-**Quand le capteur verra-t-il le carton ?** Le tapis avance à vitesse constante $v = 0{,}5\,m/s$. Le capteur de fin de course est à $d = 3\,m$ de l'entrée. Le carton entre à $t = 0$. À quel instant le capteur le détecte-t-il ?
+**La situation.** Un éclair frappe au loin. Vous entendez le tonnerre 6 secondes plus tard. Dans l'air, le son avance à environ 340 m/s, et la lumière arrive presque aussitôt. À quelle distance l'éclair est-il tombé ?
 
-**Étape 1, choisir la formule.** On connaît $v$ et $d$, on cherche $t$ : on inverse $v = d/t$.
+**Étape 1, choisir le calcul.** On connaît la vitesse et la durée, on cherche la distance : $d = v \times t$.
 
-**Étape 2, isoler t.**
+**Étape 2, vérifier les unités.** Des m/s et des secondes : le résultat sera en mètres.
 
-$$t = \frac{d}{v} = \frac{3}{0{,}5} = 6\,s$$
+**Étape 3, calculer.**
 
-**Étape 3, vérifier.** En avant : $d = v \times t = 0{,}5 \times 6 = 3\,m$ ✓.
+$$d = 340 \times 6 = 2\,040 \text{ m}$$
+
+**Étape 4, interpréter.** L'orage est à environ **2 km**.
+
+**Étape 5, trouver une règle simple.** En 3 secondes, le son parcourt environ 1 km. On compte donc les secondes, et l'on divise par 3.
 
 ```python run
-v, d = 0.5, 3.0
-t = d / v
-print(f"t = d / v = {d}/{v} = {t} s")
-print(f"vérification : d = v × t = {v} × {t} = {v*t} m")
-print(f"en km/h : v = {v*3.6} km/h")
+for seconds in (3, 6, 9):
+    distance = 340 * seconds
+    print(seconds, "secondes : environ",
+          f"{distance / 1000:.1f} km".replace(".", ","))
 ```
-
-![La droite d = 0,5 t : à t = 6 s, d = 3 m, position du capteur ; lecture à l'envers depuis d = 3 m](img/mouvement-exemple-capteur.svg)
-
-**Sur le graphe.** On part de $d = 3\,m$ sur l'axe vertical, on rejoint la droite, on descend : $t = 3 / 0{,}5 = 6\,s$ — c'est exactement l'étape 2, lu sur le dessin.
-
-**Étape 4, interpréter.** Le capteur détecte le carton 6 s après son entrée sur le tapis. Si le tapis fait 6 m de long, le carton en sort à $t = 12\,s$.
 
 # Pièges classiques
 
-> **Piège 1** : oublier le référentiel. Dire « le carton est en mouvement » sans préciser « par rapport au sol » n'a pas de sens : par rapport au tapis, il est immobile **Détection :** toujours écrire « par rapport à … ».
+> **Piège classique** : oublier le référentiel.
+>
+> **Copie fautive.** « Le passager est immobile. »
+>
+> **Diagnostic.** Par rapport à quoi ? Pour le quai, il avance.
+>
+> **Correction.** « Il est immobile **par rapport au train**. »
 
-> **Piège 2** : confondre vitesse moyenne et vitesse instantanée. $v = d/t$ donne une moyenne ; si le tapis démarre puis s'arrête, la vitesse à chaque instant change **Détection :** « vitesse moyenne » est écrit en toutes lettres dans l'énoncé du calcul.
+> **Piège n°2** : mélanger des kilomètres et des secondes.
+>
+> **Copie fautive.** « 90 km/h pendant 2 s : $90 \times 2 = 180$ m. »
+>
+> **Diagnostic.** 90 est en kilomètres par heure, et 2 est en secondes.
+>
+> **Correction.** 90 km/h = 25 m/s, donc $25 \times 2 = 50$ m.
 
-> **Piège 3** : mélanger km/h et m/s. Calculer $v = \frac{90\,km/h}{3\,s}$ n'a pas de sens : convertir d'abord, $90\,km/h = 25\,m/s$ **Détection :** écrire les unités et les convertir avant.
+> **Piège n°3** : multiplier au lieu de diviser par 3,6.
+>
+> **Copie fautive.** « Un piéton à 5 km/h avance à 18 m/s. »
+>
+> **Diagnostic.** 18 m/s, c'est bien plus vite qu'un champion du 100 m.
+>
+> **Correction.** $5 \div 3{,}6 \approx 1{,}4$ m/s.
 
-> **Piège 4** : inverser la conversion 3,6. C'est **× 3,6** pour passer de m/s à km/h, et **÷ 3,6** dans l'autre sens. $10\,m/s = 36\,km/h$, pas 2,78 km/h **Détection :** un piéton à 5 km/h fait environ 1,4 m/s (5 ÷ 3,6), pas 18 m/s.
+> **Piège n°4** : faire la moyenne des vitesses.
+>
+> **Copie fautive.** « Aller à 20 km/h, retour à 10 km/h : moyenne 15 km/h. »
+>
+> **Diagnostic.** On a passé plus de temps à la vitesse lente.
+>
+> **Correction.** Distance totale divisée par durée totale. C'est l'exercice 5.
 
-> **Piège 5** : croire que la vitesse moyenne dit tout du trajet. Deux voitures peuvent finir à la même position avec la même vitesse moyenne mais des trajets différents **Détection :** la trajectoire (rectiligne, circulaire…) complète la description.
+> **Piège n°5** : écrire 1 h 30 = 1,30 h.
+>
+> **Copie fautive.** « $v = 45 \div 1{,}30$. »
+>
+> **Diagnostic.** 30 minutes sont une **demi**-heure.
+>
+> **Correction.** 1 h 30 = 1,5 h, donc $45 \div 1{,}5 = 30$ km/h.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Conversions m/s ↔ km/h (×1)
+## Exercice 1 — Immobile ou en mouvement ?
 
-Convertir : 1. $20\,m/s$ en km/h ; 2. $90\,km/h$ en m/s ; 3. $5\,km/h$ en m/s (valeur approchée au centième).
+**Difficulté : 1/5**
+
+**Énoncé.** Tom est debout sur un escalier mécanique qui monte. Est-il immobile ou en mouvement :
+
+1. par rapport à la marche ?
+2. par rapport au magasin ?
+3. par rapport à Inès, qui descend sur l'escalier d'à côté ?
+
+Donnez aussi la trajectoire de Tom par rapport au magasin, au milieu de la montée.
 
 **Solution**
 
-1. $20 \times 3{,}6 = 72\,km/h$.
-2. $90 \div 3{,}6 = 25\,m/s$.
-3. $5 \div 3{,}6 \approx 1{,}39\,m/s$ (valeur approchée).
+1. **Immobile.**
+2. **En mouvement.**
+3. **En mouvement** : ils se croisent.
 
-Vérification : un coureur à 20 m/s fait 72 km/h, vitesse d'un sprint de 100 m en 5 s ✓.
+Sa trajectoire est **rectiligne**, et sa vitesse constante : c'est un mouvement rectiligne uniforme.
 
-::: demonstration
+## Exercice 2 — Convertir
 
-**Données.** $1\,km = 10^3\,m$ et $1\,h = 3600\,s$.
+**Difficulté : 2/5**
 
-**On cherche.** Le facteur de conversion entre m/s et km/h.
+**Énoncé.** Convertissez, puis classez du plus lent au plus rapide :
 
-**Raisonnement.** Par définition de l'unité :
+- un guépard : 30 m/s ;
+- une voiture en ville : 50 km/h ;
+- un cycliste : 6 m/s ;
+- un train : 320 km/h.
 
-$$1\,\text{km/h} = \frac{10^3\,m}{3600\,s} = \frac{10^3}{3{,}6\times 10^3}\,\text{m/s} = \frac{1}{3{,}6}\,\text{m/s}$$
+**Solution**
 
-**Conclusion.** $1\,\text{m/s} = 3{,}6\,\text{km/h}$ et $1\,\text{km/h} = \frac{1}{3{,}6}\,\text{m/s}$. **Analyse d'unités** : $\dfrac{m}{s}$ divisé par $\dfrac{km}{h} = \dfrac{10^3 m}{3,6\times10^3 s}$ redonne bien un nombre sans unité (3,6) ✓.
+- Guépard : $30 \times 3{,}6 = 108$ km/h.
+- Voiture : $50 \div 3{,}6 \approx 13{,}9$ m/s.
+- Cycliste : $6 \times 3{,}6 = 21{,}6$ km/h.
+- Train : $320 \div 3{,}6 \approx 88{,}9$ m/s.
 
-:::
+Du plus lent au plus rapide : cycliste, voiture, guépard, train.
 
-```python run
-print("20 m/s =", 20 * 3.6, "km/h")
-print("90 km/h =", 90 / 3.6, "m/s")
-print(f"5 km/h = {5/3.6:.2f} m/s (approché)")
-```
+## Exercice 3 — Lire des photos
 
-## Exercice 2 — Durée d'un trajet en tapis (×2)
+**Difficulté : 2/5**
 
-Le convoyeur de la cellule fait $6\,m$ de long et avance à $v = 0{,}5\,m/s$. Combien de temps met un carton pour traverser le convoyeur ?
+**Énoncé.** On photographie deux objets toutes les secondes. Voici leurs positions, en mètres.
 
-**Solution.** On inverse $v = d/t$ : $t = \frac{d}{v} = \frac{6}{0{,}5} = 12\,s$. Vérification : $d = 0{,}5 \times 12 = 6\,m$ ✓.
+| Temps (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Objet A | 0 | 3 | 6 | 9 | 12 |
+| Objet B | 0 | 1 | 4 | 9 | 16 |
 
-::: demonstration
+1. Quel objet a une vitesse constante ? Laquelle ?
+2. Que fait l'autre ?
+3. Calculez leurs vitesses moyennes entre 0 et 4 s.
+4. À quel moment sont-ils au même endroit ?
 
-**Données.** $d$ la distance, $v$ la vitesse moyenne.
+**Solution**
 
-**On cherche.** La durée $t$.
+1. **A** : il avance toujours de 3 m par seconde. Sa vitesse est de 3 m/s.
+2. B avance de 1, puis 3, puis 5, puis 7 m : il **accélère**.
+3. A : $12 \div 4 = 3$ m/s. B : $16 \div 4 = 4$ m/s.
+4. Au départ, puis à **3 s** : ils sont tous les deux à 9 m.
 
-**Raisonnement.** De $v = \dfrac{d}{t}$, on multiplie les deux membres par $t$ puis on divise par $v$ (avec $v \neq 0$) :
+## Exercice 4 — Marcher dans le train
 
-$$t = \frac{d}{v}$$
+**Difficulté : 3/5**
 
-**Conclusion.** $t = \dfrac{d}{v}$, homogène : $\dfrac{m}{m·s^{-1}} = s$ ✓.
+**Énoncé.** Un train roule à 30 m/s. Un voyageur marche dans le couloir à 1 m/s.
 
-:::
+1. Il marche vers l'avant. Quelle est sa vitesse par rapport au sol ?
+2. Et s'il marche vers l'arrière ?
+3. Le train mesure 200 m. Combien de temps met-il pour aller du bout arrière au bout avant ?
+4. Pendant ce temps, de combien a-t-il avancé par rapport au sol ?
 
-```python run
-d, v = 6, 0.5
-t = d / v
-print(f"t = {d}/{v} = {t} s ; vérification d = {v} × {t} = {v*t} m")
-```
+**Solution**
 
-## Exercice 3 — Distance parcourue en km/h (×3)
+1. $30 + 1 = 31$ m/s.
+2. $30 - 1 = 29$ m/s. Il avance quand même, vu du quai !
+3. Par rapport au train, il marche à 1 m/s : $200 \div 1 = 200$ s, un peu plus de 3 minutes.
+4. $31 \times 200 = 6\,200$ m, soit **6,2 km**.
 
-Une voiture roule à $90\,km/h$ pendant $2\,min$. Quelle distance parcourt-elle (en m, puis en km) ?
+## Exercice 5 — L'aller et le retour
 
-**Solution.** On convertit **avant** : $90\,km/h = 25\,m/s$ et $2\,min = 120\,s$.
+**Difficulté : 3/5**
 
-$$d = v \times t = 25 \times 120 = 3000\,m = 3\,km$$
+**Énoncé.** Sami fait 10 km à vélo à 20 km/h, dans la descente. Il revient par la même route à 10 km/h, dans la montée.
 
-Vérification : à 90 km/h, en 1 h elle fait 90 km ; en 2 min = $\frac{1}{30}$ h, elle fait $\frac{90}{30} = 3\,km$ ✓.
+1. Combien de temps dure l'aller ? Et le retour ?
+2. Quelle est sa vitesse moyenne sur tout le trajet ?
+3. Pourquoi n'est-ce pas 15 km/h ?
 
-::: demonstration
+**Solution**
 
-**Données.** $v$ en km/h, $t$ en min.
+1. Aller : $10 \div 20 = 0{,}5$ h. Retour : $10 \div 10 = 1$ h.
+2. $20 \div 1{,}5 \approx 13{,}3$ km/h.
+3. Il a roulé deux fois plus longtemps à 10 km/h qu'à 20 km/h. La vitesse lente **compte donc plus** dans la moyenne.
 
-**On cherche.** $d$ en m.
+## Exercice 6 — La distance d'arrêt
 
-**Raisonnement.** On convertit d'abord : $v\,(m/s) = \frac{v\,(km/h)}{3{,}6}$ et $t\,(s) = 60 \times t\,(min)$. Alors :
+**Difficulté : 4/5**
 
-$$d\,(m) = v\,(m/s) \times t\,(s) = \frac{v\,(km/h)}{3{,}6} \times 60 \times t\,(min)$$
+**Énoncé.** Un scooter roule à 45 km/h. Un ballon surgit à 30 m, suivi d'un enfant. Avant de freiner, le conducteur met 1 seconde à réagir. Ensuite, sur route sèche, il lui faut 10 m pour s'arrêter.
 
-**Conclusion.** $d\,(m) = \dfrac{50}{3} \times v\,(km/h) \times t\,(min)$ environ, ou mieux : convertir chaque donnée en unité SI avant le calcul. **Analyse d'unités** : $\dfrac{km/h}{3{,}6} \times min \times 60\,\dfrac{s}{min} = m$ ✓.
+1. Convertissez 45 km/h en m/s.
+2. Quelle distance parcourt-il pendant sa réaction ?
+3. S'arrête-t-il à temps ?
+4. Même question s'il regarde son téléphone : il met alors 3 secondes à réagir.
+5. À 30 km/h, il lui faut 4,5 m pour freiner. Refaites le calcul de la question 4.
 
-:::
+**Solution**
 
-```python run
-v_kmh, t_min = 90, 2
-v, t = v_kmh / 3.6, t_min * 60
-d = v * t
-print(f"v = {v} m/s, t = {t} s, d = {d} m = {d/1000} km")
-```
+1. $45 \div 3{,}6 = 12{,}5$ m/s.
+2. $12{,}5 \times 1 = 12{,}5$ m.
+3. $12{,}5 + 10 = 22{,}5$ m : **oui**, avec 7,5 m de marge.
+4. $12{,}5 \times 3 + 10 = 47{,}5$ m : **non**. Il arrive sur l'enfant sans même avoir commencé à freiner.
+5. $30 \div 3{,}6 \approx 8{,}3$ m/s. $8{,}3 \times 3 + 4{,}5 \approx 29{,}5$ m : il s'arrête à **50 cm** de l'enfant.
 
-![La droite d = 25 t : à t = 120 s, d = 3000 m = 3 km](img/mouvement-ex3-graphe.svg)
+![Distances d'arrêt : 22,5 mètres si le conducteur est attentif, 47,5 avec un téléphone, 29,5 avec un téléphone à 30 kilomètres par heure ; l'enfant est à 30 mètres](img/vitesse-arret.svg)
 
-**Sur le graphe.** On lit $d = 3000\,m$ pour $t = 120\,s$ ; la pente de la droite est la vitesse, $25\,m/s$.
+**Sur le graphique.**
 
-## Exercice 4 — Le robot à ventouses rattrape le carton (×4, exercice pivot : automatisme)
+- **Parties oranges.** La réaction : le scooter roule encore à pleine vitesse.
+- **Parties bleues.** Le freinage.
+- **Interprétation.** Le téléphone allonge la partie orange, celle où personne ne freine.
 
-Sur la cellule de palettisation ([programmation et robotique](../technologie-3eme/09-programmation-robotique.md)), le tapis avance à $v_1 = 0{,}5\,m/s$. Le carton est détecté à $2\,m$ du robot. Le robot peut avancer sur son axe à $v_2 = 0{,}8\,m/s$. Le capteur est déclenché quand le carton atteint le robot.
+## Exercice 7 — À l'heure au collège (exercice pivot : planification)
 
-1. À quel instant le carton atteint-il le robot (référentiel sol) ?
-2. Pendant ce temps, de combien le robot a-t-il avancé s'il part en même temps ?
-3. Le robot doit-il attendre ?
+**Difficulté : 5/5**
 
-**Solution.**
+**Rappel.** À vitesse constante, la distance est proportionnelle à la durée : sur un graphique, on obtient une droite. Voir [la proportionnalité](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md).
 
-1. $t = \dfrac{d}{v_1} = \dfrac{2}{0{,}5} = 4\,s$.
-2. $d_2 = v_2 \times t = 0{,}8 \times 4 = 3{,}2\,m$.
-3. Le robot a parcouru 3,2 m quand le carton n'a parcouru que 2 m : **il dépasse le carton**, donc il doit attendre (ou partir plus tard) — la [programmation](../technologie-3eme/09-programmation-robotique.md) utilisera une condition « si le capteur est actif, alors saisir ».
+**Énoncé.** Le collège est à 6 km. Léa part à vélo à 7 h 40 et roule à 15 km/h. Le bus part du même endroit à 7 h 50 et avance en moyenne à 30 km/h. Les cours commencent à 8 h 00.
 
-::: demonstration
+1. À quelle heure Léa arrive-t-elle ? Et le bus ?
+2. Où est Léa quand le bus démarre ?
+3. À quelle heure le bus rattrape-t-il Léa, et à quelle distance du départ ?
+4. Personne n'est à l'heure ! À quelle heure Léa doit-elle partir ?
+5. Si elle part à 7 h 40, à quelle vitesse doit-elle rouler ?
 
-**Données.** Deux mobiles de vitesses $v_1$ et $v_2$, une distance initiale $d$.
+**Solution**
 
-**On cherche.** Le temps $t$ pour que le mobile 1 couvre $d$, et la distance $d_2$ couverte par le mobile 2 pendant ce temps.
+1. Léa : $6 \div 15 = 0{,}4$ h, soit 24 minutes. Elle arrive à **8 h 04**. Le bus : $6 \div 30 = 0{,}2$ h, soit 12 minutes. Il arrive à **8 h 02**.
 
-**Raisonnement.** $t = \dfrac{d}{v_1}$, puis $d_2 = v_2 \times t = \dfrac{v_2}{v_1}\,d$. Si $v_2 > v_1$, alors $d_2 > d$ : le mobile 2 dépasse.
+2. Elle roule depuis 10 minutes, soit un sixième d'heure : $15 \div 6 = 2{,}5$ km.
 
-**Conclusion.** $d_2 = \dfrac{v_2}{v_1}\,d$ ; le rapport $\dfrac{v_2}{v_1}$ est sans unité, la comparaison a un sens ✓.
+3. Le bus reprend $30 - 15 = 15$ km chaque heure. Pour reprendre 2,5 km : $2{,}5 \div 15$ d'heure, soit **10 minutes**. Il la rattrape à **8 h 00**, à $30 \times 10 \div 60 = 5$ km du départ.
 
-:::
+4. Il lui faut 24 minutes : elle doit partir à **7 h 36** au plus tard. Avec une marge, 7 h 30.
 
-```python run
-v1, v2, d = 0.5, 0.8, 2.0
-t = d / v1
-print(f"t = {d}/{v1} = {t} s ; d2 = {v2} × {t} = {v2*t} m")
-print(f"rapport v2/v1 = {v2/v1} > 1 -> le robot dépasse le carton")
-```
+5. 6 km en 20 minutes, soit un tiers d'heure : $6 \times 3 = 18$ km/h.
 
-![Deux droites d = v t : tapis v = 0,5 m/s (d = 2 m à t = 4 s) et axe robot v = 0,8 m/s (d = 3,2 m au même instant)](img/mouvement-ex4-robot.svg)
+![Deux droites : Léa part à 7 h 40, le bus à 7 h 50 et monte deux fois plus vite ; elles se croisent à 8 h, à 5 kilomètres](img/vitesse-bus.svg)
 
-**Sur le graphe.** À $t = 4\,s$, la droite du robot est à 3,2 m, celle du carton à 2 m : le robot est en avance, il faut une temporisation dans le programme.
+**Sur le graphique.**
 
-## Exercice 5 — Vitesse moyenne sur deux tronçons (×5, synthèse)
-
-Un carton parcourt $d_1 = 3\,m$ à $v_1 = 0{,}5\,m/s$ (tapis), puis $d_2 = 3\,m$ à $v_2 = 1{,}5\,m/s$ (tapis accéléré).
-
-1. Calculer les durées $t_1$ et $t_2$.
-2. Calculer la vitesse moyenne sur l'ensemble du trajet. Est-elle égale à $\frac{v_1 + v_2}{2}$ ?
-3. Généralisation : montrer en lettres que $v_{moy} = \dfrac{d_1 + d_2}{t_1 + t_2}$.
-
-**Solution.**
-
-1. $t_1 = \dfrac{3}{0{,}5} = 6\,s$ ; $t_2 = \dfrac{3}{1{,}5} = 2\,s$.
-2. $d_{tot} = 6\,m$, $t_{tot} = 8\,s$, donc $v_{moy} = \dfrac{6}{8} = 0{,}75\,m/s$. La moyenne arithmétique $\frac{0{,}5 + 1{,}5}{2} = 1\,m/s$ est **fausse** : la vitesse moyenne se calcule sur les **durées**, pas sur les vitesses.
-3. Par définition, $v_{moy} = \dfrac{d_{tot}}{t_{tot}} = \dfrac{d_1 + d_2}{t_1 + t_2}$.
-
-::: demonstration
-
-**Théorème.** Pour un trajet en deux tronçons de distances $d_1$, $d_2$ parcourues aux vitesses $v_1$, $v_2$, la vitesse moyenne vaut :
-
-$$v_{moy} = \frac{d_1 + d_2}{\dfrac{d_1}{v_1} + \dfrac{d_2}{v_2}}$$
-
-**Démonstration.** Les durées sont $t_1 = \dfrac{d_1}{v_1}$ et $t_2 = \dfrac{d_2}{v_2}$. La vitesse moyenne est le quotient de la distance totale par la durée totale :
-
-$$v_{moy} = \frac{d_1 + d_2}{t_1 + t_2} = \frac{d_1 + d_2}{\dfrac{d_1}{v_1} + \dfrac{d_2}{v_2}}$$
-
-Ce n'est **pas** $\frac{v_1 + v_2}{2}$ en général : les deux expressions ne coïncident que si $d_1 = d_2$ et que si… non : même à distances égales, $v_{moy} = \frac{2d}{d/v_1 + d/v_2} = \frac{2 v_1 v_2}{v_1 + v_2}$ (moyenne **harmonique**). **Analyse d'unités** : $\dfrac{m}{s} = m·s^{-1}$ ✓.
-
-:::
+- **Droite la plus raide.** Le bus, le plus rapide.
+- **Croisement.** Même heure, même endroit : le bus rattrape Léa.
+- **Interprétation.** On lit tout le problème d'un coup d'œil : à 8 h 00, aucune des deux droites n'a atteint 6 km.
 
 ```python run
-d1, d2, v1, v2 = 3, 3, 0.5, 1.5
-t1, t2 = d1/v1, d2/v2
-vmoy = (d1 + d2) / (t1 + t2)
-print(f"t1 = {t1} s, t2 = {t2} s, v_moy = {vmoy} m/s")
-print(f"moyenne arithmétique (fausse ici) = {(v1+v2)/2} m/s")
-print(f"moyenne harmonique = {2*v1*v2/(v1+v2)} m/s")
+def clock(minutes):
+    return f"{minutes // 60} h {minutes % 60:02d}"
+
+
+for minute in range(7 * 60 + 40, 8 * 60 + 5, 4):
+    lea = 15 * (minute - 460) / 60
+    bus = max(0, 30 * (minute - 470) / 60)
+    row = f"{clock(minute)} : Léa {min(lea, 6):.1f} km, bus {min(bus, 6):.1f} km"
+    print(row.replace(".", ","))
 ```
+
+**La leçon.** Un graphique répond à plusieurs questions à la fois : qui part, qui rattrape, qui arrive. Et l'on garde toujours une marge.
 
 # Ce qu'il faut retenir
 
-- Un mouvement se décrit **par rapport à un référentiel** ; la trajectoire est la trace des positions.
-- **Vitesse moyenne** :
-  - $\boldsymbol{v = \dfrac{d}{t}}$ (m/s), aussi $\boldsymbol{d = v \times t}$, $\boldsymbol{t = \dfrac{d}{v}}$
-- Conversion : $\boldsymbol{1\,m/s = 3{,}6\,km/h}$.
-- Convertir les unités **avant** le calcul (km → m, h/min → s).
-- La vitesse moyenne sur un trajet total se calcule avec les **durées**, pas en faisant la moyenne des vitesses.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Qu'est-ce qu'un référentiel ?
+2. Convertissez 72 km/h en m/s.
+3. Une voiture parcourt 150 km en 2 h. Quelle est sa vitesse moyenne ?
+4. Sur des photos régulières, les points se resserrent. Que fait l'objet ?
+5. Cette question vient du chapitre 1. Un objet de 10 cm³ pèse 8 g. Flotte-t-il sur l'eau ?
+
+**Solution**
+
+1. **L'objet par rapport auquel on observe** le mouvement. À revoir : [Bouger, mais par rapport à quoi ?](#bouger-mais-par-rapport-a-quoi).
+2. **20 m/s**, car $72 \div 3{,}6 = 20$. À revoir : [Passer des m/s aux km/h](#passer-des-m-s-aux-km-h).
+3. **75 km/h.** À revoir : [La vitesse moyenne](#la-vitesse-moyenne).
+4. **Il ralentit.** À revoir : [Une photo toutes les secondes](#une-photo-toutes-les-secondes).
+5. **Oui** : $8 \div 10 = 0{,}8$ g/cm³, moins que l'eau. À revoir : [matière et masse volumique](01-constitution-matiere-masse-volumique.md).
+
+## L'essentiel
+
+- On décrit toujours un mouvement par rapport à un référentiel.
+- La trajectoire est le chemin suivi. La vitesse a une direction, un sens et une valeur.
+- La vitesse moyenne est la distance totale divisée par la durée totale :
+  - $\boldsymbol{v = \dfrac{d}{t}}$
+- Pour passer des m/s aux km/h, on multiplie par 3,6.
+- Avant de s'arrêter, on parcourt encore la distance de réaction, puis celle de freinage.
+- Image mentale : Léa dans le train. Immobile pour son voisin, rapide pour la vache.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une vitesse moyenne | $v = \frac{d}{t}$ | Les formules |
-| Trouver une durée | $t = \frac{d}{v}$ | Exemple travaillé |
-| Trouver une distance | $d = v \times t$ | Exercice 3 |
-| Convertir m/s → km/h | × 3,6 | Exercice 1 |
-| Convertir km/h → m/s | ÷ 3,6 | Exercice 1 |
+| Décrire un mouvement | « par rapport à… », trajectoire, vitesse | Exercice 1 |
+| Convertir | × 3,6 ou ÷ 3,6 | Exercice 2 |
+| Reconnaître une accélération | regarder l'écart entre les points | Exercice 3 |
+| Calculer une moyenne | distance totale ÷ durée totale | Exercice 5 |
+| Trouver une distance d'arrêt | réaction + freinage | Exercice 6 |
+| Planifier un trajet | tracer les droites, puis garder une marge | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [YouTube — mouvement et vitesse, référentiel, 3e](https://www.youtube.com/results?search_query=mouvement+vitesse+r%C3%A9f%C3%A9rentiel+3%C3%A8me+cours)
-- [YouTube — conversion m/s et km/h](https://www.youtube.com/results?search_query=convertir+m%C3%A8tre+par+seconde+km+h)
-- [Chaîne d'information et capteurs (technologie 3e)](../technologie-3eme/03-chaine-information.md)
+## Sources du cours
+
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : mètre, seconde et heure.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4) : mouvement et interactions.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : décrire un mouvement](https://youtu.be/Zzt6HpCXvnM)
+- [Vidéo — Paul Olivier : relativité du mouvement et référentiel](https://youtu.be/EJ4iGS5G5Ec)
+- [Vidéo — Paul Olivier : calculer vitesse, distance, temps](https://youtu.be/hJiBJnFDSVg)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Immobile ou rapide ?</title>
+<rect x="1" y="1" width="818" height="268" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="10.0" y="205.0" width="800.0" height="55.0" rx="0" fill="#d1fae5" stroke="#d1fae5" stroke-width="0"/>
+<line x1="10.0" y1="205.0" x2="810.0" y2="205.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="60.0" y="70.0" width="430.0" height="115.0" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="90.0" y="88.0" width="105.0" height="56.0" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="215.0" y="88.0" width="105.0" height="56.0" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="340.0" y="88.0" width="105.0" height="56.0" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="130" cy="191" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="210" cy="191" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="345" cy="191" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="425" cy="191" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="268" cy="110" r="11" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/><path d="M252,143 Q254,123 268,123 Q282,123 284,143 Z" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="268.0" y="172.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">Léa</text>
+<line x1="496.0" y1="120.0" x2="585.0" y2="120.0" stroke="#dc2626" stroke-width="4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="102.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">100 km/h</text>
+<ellipse cx="690" cy="185" rx="42" ry="22" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/><ellipse cx="702" cy="180" rx="13" ry="9" fill="#1f2937"/><ellipse cx="672" cy="193" rx="9" ry="6" fill="#1f2937"/><ellipse cx="640" cy="168" rx="17" ry="12" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="634.0" cy="165.0" r="2.4" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="664.0" y1="203.0" x2="664.0" y2="226.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="680.0" y1="203.0" x2="680.0" y2="226.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="704.0" y1="203.0" x2="704.0" y2="226.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="720.0" y1="203.0" x2="720.0" y2="226.0" stroke="#1f2937" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="250.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">la vache dans le pré</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="275.0" y="45.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">par rapport au train : immobile</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="142.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">« elle avance ! »</text>
+</svg>

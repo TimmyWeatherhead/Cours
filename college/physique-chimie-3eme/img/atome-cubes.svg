@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" width="820" height="290" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un centimètre cube de chaque</title>
+<rect x="1" y="1" width="818" height="288" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="95.0" y="205.0" width="40.0" height="40.0" rx="1" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<path d="M95,205 l12,-12 h40 l-12,12 Z M135,205 l12,-12 v40 l-12,12 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="170.0" y="222.0" width="50.0" height="23.0" rx="2" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="195.0" y="212.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">1 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="275.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">eau</text>
+<rect x="335.0" y="205.0" width="40.0" height="40.0" rx="1" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M335,205 l12,-12 h40 l-12,12 Z M375,205 l12,-12 v40 l-12,12 Z" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<rect x="410.0" y="182.9" width="50.0" height="62.1" rx="2" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="172.9" font-size="18" fill="#7c3aed" text-anchor="middle" font-weight="bold">2,7 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="275.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">aluminium</text>
+<rect x="575.0" y="205.0" width="40.0" height="40.0" rx="1" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<path d="M575,205 l12,-12 h40 l-12,12 Z M615,205 l12,-12 v40 l-12,12 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<rect x="650.0" y="64.5" width="50.0" height="180.5" rx="2" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="675.0" y="54.5" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">7,85 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="640.0" y="275.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">acier</text>
+<line x1="60.0" y1="245.0" x2="760.0" y2="245.0" stroke="#1f2937" stroke-width="2"/>
+</svg>

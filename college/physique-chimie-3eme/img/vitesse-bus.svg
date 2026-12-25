@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 345" width="820" height="345" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Qui arrive à l&#x27;heure ?</title>
+<rect x="1" y="1" width="818" height="343" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="80.0" y1="285.0" x2="790.0" y2="285.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<line x1="80.0" y1="285.0" x2="80.0" y2="28.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="93.0" y="36.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">distance (km)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="790.0" y="330.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">heure</text>
+<line x1="80.0" y1="285.0" x2="80.0" y2="291.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="308.0" font-size="14" fill="#1f2937" text-anchor="middle">7 h 40</text>
+<line x1="330.0" y1="285.0" x2="330.0" y2="291.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="308.0" font-size="14" fill="#1f2937" text-anchor="middle">7 h 50</text>
+<line x1="580.0" y1="285.0" x2="580.0" y2="291.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="580.0" y="308.0" font-size="14" fill="#1f2937" text-anchor="middle">8 h 00</text>
+<line x1="74.0" y1="285.0" x2="80.0" y2="285.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="end">0</text>
+<line x1="74.0" y1="247.0" x2="80.0" y2="247.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="252.0" font-size="14" fill="#1f2937" text-anchor="end">1</text>
+<line x1="74.0" y1="209.0" x2="80.0" y2="209.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="214.0" font-size="14" fill="#1f2937" text-anchor="end">2</text>
+<line x1="74.0" y1="171.0" x2="80.0" y2="171.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="176.0" font-size="14" fill="#1f2937" text-anchor="end">3</text>
+<line x1="74.0" y1="133.0" x2="80.0" y2="133.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="138.0" font-size="14" fill="#1f2937" text-anchor="end">4</text>
+<line x1="74.0" y1="95.0" x2="80.0" y2="95.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="100.0" font-size="14" fill="#1f2937" text-anchor="end">5</text>
+<line x1="74.0" y1="57.0" x2="80.0" y2="57.0" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="68.0" y="62.0" font-size="14" fill="#1f2937" text-anchor="end">6</text>
+<line x1="80.0" y1="57.0" x2="775.0" y2="57.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="48.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">collège</text>
+<line x1="580.0" y1="285.0" x2="580.0" y2="95.0" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="80.0" y1="285.0" x2="680.0" y2="57.0" stroke="#ea580c" stroke-width="3.2"/>
+<line x1="330.0" y1="285.0" x2="630.0" y2="57.0" stroke="#2563eb" stroke-width="3.2"/>
+<circle cx="580.0" cy="95.0" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="109.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">8 h 00, 5 km</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="193.0" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">Léa</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="442.0" y="214.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">bus</text>
+<circle cx="680.0" cy="57.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="630.0" cy="57.0" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="688.0" y="45.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">8 h 04</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="624.0" y="45.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">8 h 02</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vide, chargée, percée</title>
+<rect x="1" y="1" width="818" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="10.0" y="100.0" width="800.0" height="105.0" rx="0" fill="#dbeafe" stroke="#dbeafe" stroke-width="0"/>
+<line x1="10.0" y1="100.0" x2="810.0" y2="100.0" stroke="#2563eb" stroke-width="2.2"/>
+<rect x="55.0" y="44.0" width="180.0" height="60.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<path d="M55,44 V104 H235 V44" fill="none" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="145.0" y="235.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">vide</text>
+<rect x="320.0" y="92.0" width="180.0" height="60.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="328.0" y="108.0" width="38.0" height="38.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="370.0" y="108.0" width="38.0" height="38.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="412.0" y="108.0" width="38.0" height="38.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="454.0" y="108.0" width="38.0" height="38.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+<path d="M320,92 V152 H500 V92" fill="none" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="235.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">chargée</text>
+<path d="M585,140 V200 H765 V140" fill="none" stroke="#1f2937" stroke-width="5"/>
+<rect x="660.0" y="196.0" width="30.0" height="8.0" rx="0" fill="#dbeafe" stroke="#dbeafe" stroke-width="0"/>
+<line x1="675.0" y1="205.0" x2="675.0" y2="165.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="675.0" y="235.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">percée</text>
+</svg>

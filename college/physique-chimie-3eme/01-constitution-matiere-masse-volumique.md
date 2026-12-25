@@ -6,385 +6,451 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, physique-chimie, matière, atome, molécule, masse, volume, masse volumique]
 ordre: 1
-resume: Toute la matière est faite d'atomes et de molécules. On mesure sa quantité de matière par sa masse (kg) et l'espace qu'elle occupe par son volume (m³) ; la masse volumique ρ = m/V caractérise chaque matériau (acier 7850 kg/m³, eau 1000 kg/m³). À l'atelier, elle dit si une pièce flotte ou coule, et elle sert à calculer la masse d'une pièce à partir de son volume.
+resume: Une boule de pétanque et une balle de tennis ont presque la même taille, mais pas du tout la même masse. Pourquoi ? Ce cours plonge dans la matière jusqu'à l'atome et son noyau, puis revient à des objets que l'on peut peser. On y apprend à reconnaître un matériau, à prévoir s'il flotte, et à démasquer une fausse couronne en or.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Point de départ du fil en physique** · **Vient de** : [puissances, préfixes et SI](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md) (fil 2, maths) · **Sert à** : [changements d'état et pression](07-changements-etat-pression.md), [mélanges et solutions](08-melanges-solutions-concentration.md), [transformations chimiques](09-transformations-chimiques-bilan.md) → masse volumique des matériaux en [technologie](../technologie-3eme/05-materiaux-essais.md)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [puissances et préfixes](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md) · **Sert à** : [changements d'état et pression](07-changements-etat-pression.md), [mélanges et solutions](08-melanges-solutions-concentration.md), [transformations chimiques](09-transformations-chimiques-bilan.md), [matériaux et essais](../technologie-3eme/05-materiaux-essais.md)
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et transformations de la matière : constitution de la matière (atomes, molécules), masse, volume, masse volumique
 
+**À la fin de ce cours, vous saurez :**
+
+- décrire un atome et lire la formule d'une molécule (exercices 1 et 5) ;
+- convertir des volumes et calculer une masse volumique (exercices 2 et 3) ;
+- mesurer le volume d'un objet quelconque et chercher son matériau (exercice 4) ;
+- prévoir si un objet flotte (exercices 3 et 6) ;
+- démasquer un mélange de métaux (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Toute la matière est faite de particules invisibles
+## Zoomer dans une goutte d'eau
 
-Un carton de la cellule de palettisation pèse $12\,kg$ : pourtant, à l'œil nu, on ne voit que de la matière **continue**. En zoomant, la matière est faite de **molécules**, elles-mêmes faites d'**atomes** (comme des briques invisibles). Un atome mesure environ $10^{-10}\,m$ : un millimètre contient environ dix millions d'atomes rangés.
+Prenez une goutte d'eau, et grossissez-la sans cesse. On finit par voir des **molécules**, toutes identiques. Chacune contient un atome d'oxygène et deux atomes d'hydrogène : c'est ce que dit la formule H₂O.
 
-::: facile
-La matière est faite de **molécules**.
-Une molécule est faite d'**atomes**.
-Un atome mesure environ 0,0000000001 m (10⁻¹⁰ m).
-:::
+Un **atome** mesure environ $10^{-10}$ m. Il en faut dix millions, côte à côte, pour faire un millimètre.
 
-## La masse mesure la quantité de matière
+Au centre de l'atome se trouve le **noyau**, fait de **protons** et de **neutrons**. Autour, il y a les **électrons**. Le noyau est encore 100 000 fois plus petit que l'atome, et pourtant il contient presque toute la masse.
 
-La **masse** $m$ mesure la quantité de matière d'un objet. Elle se mesure en **kilogramme (kg)**, unité de base du SI. Elle ne dépend pas du lieu : un carton de $12\,kg$ sur Terre ou sur la Lune garde la même masse. On la mesure avec une **balance**.
+![Quatre dessins qui zooment : une goutte d'eau, une molécule d'eau, un atome avec son nuage d'électrons, puis le noyau avec ses protons et ses neutrons](img/atome-zoom.svg)
 
-::: facile
-La **masse** se mesure en **kilogramme (kg)**.
-On la mesure avec une **balance**.
-La masse ne change pas quand on change de planète.
-:::
+**Sur le schéma.**
 
-## Le volume mesure l'espace occupé
-
-Le **volume** $V$ mesure l'espace occupé par un objet. Unité SI : le **mètre cube (m³)**. Unités usuelles : le litre (L), avec $1\,L = 1\,dm^3 = 10^{-3}\,m^3$, et le centimètre cube (cm³), avec $1\,cm^3 = 1\,mL = 10^{-6}\,m^3$. On mesure un volume de liquide avec une **éprouvette graduée** ; le volume d'un parallélépipède rectangle se calcule : $V = L \times l \times h$.
-
-![1. Une éprouvette graduée de 0 à 100 mL, avec le ménisque lu au trait 40 mL. 2. Un parallélépipède de L = 10 cm, l = 5 cm, h = 4 cm : V = 200 cm³ = 0,2 L](img/matiere-volumes.svg)
-
-## La masse volumique caractérise un matériau
-
-Deux objets de même volume n'ont pas la même masse : $1\,L$ d'eau a une masse de $1\,kg$, mais $1\,L$ d'acier a une masse d'environ $7,85\,kg$. La **masse volumique** $\rho$ (rho) d'un matériau est la masse d'un mètre cube de ce matériau :
-
-$$\rho = \frac{m}{V}$$
-
-Elle s'exprime en kg/m³ (SI) ou, souvent, en g/cm³ : $1\,g/cm^3 = 1000\,kg/m^3$. Quelques valeurs usuelles : eau $\rho = 1000\,kg/m^3 = 1\,g/cm^3$ ; acier $\rho = 7850\,kg/m^3 = 7,85\,g/cm^3$ ; aluminium $\rho = 2700\,kg/m^3$ ; air $\rho \approx 1,2\,kg/m^3$.
-
-**Ce que cela représente.** La masse volumique dit **à quel point la matière est « tassée »**. Si $\rho_{objet} < \rho_{liquide}$, l'objet **flotte** ; sinon il **coule**. L'huile ($\rho \approx 920\,kg/m^3$) flotte sur l'eau.
+- **Protons.** Ils portent une charge électrique positive. Les neutrons n'en portent pas.
+- **Électrons.** Ils portent une charge négative.
+- **Interprétation.** Un atome a autant d'électrons que de protons : au total, il est neutre. Les tailles ne sont pas respectées sur le dessin, le noyau serait invisible.
 
 ::: facile
-La **masse volumique** ρ = m / V caractérise un matériau.
-Unité : le kg/m³. 1 g/cm³ = 1000 kg/m³.
-Eau : 1000 kg/m³. Acier : 7850 kg/m³.
-Un objet flotte si sa masse volumique est plus petite que celle du liquide.
+L'eau est faite de molécules.
+1 molécule d'eau contient 3 atomes.
+Au centre de l'atome, il y a le noyau.
+Autour du noyau, il y a les électrons.
 :::
 
-```mermaid
-flowchart TB
-    A["Matière<br/>atomes, molécules"] --> B["Masse m (kg)<br/>quantité de matière"]
-    A --> C["Volume V (m³)<br/>espace occupé"]
-    B --> D["Masse volumique<br/>ρ = m / V (kg/m³)"]
-    C --> D
-    D --> E["Caractérise le matériau<br/>flotte ou coule"]
-```
+## Masse et volume : deux questions différentes
 
-> **À retenir** : la masse volumique $\rho = m/V$ est une **propriété du matériau**, pas de l'objet : un petit morceau d'acier et une grosse poutre en acier ont la même masse volumique, $7850\,kg/m^3$.
+La **masse** dit combien il y a de matière. Elle se mesure en kilogrammes, avec une balance. Elle reste la même sur la Terre et sur la Lune.
+
+Le **volume** dit combien de place l'objet occupe. Il se mesure en mètres cubes, en litres ou en centimètres cubes.
+
+Pour un objet de forme compliquée, comme une clé, on le plonge dans l'eau. Le niveau monte d'autant que le volume de l'objet.
+
+![Une éprouvette graduée contient 40 millilitres d'eau ; quand on y plonge un caillou, le niveau monte à 65 millilitres](img/atome-immersion.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** 40 mL d'eau.
+- **À droite.** Le même, avec le caillou : 65 mL.
+- **Interprétation.** Le caillou occupe $65 - 40 = 25$ mL, soit 25 cm³. On lit toujours au **bas** de la surface courbée, l'œil au même niveau.
+
+::: facile
+La masse : on pèse avec une balance.
+Le volume : la place occupée.
+On plonge le caillou, et l'eau monte.
+La montée donne le volume du caillou.
+:::
+
+## La masse volumique : une carte d'identité
+
+Une boule de pétanque et une balle de tennis ont presque le même volume. La boule est bien plus lourde, car l'acier contient plus de masse dans chaque centimètre cube.
+
+La **masse volumique** est la masse d'un centimètre cube de matière. Elle dépend du matériau, et non de la taille de l'objet : une aiguille et une poutre en acier ont la même.
+
+Elle permet aussi de prévoir la **flottaison** : un objet plein flotte si sa masse volumique est plus petite que celle du liquide.
+
+::: facile
+On prend 1 cm³ de chaque matière.
+L'eau pèse 1 g, l'acier pèse presque 8 g.
+Le bois est plus léger que l'eau : il flotte.
+:::
 
 # Les formules
 
-## Masse volumique et conversions
+## Calculer une masse volumique
 
-$$\rho = \frac{m}{V} \qquad m = \rho \times V \qquad V = \frac{m}{\rho}$$
+On divise la masse $m$ par le volume $V$ :
+
+$$\rho = \frac{m}{V}$$
+
+La lettre grecque $\rho$ se lit « rô ». Avec des grammes et des centimètres cubes, le résultat est en g/cm³.
+
+On en tire deux autres calculs : la masse vaut $\rho \times V$, et le volume vaut $m \div \rho$.
+
+| Matière | Masse volumique (g/cm³) |
+|---|---|
+| air | 0,0012 |
+| liège | 0,24 |
+| huile | 0,92 |
+| eau | 1 |
+| aluminium | 2,7 |
+| acier | 7,85 |
+| argent | 10,5 |
+| or | 19,3 |
+
+Ces valeurs sont arrondies.
 
 **Ce que cela représente.**
 
-- **Données.** Une pièce parallélépipédique en acier, de dimensions $L = 10\,cm$, $l = 5\,cm$, $h = 4\,cm$ ; $\rho_{acier} = 7,85\,g/cm^3$.
-- **Méthode.** On calcule d'abord le volume en cm³, puis la masse en g avec la masse volumique en g/cm³ — **les unités doivent correspondre** (sinon on convertit avant, voir le regard SI).
-- **Résultat.**
+- **Données.** Un cube d'acier de 2 cm de côté. Son volume est $2 \times 2 \times 2 = 8$ cm³.
+- **Résultat.** $m = 7{,}85 \times 8 = 62{,}8$ g.
+- **Interprétation.** C'est la masse d'un gros œuf, dans un cube qui tient entre deux doigts.
 
-  $$V = 10 \times 5 \times 4 = 200\,cm^3 \qquad m = 7{,}85 \times 200 = 1570\,g = 1{,}57\,kg$$
+## Changer d'unité
 
-- **Interprétation.** Une pièce de 200 cm³ en acier pèse environ 1,57 kg : c'est lourd pour sa taille, parce que l'acier est dense.
-
-![1. La pièce de 10 × 5 × 4 cm avec son volume V = 200 cm³. 2. La formule ρ = m/V : avec ρ = 7,85 g/cm³, la masse vaut m = 1570 g = 1,57 kg](img/matiere-piece-acier.svg)
-
-| Symbole | Signification | Unité SI | Exemple atelier |
-|---|---|---|---|
-| $m$ | masse | kg | carton de 12 kg |
-| $V$ | volume | m³ | réservoir de 0,05 m³ |
-| $\rho$ | masse volumique | kg/m³ | acier 7850 kg/m³ |
-
-## Le regard du Système international
-
-Le SI compte **7 unités de base** (BIPM, [unités de base](https://www.bipm.org/fr/measurement-units/si-base-units)) : mètre (m), kilogramme (kg), seconde (s), ampère (A), kelvin (K), mole (mol), candela (cd). Le kilogramme est la seule unité de base avec un préfixe (k = 10³) : 1 kg = 1000 g.
-
-**Conversions avant le calcul** (jamais après) :
-
-- $1\,m^3 = 10^6\,cm^3 = 10^3\,L$ ; donc $1\,cm^3 = 10^{-6}\,m^3$ et $1\,L = 10^{-3}\,m^3$.
-- $1\,kg/m^3 = \dfrac{10^{-3}\,kg}{10^{-6}\,m^3} \cdot 10^{-3} = 10^{-3}\,\dfrac{kg}{m^3}\cdot 10^{6}\,\dfrac{cm^3}{m^3}$… plus simplement : $\rho$ en g/cm³ × 1000 = $\rho$ en kg/m³. Exemple : $\rho_{acier} = 7{,}85\,g/cm^3 = 7850\,kg/m^3$ ✓.
-
-**Tableau d'homogénéité.**
-
-| Formule | Vérification d'homogénéité |
+| Égalité | À retenir |
 |---|---|
-| $\rho = \dfrac{m}{V}$ | $\dfrac{kg}{m^3} = kg·m^{-3}$ ✓ (unité SI de masse volumique) |
-| $V = L \times l \times h$ | $m \times m \times m = m^3$ ✓ |
-| $m = \rho \times V$ | $(kg·m^{-3}) \times m^3 = kg$ ✓ |
+| 1 L = 1 dm³ | une brique de lait |
+| 1 mL = 1 cm³ | un petit dé |
+| 1 m³ = 1 000 L | un grand carton d'un mètre de côté |
+| 1 g/cm³ = 1 000 kg/m³ | l'eau |
 
-**Règle.** On ne mélange jamais des grandeurs de nature différente, et on convertit **avant** de calculer : avec $V = 200\,cm^3$ et $\rho = 7850\,kg/m^3$, on convertit d'abord $V = 200\,cm^3 = 2\times 10^{-4}\,m^3$, puis $m = 7850 \times 2\times 10^{-4} = 1{,}57\,kg$ ✓.
+::: demonstration Un gramme par centimètre cube vaut mille kilogrammes par mètre cube
+
+**Données.** Un mètre vaut 100 cm. Un kilogramme vaut 1 000 g.
+
+**On cherche.** La masse de 1 m³ d'une matière dont chaque cm³ pèse 1 g.
+
+**Raisonnement.** Démonstration directe : on compte les centimètres cubes.
+
+**Étape 1, compter.** Un mètre cube contient $100 \times 100 \times 100 = 1\,000\,000$ cm³.
+
+**Étape 2, peser.** Chacun pèse 1 g : le total est de 1 000 000 g.
+
+**Étape 3, convertir.** $1\,000\,000 \div 1\,000 = 1\,000$ kg.
+
+**Conclusion.** 1 g/cm³ = 1 000 kg/m³. Pour passer de g/cm³ à kg/m³, on multiplie par 1 000.
+
+**Source.** [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : centi veut dire un centième, kilo veut dire mille ; la masse volumique s'exprime en kilogrammes par mètre cube.
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    P1["Puissances et préfixes<br/>(maths, fil 2)"] --> N["Masse volumique<br/>ρ = m / V"]
-    N --> E1["Changements d'état,<br/>pression (ch. 7)"]
-    N --> E2["Mélanges, solutions<br/>(ch. 8)"]
-    N --> E3["Masse conservée dans<br/>une réaction (ch. 9)"]
-    N --> E4["Essais de matériaux<br/>(technologie 3e, ch. 5)"]
+    P["Puissances de 10<br/>mathématiques"] --> M["Atome et masse volumique<br/>ce cours"]
+    M --> C["Changements d'état<br/>chapitre 7"]
+    M --> S["Mélanges et solutions<br/>chapitre 8"]
+    M --> R["Transformations chimiques<br/>chapitre 9"]
 ```
 
-Le fil 2 des maths a donné les [puissances de 10 et les préfixes du SI](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md) : ils servent ici à écrire $10^{-10}\,m$ pour un atome et à convertir $g/cm^3 \leftrightarrow kg/m^3$. La masse volumique est la **première grandeur intensive** du fil : elle caractérise le matériau, pas l'objet, et elle servira dans tous les chapitres suivants (flottaison, pression, concentration, réactions).
+- **Avant.** Les [puissances de 10](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md) permettent d'écrire la taille d'un atome.
+- **Après.** Au [chapitre 7](07-changements-etat-pression.md), les molécules s'éloignent ou se rapprochent. Au [chapitre 9](09-transformations-chimiques-bilan.md), les atomes changent de partenaires.
 
 # Exemple travaillé
 
-**Quelle masse d'aluminium pour la même pièce ?** La pièce de l'exemple ($10 \times 5 \times 4\,cm$) existe aussi en aluminium, de masse volumique $\rho = 2700\,kg/m^3 = 2{,}7\,g/cm^3$. Quelle est sa masse ?
+**La situation.** On trouve un petit bloc gris de 10 cm sur 5 cm sur 4 cm. Il pèse 540 g. Est-ce de l'acier ou de l'aluminium ? Flotte-t-il ? Combien pèserait-il dans l'autre métal ?
 
-**Étape 1, le volume.** Il ne change pas, c'est la même pièce :
+**Étape 1, le volume.** $V = 10 \times 5 \times 4 = 200$ cm³.
 
-$$V = 10 \times 5 \times 4 = 200\,cm^3$$
+**Étape 2, la masse volumique.**
 
-**Étape 2, convertir la masse volumique.** On travaille en g et cm³ : $\rho = 2{,}7\,g/cm^3$ (déjà dans les bonnes unités).
+$$\rho = \frac{540}{200} = 2{,}7 \text{ g/cm}^3$$
 
-**Étape 3, calculer la masse.**
+**Étape 3, comparer au tableau.** C'est la valeur de l'**aluminium**.
 
-$$m = \rho \times V = 2{,}7 \times 200 = 540\,g = 0{,}54\,kg$$
+**Étape 4, la flottaison.** 2,7 est plus grand que 1 : le bloc **coule** dans l'eau.
 
-**Étape 4, vérifier.** En unités SI : $V = 2\times 10^{-4}\,m^3$ et $m = 2700 \times 2\times 10^{-4} = 0{,}54\,kg$ ✓.
+**Étape 5, l'autre métal.** En acier, il pèserait $7{,}85 \times 200 = 1\,570$ g, presque trois fois plus.
+
+![Trois cubes de un centimètre de côté et leur masse : eau 1 gramme, aluminium 2,7 grammes, acier 7,85 grammes](img/atome-cubes.svg)
+
+**Sur le schéma.**
+
+- **Même volume.** Chaque cube occupe 1 cm³.
+- **Hauteur des barres.** La masse du cube.
+- **Interprétation.** À taille égale, l'acier pèse presque huit fois plus que l'eau.
 
 ```python run
-rho_acier, rho_alu, V_cm3 = 7.85, 2.7, 200
-m_acier = rho_acier * V_cm3
-m_alu = rho_alu * V_cm3
-print(f"acier : m = {m_acier:.0f} g = {m_acier/1000:.2f} kg")
-print(f"aluminium : m = {m_alu:.0f} g = {m_alu/1000:.2f} kg")
-print(f"rapport acier/alu = {m_acier/m_alu:.2f} (attendu 7850/2700 = {7850/2700:.2f})")
+volume = 10 * 5 * 4
+density = 540 / volume
+print("volume          :", volume, "cm³")
+print("masse volumique :", str(density).replace(".", ","), "g/cm³")
+print("en acier        :", round(7.85 * volume), "g")
 ```
-
-![Deux barres de même volume 200 cm³ : acier 1570 g, aluminium 540 g — l'acier est environ 2,9 fois plus lourd](img/matiere-comparaison.svg)
-
-**Sur le graphe.** Les deux barres ont la même longueur (même volume), mais la barre acier est presque trois fois plus haute (masse) : le rapport des masses vaut $\frac{1570}{540} \approx 2{,}91 = \frac{7850}{2700}$ — c'est exactement le rapport des masses volumiques, puisque $m = \rho V$ à $V$ fixé.
-
-**Étape 5, interpréter.** Pour la même pièce, l'aluminium fait gagner environ 1 kg : c'est pourquoi les bâtis de machines légères sont en aluminium, et les outils de coupe en acier (dureté).
 
 # Pièges classiques
 
-> **Piège 1** : confondre masse et poids. La masse (kg) est la quantité de matière ; le poids (N) est la force de gravitation, calculé au [chapitre 3](03-forces-poids-equilibre.md) avec $P = m\,g$. Sur la Lune, la masse reste 12 kg, le poids tombe à environ 19,6 N **Détection :** une « masse » exprimée en newtons est un poids.
+> **Piège classique** : confondre masse et masse volumique.
+>
+> **Copie fautive.** « Le tronc d'arbre est plus lourd que la pièce de monnaie, donc il coule. »
+>
+> **Diagnostic.** La flottaison ne dépend pas de la masse seule.
+>
+> **Correction.** On compare les masses **volumiques** : le bois est plus léger que l'eau, à volume égal.
 
-> **Piège 2** : calculer avec des unités mélangées. Avec $\rho = 7850\,kg/m^3$ et $V = 200\,cm^3$, écrire $m = 7850 \times 200 = 1\,570\,000$ est faux de 6 ordres de grandeur : il faut d'abord $V = 2\times 10^{-4}\,m^3$ **Détection :** écrire les unités à chaque ligne et vérifier l'homogénéité avant de poser le calcul.
+> **Piège n°2** : mélanger les unités.
+>
+> **Copie fautive.** « $m = 7\,850 \times 200 = 1\,570\,000$ kg. »
+>
+> **Diagnostic.** 7 850 est en kg/m³, et 200 est en cm³.
+>
+> **Correction.** $7{,}85 \times 200 = 1\,570$ **grammes**.
 
-> **Piège 3** : croire que la masse volumique dépend de la taille. Couper la pièce en deux divise $m$ et $V$ par 2, mais $\rho = \frac{m/2}{V/2} = \rho$ ne change pas **Détection :** la masse volumique est la même pour tous les échantillons d'un même matériau.
+> **Piège n°3** : croire qu'un petit morceau a une plus petite masse volumique.
+>
+> **Copie fautive.** « Je coupe le bloc en deux, sa masse volumique est divisée par deux. »
+>
+> **Diagnostic.** La masse **et** le volume sont divisés par deux.
+>
+> **Correction.** $270 \div 100 = 2{,}7$ : rien n'a changé.
 
-> **Piège 4** : lire un ménisque au mauvais endroit. On lit le **bas** du ménisque (courbure du liquide) à hauteur d'œil, pas le haut : sur une éprouvette, lire 41 mL au lieu de 40 mL fausse la masse volumique de 2,5 % **Détection :** œil au niveau du trait à lire.
+> **Piège n°4** : confondre atome et molécule.
+>
+> **Copie fautive.** « L'eau est un atome. »
+>
+> **Diagnostic.** H₂O contient trois atomes liés entre eux.
+>
+> **Correction.** L'eau est faite de **molécules**. Le fer, lui, est fait d'atomes de fer empilés.
 
-> **Piège 5** : confondre volume de l'objet et volume déplacé. Un objet plongé déplace un volume de liquide **égal à son propre volume** (s'il est complètement immergé) : c'est la méthode de déplacement d'eau pour mesurer $V$ **Détection :** le niveau monte exactement du volume de l'objet.
+> **Piège n°5** : lire le volume d'eau au lieu du volume du caillou.
+>
+> **Copie fautive.** « L'éprouvette indique 65, le caillou fait 65 cm³. »
+>
+> **Diagnostic.** Il y avait déjà 40 mL d'eau.
+>
+> **Correction.** On soustrait : $65 - 40 = 25$ cm³.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Difficulté : **×1** simple · **×2** moyen · **×3** confirmé · **×4** difficile · **×5** très difficile.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Conversions d'unités de volume (×1)
+## Exercice 1 — Lire une formule
 
-Convertir : 1. $3\,L$ en m³ ; 2. $250\,cm^3$ en L ; 3. $5\,mL$ en m³.
+**Difficulté : 1/5**
+
+**Énoncé.** Voici quatre formules : H₂O (eau), CO₂ (dioxyde de carbone), O₂ (dioxygène), CH₄ (méthane). H est l'hydrogène, O l'oxygène, C le carbone.
+
+1. Combien d'atomes chaque molécule contient-elle ?
+2. Laquelle est faite d'une seule sorte d'atomes ?
+3. L'atome de carbone a 6 protons. Combien a-t-il d'électrons ?
 
 **Solution**
 
-1. $3\,L = 3 \times 10^{-3}\,m^3 = 0{,}003\,m^3$.
-2. $250\,cm^3 = 250 \times 10^{-6}\,m^3 = 2{,}5\times 10^{-4}\,m^3 = 0{,}25\,L$ ✓ (car $1\,cm^3 = 1\,mL$).
-3. $5\,mL = 5\,cm^3 = 5\times 10^{-6}\,m^3$.
+1. H₂O : $2 + 1 = 3$. CO₂ : $1 + 2 = 3$. O₂ : 2. CH₄ : $1 + 4 = 5$.
+2. **O₂**, le dioxygène de l'air.
+3. **6 électrons**, car l'atome est neutre.
 
-Vérification : $1\,m^3 = 1000\,L$, donc $0{,}003\,m^3 \times 1000 = 3\,L$ ✓.
+## Exercice 2 — Changer d'unité
 
-::: demonstration
+**Difficulté : 2/5**
 
-**Données.** Les équivalences $1\,m^3 = 10^6\,cm^3$ et $1\,L = 10^3\,cm^3$.
+**Énoncé.** Convertissez :
 
-**On cherche.** Le facteur de conversion entre L et m³.
+1. 3 L en cm³ ;
+2. 250 cm³ en L ;
+3. une cuve de 0,05 m³ en litres ;
+4. 7,85 g/cm³ en kg/m³.
 
-**Raisonnement.** On écrit $1\,m^3 = 10^6\,cm^3$ et $1\,L = 10^3\,cm^3$, donc $1\,m^3 = 10^6\,cm^3 = 10^6 \times \frac{1}{10^3}\,L = 10^3\,L$. Ainsi :
+**Solution**
 
-$$1\,L = 10^{-3}\,m^3 \qquad 1\,m^3 = 10^3\,L$$
+1. $3 \times 1\,000 = 3\,000$ cm³.
+2. $250 \div 1\,000 = 0{,}25$ L.
+3. $0{,}05 \times 1\,000 = 50$ L.
+4. $7{,}85 \times 1\,000 = 7\,850$ kg/m³.
 
-**Conclusion.** Pour passer de L à m³, on multiplie par $10^{-3}$ ; pour passer de cm³ à m³, par $10^{-6}$. **Analyse d'unités** : $cm^3 = (10^{-2}\,m)^3 = 10^{-6}\,m^3$ ✓.
+## Exercice 3 — Le liquide sans étiquette
 
-:::
+**Difficulté : 2/5**
+
+**Énoncé.** Une bouteille sans étiquette contient un liquide jaune. 50 mL de ce liquide pèsent 46 g.
+
+1. Calculez sa masse volumique.
+2. De quoi peut-il s'agir ?
+3. On le verse dans un verre d'eau. Que voit-on, si les deux liquides ne se mélangent pas ?
+4. Peut-on goûter pour vérifier ?
+
+**Solution**
+
+1. $46 \div 50 = 0{,}92$ g/cm³.
+2. Peut-être de l'**huile**.
+3. $0{,}92 < 1$ : il forme une couche **au-dessus** de l'eau.
+4. **Jamais.** D'autres liquides ont une masse volumique voisine, et certains sont dangereux.
+
+## Exercice 4 — Le caillou brillant
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un caillou pèse 67,5 g. On le plonge dans 40 mL d'eau : le niveau monte à 65 mL.
+
+1. Quel est son volume ?
+2. Quelle est sa masse volumique ?
+3. Nina conclut : « 2,7, c'est donc de l'aluminium. » Or le granite a presque la même valeur. Que lui répondre ?
+4. Proposez un autre test.
+
+**Solution**
+
+1. $65 - 40 = 25$ mL, soit 25 cm³.
+2. $67{,}5 \div 25 = 2{,}7$ g/cm³.
+3. Deux matières différentes peuvent avoir la même masse volumique. La mesure permet d'**écarter** l'acier ou l'or, mais pas de choisir entre l'aluminium et le granite.
+4. **Tester s'il conduit l'électricité**, avec une pile et une lampe. L'aluminium conduit, le granite non.
+
+## Exercice 5 — Un atome dans un stade
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un atome mesure environ $10^{-10}$ m, son noyau environ $10^{-15}$ m.
+
+1. Combien de fois l'atome est-il plus grand que son noyau ?
+2. On représente le noyau par une bille de 1 cm. Quelle taille aurait l'atome ?
+3. Un cheveu a une épaisseur de 0,05 mm. Combien d'atomes peut-on y aligner ?
+4. Entre le noyau et les électrons, qu'y a-t-il ?
+
+**Solution**
+
+1. $10^{-10} \div 10^{-15} = 10^5$ : **100 000 fois**.
+2. $1 \times 100\,000 = 100\,000$ cm, soit **1 km**.
+3. $0{,}05 \text{ mm} = 5 \times 10^{-5}$ m. $5 \times 10^{-5} \div 10^{-10} = 5 \times 10^5$ : environ **500 000 atomes**.
+4. **Du vide.** La matière la plus dure est surtout faite de vide.
+
+## Exercice 6 — Pourquoi un bateau en acier flotte
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une barque en acier a la forme d'une boîte ouverte de 2 m de long, 1 m de large et 0,5 m de haut. L'acier de la coque pèse 80 kg.
+
+1. L'acier seul flotte-t-il ?
+2. Quel est le volume total de la boîte ?
+3. Quelle est la masse volumique de l'ensemble « coque et air » ? On néglige la masse de l'air.
+4. Quelle charge peut-on embarquer au maximum ?
+5. La coque se perce et l'eau remplit la boîte. Que se passe-t-il ?
+
+**Solution**
+
+1. **Non** : 7 850 kg/m³ est bien plus grand que 1 000.
+2. $2 \times 1 \times 0{,}5 = 1$ m³.
+3. $80 \div 1 = 80$ kg/m³ : c'est moins que l'eau, la barque **flotte**.
+4. L'ensemble doit rester sous 1 000 kg : $1\,000 - 80 = 920$ kg. En pratique, on charge bien moins, sinon la moindre vague entre.
+5. L'air est remplacé par de l'eau. Il ne reste que l'acier pour comparer : la barque **coule**.
+
+![Une barque vide et haute sur l'eau, une barque chargée presque jusqu'au bord, puis une barque percée au fond](img/atome-bateau.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Beaucoup d'air : la barque s'enfonce peu.
+- **Au milieu.** À pleine charge, elle s'enfonce jusqu'au bord.
+- **Interprétation.** Ce qui compte, c'est la masse de **tout** ce qu'il y a dans la boîte, divisée par le volume de la boîte.
+
+## Exercice 7 — La couronne soupçonnée (exercice pivot : contrôle d'un matériau)
+
+**Difficulté : 5/5**
+
+**Rappel.** Pour trouver un nombre inconnu, on l'appelle $x$ et l'on écrit une égalité. Voir [équations et calcul littéral](../mathematiques-3eme/06-equations-calcul-litteral.md).
+
+**Énoncé.** Selon la légende, le savant grec Archimède devait vérifier une couronne sans l'abîmer. Imaginons les mesures : la couronne pèse 965 g et déplace 60 cm³ d'eau.
+
+1. Quel volume aurait une couronne de 965 g en or pur ?
+2. Calculez la masse volumique de la couronne. Est-elle en or pur ?
+3. Le volume est mesuré à 1 cm³ près : il est entre 59 et 61 cm³. La conclusion reste-t-elle sûre ?
+4. On suppose que l'or est mélangé à de l'argent, et que les volumes s'ajoutent. On appelle $x$ le volume d'or. Écrivez la masse totale en utilisant $x$.
+5. Trouvez $x$, puis la part d'or dans la masse.
+
+**Solution**
+
+1. $965 \div 19{,}3 = 50$ cm³.
+
+2. $965 \div 60 \approx 16{,}1$ g/cm³. C'est moins que 19,3 : **elle n'est pas en or pur**.
+
+3. Avec 59 cm³, on trouve 16,4. Avec 61 cm³, on trouve 15,8. Dans les deux cas, on est loin de 19,3 : la conclusion est **sûre**.
+
+4. Il y a $x$ cm³ d'or et $60 - x$ cm³ d'argent. La masse totale est $19{,}3 \times x + 10{,}5 \times (60 - x)$, et elle vaut 965.
+
+5. On développe, puis on isole $x$ :
+
+$$19{,}3x + 630 - 10{,}5x = 965$$
+
+$8{,}8x = 335$, donc $x \approx 38{,}1$ cm³. La masse d'or est $19{,}3 \times 38{,}1 \approx 735$ g. La part d'or est $735 \div 965 \approx 76$ %.
 
 ```python run
-print("3 L =", 3e-3, "m³")
-print("250 cm³ =", 250e-6, "m³ =", 250e-6 * 1000, "L")
-print("5 mL =", 5e-6, "m³")
+mass = 965
+for volume in (59, 60, 61):
+    density = mass / volume
+    print("volume", volume, "cm³ :", f"{density:.1f} g/cm³".replace(".", ","))
+
+gold = (mass - 10.5 * 60) / (19.3 - 10.5)
+share = 19.3 * gold / mass * 100
+print("volume d'or :", f"{gold:.1f} cm³".replace(".", ","))
+print("part d'or   :", round(share), "% de la masse")
 ```
 
-## Exercice 2 — Masse d'un carton de palettisation (×2)
-
-Un carton vide a un volume de $0{,}06\,m^3$ et une masse volumique de $800\,kg/m^3$ (carton ondulé). Calculer sa masse en kg, puis en g.
-
-**Solution.** On applique $m = \rho \times V$ en unités SI :
-
-$$m = 800 \times 0{,}06 = 48\,kg$$
-
-Vérification en g/cm³ : $\rho = 0{,}8\,g/cm^3$ et $V = 0{,}06\,m^3 = 6\times 10^4\,cm^3$, donc $m = 0{,}8 \times 6\times 10^4 = 4{,}8\times 10^4\,g = 48\,kg$ ✓.
-
-::: demonstration
-
-**Données.** $\rho$ en kg/m³ et $V$ en m³.
-
-**On cherche.** $m$.
-
-**Raisonnement.** Par définition de la masse volumique, $\rho = \frac{m}{V}$, donc en multipliant les deux membres par $V$ :
-
-$$m = \rho \times V$$
-
-**Conclusion.** $m = \rho\,V$, homogène : $(kg·m^{-3}) \times m^3 = kg$ ✓.
-
-:::
-
-```python run
-rho, V = 800, 0.06
-m = rho * V
-print(f"m = {rho} × {V} = {m} kg = {m*1000:.0f} g")
-```
-
-## Exercice 3 — Flottaison de l'huile sur l'eau (×3)
-
-On verse $100\,mL$ d'huile ($\rho = 920\,kg/m^3$) dans un verre contenant $200\,mL$ d'eau ($\rho = 1000\,kg/m^3$).
-
-1. Calculer la masse d'huile et la masse d'eau.
-2. L'huile flotte-t-elle sur l'eau ? Justifier avec les masses volumiques.
-
-**Solution.**
-
-1. Volumes en m³ : $V_{huile} = 100\,mL = 10^{-4}\,m^3$ ; $V_{eau} = 2\times 10^{-4}\,m^3$.
-
-   $$m_{huile} = 920 \times 10^{-4} = 0{,}092\,kg = 92\,g$$
-
-   $$m_{eau} = 1000 \times 2\times 10^{-4} = 0{,}2\,kg = 200\,g$$
-
-2. $920 < 1000$ : la masse volumique de l'huile est inférieure à celle de l'eau, donc **l'huile flotte sur l'eau**.
-
-::: demonstration
-
-**Données.** Deux liquides non miscibles de masses volumiques $\rho_1$ et $\rho_2$.
-
-**On cherche.** Lequel flotte.
-
-**Raisonnement.** Un objet (ou un liquide) flotte dans un liquide si sa masse volumique est inférieure à celle du liquide : $\rho_1 < \rho_2 \Rightarrow$ le liquide 1 flotte sur le liquide 2. En effet, à volume égal $V$, les masses sont $m_1 = \rho_1 V$ et $m_2 = \rho_2 V$ ; si $\rho_1 < \rho_2$, la poussée d'Archimède (égale au poids du liquide déplacé, $m_2 g$) dépasse le poids de l'objet ($m_1 g$).
-
-**Conclusion.** Le liquide de plus petite masse volumique flotte. **Analyse d'unités** : la comparaison $\rho_1 < \rho_2$ n'a de sens que dans la même unité (kg/m³ ici) ✓.
-
-:::
-
-```python run
-m_h = 920 * 1e-4
-m_e = 1000 * 2e-4
-print(f"huile : {m_h*1000:.0f} g ; eau : {m_e*1000:.0f} g")
-print("920 < 1000 -> l'huile flotte sur l'eau")
-```
-
-![Deux colonnes de même hauteur : huile (ρ = 920 kg/m³) au-dessus, eau (ρ = 1000 kg/m³) en dessous, avec les masses 92 g et 200 g pour 100 mL et 200 mL](img/matiere-flottaison.svg)
-
-**Sur le graphe.** À volume égal, la barre « eau » est plus haute que la barre « huile » : la masse volumique de l'eau est plus grande, donc l'huile reste au-dessus.
-
-## Exercice 4 — Volume d'une palette de cartons (×4, exercice pivot : logistique)
-
-La cellule de palettisation empile des cartons de $12\,kg$ sur une palette. Chaque carton a une masse volumique $\rho = 800\,kg/m^3$. Le [projet technique](../technologie-3eme/10-projet-technique-cdcf-maquettage.md) demande le volume total de 12 cartons de masse $12\,kg$ chacun, puis la masse totale.
-
-1. Calculer le volume d'un carton.
-2. En déduire le volume total des 12 cartons.
-3. Vérifier la masse totale.
-
-**Solution.**
-
-1. On inverse $\rho = \frac{m}{V}$ :
-
-   $$V_{carton} = \frac{m}{\rho} = \frac{12}{800} = 0{,}015\,m^3 = 15\,L$$
-
-2. Volume total :
-
-   $$V_{tot} = 12 \times 0{,}015 = 0{,}18\,m^3$$
-
-3. Masse totale : $M = 12 \times 12 = 144\,kg$. Vérification : $M = \rho \times V_{tot} = 800 \times 0{,}18 = 144\,kg$ ✓.
-
-::: demonstration
-
-**Données.** $m$ la masse d'un carton, $\rho$ la masse volumique, $n$ le nombre de cartons.
-
-**On cherche.** Le volume total $V_{tot}$.
-
-**Raisonnement.** Chaque carton a pour volume $V = \frac{m}{\rho}$ (on inverse la définition). Le volume total est la somme des volumes (les volumes s'ajoutent) :
-
-$$V_{tot} = n \times V = \frac{n\,m}{\rho}$$
-
-**Conclusion.** $V_{tot} = \dfrac{n\,m}{\rho}$ ; la masse totale vaut $M = n\,m = \rho\,V_{tot}$, cohérent. **Analyse d'unités** : $\dfrac{kg}{kg·m^{-3}} = m^3$ ✓.
-
-:::
-
-```python run
-m, rho, n = 12, 800, 12
-V = m / rho
-print(f"V d'un carton = {m}/{rho} = {V} m³ = {V*1000:.0f} L")
-print(f"V total = {n} × {V} = {n*V} m³ ; M = {n*m} kg")
-print(f"vérification : rho × Vtot = {rho * n * V} kg")
-```
-
-![1. Un carton de 12 kg et volume 15 L. 2. Une palette de 12 cartons : volume total 0,18 m³, masse totale 144 kg](img/matiere-palette.svg)
-
-**Sur le graphe.** Le panneau 2 additionne 12 fois le volume du panneau 1 : $12 \times 15\,L = 180\,L = 0{,}18\,m^3$, et la masse totale $12 \times 12\,kg = 144\,kg$ se lit en haut de la palette.
-
-## Exercice 5 — Masse volumique en lettres (×5, synthèse)
-
-On a deux objets A et B de même masse $m$. L'objet A a un volume $V_A$ et l'objet B un volume $V_B = 2\,V_A$.
-
-1. Exprimer $\rho_A$ et $\rho_B$ en fonction de $m$, $V_A$, $V_B$.
-2. Montrer que $\rho_B = \dfrac{\rho_A}{2}$.
-3. Application : A est en acier ($\rho_A = 7850\,kg/m^3$), B est en aluminium. Calculer $\rho_B$ et dire si c'est cohérent avec l'aluminium ($2700\,kg/m^3$) — que faudrait-il pour que ce soit exact ?
-
-**Solution.**
-
-1. Par définition : $\rho_A = \dfrac{m}{V_A}$ et $\rho_B = \dfrac{m}{V_B}$.
-2. Comme $V_B = 2\,V_A$ :
-
-   $$\rho_B = \frac{m}{2\,V_A} = \frac{1}{2} \times \frac{m}{V_A} = \frac{\rho_A}{2}$$
-
-3. $\rho_B = \dfrac{7850}{2} = 3925\,kg/m^3$. Ce n'est pas 2700 kg/m³ : l'égalité $V_B = 2 V_A$ à masse égale donnerait un matériau de masse volumique 3925 kg/m³, entre l'aluminium et l'acier (par exemple un alliage). Pour que B soit de l'aluminium pur à masse égale, il faudrait $V_B = \frac{\rho_A}{\rho_B}\,V_A = \frac{7850}{2700}\,V_A \approx 2{,}91\,V_A$.
-
-::: demonstration
-
-**Théorème.** Deux objets de même masse $m$ et de volumes $V_A$ et $V_B$ ont pour masses volumiques $\rho_A = \frac{m}{V_A}$, $\rho_B = \frac{m}{V_B}$, et :
-
-$$\frac{\rho_B}{\rho_A} = \frac{V_A}{V_B}$$
-
-**Démonstration.** On part des définitions :
-
-$$\rho_B = \frac{m}{V_B} = \frac{m}{V_B} \times \frac{V_A}{V_A} \times \frac{\rho_A V_A}{m} = \rho_A \times \frac{V_A}{V_B}$$
-
-car $m = \rho_A V_A$. Donc $\rho_B = \rho_A \times \frac{V_A}{V_B}$, et si $V_B = 2V_A$, $\rho_B = \frac{\rho_A}{2}$. **Interprétation** : à masse égale, le volume et la masse volumique varient en sens inverse. **Analyse d'unités** : $\frac{V_A}{V_B}$ est sans unité, donc $\rho_B$ a bien l'unité de $\rho_A$ ✓.
-
-:::
-
-```python run
-rho_A, VA = 7850, 1.0
-rho_B = rho_A / 2
-print(f"si V_B = 2 V_A : rho_B = {rho_A}/2 = {rho_B} kg/m³")
-print(f"pour de l'aluminium pur : V_B = {7850/2700:.2f} × V_A")
-```
+**La leçon.** Une balance et un verre d'eau suffisent à écarter un faux. Avant de conclure, on vérifie que l'erreur de mesure ne change pas la réponse.
 
 # Ce qu'il faut retenir
 
-- La matière est faite d'**atomes** et de **molécules** (taille ≈ $10^{-10}\,m$).
-- La **masse** $m$ (kg) mesure la quantité de matière ; le **volume** $V$ (m³) l'espace occupé.
-- La **masse volumique** caractérise un matériau :
-  - $\boldsymbol{\rho = \dfrac{m}{V}}$ (kg/m³), aussi $\boldsymbol{m = \rho V}$, $\boldsymbol{V = \dfrac{m}{\rho}}$
-- Valeurs usuelles : eau $1000\,kg/m^3$, acier $7850\,kg/m^3$, aluminium $2700\,kg/m^3$, air ≈ $1{,}2\,kg/m^3$.
-- Conversions : $1\,L = 10^{-3}\,m^3$, $1\,cm^3 = 10^{-6}\,m^3$, $1\,g/cm^3 = 1000\,kg/m^3$.
-- Un objet flotte si sa masse volumique est inférieure à celle du liquide.
-- Image mentale : la matière « tassée » — plus ρ est grand, plus c'est lourd à volume égal.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. De quoi le noyau d'un atome est-il fait ?
+2. Un objet de 20 cm³ pèse 54 g. Quelle est sa masse volumique ?
+3. Un glaçon a une masse volumique de 0,92 g/cm³. Flotte-t-il sur l'eau ?
+4. Combien y a-t-il de litres dans 2 m³ ?
+5. Cette question vient des mathématiques. Écrivez 0,001 sous la forme d'une puissance de 10.
+
+**Solution**
+
+1. **De protons et de neutrons.** À revoir : [Zoomer dans une goutte d'eau](#zoomer-dans-une-goutte-d-eau).
+2. **2,7 g/cm³**, car $54 \div 20 = 2{,}7$. À revoir : [Calculer une masse volumique](#calculer-une-masse-volumique).
+3. **Oui**, car $0{,}92 < 1$. À revoir : [La masse volumique](#la-masse-volumique-une-carte-d-identite).
+4. **2 000 L.** À revoir : [Changer d'unité](#changer-d-unite).
+5. $10^{-3}$. À revoir : [puissances et préfixes](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md).
+
+## L'essentiel
+
+- La matière est faite d'atomes, souvent groupés en molécules.
+- Un atome contient un noyau (protons et neutrons) et des électrons. Il est neutre.
+- La masse volumique dépend du matériau, et non de la taille de l'objet :
+  - $\boldsymbol{\rho = \dfrac{m}{V}}$
+- Un objet flotte si sa masse volumique est plus petite que celle du liquide.
+- Pour un objet creux, on compte tout son volume, air compris.
+- Image mentale : la boule de pétanque et la balle de tennis. Même place, pas la même masse.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une masse volumique | $\rho = \frac{m}{V}$ | Les formules |
-| Trouver la masse d'une pièce | $m = \rho \times V$ (unités correspondantes !) | Exemple travaillé |
-| Trouver le volume d'un objet | $V = \frac{m}{\rho}$ ou $V = L \times l \times h$ | Exercice 4 |
-| Convertir L ↔ m³, cm³ ↔ m³ | × 10⁻³, × 10⁻⁶ | Exercice 1 |
-| Savoir si un objet flotte | comparer $\rho_{objet}$ et $\rho_{liquide}$ | Exercice 3 |
+| Compter des atomes | lire les petits chiffres de la formule | Exercice 1 |
+| Passer de m³ à L | multiplier par 1 000 | Exercice 2 |
+| Trouver une masse volumique | masse ÷ volume | Exercice 3 |
+| Mesurer un volume compliqué | niveau après − niveau avant | Exercice 4 |
+| Prévoir la flottaison | comparer à la masse volumique du liquide | Exercice 6 |
+| Contrôler un matériau | comparer au tableau, avec l'erreur de mesure | Exercice 7 |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de physique-chimie)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les 7 unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [BIPM — préfixes du SI](https://www.bipm.org/fr/measurement-units/si-prefixes)
-- [YouTube — masse volumique, cours et exercices 3e](https://www.youtube.com/results?search_query=masse+volumique+3%C3%A8me+cours+exercices)
-- [YouTube — la constitution de la matière, atomes et molécules](https://www.youtube.com/results?search_query=constitution+mati%C3%A8re+atome+mol%C3%A9cule+3%C3%A8me)
-- [Matériaux et essais mécaniques (technologie 3e)](../technologie-3eme/05-materiaux-essais.md)
+## Sources du cours
+
+- [Bureau international des poids et mesures, *Le Système international d'unités*, 9e édition](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) : kilogramme, mètre cube et préfixes.
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4) : organisation et transformations de la matière.
+
+## Vidéos et liens
+
+- [Vidéo — Paul Olivier : les atomes, cours complet](https://youtu.be/TV-leAqi8ps)
+- [Vidéo — Paul Olivier : calculer une masse volumique](https://youtu.be/M-k2exp7krM)
+- [Vidéo — Paul Olivier : la masse volumique d'une bague](https://youtu.be/QDWe01xsxII)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
