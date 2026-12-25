@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trajet de trois demandes dans la chaîne</title>
+<rect x="1" y="1" width="838" height="288" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="170.0" y="20.0" width="170.0" height="60.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="45.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">technicien</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="65.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">60 min au plus</text>
+<line x1="255.0" y1="80.0" x2="255.0" y2="265.0" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="410.0" y="20.0" width="170.0" height="60.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="495.0" y="45.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">chef d&#x27;atelier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="495.0" y="65.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">s&#x27;il reste du budget</text>
+<line x1="495.0" y1="80.0" x2="495.0" y2="265.0" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="650.0" y="20.0" width="170.0" height="60.0" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="735.0" y="45.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">refus</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="735.0" y="65.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">répond toujours</text>
+<line x1="735.0" y1="80.0" x2="735.0" y2="265.0" stroke="#d1d5db" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="130.0" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">30 min</text>
+<line x1="100.0" y1="125.0" x2="247.0" y2="125.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="267.0" y="130.0" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">accordée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="185.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">120 min</text>
+<line x1="100.0" y1="180.0" x2="487.0" y2="180.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.0" y="185.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">accordée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="240.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">180 min</text>
+<line x1="100.0" y1="235.0" x2="727.0" y2="235.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="715.0" y="225.0" font-size="15" fill="#dc2626" text-anchor="end" font-weight="bold">refusée</text>
+</svg>

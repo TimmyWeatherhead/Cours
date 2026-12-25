@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quinze liaisons directes ou six liaisons centrales</title>
+<rect x="1" y="1" width="878" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="30.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">deux à deux : 15 liaisons</text>
+<line x1="345.6" y1="152.5" x2="220.0" y2="90.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="345.6" y1="277.5" x2="220.0" y2="90.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="345.6" y1="277.5" x2="345.6" y2="152.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="220.0" y1="340.0" x2="220.0" y2="90.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="220.0" y1="340.0" x2="345.6" y2="152.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="220.0" y1="340.0" x2="345.6" y2="277.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="277.5" x2="220.0" y2="90.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="277.5" x2="345.6" y2="152.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="277.5" x2="345.6" y2="277.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="277.5" x2="220.0" y2="340.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="152.5" x2="220.0" y2="90.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="152.5" x2="345.6" y2="152.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="152.5" x2="345.6" y2="277.5" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="152.5" x2="220.0" y2="340.0" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="94.4" y1="152.5" x2="94.4" y2="277.5" stroke="#dc2626" stroke-width="1.6"/>
+<rect x="166.0" y="73.0" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="95.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">technicien 1</text>
+<rect x="291.6" y="135.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.6" y="157.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">technicien 2</text>
+<rect x="291.6" y="260.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.6" y="282.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">magasin</text>
+<rect x="166.0" y="323.0" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="345.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">tour</text>
+<rect x="40.4" y="260.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="94.4" y="282.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">presse</text>
+<rect x="40.4" y="135.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="94.4" y="157.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">fraiseuse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="30.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">avec un médiateur : 6 liaisons</text>
+<line x1="660.0" y1="90.0" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="785.6" y1="152.5" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="785.6" y1="277.5" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="660.0" y1="340.0" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="534.4" y1="277.5" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="534.4" y1="152.5" x2="660.0" y2="215.0" stroke="#059669" stroke-width="2.5"/>
+<rect x="610.0" y="195.0" width="100.0" height="40.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="220.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">planning</text>
+<rect x="606.0" y="73.0" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="95.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">technicien 1</text>
+<rect x="731.6" y="135.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="785.6" y="157.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">technicien 2</text>
+<rect x="731.6" y="260.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="785.6" y="282.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">magasin</text>
+<rect x="606.0" y="323.0" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="345.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">tour</text>
+<rect x="480.4" y="260.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.4" y="282.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">presse</text>
+<rect x="480.4" y="135.5" width="108.0" height="34.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.4" y="157.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">fraiseuse</text>
+<line x1="440.0" y1="20.0" x2="440.0" y2="375.0" stroke="#d1d5db" stroke-width="1.5"/>
+</svg>
