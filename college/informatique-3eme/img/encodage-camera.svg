@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" width="820" height="280" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le câble suffit-il ?</title>
+<rect x="1" y="1" width="818" height="278" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="47.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">gris, 30 images/s</text>
+<rect x="250.0" y="25.0" width="162.1" height="32.0" rx="3" fill="#a7f3d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="47.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">73,7</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">couleur, 30 images/s</text>
+<rect x="250.0" y="75.0" width="486.6" height="32.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="744.6" y="97.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">221,2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="147.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">couleur, 10 images/s</text>
+<rect x="250.0" y="125.0" width="162.1" height="32.0" rx="3" fill="#a7f3d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="147.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">73,7</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="197.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">couleur, petite image</text>
+<rect x="250.0" y="175.0" width="121.7" height="32.0" rx="3" fill="#a7f3d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="197.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">55,3</text>
+<line x1="470.0" y1="12.0" x2="470.0" y2="230.0" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="252.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">limite du câble : 100 Mbit/s</text>
+</svg>

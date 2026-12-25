@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un cœur en huit octets</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="80.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="20.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="47.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">00000000</text>
+<line x1="600.0" y1="40.0" x2="640.0" y2="40.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="47.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
+<rect x="80.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="60.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="87.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">01100110</text>
+<line x1="600.0" y1="80.0" x2="640.0" y2="80.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="87.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">102</text>
+<rect x="80.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="100.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="127.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">11111111</text>
+<line x1="600.0" y1="120.0" x2="640.0" y2="120.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="127.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">255</text>
+<rect x="80.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="140.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="167.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">11111111</text>
+<line x1="600.0" y1="160.0" x2="640.0" y2="160.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="167.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">255</text>
+<rect x="80.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="180.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="207.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">01111110</text>
+<line x1="600.0" y1="200.0" x2="640.0" y2="200.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="207.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">126</text>
+<rect x="80.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="220.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="247.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">00111100</text>
+<line x1="600.0" y1="240.0" x2="640.0" y2="240.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="247.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">60</text>
+<rect x="80.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#dc2626" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="260.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="287.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">00011000</text>
+<line x1="600.0" y1="280.0" x2="640.0" y2="280.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="287.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">24</text>
+<rect x="80.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="120.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="160.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="200.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="240.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="280.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="320.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="360.0" y="300.0" width="40.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="327.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">00000000</text>
+<line x1="600.0" y1="320.0" x2="640.0" y2="320.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="690.0" y="327.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
+</svg>
