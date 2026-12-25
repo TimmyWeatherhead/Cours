@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La caisse tombe, puis l&#x27;amortisseur l&#x27;arrête</title>
+<rect x="1" y="1" width="658" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La caisse tombe, puis l&#x27;amortisseur l&#x27;arrête</text>
+<rect x="60.0" y="52.0" width="130.0" height="44.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="83.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">robot à ventouses</text>
+<line x1="125.0" y1="96.0" x2="125.0" y2="112.0" stroke="#2563eb" stroke-width="3"/>
+<rect x="97.0" y="112.0" width="56.0" height="46.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="140.0" font-size="13" fill="#1f2937" text-anchor="middle">20 kg</text>
+<line x1="125.0" y1="160.0" x2="125.0" y2="196.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m6b7280)"/>
+<line x1="50.0" y1="158.0" x2="50.0" y2="260.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)" marker-start="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="189.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">h = 2,0 m</text>
+<line x1="30.0" y1="260.0" x2="300.0" y2="260.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="296.0" y="252.0" font-size="13" fill="#059669" text-anchor="end">début de l&#x27;arrêt</text>
+<line x1="30.0" y1="322.0" x2="300.0" y2="322.0" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M175.0 262.0 L205.0 270.0 L175.0 280.0 L205.0 290.0 L175.0 300.0 L205.0 310.0 L190.0 320.0" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-linejoin="round" />
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="214.0" y="296.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">amortisseur</text>
+<line x1="50.0" y1="262.0" x2="50.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)" marker-start="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="305.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">d = 0,50 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">sol</text>
+<line x1="250.0" y1="190.0" x2="250.0" y2="130.0" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="140.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">R = 981 N</text>
+<line x1="250.0" y1="192.0" x2="250.0" y2="216.0" stroke="#2563eb" stroke-width="3" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="214.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">P = 196 N</text>
+<circle cx="250.0" cy="191.0" r="4" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<rect x="390.0" y="56.0" width="254.0" height="290.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les calculs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">chute : t = √(2 × 2,0 / 9,81)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="136.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">t = 0,64 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="164.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">v = 9,81 × 0,639 = 6,26 m/s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="192.0" font-size="14" fill="#374151" text-anchor="middle">Ec = m × g × h = 392 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="220.0" font-size="14" fill="#374151" text-anchor="middle">arrêt : a = v² / (2d)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="248.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">a = 39,2 m/s²</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="276.0" font-size="14" fill="#374151" text-anchor="middle">R − P = m × a = 785 N</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="304.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">R = 785 + 196 = 981 N</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="394.0" font-size="14" fill="#374151" text-anchor="middle">981 N &gt; 800 N : cet amortisseur ne convient pas.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Il faut une course d&#x27;au moins 0,65 m.</text>
+</svg>

@@ -47,9 +47,18 @@ A = Z + N est le nombre de nucléons.
 
 ## L'élément chimique et l'ion
 
-L'**élément chimique** est l'ensemble de tous les atomes et ions qui ont le **même Z** : même Z, même élément, noté par son symbole (Cu, Fe, O, H…). Un atome qui **perd** des électrons devient un **cation** (ion positif, ex. Al³⁺) ; un atome qui **gagne** des électrons devient un **anion** (ion négatif, ex. Cl⁻). Le noyau ne change pas : seul le nuage électronique change.
+L'**élément chimique** est l'ensemble de tous les atomes et ions qui ont le **même Z** : même Z, même élément, noté par son symbole (Cu, Fe, O, H…).
+
+Un atome qui **perd** des électrons devient un **cation** (ion positif, ex. Al³⁺) ; un atome qui **gagne** des électrons devient un **anion** (ion négatif, ex. Cl⁻). Le noyau ne change pas : seul le nuage électronique change.
 
 ![Atome Al (13 p+, 14 n, 13 e⁻) perdant 3 électrons pour devenir l'ion Al³⁺ (10 e⁻, charge +3e = 4,806×10⁻¹⁹ C) ; atome Cl (17 p+, 18 n, 17 e⁻) gagnant un électron pour devenir Cl⁻ (18 e⁻, charge −1,602×10⁻¹⁹ C)](img/01-ions.svg)
+
+::: facile
+Le numéro Z donne le nom de l'élément.
+Z = 6 : c'est toujours du carbone.
+Un atome qui perd des électrons devient un ion positif.
+Un atome qui en gagne devient un ion négatif.
+:::
 
 # Les formules
 
@@ -66,7 +75,7 @@ L'**élément chimique** est l'ensemble de tous les atomes et ions qui ont le **
 
 ## Le regard du Système international
 
-Les 7 unités de base du SI (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units) sont le mètre (m), le kilogramme (kg), la seconde (s), l'ampère (A), le kelvin (K), la mole (mol) et la candela (cd). Ici, deux grandeurs SI nouvelles : la **charge électrique** en **coulomb (C)** et la **masse** en **kilogramme (kg)**.
+Le Système international a 7 unités de base : le mètre (m), le kilogramme (kg), la seconde (s), l'ampère (A), le kelvin (K), la mole (mol) et la candela (cd). Ici, deux grandeurs SI nouvelles : la **charge électrique** en **coulomb (C)** et la **masse** en **kilogramme (kg)**.
 
 - L'unité de masse atomique **u** n'est pas une unité SI : $1\,u = 1{,}66054 \times 10^{-27}\,kg$. On la convertit **avant** le calcul, comme on convertissait mm → m en 3e.
 - La charge élémentaire : $e = 1{,}602 \times 10^{-19}\,C$. La charge d'un électron vaut $-e$, celle d'un proton $+e$.
@@ -461,9 +470,9 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. Les protons du noyau. Il donne l'identité de l'élément. À revoir : [L'élément chimique et l'ion](#l-element-chimique-et-l-ion).
 2. $63 - 29 = 34$ neutrons. À revoir : [Exemple travaillé](#exemple-travaille).
-3. Il en a perdu 2 : sa charge est positive. À revoir : [Exercice 5 — L'ion calcium de l'eau du réseau (×2)](#exercice-5-l-ion-calcium-de-l-eau-du-reseau-2).
+3. Il en a perdu 2 : sa charge est positive. À revoir : [Exercice 5 — L'ion calcium de l'eau du réseau](#exercice-5-l-ion-calcium-de-l-eau-du-reseau).
 4. Dans le noyau. Les électrons pèsent beaucoup moins de 1 % du total. À revoir : [Un atome, c'est un noyau et un nuage d'électrons](#un-atome-c-est-un-noyau-et-un-nuage-d-electrons).
-5. $12 \times 1{,}66054 \times 10^{-27} \approx 1{,}99 \times 10^{-26}\,kg$. À revoir : [Exercice 1 — L'atome de carbone 12 (×1)](#exercice-1-l-atome-de-carbone-12-1).
+5. $12 \times 1{,}66054 \times 10^{-27} \approx 1{,}99 \times 10^{-26}\,kg$. À revoir : [Exercice 1 — L'atome de carbone 12](#exercice-1-l-atome-de-carbone-12).
 
 ## L'essentiel
 

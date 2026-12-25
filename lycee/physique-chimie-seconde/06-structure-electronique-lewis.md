@@ -372,10 +372,10 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 **Solution**
 
 1. 1s² 2s² 2p⁴. À revoir : [Les électrons se rangent dans des couches](#les-electrons-se-rangent-dans-des-couches).
-2. $2 + 5 = 7$, ceux de la couche 3. À revoir : [Exercice 1 — Électrons de valence (×1)](#exercice-1-electrons-de-valence-1).
+2. $2 + 5 = 7$, ceux de la couche 3. À revoir : [Exercice 1 — Électrons de valence](#exercice-1-electrons-de-valence).
 3. Deux : un doublet. À revoir : [Duet, octet, et liaison covalente](#duet-octet-et-liaison-covalente).
-4. Un seul : $(5 - 3)/2 = 1$. À revoir : [Exercice 5 — Doublets non liants de H₂O et NH₃ (×2)](#exercice-5-doublets-non-liants-de-h-o-et-nh-2).
-5. Il lui manque $8 - 6 = 2$ électrons pour atteindre l'octet. À revoir : [Exercice 7 — Généralisation littérale : la formule de Lewis (×5)](#exercice-7-generalisation-litterale-la-formule-de-lewis-5).
+4. Un seul : $(5 - 3)/2 = 1$. À revoir : [Exercice 5 — Doublets non liants de H₂O et NH₃](#exercice-5-doublets-non-liants-de-h-o-et-nh).
+5. Il lui manque $8 - 6 = 2$ électrons pour atteindre l'octet. À revoir : [Exercice 7 — Généralisation littérale : la formule de Lewis](#exercice-7-generalisation-litterale-la-formule-de-lewis).
 
 ## L'essentiel
 

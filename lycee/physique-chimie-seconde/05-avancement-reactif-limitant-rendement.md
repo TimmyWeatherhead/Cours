@@ -33,7 +33,7 @@ resume: Le rapport commun des proportions stœchiométriques du chapitre 4 s'app
 
 ## L'avancement x : où en est la réaction ?
 
-Au chapitre 4, on a vu que $\dfrac{n_A}{a} = \dfrac{n_B}{b} = \dfrac{n_C}{c} = \dfrac{n_D}{d}$. Ce rapport commun s'appelle l'**avancement** de la réaction, noté $x$, en **mol** : il dit « combien de fois » la réaction « de base » $a$ A + $b$ B → $c$ C + $d$ D a eu lieu.
+Au chapitre 4, on a vu que $\dfrac{n_A}{a} = \dfrac{n_B}{b} = \dfrac{n_C}{c} = \dfrac{n_D}{d}$. Ce rapport commun s'appelle l'**avancement** de la réaction, noté $x$, en **mol**. Il dit « combien de fois » la réaction « de base » $a$ A + $b$ B → $c$ C + $d$ D a eu lieu.
 
 À l'avancement $x$ :
 
@@ -54,6 +54,13 @@ $$x_{max} = \min\left(\frac{n_{0A}}{a}, \frac{n_{0B}}{b}\right)$$
 
 Le réactif qui réalise ce minimum s'épuise le premier : c'est le **réactif limitant**. L'autre est en **excès** (il en reste). Si $n_{0A}/a = n_{0B}/b$, le mélange est **stœchiométrique** : aucun reste.
 
+::: facile
+Le réactif limitant est épuisé en premier.
+Il arrête la réaction.
+L'avancement atteint alors x max.
+L'autre réactif est en excès : il en reste.
+:::
+
 ## Le rendement
 
 En pratique, on récupère moins que prévu (pertes au transvasement, réaction incomplète) : le **rendement** compare :
@@ -61,6 +68,12 @@ En pratique, on récupère moins que prévu (pertes au transvasement, réaction 
 $$\eta = \frac{n_{obtenue}}{n_{théorique}} = \frac{m_{obtenue}}{m_{théorique}} \leq 1$$
 
 avec $n_{théorique} = c \, x_{max}$ (produit) — même idée que le rendement énergétique de la [3e technologie](../../college/technologie-3eme/06-energie-sources-conversions-rendement.md).
+
+::: facile
+Le rendement compare ce que l'on obtient au maximum possible.
+Il s'écrit en pourcentage.
+Un rendement de 80 % veut dire : 80 g sur 100 g.
+:::
 
 # Les formules
 
@@ -407,7 +420,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 **Solution**
 
 1. C'est le réactif épuisé le premier : il arrête la réaction. À revoir : [Le réactif limitant et x_max](#le-reactif-limitant-et-x-max).
-2. O₂ : $1/2 = 0{,}5$ est plus petit que $1/1 = 1$. À revoir : [Exercice 2 — Le réactif limitant (×2)](#exercice-2-le-reactif-limitant-2).
+2. O₂ : $1/2 = 0{,}5$ est plus petit que $1/1 = 1$. À revoir : [Exercice 2 — Le réactif limitant](#exercice-2-le-reactif-limitant).
 3. La mole. À revoir : [L'avancement x : où en est la réaction ?](#l-avancement-x-ou-en-est-la-reaction).
 4. $8/10 = 0{,}80$, soit 80 %. À revoir : [Le rendement](#le-rendement).
 5. Non. S'il dépasse 1, le produit est impur ou mal séché, ou le calcul est faux. À revoir : [Le rendement](#le-rendement).

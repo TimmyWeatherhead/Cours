@@ -56,6 +56,13 @@ Son dans l'air : $c = 340\,m/s$ ; lumière dans le vide (et l'air) : $c = 3{,}00
 
 ![Sinusoïde périodique : une longueur d'onde λ = 8,5 mm entre deux crêtes et une période T = 25,0 µs pour un ultrason de 40 kHz (c = 340 m/s) ; λ = c/f = c·T](img/10-onde-lambda.svg)
 
+::: facile
+La longueur d'onde est la distance entre 2 crêtes.
+Elle se note λ et se mesure en mètres.
+La célérité est la vitesse de l'onde.
+Relation : λ = v / f.
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité SI |
@@ -393,10 +400,10 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 **Solution**
 
 1. $1/0{,}010 = 100\,Hz$. À revoir : [Signal périodique : période et fréquence](#signal-periodique-periode-et-frequence).
-2. Parce que le signal fait l'aller et le retour. À revoir : [Exercice 4 — Pivot SI inter-matières : distance mesurée par écho (×4)](#exercice-4-pivot-si-inter-matieres-distance-mesuree-par-echo-4).
-3. Le rouge : environ 700 nm contre 400 nm. À revoir : [Exercice 3 — Lecture du spectre (×3)](#exercice-3-lecture-du-spectre-3).
-4. Du blanc : c'est la synthèse additive. À revoir : [Exercice 5 — Synthèses des couleurs (×2)](#exercice-5-syntheses-des-couleurs-2).
-5. $340/340 = 1\,m$. À revoir : [Exercice 2 — Longueur d'onde (×2)](#exercice-2-longueur-d-onde-2).
+2. Parce que le signal fait l'aller et le retour. À revoir : [Exercice 4 — Pivot SI inter-matières : distance mesurée par écho](#exercice-4-pivot-si-inter-matieres-distance-mesuree-par-echo).
+3. Le rouge : environ 700 nm contre 400 nm. À revoir : [Exercice 3 — Lecture du spectre](#exercice-3-lecture-du-spectre).
+4. Du blanc : c'est la synthèse additive. À revoir : [Exercice 5 — Synthèses des couleurs](#exercice-5-syntheses-des-couleurs).
+5. $340/340 = 1\,m$. À revoir : [Exercice 2 — Longueur d'onde](#exercice-2-longueur-d-onde).
 
 ## L'essentiel
 

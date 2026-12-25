@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Peser la soude : m = C × M × V</title>
+<rect x="1" y="1" width="638" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Peser la soude : m = C × M × V</text>
+<line x1="74.0" y1="328.0" x2="530.0" y2="328.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="332.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="74.0" y1="287.0" x2="530.0" y2="287.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="291.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="74.0" y1="246.0" x2="530.0" y2="246.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="250.0" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="74.0" y1="205.0" x2="530.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">12</text>
+<line x1="74.0" y1="164.0" x2="530.0" y2="164.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="168.0" font-size="12" fill="#374151" text-anchor="end">16</text>
+<line x1="74.0" y1="123.0" x2="530.0" y2="123.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="127.0" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="74.0" y1="82.0" x2="530.0" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="86.0" font-size="12" fill="#374151" text-anchor="end">24</text>
+<line x1="74.0" y1="328.0" x2="74.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="150.0" y1="328.0" x2="150.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="226.0" y1="328.0" x2="226.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="226.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="302.0" y1="328.0" x2="302.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="302.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="378.0" y1="328.0" x2="378.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="454.0" y1="328.0" x2="454.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="530.0" y1="328.0" x2="530.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="74.0" y1="328.0" x2="552.0" y2="328.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="74.0" y1="328.0" x2="74.0" y2="62.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="333.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">V (L)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="70.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">m (g)</text>
+<line x1="74.0" y1="328.0" x2="530.0" y2="82.0" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="454.0" y1="328.0" x2="454.0" y2="123.0" stroke="#ea580c" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="74.0" y1="123.0" x2="454.0" y2="123.0" stroke="#ea580c" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="454.0" cy="123.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="442.0" y="113.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">5,0 L → 20,0 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">pente = C × M = 0,10 × 40,00 = 4,0 g/L</text>
+</svg>

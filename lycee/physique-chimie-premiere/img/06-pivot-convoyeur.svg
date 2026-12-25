@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Élever une caisse : travail, puissance, rendement</title>
+<rect x="1" y="1" width="638" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Élever une caisse : travail, puissance, rendement</text>
+<line x1="40.0" y1="270.0" x2="340.0" y2="134.0" stroke="#6b7280" stroke-width="10"/>
+<line x1="40.0" y1="276.0" x2="360.0" y2="276.0" stroke="#1f2937" stroke-width="1.5"/>
+<g transform="rotate(-24.4 150 220)">
+<rect x="122.0" y="168.0" width="56.0" height="46.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+</g>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="150.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">caisse de 20 kg</text>
+<line x1="205.0" y1="166.0" x2="268.0" y2="137.0" stroke="#2563eb" stroke-width="2.6" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="226.0" y="130.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 3,3 m</text>
+<line x1="360.0" y1="134.0" x2="360.0" y2="274.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)" marker-start="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="368.0" y="200.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">h =</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="368.0" y="216.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">1,5 m</text>
+<rect x="424.0" y="56.0" width="200.0" height="92.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Moteur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="102.0" font-size="14" fill="#374151" text-anchor="middle">reçoit E = 400 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="124.0" font-size="14" fill="#374151" text-anchor="middle">pendant 4,0 s</text>
+<rect x="424.0" y="164.0" width="200.0" height="160.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="188.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Bilan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="216.0" font-size="14" fill="#374151" text-anchor="middle">utile : 20 × 9,81 × 1,5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="244.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">W = 294 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="272.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">P = 400 / 4,0 = 100 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="524.0" y="300.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">η = 294 / 400 = 73,5 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Le reste, 106 J, part en frottements et en chaleur.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="357" viewBox="38 -2 844 357" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Couple acide/base AH/A- : AH + H2O = A- + H3O+ ; exemple CH3COOH/AcO- ; Ka = [A-][H3O+]/[AH] et pKa = -log Ka</title>
+<desc>Un acide cede un proton H+ a l'eau ; sa base conjuee le capte.</desc>
+<rect x="39" y="-1" width="842" height="355" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="460.0" y="38.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Un couple acide/base : AH/A⁻</text>
+<rect x="60.0" y="90.0" width="360.0" height="200.0" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+<text x="240.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. L'acide AH</text>
+<text x="240.0" y="160.0" font-size="14" fill="#374151" text-anchor="middle">cède un proton H⁺ à l'eau</text>
+<text x="240.0" y="190.0" font-size="13" fill="#2563eb" text-anchor="middle">exemple : CH₃COOH</text>
+<text x="240.0" y="220.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">CH₃COOH + H₂O → CH₃COO⁻ + H₃O⁺</text>
+<line x1="440.0" y1="190.0" x2="560.0" y2="190.0" stroke="#b45309" stroke-width="2.4"/>
+<polygon points="560.0,190.0 551.8,193.7 551.8,186.3" fill="#b45309" stroke="none"/>
+<text x="500.0" y="168.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">H⁺</text>
+<rect x="580.0" y="90.0" width="280.0" height="200.0" fill="#059669" fill-opacity="0.07" stroke="#059669" stroke-width="1.5" rx="8"/>
+<text x="720.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. La base conjuguée A⁻</text>
+<text x="720.0" y="160.0" font-size="14" fill="#374151" text-anchor="middle">capte un proton H⁺</text>
+<text x="720.0" y="190.0" font-size="13" fill="#059669" text-anchor="middle">exemple : CH₃COO⁻</text>
+<text x="720.0" y="220.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">CH₃COO⁻ + H⁺ → CH₃COOH</text>
+<text x="460.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Constante d'acidité : Ka = [A⁻][H₃O⁺]/[AH]  et  pKa = −log Ka  (pKa de CH₃COOH = 4,76)</text>
+<!-- id: Timmy-RES-PHY-1RE-009 --></svg>

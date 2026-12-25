@@ -51,6 +51,14 @@ Elles sont liées par la masse molaire $M$ du soluté : comme $n = m/M$, on a $C
 
 $$C_m = C \times M \qquad \text{et} \qquad C = \frac{C_m}{M}$$
 
+::: facile
+On peut compter en grammes par litre.
+C'est la concentration en masse.
+On peut compter en moles par litre.
+C'est la concentration molaire.
+La masse molaire M relie les deux.
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité usuelle |
@@ -86,7 +94,9 @@ flowchart TB
     B --> D["Dilution<br/>n est conservée"]
 ```
 
-Le chapitre 2 comptait les entités (n en mol) ; ce chapitre les met en solution : diviser n par le volume V donne la concentration C. C'est encore une proportionnalité (fil 1) : à V fixé, n et m sont proportionnelles à C. La dilution repose sur la conservation de n, et remonter $V_{mère} = C_f V_f / C_{mère}$ se fait exactement comme [remonter une formule en maths de 3e](../../college/mathematiques-3eme/06-equations-calcul-litteral.md).
+Le chapitre 2 comptait les entités (n en mol) ; ce chapitre les met en solution : diviser n par le volume V donne la concentration C.
+
+C'est encore une proportionnalité (fil 1) : à V fixé, n et m sont proportionnelles à C. La dilution repose sur la conservation de n, et remonter $V_{mère} = C_f V_f / C_{mère}$ se fait exactement comme [remonter une formule en maths de 3e](../../college/mathematiques-3eme/06-equations-calcul-litteral.md).
 
 # Exemple travaillé
 
@@ -400,8 +410,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. Le soluté est ce qu'on dissout ; le solvant est le liquide qui dissout. À revoir : [Dissoudre : soluté, solvant, solution](#dissoudre-solute-solvant-solution).
 2. $10/2 = 5\,g/L$. À revoir : [Deux façons de dire « combien il y a dedans »](#deux-facons-de-dire-combien-il-y-a-dedans).
-3. La quantité de matière de soluté prélevée. À revoir : [Exercice 4 — Pivot SI inter-matières : préparer une solution diluée (×4)](#exercice-4-pivot-si-inter-matieres-preparer-une-solution-diluee-4).
-4. $0{,}10 \times 100/1{,}0 = 10\,mL$. À revoir : [Exercice 4 — Pivot SI inter-matières : préparer une solution diluée (×4)](#exercice-4-pivot-si-inter-matieres-preparer-une-solution-diluee-4).
+3. La quantité de matière de soluté prélevée. À revoir : [Exercice 4 — Pivot SI inter-matières : préparer une solution diluée](#exercice-4-pivot-si-inter-matieres-preparer-une-solution-diluee).
+4. $0{,}10 \times 100/1{,}0 = 10\,mL$. À revoir : [Exercice 4 — Pivot SI inter-matières : préparer une solution diluée](#exercice-4-pivot-si-inter-matieres-preparer-une-solution-diluee).
 5. Non. La concentration utilise le volume final de la solution, lu au trait de jauge. À revoir : [Pièges classiques](#pieges-classiques).
 
 ## L'essentiel

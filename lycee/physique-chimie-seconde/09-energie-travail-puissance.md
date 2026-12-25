@@ -51,6 +51,12 @@ Si α = 90°, cos α = 0 : le travail vaut 0.
 
 Un objet en mouvement possède une **énergie cinétique** $E_c = \frac{1}{2} m v^2$ ; un objet en hauteur possède une **énergie potentielle de pesanteur** $E_{pp} = m\,g\,z$ (z = altitude, référence à z = 0). En chute libre (seul le poids travaille), **l'énergie mécanique se conserve** : $E_c + E_{pp} = \text{constante}$ — ce que la palette perd en Epp, elle le gagne en Ec.
 
+::: facile
+L'énergie cinétique vient de la vitesse.
+L'énergie potentielle vient de la hauteur.
+Les deux se mesurent en joules (J).
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité SI |
@@ -396,10 +402,10 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 **Solution**
 
 1. Quand elle est perpendiculaire au déplacement : $\cos 90° = 0$. À revoir : [Travail et puissance](#travail-et-puissance).
-2. Elle est multipliée par 4, car la vitesse est au carré. À revoir : [Exercice 5 — Énergie cinétique (×2)](#exercice-5-energie-cinetique-2).
+2. Elle est multipliée par 4, car la vitesse est au carré. À revoir : [Exercice 5 — Énergie cinétique](#exercice-5-energie-cinetique).
 3. $3{,}6 \times 10^{6}\,J$. À revoir : [Le regard du Système international](#le-regard-du-systeme-international).
 4. Elle devient de l'énergie cinétique. À revoir : [Énergies cinétique et potentielle](#energies-cinetique-et-potentielle).
-5. $75/100 = 0{,}75$. À revoir : [Exercice 4 — Pivot SI inter-matières : bilan kWh du moteur (×4)](#exercice-4-pivot-si-inter-matieres-bilan-kwh-du-moteur-4).
+5. $75/100 = 0{,}75$. À revoir : [Exercice 4 — Pivot SI inter-matières : bilan kWh du moteur](#exercice-4-pivot-si-inter-matieres-bilan-kwh-du-moteur).
 
 ## L'essentiel
 

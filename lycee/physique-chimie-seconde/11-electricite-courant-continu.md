@@ -50,6 +50,13 @@ Loi d'Ohm : U = R·I.
 
 Un récepteur sous tension U et traversé par I reçoit la **puissance** $P = U \times I$ (en watts, W) ; pendant une durée $t$, il reçoit l'**énergie** $E = P \times t = U\,I\,t$ (en joules). Le compteur facture en kWh : $1\,kWh = 3{,}6 \times 10^6\,J$.
 
+::: facile
+La puissance vaut P = U × I, en watts.
+L'énergie vaut E = P × t.
+Sur la facture, on compte en kWh.
+1 kWh = 1 000 W pendant 1 heure.
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité SI |
@@ -386,10 +393,10 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 **Solution**
 
-1. $50 \times 0{,}2 = 10\,V$. À revoir : [Exercice 1 — Loi d'Ohm (×1)](#exercice-1-loi-d-ohm-1).
+1. $50 \times 0{,}2 = 10\,V$. À revoir : [Exercice 1 — Loi d'Ohm](#exercice-1-loi-d-ohm).
 2. En série, dans le fil. Le voltmètre se place en parallèle. À revoir : [Pièges classiques](#pieges-classiques).
 3. $10 \times 0{,}25 = 2{,}50$ EUR. À revoir : [Exemple travaillé](#exemple-travaille).
-4. $100 + 220 = 320\,\Omega$. À revoir : [Exercice 5 — Deux résistances en série (×2)](#exercice-5-deux-resistances-en-serie-2).
+4. $100 + 220 = 320\,\Omega$. À revoir : [Exercice 5 — Deux résistances en série](#exercice-5-deux-resistances-en-serie).
 5. Non. Le rapport $U/I$ change avec sa vitesse et sa charge ; on parle de résistance équivalente en un point de fonctionnement. À revoir : [Tension, intensité, résistance](#tension-intensite-resistance).
 
 ## L'essentiel

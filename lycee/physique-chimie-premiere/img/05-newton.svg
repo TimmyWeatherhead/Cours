@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="924" height="454" viewBox="28 -4 924 454" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Lois de Newton : 1re loi (inertie, somme des forces nulle), 2e loi (somme F = m a), 3e loi (action = -reaction) ; exemple caisse de 20 kg, P = 196 N</title>
+<desc>Les trois lois de Newton appliquées à une caisse sur le convoyeur.</desc>
+<rect x="29" y="-3" width="922" height="452" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="490.0" y="36.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Les trois lois de Newton</text>
+<rect x="50.0" y="80.0" width="280.0" height="300.0" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+<text x="190.0" y="110.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Principe d'inertie</text>
+<rect x="140.0" y="200.0" width="100.0" height="60.0" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+<line x1="150.0" y1="230.0" x2="110.0" y2="230.0" stroke="#b45309" stroke-width="1.8"/>
+<polygon points="110.0,230.0 118.2,226.3 118.2,233.7" fill="#b45309" stroke="none"/>
+<line x1="230.0" y1="230.0" x2="270.0" y2="230.0" stroke="#b45309" stroke-width="1.8"/>
+<polygon points="270.0,230.0 261.8,233.7 261.8,226.3" fill="#b45309" stroke="none"/>
+<text x="190.0" y="165.0" font-size="13" fill="#374151" text-anchor="middle">Σ F = 0  →  v = constante</text>
+<text x="190.0" y="300.0" font-size="12" fill="#374151" text-anchor="middle">sans force, le mouvement</text>
+<text x="190.0" y="320.0" font-size="12" fill="#374151" text-anchor="middle">reste rectiligne uniforme</text>
+<text x="190.0" y="350.0" font-size="12" fill="#2563eb" text-anchor="middle">(caisse à vitesse constante)</text>
+<rect x="350.0" y="80.0" width="280.0" height="300.0" fill="#ea580c" fill-opacity="0.07" stroke="#ea580c" stroke-width="1.5" rx="8"/>
+<text x="490.0" y="110.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Principe fondamental</text>
+<text x="490.0" y="140.0" font-size="12" fill="#374151" text-anchor="middle">(PFD)</text>
+<rect x="440.0" y="200.0" width="100.0" height="60.0" fill="#ea580c" fill-opacity="0.4" stroke="#ea580c" stroke-width="1.5" rx="6"/>
+<line x1="490.0" y1="260.0" x2="490.0" y2="320.0" stroke="#ea580c" stroke-width="2.2"/>
+<polygon points="490.0,320.0 486.3,311.8 493.7,311.8" fill="#ea580c" stroke="none"/>
+<text x="490.0" y="345.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Σ F = m a</text>
+<text x="490.0" y="165.0" font-size="12" fill="#374151" text-anchor="middle">la résultante des forces</text>
+<text x="490.0" y="185.0" font-size="12" fill="#374151" text-anchor="middle">donne l'accélération</text>
+<rect x="650.0" y="80.0" width="280.0" height="300.0" fill="#059669" fill-opacity="0.07" stroke="#059669" stroke-width="1.5" rx="8"/>
+<text x="790.0" y="110.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Action-réaction</text>
+<rect x="740.0" y="200.0" width="100.0" height="60.0" fill="#059669" fill-opacity="0.4" stroke="#059669" stroke-width="1.5" rx="6"/>
+<line x1="750.0" y1="220.0" x2="710.0" y2="220.0" stroke="#b45309" stroke-width="1.8"/>
+<polygon points="710.0,220.0 718.2,216.3 718.2,223.7" fill="#b45309" stroke="none"/>
+<line x1="830.0" y1="220.0" x2="870.0" y2="220.0" stroke="#b45309" stroke-width="1.8"/>
+<polygon points="870.0,220.0 861.8,223.7 861.8,216.3" fill="#b45309" stroke="none"/>
+<text x="790.0" y="165.0" font-size="13" fill="#374151" text-anchor="middle">F(A/B) = −F(B/A)</text>
+<text x="790.0" y="300.0" font-size="12" fill="#374151" text-anchor="middle">le robot tire la caisse,</text>
+<text x="790.0" y="320.0" font-size="12" fill="#374151" text-anchor="middle">la caisse tire le robot</text>
+<text x="790.0" y="350.0" font-size="12" fill="#059669" text-anchor="middle">(forces opposées, même valeur)</text>
+<text x="490.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Exemple : caisse de m = 20 kg en équilibre : son poids P = m g = 20 × 9,81 = 196 N est compensé par la réaction du convoyeur</text>
+<!-- id: Timmy-RES-PHY-1RE-018 --></svg>

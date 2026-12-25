@@ -50,6 +50,12 @@ Si la **somme des forces** appliquées à un objet est nulle ($\sum \vec{F} = \v
 
 ![Le carton de 12 kg posé sur le convoyeur : poids P = 117,72 N vers le bas et réaction R = 117,72 N vers le haut ; P + R = 0, donc vitesse constante (principe d'inertie)](img/08-forces-carton.svg)
 
+::: facile
+Les forces se compensent : la vitesse reste la même.
+L'objet au repos reste au repos.
+L'objet qui avance continue tout droit.
+:::
+
 ## La gravitation universelle
 
 Deux masses quelconques s'attirent toujours, avec une force :
@@ -59,6 +65,13 @@ $$F = G \, \frac{m_1 \, m_2}{d^2} \qquad \text{avec } G = 6{,}67 \times 10^{-11}
 $F$ est en N, les masses en kg, la distance $d$ en m. Le **poids est un cas particulier** de cette attraction : la Terre attire le carton ($F = G\,M_T\,m/R_T^2 = m\,g$).
 
 ![Terre et Lune s'attirent : F = G·m₁·m₂/d² = 1,9808×10²⁰ N à d = 3,844×10⁸ m, avec m₁ = 5,972×10²⁴ kg et m₂ = 7,348×10²² kg](img/08-gravitation-terre-lune.svg)
+
+::: facile
+2 objets s'attirent toujours.
+Plus ils sont lourds, plus la force est grande.
+Plus ils sont loin, plus elle est petite.
+Le poids est l'attraction de la Terre.
+:::
 
 # Les formules
 
@@ -402,8 +415,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. La masse se mesure en kg et ne change pas. Le poids est une force, en N, qui dépend de l'astre. À revoir : [Pièges classiques](#pieges-classiques).
 2. Leur somme est nulle : elles se compensent. À revoir : [Le principe d'inertie](#le-principe-d-inertie).
-3. $2 \times 9{,}81 = 19{,}62\,N$. À revoir : [Exercice 1 — Poids de trois objets (×1)](#exercice-1-poids-de-trois-objets-1).
-4. Elle est divisée par 4. À revoir : [Exercice 7 — Généralisation littérale : gravitation et inertie (×5)](#exercice-7-generalisation-litterale-gravitation-et-inertie-5).
+3. $2 \times 9{,}81 = 19{,}62\,N$. À revoir : [Exercice 1 — Poids de trois objets](#exercice-1-poids-de-trois-objets).
+4. Elle est divisée par 4. À revoir : [Exercice 7 — Généralisation littérale : gravitation et inertie](#exercice-7-generalisation-litterale-gravitation-et-inertie).
 5. Oui : deux forces de même valeur et de sens opposés. À revoir : [La gravitation universelle](#la-gravitation-universelle).
 
 ## L'essentiel

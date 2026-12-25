@@ -56,6 +56,13 @@ Vérification : C 1 = 1 ✓, H 4 = 4 ✓, O 4 = 4 ✓. Comme les atomes sont con
 
 ![Tableau de vérification des atomes pour CH₄ + 2 O₂ → CO₂ + 2 H₂O : C 1=1, H 4=4, O 4=4, tout est conservé](img/04-bilan-atomes.svg)
 
+::: facile
+On écrit les réactifs à gauche.
+On écrit les produits à droite.
+On ajoute des nombres devant les formules.
+Il faut autant d'atomes de chaque sorte des 2 côtés.
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité |
@@ -409,7 +416,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. Le nombre d'atomes de chaque élément, donc la masse totale, et la charge électrique. À revoir : [Transformation physique ou chimique ?](#transformation-physique-ou-chimique).
 2. Devant les formules. On ne change jamais un indice. À revoir : [Pièges classiques](#pieges-classiques).
-3. 2 H₂ + O₂ → 2 H₂O. À revoir : [Exercice 1 — Équilibrer trois combustions (×1)](#exercice-1-equilibrer-trois-combustions-1).
+3. 2 H₂ + O₂ → 2 H₂O. À revoir : [Exercice 1 — Équilibrer trois combustions](#exercice-1-equilibrer-trois-combustions).
 4. $2 \times 3 = 6\,mol$. À revoir : [L'équation bilan équilibrée](#l-equation-bilan-equilibree).
 5. Non : l'eau reste de l'eau. C'est une transformation physique. À revoir : [Transformation physique ou chimique ?](#transformation-physique-ou-chimique).
 

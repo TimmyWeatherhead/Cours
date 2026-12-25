@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="372" viewBox="38 -2 844 372" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Facteurs cinétiques : la température augmente k (loi d'Arrhenius) ; un catalyseur abaisse l'énergie d'activation Ea sans changer le bilan</title>
+<desc>Deux leviers pour accélérer une réaction.</desc>
+<rect x="39" y="-1" width="842" height="370" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="460.0" y="38.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Deux leviers pour accélérer une réaction</text>
+<rect x="60.0" y="90.0" width="360.0" height="220.0" fill="#ea580c" fill-opacity="0.07" stroke="#ea580c" stroke-width="1.5" rx="8"/>
+<text x="240.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. La température</text>
+<text x="240.0" y="160.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">T ↑  →  k ↑</text>
+<text x="240.0" y="195.0" font-size="13" fill="#374151" text-anchor="middle">les molécules s'agitent plus,</text>
+<text x="240.0" y="218.0" font-size="13" fill="#374151" text-anchor="middle">elles se heurtent plus souvent</text>
+<text x="240.0" y="250.0" font-size="13" fill="#374151" text-anchor="middle">et plus fort (loi d'Arrhenius)</text>
+<rect x="500.0" y="90.0" width="360.0" height="220.0" fill="#059669" fill-opacity="0.07" stroke="#059669" stroke-width="1.5" rx="8"/>
+<text x="680.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le catalyseur</text>
+<text x="680.0" y="160.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">Ea ↓  →  k ↑</text>
+<text x="680.0" y="195.0" font-size="13" fill="#374151" text-anchor="middle">il ouvre un chemin de réaction</text>
+<text x="680.0" y="218.0" font-size="13" fill="#374151" text-anchor="middle">à plus basse énergie d'activation,</text>
+<text x="680.0" y="250.0" font-size="12" fill="#374151" text-anchor="middle">sans changer les réactifs ni les produits</text>
+<text x="460.0" y="345.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Exemple : la décomposition de l'eau oxygénée est catalysée par le dioxyde de MnO₂ ou la catalase</text>
+<!-- id: Timmy-RES-PHY-1RE-015 --></svg>

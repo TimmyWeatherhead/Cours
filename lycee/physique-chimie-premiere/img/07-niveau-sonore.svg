@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="861" height="378" viewBox="64 -5 861 378" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Niveaux sonores : L = 10 log(I/I0) avec I0 = 10^-12 W/m2 ; chuchotement 30 dB, conversation 60 dB, convoyeur 80 dB (I = 10^-4 W/m2), seuil de douleur 120 dB</title>
+<desc>Echelle des niveaux d'intensité sonore en décibels.</desc>
+<rect x="65" y="-4" width="859" height="376" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Niveau sonore : L = 10 log(I/I₀), I₀ = 10⁻¹² W/m²</text>
+<line x1="90.0" y1="190.0" x2="860.0" y2="190.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="90.0" y1="184.0" x2="90.0" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="90.0" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">0</text>
+<line x1="218.3" y1="184.0" x2="218.3" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="218.3" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">20</text>
+<line x1="346.7" y1="184.0" x2="346.7" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="346.7" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">40</text>
+<line x1="475.0" y1="184.0" x2="475.0" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="475.0" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">60</text>
+<line x1="603.3" y1="184.0" x2="603.3" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="603.3" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">80</text>
+<line x1="731.7" y1="184.0" x2="731.7" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="731.7" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">100</text>
+<line x1="860.0" y1="184.0" x2="860.0" y2="196.0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="860.0" y="216.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">120</text>
+<circle cx="282.5" cy="190.0" r="8.0" fill="#059669" stroke="#1f2937" stroke-width="1.2"/>
+<text x="282.5" y="168.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">30 dB</text>
+<text x="282.5" y="238.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">chuchotement</text>
+<circle cx="475.0" cy="190.0" r="8.0" fill="#2563eb" stroke="#1f2937" stroke-width="1.2"/>
+<text x="475.0" y="168.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">60 dB</text>
+<text x="475.0" y="238.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">conversation</text>
+<circle cx="603.3" cy="190.0" r="8.0" fill="#ea580c" stroke="#1f2937" stroke-width="1.2"/>
+<text x="603.3" y="168.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">80 dB</text>
+<text x="603.3" y="238.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">convoyeur</text>
+<circle cx="731.7" cy="190.0" r="8.0" fill="#b45309" stroke="#1f2937" stroke-width="1.2"/>
+<text x="731.7" y="168.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">100 dB</text>
+<text x="731.7" y="238.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">sirène</text>
+<circle cx="860.0" cy="190.0" r="8.0" fill="#b45309" stroke="#1f2937" stroke-width="1.2"/>
+<text x="860.0" y="168.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">120 dB</text>
+<text x="860.0" y="238.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">seuil de douleur</text>
+<text x="460.0" y="320.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">L = 10 log(I/I₀)  :  I = I₀ × 10^(L/10)  ;  à 80 dB, I = 10⁻¹² × 10^8 = 10⁻⁴ W/m²</text>
+<text x="460.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Deux sources identiques : L total = L + 10 log 2 ≈ L + 3 dB (les intensités s'ajoutent, pas les dB)</text>
+<!-- id: Timmy-RES-PHY-1RE-023 --></svg>

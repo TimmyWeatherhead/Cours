@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="452" viewBox="38 -7 850 452" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Diffraction par une fente de largeur a = 0,10 mm : demi-angle theta = lambda/a = 6,33 mrad ; sur un ecran a D = 2,0 m, la tache centrale a pour largeur l = 2 D lambda / a = 25,3 mm</title>
+<desc>La fente diffracte la lumière ; la figure de diffraction s'etale sur l'ecran.</desc>
+<rect x="39" y="-6" width="848" height="450" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="490.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Diffraction par une fente : θ = λ/a, largeur de la tache ℓ = 2Dλ/a</text>
+<rect x="60.0" y="200.0" width="120.0" height="26.0" fill="#b45309" fill-opacity="0.3" stroke="#b45309" stroke-width="1.5" rx="6"/>
+<text x="120.0" y="190.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">laser 633 nm</text>
+<line x1="180.0" y1="213.0" x2="300.0" y2="213.0" stroke="#b45309" stroke-width="2.4"/>
+<rect x="300.0" y="190.0" width="14.0" height="46.0" fill="#1f2937" stroke="#1f2937" stroke-width="1.5" rx="2"/>
+<text x="307.0" y="176.0" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fente a = 0,10 mm</text>
+<line x1="314.0" y1="213.0" x2="850.0" y2="213.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="314.0" y1="213.0" x2="850.0" y2="213.0" stroke="#2563eb" stroke-width="1.4"/>
+<rect x="850.0" y="90.0" width="16.0" height="260.0" fill="#6b7280" fill-opacity="0.15" stroke="#6b7280" stroke-width="1.5" rx="4"/>
+<rect x="850.0" y="216.8" width="16.0" height="6.3" fill="#2563eb" fill-opacity="0.8" stroke="#2563eb" stroke-width="1.5" rx="2"/>
+<text x="800.0" y="208.8" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tache centrale</text>
+<text x="800.0" y="243.2" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ℓ = 25,3 mm</text>
+<rect x="850.0" y="211.1" width="16.0" height="1.1" fill="#ea580c" fill-opacity="0.25" stroke="none" rx="2"/>
+<rect x="850.0" y="227.7" width="16.0" height="1.1" fill="#ea580c" fill-opacity="0.25" stroke="none" rx="2"/>
+<rect x="850.0" y="205.4" width="16.0" height="1.1" fill="#ea580c" fill-opacity="0.12" stroke="none" rx="2"/>
+<rect x="850.0" y="233.4" width="16.0" height="1.1" fill="#ea580c" fill-opacity="0.12" stroke="none" rx="2"/>
+<line x1="330.0" y1="330.0" x2="840.0" y2="330.0" stroke="#6b7280" stroke-width="1.6"/>
+<text x="585.0" y="322.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">D = 2,0 m</text>
+<text x="490.0" y="420.0" font-size="12" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">θ = λ/a = 633×10⁻⁹/0,10×10⁻³ = 6,33×10⁻³ rad = 6,33 mrad  ;  ℓ = 2 D θ = 2 × 2,0 × 6,33×10⁻³ = 25,3 mm</text>
+<!-- id: Timmy-RES-PHY-1RE-027 --></svg>

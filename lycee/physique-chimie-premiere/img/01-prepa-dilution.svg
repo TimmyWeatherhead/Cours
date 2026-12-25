@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La dilution conserve la quantité de matière</title>
+<rect x="1" y="1" width="638" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La dilution conserve la quantité de matière</text>
+<rect x="16.0" y="70.0" width="190.0" height="170.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="111.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Solution mère</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="111.0" y="116.0" font-size="14" fill="#374151" text-anchor="middle">HCl à 1,0 mol/L</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="111.0" y="138.0" font-size="14" fill="#374151" text-anchor="middle">soit 36,46 g/L</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="111.0" y="160.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">on prélève 25,0 mL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="111.0" y="182.0" font-size="14" fill="#374151" text-anchor="middle">à la pipette jaugée</text>
+<line x1="212.0" y1="150.0" x2="262.0" y2="150.0" stroke="#dc2626" stroke-width="2.4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="237.0" y="138.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">25,0 mL</text>
+<path d="M306.0 60.0 L306.0 150.0 L270.0 236.0 L270.0 262.0 L390.0 262.0 L390.0 236.0 L354.0 150.0 L354.0 60.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" />
+<path d="M306.0 100.0 L306.0 150.0 L270.0 236.0 L270.0 262.0 L390.0 262.0 L390.0 236.0 L354.0 150.0 L354.0 100.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" />
+<line x1="298.0" y1="100.0" x2="362.0" y2="100.0" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="368.0" y="104.0" font-size="13" fill="#dc2626" text-anchor="start">trait</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="368.0" y="120.0" font-size="13" fill="#dc2626" text-anchor="start">de jauge</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">500 mL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="250.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">0,050 mol/L</text>
+<rect x="440.0" y="70.0" width="184.0" height="190.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">n ne change pas</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="116.0" font-size="14" fill="#374151" text-anchor="middle">1,0 × 0,0250</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="138.0" font-size="14" fill="#374151" text-anchor="middle">= 0,050 × 0,500</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="160.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">n = 0,0250 mol</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="182.0" font-size="14" fill="#374151" text-anchor="middle">m = 0,0250 × 36,46</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="532.0" y="204.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">m = 0,912 g</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">V mère = C fille × V fille / C mère = 0,050 × 500 / 1,0 = 25,0 mL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">On complète avec de l&#x27;eau distillée jusqu&#x27;au trait de jauge.</text>
+</svg>

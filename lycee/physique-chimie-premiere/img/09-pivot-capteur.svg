@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Temporiser un capteur avec un circuit RC</title>
+<rect x="1" y="1" width="658" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Temporiser un capteur avec un circuit RC</text>
+<rect x="20.0" y="200.0" width="270.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="36.9" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="70.6" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="104.4" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="138.1" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="171.9" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="205.6" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="239.4" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="273.1" cy="213.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<rect x="170.0" y="154.0" width="56.0" height="46.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="198.0" y="182.0" font-size="13" fill="#1f2937" text-anchor="middle">caisse</text>
+<rect x="60.0" y="150.0" width="60.0" height="34.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="172.0" font-size="13" fill="#1f2937" text-anchor="middle">capteur</text>
+<line x1="120.0" y1="167.0" x2="166.0" y2="167.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="90.0" y1="150.0" x2="90.0" y2="96.0" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="90.0" y1="96.0" x2="330.0" y2="96.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="86.0" font-size="14" fill="#374151" text-anchor="middle">5 V si une caisse est là</text>
+<line x1="330.0" y1="96.0" x2="360.0" y2="96.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="360.0" y="87.0" width="70.0" height="18.0" rx="0" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="395.0" y="78.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R = 22 kΩ</text>
+<line x1="430.0" y1="96.0" x2="560.0" y2="96.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<circle cx="490.0" cy="96.0" r="4" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="490.0" y1="96.0" x2="490.0" y2="131.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="472.0" y1="131.0" x2="508.0" y2="131.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="472.0" y1="141.0" x2="508.0" y2="141.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="490.0" y1="141.0" x2="490.0" y2="172.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="472.0" y1="172.0" x2="508.0" y2="172.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="479.0" y1="178.0" x2="501.0" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="485.0" y1="184.0" x2="495.0" y2="184.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="516.0" y="141.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">C = 100 µF</text>
+<rect x="562.0" y="76.0" width="80.0" height="40.0" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="602.0" y="101.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M221</text>
+<rect x="330.0" y="204.0" width="310.0" height="148.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="228.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les calculs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="254.0" font-size="14" fill="#374151" text-anchor="middle">τ = 22 × 10³ × 100 × 10⁻⁶ = 2,2 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="280.0" font-size="14" fill="#374151" text-anchor="middle">u(t) = 5 × (1 − e^(−t/2,2))</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="306.0" font-size="14" fill="#374151" text-anchor="middle">seuil de l&#x27;automate : 3,3 V</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="332.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">t = 2,2 × 1,079 = 2,4 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="270.0" font-size="14" fill="#1f2937" text-anchor="middle">Un passage de moins de 2,4 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle">n&#x27;est pas pris en compte.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">u atteint 3,3 V après 2,4 s : l&#x27;automate voit alors la caisse.</text>
+</svg>

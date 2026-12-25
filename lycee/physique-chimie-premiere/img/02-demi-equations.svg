@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="357" viewBox="38 -2 844 357" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Couple oxydant/reducteur : Ox + n e- = Red ; exemple Fe3+ + 3 e- = Fe (le fer(III) gagne 3 electrons)</title>
+<desc>Un oxydant capte des electrons ; un reducteur en cede.</desc>
+<rect x="39" y="-1" width="842" height="355" fill="#ffffff" stroke="#d1d5db" rx="12"/>
+<text x="460.0" y="38.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Un couple oxydant/réducteur : Ox + n e⁻ ⇌ Red</text>
+<rect x="60.0" y="90.0" width="360.0" height="200.0" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+<text x="240.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. L'oxydant Ox</text>
+<text x="240.0" y="160.0" font-size="14" fill="#374151" text-anchor="middle">capte des électrons</text>
+<text x="240.0" y="190.0" font-size="13" fill="#2563eb" text-anchor="middle">exemple : Fe³⁺ (fer III)</text>
+<text x="240.0" y="215.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Fe³⁺ + 3 e⁻ → Fe</text>
+<line x1="440.0" y1="190.0" x2="560.0" y2="190.0" stroke="#b45309" stroke-width="2.4"/>
+<polygon points="560.0,190.0 551.8,193.7 551.8,186.3" fill="#b45309" stroke="none"/>
+<text x="500.0" y="168.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">n e⁻</text>
+<rect x="580.0" y="90.0" width="280.0" height="200.0" fill="#059669" fill-opacity="0.07" stroke="#059669" stroke-width="1.5" rx="8"/>
+<text x="720.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le réducteur Red</text>
+<text x="720.0" y="160.0" font-size="14" fill="#374151" text-anchor="middle">cède des électrons</text>
+<text x="720.0" y="190.0" font-size="13" fill="#059669" text-anchor="middle">exemple : Fe (fer métal)</text>
+<text x="720.0" y="215.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Fe → Fe³⁺ + 3 e⁻</text>
+<text x="460.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Dans une pile, le réducteur d'un couple cède ses électrons à l'oxydant de l'autre couple, via le circuit extérieur</text>
+<!-- id: Timmy-RES-PHY-1RE-005 --></svg>

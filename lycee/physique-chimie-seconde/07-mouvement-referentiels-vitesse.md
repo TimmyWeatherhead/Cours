@@ -33,7 +33,7 @@ resume: Décrire un mouvement exige un référentiel (le labo, la Terre…). La 
 
 ## Un référentiel, une trajectoire
 
-« Le carton avance » — par rapport à quoi ? Toujours préciser le **référentiel** : le sol du laboratoire (référentiel terrestre), la cabine d'ascenseur, le Soleil… Dans le référentiel du labo, le carton du convoyeur a une **trajectoire rectiligne** ; dans un référentiel lié au carton, il est immobile.
+« Le carton avance » — par rapport à quoi ? Toujours préciser le **référentiel** : le sol du laboratoire (référentiel terrestre), la cabine d'ascenseur, le Soleil… Dans le référentiel du labo, le carton du convoyeur a une **trajectoire rectiligne**. Dans un référentiel lié au carton, il est immobile.
 
 ::: facile
 Toujours dire par rapport à quoi on observe.
@@ -45,6 +45,13 @@ La vitesse dit combien de mètres par seconde.
 ## Vitesse et accélération
 
 La **vitesse** $v$ (en m/s) mesure le déplacement par unité de temps : $v = \dfrac{d}{\Delta t}$ (vitesse moyenne). Si elle est constante, le mouvement est **rectiligne uniforme** (MRU) et $d = v \times t$. L'**accélération** $a$ (en m/s²) mesure le changement de vitesse : $a = \dfrac{\Delta v}{\Delta t}$. En **chute libre** (seul le poids agit), $a = g = 9{,}81\,m/s^2$ : la vitesse augmente de 9,81 m/s chaque seconde.
+
+::: facile
+La vitesse est la distance divisée par la durée.
+Elle se mesure en m/s.
+L'accélération dit comment la vitesse change.
+En freinage, l'accélération est négative.
+:::
 
 # Les formules
 
@@ -373,9 +380,9 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 **Solution**
 
 1. Parce que le mouvement en dépend : le carton avance pour le sol, il est immobile pour le tapis. À revoir : [Un référentiel, une trajectoire](#un-referentiel-une-trajectoire).
-2. $72/3{,}6 = 20\,m/s$. À revoir : [Exercice 1 — Conversions et vitesse moyenne (×1)](#exercice-1-conversions-et-vitesse-moyenne-1).
-3. C'est une droite ; sa pente est la vitesse. À revoir : [Exercice 3 — Lecture du graphe d(t) (×3)](#exercice-3-lecture-du-graphe-d-t-3).
-4. La distance parcourue. À revoir : [Exercice 4 — Pivot SI inter-matières : distance de freinage (×4)](#exercice-4-pivot-si-inter-matieres-distance-de-freinage-4).
+2. $72/3{,}6 = 20\,m/s$. À revoir : [Exercice 1 — Conversions et vitesse moyenne](#exercice-1-conversions-et-vitesse-moyenne).
+3. C'est une droite ; sa pente est la vitesse. À revoir : [Exercice 3 — Lecture du graphe d(t)](#exercice-3-lecture-du-graphe-d-t).
+4. La distance parcourue. À revoir : [Exercice 4 — Pivot SI inter-matières : distance de freinage](#exercice-4-pivot-si-inter-matieres-distance-de-freinage).
 5. De 9,81 m/s. À revoir : [Vitesse et accélération](#vitesse-et-acceleration).
 
 ## L'essentiel

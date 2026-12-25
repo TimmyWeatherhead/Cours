@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Mesurer une distance avec un écho</title>
+<rect x="1" y="1" width="638" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Mesurer une distance avec un écho</text>
+<rect x="20.0" y="60.0" width="130.0" height="50.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="91.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">robot à ventouses</text>
+<line x1="85.0" y1="110.0" x2="85.0" y2="150.0" stroke="#2563eb" stroke-width="3"/>
+<rect x="66.0" y="150.0" width="38.0" height="40.0" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="212.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">capteur à ultrasons</text>
+<path d="M125.1 158.5 A24 24 0 0 1 125.1 181.5" fill="none" stroke="#ea580c" stroke-width="2"/>
+<path d="M146.1 147.0 A48 48 0 0 1 146.1 193.0" fill="none" stroke="#ea580c" stroke-width="2"/>
+<path d="M167.2 135.5 A72 72 0 0 1 167.2 204.5" fill="none" stroke="#ea580c" stroke-width="2"/>
+<path d="M188.2 124.0 A96 96 0 0 1 188.2 216.0" fill="none" stroke="#ea580c" stroke-width="2"/>
+<rect x="320.0" y="136.0" width="60.0" height="68.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="175.0" font-size="13" fill="#1f2937" text-anchor="middle">caisse</text>
+<line x1="214.0" y1="156.0" x2="314.0" y2="156.0" stroke="#ea580c" stroke-width="2.4" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="146.0" font-size="14" fill="#b45309" text-anchor="middle">aller</text>
+<line x1="314.0" y1="186.0" x2="214.0" y2="186.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="206.0" font-size="14" fill="#7c3aed" text-anchor="middle">retour</text>
+<line x1="104.0" y1="240.0" x2="320.0" y2="240.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)" marker-start="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="212.0" y="262.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">d = 1,0 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="212.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">aller-retour : Δt = 5,8 ms</text>
+<rect x="410.0" y="60.0" width="214.0" height="230.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les calculs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">f = 40 kHz, T = 25 µs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="136.0" font-size="14" fill="#374151" text-anchor="middle">λ = 343 / 40 000</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="162.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">λ = 8,6 mm</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="188.0" font-size="14" fill="#374151" text-anchor="middle">d = v × Δt / 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="214.0" font-size="14" fill="#374151" text-anchor="middle">= 343 × 0,0058 / 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="240.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">d = 1,0 m &gt; 0,80 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="266.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">vitesse normale</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">On divise par 2 : le son fait le trajet deux fois.</text>
+</svg>

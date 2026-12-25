@@ -52,6 +52,13 @@ La **quantité de matière** $n$ (en mol) est le nombre de moles ; le **nombre d
 
 $$N = n \times N_A$$
 
+::: facile
+Les molécules sont bien trop petites et trop nombreuses.
+On les compte donc par paquets.
+Ce paquet s'appelle la mole.
+1 mole contient 6,022 × 10²³ entités.
+:::
+
 # Les formules
 
 | Grandeur | Symbole | Formule | Unité |
@@ -431,9 +438,9 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. $6{,}022 \times 10^{23}$, toujours le même nombre. À revoir : [Compter par paquets : la mole](#compter-par-paquets-la-mole).
 2. $2 \times 1{,}008 + 16{,}00 = 18{,}016\,g/mol$. À revoir : [Les formules](#les-formules).
-3. $36/18{,}016 \approx 2{,}0\,mol$. À revoir : [Exercice 1 — Un verre d'eau (×1)](#exercice-1-un-verre-d-eau-1).
-4. Parce que $n$ est proportionnelle à $m$ ; la pente vaut $1/M$. À revoir : [Exercice 3 — Lecture graphique (×3)](#exercice-3-lecture-graphique-3).
-5. $2 \times 6{,}022 \times 10^{23} = 1{,}2044 \times 10^{24}$ molécules. À revoir : [Exercice 7 — Généralisation littérale : compter les entités (×5)](#exercice-7-generalisation-litterale-compter-les-entites-5).
+3. $36/18{,}016 \approx 2{,}0\,mol$. À revoir : [Exercice 1 — Un verre d'eau](#exercice-1-un-verre-d-eau).
+4. Parce que $n$ est proportionnelle à $m$ ; la pente vaut $1/M$. À revoir : [Exercice 3 — Lecture graphique](#exercice-3-lecture-graphique).
+5. $2 \times 6{,}022 \times 10^{23} = 1{,}2044 \times 10^{24}$ molécules. À revoir : [Exercice 7 — Généralisation littérale : compter les entités](#exercice-7-generalisation-litterale-compter-les-entites).
 
 ## L'essentiel
 

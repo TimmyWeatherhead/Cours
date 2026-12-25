@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" width="620" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Compter les entités : la mole</title>
+<rect x="1" y="1" width="618" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Compter les entités : la mole</text>
+<rect x="20.0" y="60.0" width="230.0" height="190.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="135.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">n = 2,5 mol</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="135.0" y="106.0" font-size="14" fill="#374151" text-anchor="middle">2 paquets et demi</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="135.0" y="128.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">chaque paquet : Nᴀ entités</text>
+<rect x="60.0" y="140.0" width="46.0" height="46.0" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="116.0" y="140.0" width="46.0" height="46.0" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="172.0" y="140.0" width="23.0" height="46.0" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="135.0" y="222.0" font-size="14" fill="#374151" text-anchor="middle">1 + 1 + ½</text>
+<line x1="258.0" y1="155.0" x2="362.0" y2="155.0" stroke="#dc2626" stroke-width="2.4" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="142.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">× Nᴀ</text>
+<rect x="370.0" y="60.0" width="230.0" height="190.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">N entités</text>
+<circle cx="433.8" cy="108.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="464.8" cy="113.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="400.9" cy="139.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="566.1" cy="179.6" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="536.4" cy="120.6" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="492.1" cy="126.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="421.5" cy="108.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="429.6" cy="192.6" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="548.8" cy="180.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="543.3" cy="117.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="448.1" cy="162.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="530.0" cy="185.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="558.7" cy="106.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="505.5" cy="166.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="486.2" cy="116.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="479.9" cy="107.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="569.3" cy="186.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="494.2" cy="128.6" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="564.3" cy="156.4" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="559.2" cy="184.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="486.6" cy="140.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="504.2" cy="142.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="419.3" cy="129.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="545.6" cy="102.4" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="397.0" cy="161.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="442.4" cy="152.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="479.4" cy="133.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="581.5" cy="117.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="468.1" cy="118.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="510.7" cy="126.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="457.0" cy="174.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="450.2" cy="155.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="563.4" cy="108.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="400.0" cy="121.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="536.4" cy="160.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="434.1" cy="131.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="422.4" cy="144.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="396.3" cy="169.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="561.8" cy="195.4" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="530.6" cy="195.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="391.5" cy="127.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="575.4" cy="177.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="467.6" cy="194.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="508.4" cy="181.4" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="444.9" cy="117.5" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="474.2" cy="111.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="462.0" cy="196.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="452.3" cy="99.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="396.7" cy="115.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="540.0" cy="135.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="444.3" cy="107.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="578.5" cy="141.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="428.3" cy="104.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="398.7" cy="115.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="519.3" cy="113.3" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="395.9" cy="148.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="436.3" cy="199.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="411.7" cy="152.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="538.1" cy="139.8" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="579.6" cy="146.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="434.9" cy="139.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="395.2" cy="141.0" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="436.2" cy="188.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="549.2" cy="148.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="394.1" cy="123.9" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="435.0" cy="119.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="432.9" cy="186.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="415.5" cy="103.2" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="568.0" cy="155.7" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="580.2" cy="139.1" r="2.6" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="232.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">N ≈ 1,51 × 10²⁴</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="294.0" font-size="14" fill="#374151" text-anchor="middle">N = n × Nᴀ = 2,5 × 6,022 × 10²³ ≈ 1,51 × 10²⁴</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="314.0" font-size="14" fill="#374151" text-anchor="middle">Nᴀ = 6,022 × 10²³ mol⁻¹ : la constante d&#x27;Avogadro</text>
+</svg>
