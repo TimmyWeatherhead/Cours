@@ -66,5 +66,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="113.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">déformation plane : R = 40, VM 76,3</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="88.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">contrainte plane : R = 60, VM 105,8</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : cercles de Mohr de la semelle</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="630.0" font-size="13" fill="#374151" text-anchor="middle">même échelle sur les deux axes ; σzz = −48 MPa ou 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="630.0" font-size="13" fill="#374151" text-anchor="middle">même échelle sur les deux axes ; σ<tspan font-size="12" baseline-shift="sub">zz</tspan> = −48 MPa ou 0</text>
 </svg>
