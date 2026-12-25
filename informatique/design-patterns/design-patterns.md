@@ -3,14 +3,30 @@ id: Timmy-INF-DPA-DPAT-003
 titre: "Patrons de conception : principes SOLID et patrons de création"
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [but-informatique, ddd, design-patterns, solid, patrons-de-creation, fabrique, monteur, prototype, singleton]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 1
-resume: Un patron de conception est une solution nommée à un problème de conception qui revient souvent. Ce cours pose les cinq principes SOLID, puis les cinq patrons de création du catalogue de 1994 (fabrique, fabrique abstraite, monteur, prototype, singleton), appliqués à la création des bons de travail de la GMAO. Il explique aussi pourquoi le singleton est à éviter.
+resume: Un cuisinier ne réinvente pas la pâte à tarte à chaque repas ; il suit une recette connue de tous. Les programmeurs ont aussi leurs recettes, qui portent un nom. Ce cours présente cinq bons principes, puis cinq recettes pour créer des objets, avec un avertissement sur celle qu'il vaut mieux éviter.
 ---
 
-> **Fil rouge (patrons de conception)** · **Référentiel : Gamma, Helm, Johnson et Vlissides, *Design Patterns* (1994) ; Robert C. Martin, *Agile Software Development* (2002)** · **Vient de** : [Héritage et polymorphisme](../python/poo-heritage-polymorphisme.md), [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [Langage de modélisation unifié (UML) : les diagrammes de structure](../uml/uml2-par-la-pratique.md) · **Sert à** : [Patrons structurels](design-patterns-structurels.md), [Patrons comportementaux](design-patterns-comportementaux.md), [Architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
->
+> **Fil rouge Patrons de conception** · **Vient de** : [héritage et polymorphisme](../python/poo-heritage-polymorphisme.md), [entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md), [diagrammes de structure](../uml/uml2-par-la-pratique.md) · **Sert à** : [patrons structurels](design-patterns-structurels.md), [patrons comportementaux](design-patterns-comportementaux.md), [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md)
+
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète » ; apprentissage critique « AC21.03 : Adopter de bonnes pratiques de conception et de programmation » ; ressources R3.04 « Qualité de développement » (semestre 3) et R4.01 « Architecture logicielle » (semestre 4)
+
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître un patron de création, et repérer une classe qui a trop de responsabilités (exercices 1 et 2) ;
+- copier un modèle sans l'abîmer (exercice 3) ;
+- créer des objets assortis, et vérifier qu'un sous-type peut remplacer son type (exercices 4 et 5) ;
+- expliquer le défaut d'un singleton et le remplacer (exercice 6) ;
+- construire un objet toujours valide, et le prouver (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -25,6 +41,11 @@ L'atelier crée maintenant des bons de trois façons :
 - **Bon de test.** Les tests en créent des dizaines, sans base de données.
 
 Si chaque partie du programme appelle `WorkOrder(...)` avec ses propres règles, un changement du format du numéro oblige à corriger dix fichiers. Les patrons de création rangent ces règles à un seul endroit.
+
+::: facile
+Créer un objet, c'est suivre des règles.
+On écrit ces règles 1 seule fois, à 1 seul endroit.
+:::
 
 ## Un patron de conception
 
@@ -56,6 +77,11 @@ flowchart TB
 - **Comportement.** Comment les objets se partagent le travail : 11 patrons, dans le cours sur les [patrons comportementaux](design-patterns-comportementaux.md).
 - **Interprétation.** Les trois familles comptent $5 + 7 + 11 = 23$ patrons ; on commence par la création, qui précède tout le reste.
 
+::: facile
+Un patron, c'est une recette qui porte un nom.
+On dit « une fabrique », et toute l'équipe comprend.
+:::
+
 ## Cinq principes de conception
 
 Un patron répond presque toujours à un principe de conception. Les cinq principes **SOLID** (initiales de leurs noms anglais) ont été rassemblés par Robert C. Martin (article de 2000, puis livre de 2002). Michael Feathers a ensuite formé l'acronyme.
@@ -70,6 +96,14 @@ Un patron répond presque toujours à un principe de conception. Les cinq princi
 
 Une **interface** est ici la liste des méthodes qu'un objet promet. En Python, on l'écrit avec `typing.Protocol`, décrit par la proposition d'amélioration de Python (PEP) 544 et présenté dans le cours sur l'[héritage et le polymorphisme](../python/poo-heritage-polymorphisme.md).
 
+::: facile
+**S** : 1 objet, 1 métier.
+**O** : on ajoute, on laisse l'ancien en place.
+**L** : le remplaçant fait aussi bien.
+**I** : une petite télécommande, avec les bons boutons.
+**D** : on dépend de la prise, pas de la centrale.
+:::
+
 ## Les cinq patrons de création
 
 Un **patron de création** cache au code client la façon dont un objet est fabriqué. Le client demande un objet ; il ne connaît ni sa classe exacte ni ses règles de construction.
@@ -82,11 +116,31 @@ Un **patron de création** cache au code client la façon dont un objet est fabr
 | Prototype (*Prototype*) | créer un objet en copiant un modèle | bon préventif mensuel recopié |
 | Singleton (*Singleton*) | garantir une seule instance, accessible partout | numérotation des bons, à remplacer par une injection |
 
+Trois questions, posées dans l'ordre, suffisent pour choisir.
+
+![Arbre de choix : plusieurs objets assortis mènent à la fabrique abstraite, une construction par étapes au monteur, la copie d'un modèle au prototype, sinon à la fabrique](img/dpc-choix.svg)
+
+**Sur le schéma.**
+
+- **Question 1.** Plusieurs objets doivent-ils aller ensemble ? Oui : fabrique abstraite.
+- **Question 2.** L'objet se construit-il par étapes ? Oui : monteur.
+- **Question 3.** Part-on d'un modèle tout prêt ? Oui : prototype.
+- **Interprétation.** Le premier « oui » donne le patron. Trois « non » mènent à la fabrique simple.
+
+> **À retenir** : un patron se justifie par le changement qu'il prépare. Sans changement prévu, une fonction simple suffit.
+
+::: facile
+Assortis : fabrique abstraite.
+Par étapes : monteur.
+Photocopie : prototype.
+Un autre choisit : fabrique.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Une responsabilité par classe, une petite interface par client (S et I)
+## Règle 1 : donner une responsabilité par classe
 
-Le bon de travail change quand une règle du métier change. L'impression change quand le chef d'atelier veut une autre mise en page. Ce sont deux raisons de changer, donc deux objets.
+Le bon de travail change quand une règle du métier change. L'impression change quand le chef d'atelier veut une autre mise en page. Ce sont deux raisons de changer, donc deux objets : ce sont les principes S et I.
 
 - **Objet du domaine.** `WorkOrder` calcule son total et ne sait rien de l'affichage.
 - **Petite interface.** La fonction d'impression attend un `HasTotal`, qui ne promet que `total()`.
@@ -127,12 +181,18 @@ print_summary("WO-2026-014", WorkOrder(FIRST_REQUESTS))
 print_summary("Bon de test", FakeOrder())
 ```
 
-## Règle 2 — Étendre sans modifier, sans trahir le contrat (O et L)
+::: facile
+Le bon calcule.
+L'imprimante imprime.
+Chacun son travail.
+:::
 
-Le budget dépend du type de bon. Une chaîne de `if` à modifier pour chaque nouveau type viole le principe ouvert-fermé. On range plutôt une **politique** par type dans un dictionnaire : une fonction qui rend le budget de ce type, en minutes.
+## Règle 2 : étendre sans modifier ni trahir le contrat
+
+Le budget dépend du type de bon. Une chaîne de `if` à modifier pour chaque nouveau type ne respecte pas le principe ouvert-fermé (O). On range plutôt une **politique** par type dans un dictionnaire : une fonction qui rend le budget de ce type, en minutes.
 
 - **Ouvert-fermé.** Ajouter le type « réglementaire » ajoute une fonction et une ligne, sans toucher aux deux autres.
-- **Liskov.** Chaque politique respecte le même contrat : rendre une durée strictement positive.
+- **Liskov (L).** Chaque politique respecte le même contrat : rendre une durée strictement positive.
 - **Contrôle.** Une boucle vérifie le contrat sur toutes les politiques.
 
 ```python run
@@ -161,7 +221,38 @@ for kind, policy in POLICIES.items():
     print(f"Bon {kind} : {policy()} min, contrat {contract}")
 ```
 
-## Règle 3 — Dépendre d'une abstraction injectée (D)
+**Quand peut-on remplacer une méthode par une autre ?** Notons $D$ l'ensemble des demandes acceptées, et $P(d)$ l'ensemble des réponses permises pour la demande $d$. L'indice 1 désigne la version prévue, l'indice 2 la remplaçante.
+
+::: demonstration Remplacer sans surprise
+
+**Données.** La remplaçante accepte au moins autant de demandes : $D_1 \subset D_2$. Pour chaque demande $d$ de $D_1$, elle promet au moins autant : $P_2(d) \subset P_1(d)$.
+
+**On cherche.** Une preuve que tout client écrit pour la version 1 fonctionne avec la version 2.
+
+**Raisonnement.** Démonstration directe : on suit un appel quelconque du client.
+
+:::: calcul Un appel du client
+- [3] Le client respecte la version 1 : sa demande vérifie $d \in D_1$.
+- [4] Comme $D_1 \subset D_2$, on a $d \in D_2$. La version 2 accepte la demande.
+- [4] Elle rend une réponse $r$ telle que $r \in P_2(d)$.
+- [1] Comme $P_2(d) \subset P_1(d)$, la réponse est une de celles que le client attendait :
+
+  $$r \in P_1(d)$$
+
+::::
+
+**Conclusion.** Accepter plus et promettre plus ne surprend jamais le client : c'est le principe de Liskov (sans unité).
+
+**Source.** [MIT (Massachusetts Institute of Technology), *Software Construction*, 2022, « Designing Specifications »](https://web.mit.edu/6.031/www/sp22/classes/07-designing-specs/) : précondition plus faible, postcondition plus forte.
+
+:::
+
+::: facile
+Le remplaçant dit « oui » aussi souvent.
+Il tient les mêmes promesses.
+:::
+
+## Règle 3 : dépendre d'une abstraction injectée
 
 Le service d'application `RecordIntervention` note une intervention sur un bon. S'il ouvrait lui-même la base de données, il dépendrait de l'infrastructure, et chaque test aurait besoin d'une base. Ici, il est écrit comme une fonction, `record_intervention`.
 
@@ -223,7 +314,13 @@ for minutes in REQUESTS:
         print(f"{minutes} min refusées : {error}")
 ```
 
-## Règle 4 — La fabrique : une méthode de création que les sous-classes redéfinissent
+::: facile
+Le service demande : « donne-moi le bon ».
+On lui prête un rangement.
+Pour les tests, on prête un rangement tout simple.
+:::
+
+## Règle 4 : confier la création à une fabrique
 
 Intention du GoF : définir une méthode qui crée un objet, et laisser les sous-classes décider de la classe ou des réglages de l'objet créé. Cette méthode s'appelle la **méthode de fabrique**.
 
@@ -273,7 +370,12 @@ CorrectiveDesk().open_order(14)
 PreventiveDesk().open_order(15)
 ```
 
-## Règle 5 — La fabrique abstraite : une famille d'objets cohérents
+::: facile
+Le guichet suit toujours les mêmes étapes.
+Seule la création change d'un guichet à l'autre.
+:::
+
+## Règle 5 : créer une famille d'objets cohérents
 
 Chaque famille de machines a sa liste de contrôle et son kit de pièces détachées. Il ne faut jamais mélanger la liste d'une presse avec les pièces d'un tour.
 
@@ -324,7 +426,38 @@ prepare("PRESSE-03", PressKitFactory())
 prepare("TOUR-01", LatheKitFactory())
 ```
 
-## Règle 6 — Le monteur : construire étape par étape, valider à la fin
+**Combien de mélanges évite-t-on ?** Avec $f$ familles et $p$ produits, on peut le compter.
+
+::: demonstration Nombre de mélanges incohérents
+
+**Données.** $f$ familles et $p$ produits, chaque produit choisi séparément. Un assemblage est cohérent si tous ses produits viennent de la même famille.
+
+**On cherche.** Le nombre $I$ d'assemblages incohérents.
+
+**Raisonnement.** Démonstration directe : on compte tous les assemblages, puis on retire les cohérents.
+
+:::: calcul Compter puis retirer
+- [3] Le premier produit a $f$ choix, le deuxième aussi, et ainsi de suite jusqu'au dernier.
+- [4] Les choix se multiplient : il y a $f \times f \times \dots \times f = f^{\,p}$ assemblages.
+- [4] Un assemblage cohérent est fixé par sa famille : il y en a $f$.
+- [1] On retire les cohérents :
+
+  $$I = f^{\,p} - f$$
+
+::::
+
+**Conclusion.** Avec une seule fabrique, le client ne peut plus former aucun de ces $I$ mélanges (sans unité).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018, p. 657](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : « Product Rule ».
+
+:::
+
+::: facile
+On choisit la gamme 1 fois.
+Tout ce qui suit est assorti.
+:::
+
+## Règle 6 : construire étape par étape, valider à la fin
 
 Sur la tablette, le technicien remplit la demande champ par champ : machine, budget, priorité, pièces. Le **monteur** reçoit les champs un à un, puis `build()` vérifie l'ensemble et rend un objet-valeur figé.
 
@@ -380,7 +513,21 @@ except ValueError as error:
     print("Demande refusée :", error)
 ```
 
-## Règle 7 — Le prototype : copier un modèle, puis changer ce qui diffère
+![Quatre étapes en ligne : la machine, le budget, la priorité, puis la vérification ; une sortie verte vers le bon figé et une sortie rouge vers le refus](img/dpc-monteur.svg)
+
+**Sur le schéma.**
+
+- **Cases bleues.** Les champs arrivent un par un, dans l'ordre que l'on veut.
+- **Case orange.** `build()` vérifie l'ensemble, une seule fois.
+- **Interprétation.** Il n'y a que deux sorties : un objet complet, ou un refus clair.
+
+::: facile
+On remplit le panier.
+On passe à la caisse 1 seule fois.
+La caisse contrôle tout.
+:::
+
+## Règle 7 : copier un modèle, puis changer ce qui diffère
 
 Le contrôle mensuel de la presse est toujours le même. On garde un bon **modèle**, puis on le copie en changeant le numéro et la date.
 
@@ -415,7 +562,13 @@ print(f"Copie : {december.order_id} le {december.planned_on:%d/%m/%Y}, "
 print("Modèle inchangé :", TEMPLATE.order_id)
 ```
 
-## Règle 8 — Le singleton, et pourquoi l'éviter
+::: facile
+On photocopie le modèle.
+On change la date sur la copie.
+Le modèle reste propre.
+:::
+
+## Règle 8 : remplacer le singleton par une injection
 
 Intention du GoF : une classe n'a qu'une instance, accessible de partout. On l'écrit en Python en redéfinissant `__new__`, qui crée l'objet avant `__init__`.
 
@@ -466,6 +619,12 @@ print("Test B, injectée :", Numbering(FIRST_SEQUENCE).next_id())
 - **Résultat.** Avec le singleton, B obtient `WO-2026-015` au lieu de `WO-2026-014` ; avec l'injection, $s = 14$ pour chacun.
 - **Interprétation.** L'ordre des tests change le résultat : c'est le défaut d'un état global.
 
+::: facile
+1 seul carnet de tickets pour tous.
+Le 2e client reçoit le ticket suivant.
+Chaque test veut son propre carnet.
+:::
+
 # Le lien dans le fil rouge
 
 ```mermaid
@@ -481,21 +640,21 @@ Le cours sur l'[héritage et le polymorphisme](../python/poo-heritage-polymorphi
 
 Le principe D annonce l'[architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) : le port `WorkOrderRepository` et ses adaptateurs. Le patron Adaptateur, dans le cours sur les [patrons structurels](design-patterns-structurels.md), en est la forme générale.
 
-Le cours sur les [patrons comportementaux](design-patterns-comportementaux.md) reprend le principe ouvert-fermé avec la Stratégie. Les classes de ce cours se dessinent avec le [diagramme de classes UML](../uml/uml2-par-la-pratique.md).
+Le cours sur les [patrons comportementaux](design-patterns-comportementaux.md) reprend le principe ouvert-fermé avec la Stratégie. Les classes de ce cours se dessinent avec le [diagramme de classes du langage de modélisation unifié (UML)](../uml/uml2-par-la-pratique.md).
 
 # Exemple travaillé
 
 Lundi 7 décembre 2026, la presse `PRESSE-03` tombe en panne. Le chef d'atelier ouvre un bon dans la GMAO. Suivons les objets créés.
 
-**Étape 1 — Numéroter.** La numérotation injectée, partie de la séquence 14, rend `WO-2026-014`. Aucun singleton : un test peut en créer une autre, partie de 14 aussi.
+**Étape 1, numéroter.** La numérotation injectée, partie de la séquence 14, rend `WO-2026-014`. Aucun singleton : un test peut en créer une autre, partie de 14 aussi.
 
-**Étape 2 — Fabriquer.** Le guichet `CorrectiveDesk` (règle 4) crée le bon correctif. Sa méthode de fabrique fixe le budget à $B = 480$ min ; le reste du programme ne connaît pas ce nombre.
+**Étape 2, fabriquer.** Le guichet `CorrectiveDesk` (règle 4) crée le bon correctif. Sa méthode de fabrique fixe le budget à $B = 480$ min ; le reste du programme ne connaît pas ce nombre.
 
-**Étape 3 — Préparer.** La `PressKitFactory` (règle 5) fournit la liste de contrôle et 2 joints `JOINT-H12`. Les pièces d'un tour ne peuvent pas s'y glisser.
+**Étape 3, préparer.** La `PressKitFactory` (règle 5) fournit la liste de contrôle et 2 joints `JOINT-H12`. Les pièces d'un tour ne peuvent pas s'y glisser.
 
-**Étape 4 — Noter les interventions.** `RecordIntervention`, avec le dépôt injecté (règle 3), note 90, 150 puis 120 min. Une demande de 180 min arrive ensuite.
+**Étape 4, noter les interventions.** `RecordIntervention`, avec le dépôt injecté (règle 3), note 90, 150 puis 120 min. Une demande de 180 min arrive ensuite.
 
-**Étape 5 — Clore.** Le chef d'atelier clôt le bon ; la racine publie l'événement `WorkOrderClosed`, comme dans le cours sur les agrégats.
+**Étape 5, clore.** Le chef d'atelier clôt le bon ; la racine publie l'événement `WorkOrderClosed`, comme dans le cours sur les agrégats.
 
 **Ce que cela représente.**
 
@@ -509,142 +668,205 @@ Lundi 7 décembre 2026, la presse `PRESSE-03` tombe en panne. Le chef d'atelier 
 - **Résultat.** La demande de 180 min est refusée ; le total reste $T = 360$ min et le reste vaut $B - T = 480 - 360 = 120$ min.
 - **Interprétation.** Les patrons de création n'ont rien changé aux règles du bon : ils ont seulement rangé à un seul endroit la façon de le créer.
 
-Le programme de la règle 3 rejoue l'étape 4. L'exercice 3 rejoue les étapes 1, 2 et 4, avec un monteur à la place du guichet.
+Le programme de la règle 3 rejoue l'étape 4. L'exercice 7 rejoue les étapes 1, 2 et 4, avec un monteur à la place du guichet.
 
 # Pièges classiques
 
-> **Piège classique** : mettre des singletons partout. La numérotation, le dépôt et l'horloge deviennent des états globaux.
->
-> Les tests se gênent : l'un reçoit `WO-2026-015` parce qu'un autre a déjà pris `WO-2026-014`.
->
-> Moyen de détection : un test qui échoue selon l'ordre de lancement. Remède : créer l'objet une fois, au démarrage, et l'injecter.
+> **Piège classique** : mettre des singletons partout. **Copie fautive :** « la numérotation est unique, donc j'en fais un singleton. » **Diagnostic :** les tests partagent le compteur, et l'ordre change le résultat (exercice 6). **Correction :** créer l'objet une fois, au démarrage, puis l'injecter.
 
-> **Piège n°2** : copier un prototype modifiable avec une copie superficielle. `copy.copy` crée un nouvel objet, mais sa liste d'étapes est la même liste que celle du modèle.
->
-> Ajouter une étape au bon de décembre l'ajoute aussi au modèle, puis à tous les bons suivants.
->
-> Moyen de détection : le modèle change après une copie. Remède : champs immuables (`tuple`, `frozen=True`) et `dataclasses.replace`, ou `copy.deepcopy`.
+> **Piège n°2** : copier un modèle à moitié. **Copie fautive :** « `copy.copy(template)`, puis `steps.append(...)`. » **Diagnostic :** la liste est partagée, le modèle change aussi (exercice 3). **Correction :** des champs non modifiables, comme un `tuple`, avec `dataclasses.replace` ; sinon `copy.deepcopy`.
 
-> **Piège n°3** : ajouter un patron « au cas où ». Une fabrique abstraite pour un seul produit, ou un monteur pour deux champs, ajoute des classes sans rien régler.
->
-> Le code grossit et le lecteur cherche une variation qui n'existe pas.
->
-> Moyen de détection : nommer le principe SOLID que le patron protège ou le changement qu'il prépare. Si l'on ne sait pas le nommer, on garde la fonction simple.
+> **Piège n°3** : ajouter un patron « au cas où ». **Copie fautive :** « une fabrique abstraite, même pour un seul produit. » **Diagnostic :** le lecteur cherche une variation qui n'existe pas. **Correction :** nommer le changement que le patron prépare. Si l'on n'en trouve pas, garder une fonction.
+
+> **Piège n°4** : hériter pour restreindre. **Copie fautive :** « un bon archivé est un bon qui refuse tout. » **Diagnostic :** les fonctions écrites pour un bon échouent (exercice 5). **Correction :** une classe à part, sans la méthode interdite.
+
+> **Piège n°5** : laisser sortir un objet incomplet. **Copie fautive :** « je crée le bon, je remplirai la machine plus tard. » **Diagnostic :** entre les deux, tout le programme peut utiliser un bon sans machine. **Correction :** les champs attendent dans le monteur ; `build()` vérifie, puis crée.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de regarder la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Choisir le patron de création
+## Exercice 1 — Les patrons de la vie courante
 
-L'équipe de la GMAO a quatre besoins de création :
+**Difficulté : 1/5**
 
-- **Besoin a.** Créer un bon correctif ou préventif selon le type de panne, sans que le service connaisse les classes.
-- **Besoin b.** Fournir pour chaque famille de machines une liste de contrôle et un kit de pièces qui vont ensemble.
-- **Besoin c.** Recevoir une demande champ par champ depuis la tablette, puis la valider d'un bloc.
-- **Besoin d.** Créer chaque mois le même bon préventif à partir d'un modèle.
+**Énoncé.** Associez chaque situation à un patron de création : fabrique, fabrique abstraite, monteur, prototype.
 
-1. Associez un patron de création à chaque besoin.
-2. Écrivez une fonction de choix qui retrouve ces quatre réponses.
+1. Au comptoir, on compose son sandwich : le pain, puis la garniture, puis la sauce. À la fin, on paie.
+2. Un secrétariat garde une lettre type. Il la photocopie, puis change le nom.
+3. Dans un magasin, on choisit la gamme « bord de mer ». La table, la chaise et la lampe sont assorties.
+4. On demande « un taxi ». La compagnie décide quelle voiture arrive.
 
 **Solution**
 
-Le besoin a relève de la fabrique, le besoin b de la fabrique abstraite, le besoin c du monteur et le besoin d du prototype. Aucun besoin ne demande une instance unique : le singleton n'est pas retenu.
+| Situation | Patron | Indice |
+|---|---|---|
+| 1. Le sandwich | monteur | des étapes, puis une validation à la caisse |
+| 2. La lettre type | prototype | une copie, puis un changement |
+| 3. La gamme assortie | fabrique abstraite | plusieurs objets qui vont ensemble |
+| 4. Le taxi | fabrique | on demande, un autre choisit |
 
-::: demonstration
+## Exercice 2 — Une classe qui change trop souvent
 
-**Données.** Quatre besoins a, b, c et d, décrits par trois questions : plusieurs produits liés ? construction par étapes ? copie d'un modèle ?
+**Difficulté : 2/5**
 
-**On cherche.** Le patron de création de chaque besoin.
+**Énoncé.** La classe `StockReport` de l'atelier a trois méthodes : `total_value()` calcule la valeur du stock, `to_html()` fabrique la page web, `send_by_mail()` envoie la page. L'an dernier, elle a été modifiée 12 fois : 2 fois pour le calcul, 7 fois pour la mise en page, 3 fois pour l'envoi.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on pose les trois questions dans l'ordre ; le premier « oui » donne le patron, et trois « non » mènent à la fabrique. Ces cas couvrent toutes les possibilités.
+1. Combien de raisons de changer cette classe a-t-elle ?
+2. Quel principe SOLID n'est pas respecté ? Proposez un découpage.
+3. Quelle part des modifications touchait un fichier où se trouve le calcul, sans rapport avec lui ?
 
-**Étape 1, les questions.** On applique les trois questions à chaque besoin.
+**Solution**
 
-:::: calcul Classement des quatre besoins
-- [3] Besoin b : il crée deux produits liés, une liste et un kit ; la première question répond « oui », donc fabrique abstraite.
-- [3] Besoin c : un seul produit, construit en plusieurs étapes ; la deuxième question répond « oui », donc monteur.
-- [3] Besoin d : un seul produit, d'un coup, recopié d'un modèle ; la troisième question répond « oui », donc prototype.
-- [4] Besoin a : un seul produit, d'un coup, sans modèle ; les trois questions répondent « non ». Le choix de la classe dépend du type de panne, donc fabrique.
-- [1] Résultat : a, fabrique ; b, fabrique abstraite ; c, monteur ; d, prototype.
+1. **Trois raisons.** Le métier, la mise en page, l'envoi.
+2. **La responsabilité unique.** On écrit trois classes : `StockReport` calcule, `HtmlPage` met en page, `MailSender` envoie. Chacune change pour une seule raison.
+3. **Les trois quarts.**
+
+:::: calcul Part des modifications sans rapport
+- [3] Notons $N$ le nombre total de modifications et $c$ celles du calcul. Les autres sont au nombre de $N - c$, d'où la part :
+
+  $$p = \frac{N - c}{N}$$
+
+- [4] On calcule d'abord le numérateur : $12 - 2 = 10$.
+- [2] La part vaut $10 / 12 \approx 0{,}83$.
+- [1] Soit, en pourcentage :
+
+  $$p \approx 83\ \%$$
 
 ::::
 
-**Étape 2, le singleton.** Aucun besoin ne demande une instance unique partagée ; or le singleton n'a pas d'autre intention, donc il n'est pas retenu.
+La question demandait une part : la réponse est 83 %, un peu plus des trois quarts. Dix fois, on a ouvert le fichier du calcul en risquant de l'abîmer pour rien.
 
-**Conclusion.** Les 4 besoins se classent ainsi : fabrique (a), fabrique abstraite (b), monteur (c), prototype (d).
+## Exercice 3 — La copie qui change le modèle
 
-:::
+**Difficulté : 2/5**
+
+**Énoncé.** Le modèle du contrôle mensuel contient une **liste** de 2 étapes. Décembre et janvier sont copiés avec `copy.copy`. On ajoute ensuite « changer le filtre » au bon de décembre, puis « purger le circuit » au bon de janvier.
+
+1. Combien d'étapes ont le modèle, décembre et janvier ?
+2. Même question avec `copy.deepcopy`.
+3. Quelle solution évite d'y penser à chaque copie ?
+
+**Solution**
+
+1. **Quatre étapes partout.** `copy.copy` crée un nouveau bon, mais recopie seulement l'adresse de la liste. Il n'existe qu'une liste : $2 + 1 + 1 = 4$ étapes.
+2. **Deux, trois et trois.** Chaque bon a sa propre liste. Le modèle garde ses 2 étapes.
+3. **Un `tuple`.** Une suite que l'on ne peut pas modifier se partage sans danger.
+
+![À gauche, le modèle et les deux copies pointent vers la même liste de quatre étapes ; à droite, chacun a sa propre liste de deux, trois et trois étapes](img/dpc-copie.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Trois flèches, une seule liste : chaque ajout se voit partout.
+- **À droite.** Trois flèches, trois listes : chaque ajout reste chez lui.
+- **Interprétation.** Une copie superficielle copie la boîte, pas ce qu'elle contient.
+
+Le programme écrit les deux copies à la main, pour montrer la seule différence : `order.steps` ou `list(order.steps)`.
 
 ```python run
-NEEDS = {
-    "a": (False, False, False),
-    "b": (True, False, False),
-    "c": (False, True, False),
-    "d": (False, False, True),
-}
+class PreventiveOrder:
+    def __init__(self, steps):
+        self.steps = steps
 
 
-def choose_pattern(related_products, step_by_step, from_model):
-    if related_products:
-        return "fabrique abstraite"
-    if step_by_step:
-        return "monteur"
-    if from_model:
-        return "prototype"
-    return "fabrique"
+def shallow(order):
+    """Like copy.copy: the new order shares the same list."""
+    return PreventiveOrder(order.steps)
 
 
-for need, answers in NEEDS.items():
-    print(f"Besoin {need} : {choose_pattern(*answers)}")
-print(f"{len(NEEDS)} besoins classés")
+def deep(order):
+    """Like copy.deepcopy: the new order gets its own list."""
+    return PreventiveOrder(list(order.steps))
+
+
+def step_counts(copier):
+    template = PreventiveOrder(["graisser", "serrer les vis"])
+    december, january = copier(template), copier(template)
+    december.steps.append("changer le filtre")
+    january.steps.append("purger le circuit")
+    return [len(order.steps) for order in (template, december, january)]
+
+
+for name, copier in (("Superficielle", shallow), ("Profonde", deep)):
+    template, december, january = step_counts(copier)
+    print(f"{name} : modèle {template}, décembre {december}, "
+          f"janvier {january}")
 ```
 
-## Exercice 2 — Un bon archivé est-il un bon de travail ?
+## Exercice 4 — Les mélanges interdits
 
-Un développeur écrit `ArchivedWorkOrder`, sous-classe de `WorkOrder`, dont `add_intervention` lève toujours une exception. La fonction `top_up` ajoute 120 min à un bon qui en est à 360 min sur 480 min.
+**Difficulté : 3/5**
 
-Le `WorkOrder` de l'exercice n'a pas de clôture. Son contrat dit : il accepte toute intervention $d$ telle que $T + d \leq B$.
+**Énoncé.** L'atelier a 3 familles de machines : presse, tour, fraiseuse. Pour chacune, il faut 2 produits assortis : une liste de contrôle et un kit de pièces.
 
-1. Démontrez que `ArchivedWorkOrder` viole le principe de Liskov.
-2. Proposez une correction.
+1. Sans fabrique abstraite, le programme choisit la liste, puis le kit, séparément. Combien d'assemblages sont possibles ? Combien sont incohérents ?
+2. On ajoute un troisième produit, la fiche de sécurité. Mêmes questions.
+3. Combien de méthodes faut-il écrire dans chaque cas, avec la fabrique abstraite ?
 
 **Solution**
 
-`top_up` réussit sur un `WorkOrder` : $360 + 120 = 480 \leq 480$. Elle échoue sur un `ArchivedWorkOrder` dans le même état. Le sous-type ne peut donc pas remplacer son type.
+:::: calcul Assemblages cohérents et incohérents
+- [3] Avec $f$ familles et $p$ produits, la règle 5 donne le nombre d'assemblages incohérents :
 
-Correction : un bon archivé n'est pas un bon que l'on complète. On en fait une classe à part, sans méthode `add_intervention`, qui n'hérite pas de `WorkOrder`. Le client qui ajoute des interventions ne la reçoit jamais.
+  $$I = f^{\,p} - f$$
 
-::: demonstration
+- [2] Deux produits : $3^2 = 9$ assemblages, dont $9 - 3 = 6$ incohérents.
+- [2] Trois produits : $3^3 = 27$ assemblages, dont $27 - 3 = 24$ incohérents.
+- [4] Chaque fabrique a une méthode par produit, soit $f\,p$ méthodes : $3 \times 2 = 6$, puis $3 \times 3 = 9$.
+- [1] Avec la fabrique abstraite, le programme reçoit une seule fabrique, et le nombre de mélanges possibles devient :
 
-**Données.** $B = 480$ min ; $T = 360$ min ; $d = 120$ min ; contrat : si $T + d \leq B$, l'ajout réussit.
-
-**On cherche.** Une preuve que `ArchivedWorkOrder` n'est pas substituable à `WorkOrder`.
-
-**Raisonnement.** Démonstration par l'absurde : supposons que `ArchivedWorkOrder` respecte le principe de Liskov, puis cherchons une contradiction.
-
-**Étape 1, la supposition.** Supposons que `ArchivedWorkOrder` peut remplacer `WorkOrder` partout. Alors il respecte le contrat de `WorkOrder`, donc tout ajout avec $T + d \leq B$ doit réussir.
-
-**Étape 2, le cas de `top_up`.** On vérifie la condition du contrat.
-
-:::: calcul Condition du contrat
-- [3] Total après ajout : on additionne le total courant et la demande.
-- [4] Application numérique, en minutes :
-
-  $$T + d = 360 + 120 = 480$$
-
-- [4] On compare au budget : $480 \leq 480$ est vrai, l'égalité étant permise par $\leq$.
-- [1] Résultat : $T + d \leq B$, donc le contrat exige que l'ajout réussisse.
+  $$I = 0$$
 
 ::::
 
-**Étape 3, la contradiction.** Or `ArchivedWorkOrder.add_intervention` lève toujours une exception, donc l'ajout échoue. Cela contredit l'étape 2.
+![Tableau de neuf assemblages : les listes de contrôle en lignes, les kits en colonnes ; les trois cases de la diagonale sont cohérentes, les six autres sont des mélanges](img/dpc-familles.svg)
 
-**Étape 4, conclusion de l'absurde.** La supposition est fausse : `ArchivedWorkOrder` ne peut pas remplacer `WorkOrder`.
+**Sur le schéma.**
 
-**Conclusion.** `ArchivedWorkOrder` viole le principe de Liskov : `top_up` amène un `WorkOrder` à 480 min, mais échoue sur le sous-type.
+- **Diagonale verte.** La liste et le kit viennent de la même famille.
+- **Cases rouges.** Six mélanges, comme une liste de presse avec les pièces d'un tour.
+- **Interprétation.** La fabrique abstraite ne laisse que la diagonale.
 
-:::
+```python run
+from itertools import product
+
+FAMILIES = ("presse", "tour", "fraiseuse")
+
+for products in (2, 3):
+    choices = list(product(FAMILIES, repeat=products))
+    mixed = [choice for choice in choices if len(set(choice)) > 1]
+    print(f"{products} produits : {len(choices)} assemblages, "
+          f"{len(mixed)} incohérents, "
+          f"{len(FAMILIES) * products} méthodes")
+```
+
+## Exercice 5 — Un bon archivé est-il un bon de travail ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le contrat de `WorkOrder` dit : « j'accepte toute intervention $d$ telle que $T + d \leq B$ ». Un développeur écrit `ArchivedWorkOrder`, une sous-classe qui refuse toujours. La fonction `top_up` ajoute 120 min à un bon de budget 480 min, déjà rempli à 360 min.
+
+1. Que fait `top_up` avec chacune des deux classes ?
+2. La sous-classe peut-elle remplacer la classe ? Utilisez les ensembles $D$ de la règle 2.
+3. Proposez une correction.
+
+**Solution**
+
+:::: calcul Demandes promises et demandes acceptées
+- [3] La classe promet d'accepter les demandes $d \leq B - T$.
+- [2] Ici, $B - T = 480 - 360 = 120$ min. La demande de 120 min est promise.
+- [4] La sous-classe n'accepte rien : $D_2$ est vide, alors que $D_1$ contient 120.
+- [1] La condition de la règle 2 n'est donc pas remplie :
+
+  $$D_1 \not\subset D_2$$
+
+::::
+
+**Avec `WorkOrder`.** Le total passe à 480 min.
+
+**Avec `ArchivedWorkOrder`.** Une erreur arrive, dans une fonction pourtant juste.
+
+**La correction.** Un bon archivé se lit, il ne se complète pas. On en fait une classe à part, sans méthode `add_intervention`, qui n'hérite pas de `WorkOrder`. L'erreur se voit alors dès l'écriture du programme.
 
 ```python run
 BUDGET_MINUTES = 480
@@ -681,51 +903,123 @@ for kind in (WorkOrder, ArchivedWorkOrder):
     except ValueError as error:
         print(f"{kind.__name__} : échec, {error}")
 ```
+## Exercice 6 — L'ordre des tests
 
-## Exercice 3 — Ouvrir et remplir le bon de la presse (exercice pivot : monteur, fabrique et injection)
+**Difficulté : 4/5**
 
-On rejoue la journée du 7 décembre 2026. La numérotation injectée part de la séquence 14. Un monteur construit le bon de `PRESSE-03` avec un budget de 480 min.
+**Énoncé.** Trois tests demandent chacun un numéro à la numérotation, qui part de 14. Chacun est écrit pour réussir seul : il attend `WO-2026-014`. L'outil lance les tests dans un ordre tiré au hasard.
 
-1. Construisez le bon, puis notez 90, 150, 120 et 180 min. Donnez le total et le reste.
-2. Démontrez que le monteur ne rend jamais un bon sans machine ou de budget nul.
-3. Écrivez trois tests, sans base de données ni singleton.
+1. Avec un singleton, combien de tests réussissent ? Cela dépend-il de l'ordre ?
+2. Un développeur « corrige » : A attend 14, B attend 15, C attend 16. Dans quelle proportion des ordres tout est-il vert ?
+3. Même question pour $n$ tests corrigés ainsi. Calculez pour 5 tests.
+4. Que se passe-t-il avec une numérotation injectée ?
 
 **Solution**
 
-Le bon reçoit le numéro `WO-2026-014`. Les trois premières interventions donnent 360 min ; celle de 180 min est refusée, car $360 + 180 = 540 > 480$. Il reste 120 min.
+1. **Un seul : le premier lancé.** Le $k$-ième test reçoit le numéro $14 + k - 1$. Il vaut 14 pour $k = 1$ seulement. L'ordre décide **quel** test réussit, pas combien.
 
-`build()` contrôle la machine et le budget avant de créer l'objet : un bon invalide n'existe jamais. Chaque test crée sa propre numérotation, donc l'ordre des tests ne change rien.
+:::: calcul Proportion des ordres où tout est vert
+- [3] Il y a $n$ choix pour le premier test, $n - 1$ pour le suivant, et ainsi de suite, soit $n!$ ordres.
+- [4] Un seul ordre convient : A, puis B, puis C, et ainsi de suite.
+- [2] Pour 3 tests, $3! = 3 \times 2 \times 1 = 6$ : tout est vert 1 fois sur 6.
+- [2] Pour 5 tests, $5! = 120$ : tout est vert 1 fois sur 120.
+- [1] La proportion est :
 
-::: demonstration
-
-**Données.** Séquence de départ $s_0 = 14$ ; $B = 480$ min ; demandes $d_1 = 90$, $d_2 = 150$, $d_3 = 120$, $d_4 = 180$ min.
-
-**On cherche.** Le numéro, le total $T$ et le reste $B - T$ ; puis une preuve que `build()` ne rend qu'un bon valide.
-
-**Raisonnement.** Démonstration directe : on suit le code de `build()` et de `add_intervention`, instruction par instruction.
-
-**Étape 1, le numéro.** La numérotation formate la séquence sur trois chiffres : 14 s'écrit `014`, donc le numéro est `WO-2026-014`.
-
-**Étape 2, la validité.** `build()` teste d'abord la machine, puis le budget. Si la machine manque ou si $B \leq 0$, elle lève `ValueError` et ne crée aucun bon. Donc tout bon rendu a une machine et un budget $B > 0$.
-
-**Étape 3, les totaux.** On applique la règle d'ajout : accepté si $T + d \leq B$.
-
-:::: calcul Totaux successifs
-- [3] Première demande : $0 + 90 = 90$ et $90 \leq 480$, acceptée.
-- [3] Deuxième demande : $90 + 150 = 240$ et $240 \leq 480$, acceptée.
-- [3] Troisième demande : $240 + 120 = 360$ et $360 \leq 480$, acceptée.
-- [4] Quatrième demande : $360 + 180 = 540$ et $540 > 480$, refusée ; le total ne change pas.
-- [4] Reste : différence entre le budget et le total.
-
-  $$B - T = 480 - 360 = 120 \text{ min}$$
-
-- [1] Résultat : $T = 360$ min, reste 120 min.
+  $$q = \frac{1}{n!}$$
 
 ::::
 
-**Conclusion.** Le bon `WO-2026-014` totalise 360 min, il reste 120 min, et le monteur refuse tout bon sans machine ou de budget nul.
+2. **Une fois sur six.** La correction ne répare rien : elle cache le défaut les jours de chance.
+3. **Une fois sur 120.** Plus il y a de tests, moins la chance suffit.
+4. **Tous réussissent, dans tous les ordres.** Chaque test crée sa numérotation, qui part de 14.
+
+![En haut, trois tests partagent un compteur et reçoivent 14, 15 et 16 ; en bas, chaque test a son compteur et reçoit 14](img/dpc-singleton.svg)
+
+**Sur le schéma.**
+
+- **En haut.** Un compteur pour trois : les deux derniers tests sont rouges.
+- **En bas.** Un compteur chacun : les trois tests sont verts.
+- **Interprétation.** Un test indépendant prépare lui-même tout ce qu'il utilise.
+
+```python run
+from itertools import count, permutations
+
+FIRST = 14
+
+
+def all_green(order, expected, shared):
+    """Run the tests in this order; tell whether they all pass."""
+    counter = count(FIRST)
+    for test in order:
+        numbering = counter if shared else count(FIRST)
+        if next(numbering) != expected[test]:
+            return False
+    return True
+
+
+same = {"A": 14, "B": 14, "C": 14}
+patched = {"A": 14, "B": 15, "C": 16}
+cases = (("singleton, attendus 14", same, True),
+         ("singleton, attendus décalés", patched, True),
+         ("injection, attendus 14", same, False))
+for label, expected, shared in cases:
+    orders = list(permutations("ABC"))
+    green = sum(all_green(order, expected, shared) for order in orders)
+    print(f"{label} : tout vert dans {green} ordres sur {len(orders)}")
+```
+
+## Exercice 7 — Ouvrir et remplir le bon de la presse (exercice pivot : monteur, fabrique et injection)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On rejoue la journée du 7 décembre 2026. La numérotation injectée part de la séquence 14. Un monteur construit le bon de `PRESSE-03`, avec un budget de 480 min. Les demandes sont de 90, 150, 120 et 180 min.
+
+**Rappel.** La racine de l'[agrégat](../conception-logicielle/entites-objets-valeurs-agregats.md) refuse une demande qui ferait dépasser le budget.
+
+1. Donnez le numéro du bon, son total et son reste à la fin de la journée.
+2. Démontrez que tout bon rendu par le monteur a une machine et un budget strictement positif.
+3. Une demande sans machine est refusée. Prend-elle un numéro ? Justifiez avec l'ordre des instructions de `build()`.
+4. Écrivez trois tests, sans base de données ni singleton.
+
+**Solution**
+
+:::: calcul Total et reste
+- [3] Une demande $d$ est acceptée si $T + d \leq B$. Le reste vaut $R = B - T$.
+- [2] Les trois premières sont acceptées : $90 + 150 + 120 = 360 \leq 480$.
+- [2] La quatrième est refusée : $360 + 180 = 540 > 480$.
+- [4] Un refus ne change pas le total, qui reste à 360 min.
+- [1] Le bon `WO-2026-014` finit avec :
+
+  $$T = 360 \text{ min} \qquad R = 120 \text{ min}$$
+
+::::
+
+2. **La preuve.** Elle suit le code de `build()`, de haut en bas.
+
+::: demonstration
+
+**Données.** `build()` vérifie d'abord la machine et le budget $B$. Si la machine manque ou si $B \leq 0$, elle lève une erreur. Sinon, elle crée le bon et le rend.
+
+**On cherche.** Une preuve que tout bon rendu a une machine et un budget $B > 0$.
+
+**Raisonnement.** Démonstration par l'absurde : on suppose qu'un bon invalide a été rendu.
+
+:::: calcul Un bon invalide ne sort pas
+- [4] Supposons un bon rendu sans machine, ou avec $B \leq 0$.
+- [3] La vérification est écrite avant la création : elle a donc été faite, avec ces mêmes valeurs.
+- [4] Sa condition était vraie : une erreur a été levée, et rien n'a été rendu. C'est une contradiction.
+- [1] Tout bon rendu a donc une machine, et :
+
+  $$B > 0$$
+
+::::
+
+**Conclusion.** Il est inutile de vérifier à nouveau ces champs ailleurs dans le programme (budget en min).
 
 :::
+
+3. **Non, elle ne prend pas de numéro.** `next(self._sequences)` est écrit après la vérification. Avec l'ordre inverse, chaque refus laisserait un trou : 14, 16, 17…
+4. **Les tests.** Chacun crée sa propre numérotation.
 
 ```python run
 from itertools import count
@@ -809,41 +1103,78 @@ order = fill(press_order())
 print(f"{order.order_id} : total {order.total_minutes} min, "
       f"reste {order.budget_minutes - order.total_minutes} min")
 ```
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min ; demandes de 90, 150, 120 et 180 min.
+- **Méthode.** On ajoute tant que $T + d \leq B$.
+- **Résultat.** $T = 360$ min et $R = 480 - 360 = 120$ min.
+- **Interprétation.** Le monteur garantit le bon au départ, l'agrégat le garantit ensuite, et l'injection rend le tout facile à tester.
 
 # Ce qu'il faut retenir
 
-- Un patron de conception est une solution nommée à un problème qui revient ; le GoF en décrit 23 (1994), en trois familles.
+## Cinq questions pour vérifier
 
-- SOLID : responsabilité unique, ouvert-fermé, substitution de Liskov, ségrégation des interfaces, inversion des dépendances.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Un patron se justifie par le principe qu'il protège ou par le changement qu'il prépare ; sinon, une fonction simple suffit.
+1. Un formulaire se remplit en quatre écrans, puis se valide. Quel patron ?
+2. Une classe calcule une facture et l'imprime. Quel principe n'est pas respecté ?
+3. Une boutique a 4 gammes et 2 objets assortis par gamme. Combien de mélanges incohérents sont possibles sans fabrique abstraite ?
+4. Une méthode accepte les durées de 1 à 480 min. Sa version redéfinie accepte de 1 à 240 min. Peut-elle la remplacer ?
+5. Un test réussit seul et échoue après un autre.
+   - **Question a.** Que soupçonner ?
+   - **Question b.** Quel remède ?
 
-- Fabrique : une méthode de création que l'on remplace. Fabrique abstraite : une famille d'objets cohérents.
+**Solution**
 
-- Monteur : construction étape par étape, validation dans `build()`. Prototype : copie d'un modèle, `dataclasses.replace`.
+1. **Le monteur.** À revoir : [Construire étape par étape](#regle-6-construire-etape-par-etape-valider-a-la-fin).
+2. **La responsabilité unique.** À revoir : [Une responsabilité par classe](#regle-1-donner-une-responsabilite-par-classe).
+3. **Douze, car $4^2 - 4 = 12$.** À revoir : [Une famille d'objets cohérents](#regle-5-creer-une-famille-d-objets-coherents).
+4. **Non.** Une demande de 300 min était promise, elle est maintenant refusée. À revoir : [Étendre sans modifier](#regle-2-etendre-sans-modifier-ni-trahir-le-contrat).
+5. **Un objet partagé.** À revoir : [Éviter le singleton](#regle-8-remplacer-le-singleton-par-une-injection).
+   - **Réponse a.** Un état global, souvent un singleton.
+   - **Réponse b.** Créer l'objet dans chaque test et l'injecter.
 
-- Le singleton est un état global : on lui préfère un objet créé au démarrage et injecté.
+## L'essentiel
 
-  - $\boldsymbol{T = 90 + 150 + 120 = 360 \leq 480}$ min, quel que soit le patron qui a créé le bon
+- Un patron est une solution nommée à un problème qui revient. Le catalogue de 1994 en décrit 23, en trois familles.
+- SOLID : une seule responsabilité, étendre sans modifier, remplacer sans surprise, petites interfaces, dépendre d'une abstraction.
+- Une version de remplacement accepte au moins autant, et promet au moins autant :
+  - $\boldsymbol{D_1 \subset D_2}$ et $\boldsymbol{P_2 \subset P_1}$
+- Fabrique : un autre choisit la classe. Fabrique abstraite : des objets assortis.
+- Une fabrique abstraite supprime tous les mélanges, dont le nombre est :
+  - $\boldsymbol{I = f^{\,p} - f}$
+- Monteur : des étapes, puis une validation. Prototype : une copie, puis un changement.
+- Le singleton est un état global : on préfère un objet créé au démarrage et injecté.
+- Image mentale : la cuisine d'un restaurant. On commande un plat, sans savoir comment il est préparé.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Principe ou patron | Section |
 |---|---|---|
-| Séparer le calcul et l'affichage | responsabilité unique (S) | Règle 1 |
-| Ne montrer au client que ce qu'il utilise | ségrégation des interfaces (I), `Protocol` | Règle 1 |
+| Séparer le calcul et l'affichage | responsabilité unique (S) | Règle 1, exercice 2 |
+| Ne montrer au client que ce qu'il utilise | petites interfaces (I), `Protocol` | Règle 1 |
 | Ajouter un type de bon sans modifier l'existant | ouvert-fermé (O) | Règle 2 |
-| Garantir qu'un sous-type remplace son type | substitution de Liskov (L) | Règle 2, exercice 2 |
-| Tester sans base de données | inversion des dépendances (D), injection | Règle 3 |
+| Vérifier qu'un sous-type remplace son type | $D_1 \subset D_2$ et $P_2 \subset P_1$ | Règle 2, exercice 5 |
+| Tester sans base de données | dépendre d'une abstraction (D), injection | Règle 3 |
 | Choisir l'objet créé sans changer le client | fabrique | Règle 4 |
-| Créer des objets qui vont ensemble | fabrique abstraite | Règle 5 |
-| Construire champ par champ, valider à la fin | monteur | Règle 6, exercice 3 |
-| Recopier un modèle | prototype, `dataclasses.replace` | Règle 7 |
-| Partager une seule instance | singleton, à remplacer par une injection | Règle 8, piège 1 |
+| Créer des objets qui vont ensemble | fabrique abstraite | Règle 5, exercice 4 |
+| Construire champ par champ, valider à la fin | monteur | Règle 6, exercice 7 |
+| Recopier un modèle | prototype, `dataclasses.replace` | Règle 7, exercice 3 |
+| Partager une seule instance | singleton, à remplacer par une injection | Règle 8, exercice 6 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [MIT, *Software Construction*, 2022, « Designing Specifications »](https://web.mit.edu/6.031/www/sp22/classes/07-designing-specs/) : quand une spécification peut en remplacer une autre.
+- [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : p. 657, nombre de combinaisons.
 - [Gamma, Helm, Johnson et Vlissides, *Design Patterns: Elements of Reusable Object-Oriented Software*, Addison-Wesley, 1994 (InformIT)](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610)
+
+## Vidéos et liens
+
+- [Vidéo — LaMaliceCode : les cinq principes SOLID, expliqués concrètement](https://youtu.be/2uAKvgnJleo)
+- [Vidéo — CodingFrance : la méthode de fabrique](https://youtu.be/mWpTvso_x_g)
+- [Vidéo — cours-en-ligne : le monteur, pour créer des objets complexes](https://youtu.be/7Oerphqa6jE)
 - [Refactoring.Guru, les patrons de création, en français](https://refactoring.guru/fr/design-patterns/creational-patterns)
 - [Refactoring.Guru, Fabrique](https://refactoring.guru/fr/design-patterns/factory-method) ; [Fabrique abstraite](https://refactoring.guru/fr/design-patterns/abstract-factory) ; [Monteur](https://refactoring.guru/fr/design-patterns/builder) ; [Prototype](https://refactoring.guru/fr/design-patterns/prototype) ; [Singleton](https://refactoring.guru/fr/design-patterns/singleton)
 - [Martin Fowler, *Inversion of Control Containers and the Dependency Injection pattern* (2004)](https://martinfowler.com/articles/injection.html)

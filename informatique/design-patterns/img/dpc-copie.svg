@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Copie superficielle et copie profonde</title>
+<rect x="1" y="1" width="898" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="30.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">copy.copy : une seule liste</text>
+<rect x="15.0" y="60.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">modèle</text>
+<line x1="125.0" y1="85.0" x2="211.0" y2="150.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="15.0" y="145.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="175.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">décembre</text>
+<line x1="125.0" y1="170.0" x2="211.0" y2="170.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="15.0" y="230.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="70.0" y="260.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">janvier</text>
+<line x1="125.0" y1="255.0" x2="211.0" y2="190.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="215.0" y="105.0" width="210.0" height="130.0" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="145.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">graisser</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="165.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">serrer les vis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="185.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">changer le filtre</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="205.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">purger le circuit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="675.0" y="30.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">copy.deepcopy : trois listes</text>
+<rect x="470.0" y="60.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="525.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">modèle</text>
+<rect x="670.0" y="60.0" width="210.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="775.0" y="90.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2 étapes</text>
+<line x1="580.0" y1="85.0" x2="666.0" y2="85.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="470.0" y="145.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="525.0" y="175.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">décembre</text>
+<rect x="670.0" y="145.0" width="210.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="775.0" y="175.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3 étapes</text>
+<line x1="580.0" y1="170.0" x2="666.0" y2="170.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<rect x="470.0" y="230.0" width="110.0" height="50.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="525.0" y="260.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">janvier</text>
+<rect x="670.0" y="230.0" width="210.0" height="50.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="775.0" y="260.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3 étapes</text>
+<line x1="580.0" y1="255.0" x2="666.0" y2="255.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="448.0" y1="20.0" x2="448.0" y2="305.0" stroke="#d1d5db" stroke-width="1.5"/>
+</svg>
