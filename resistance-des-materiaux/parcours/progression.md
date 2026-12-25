@@ -59,7 +59,7 @@ Fin du BUT (R3.02 en approfondissement, R5.02, R6.01) ou licence Mécanique : é
 | [Critères de limite élastique : Tresca et von Mises](../fil-3-composees/criteres-tresca-von-mises.md) | 3 · Composées | Licence Mécanique | bloc BC06 |
 | [Flambement des poutres comprimées](../fil-4-stabilite-energie/flambement.md) | 4 · Stabilité, énergie | BUT GMP | ressource R3.02 |
 | [Poutres hyperstatiques](../fil-4-stabilite-energie/poutres-hyperstatiques.md) | 4 · Stabilité, énergie | BUT GMP | ressource R5.02 |
-| [Concentrations de contraintes](../fil-5-fatigue/concentrations-contraintes.md) | 5 · Fatigue | BUT GMP | ressource R6.01 |
+| [Concentrations de contraintes](../fil-5-fatigue/concentrations-contraintes.md) | 5 · Fatigue | BUT GMP | ressources R2.02 et R6.01 |
 
 # BAC+4
 

@@ -3,14 +3,28 @@ id: Timmy-RDM-FAT-CCON-001
 titre: Concentrations de contraintes
 niveau: avance
 classe: BAC+3
-tags: [but-gmp, R6.01, concentration de contraintes, coefficient Kt, entaille, épaulement, congé, gorge, solution de Kirsch, sensibilité à l'entaille, Kf, arbre]
+tags: [but-gmp, R2.02, R6.01, concentration de contraintes, coefficient Kt, entaille, épaulement, congé, gorge, solution de Kirsch, sensibilité à l'entaille, Kf, arbre]
+metiers: [Conception mécanique et calcul]
 ordre: 1
-resume: Près d'un trou, d'une gorge ou d'un épaulement, les lignes de force se resserrent et la contrainte dépasse la contrainte nominale de la RDM des poutres. Le coefficient théorique Kt = σmax/σnom la chiffre : 3 pour un petit trou dans une plaque (solution de Kirsch), 1,5 à 2,5 pour un épaulement d'arbre, lu sur les abaques de Peterson ou calculé par des formules d'approximation. On l'ignore souvent pour un acier ductile en statique, jamais pour un matériau fragile ni en fatigue, où il devient Kf = 1 + q (Kt − 1). Application à l'épaulement de l'arbre du treuil.
+resume: Près d'un trou, d'une gorge ou d'un épaulement, la contrainte dépasse celle que donne la théorie des poutres. Ce cours apprend à chiffrer ce pic avec un coefficient de forme, à décider quand il faut en tenir compte selon le matériau et le chargement, puis à choisir un congé. Il traite un plat percé, une tige en fonte, l'arbre d'un treuil et la patte d'un vérin.
 ---
 
 > **Fil rouge 5 (concentrations de contraintes et fatigue)** · **Vient de** : [flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) (l'arbre du treuil, d = 45 mm, point A), [traction et compression](../fil-1-bases/traction-compression.md), [contraintes normales en flexion](../fil-2-flexion/contraintes-flexion.md), [torsion des arbres](../fil-1-bases/torsion.md) · **Sert à** : [fatigue et courbe de Wöhler](fatigue-wohler.md) (coefficient Kf), [diagramme de Haigh, Goodman et Miner](haigh-goodman-miner.md)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R6.01 « Dimensionnement des Structures » (concentrations de contraintes : coefficient théorique Kt, abaques, influence du matériau, sensibilité à l'entaille, conception des épaulements et des gorges)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.02 « Dimensionnement des structures », mots clés : « lignes de forces – concentration de contraintes » · ressource R6.01 « Dimensionnement des Structures » : « Utiliser des critères de dimensionnement fourni par le code de calcul »
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer la contrainte maximale au fond d'une entaille (exercices 1, 2 et 4) ;
+- décider, selon le matériau et le chargement, s'il faut tenir compte du pic (exercices 1, 3 et 7) ;
+- passer du coefficient théorique au coefficient de fatigue (exercice 5) ;
+- choisir le rayon d'un congé ou l'épaisseur d'une pièce percée (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -48,7 +62,7 @@ Le maximum est au fond de l'entaille, en surface.
 
 ## Un pic très local, qui compte selon le matériau
 
-Le surcroît de contrainte reste **très local** : au bord d'un trou, la contrainte vaut 3 fois la contrainte nominale ; à un rayon du bord, elle ne la dépasse plus que de 22 %. Ce pic n'a donc pas les mêmes conséquences partout :
+Le surcroît de contrainte reste **très local**. Au bord d'un petit trou, la contrainte vaut 3 fois la contrainte nominale. À un rayon du bord, elle ne la dépasse plus que de 22 %. Ce pic n'a donc pas les mêmes conséquences partout :
 
 - un acier **ductile** chargé une seule fois plastifie un tout petit volume au fond de l'entaille, et la matière voisine reprend l'effort ;
 - un matériau **fragile** (fonte grise, céramique, verre) ne plastifie pas : la fissure part du pic ;
@@ -63,12 +77,12 @@ flowchart TB
     C --> F["Fatigue :<br/>Kf = 1 + q (Kt − 1)"]
 ```
 
-> **À retenir** : près d'une entaille, la contrainte maximale vaut $K_t$ fois la contrainte nominale ; ce pic, très local, est sans danger pour un acier ductile chargé une fois, mais il amorce la rupture d'un matériau fragile et la fissure de fatigue d'une pièce qui tourne.
+> **À retenir** : près d'une entaille, la contrainte maximale vaut $K_t$ fois la contrainte nominale. Un acier ductile chargé une seule fois supporte ce pic très local. Dans un matériau fragile ou une pièce qui tourne, une fissure peut en partir.
 
 ::: facile
 Le pic de contrainte est tout petit en volume.
 Acier ductile, charge une seule fois : il plastifie un peu, sans danger.
-Matériau fragile : il casse à partir du pic.
+Matériau fragile : la fissure part du pic.
 Pièce qui tourne : une fissure de fatigue part du pic.
 :::
 
@@ -80,7 +94,31 @@ Le **coefficient théorique de concentration de contrainte** $K_t$ compare la co
 
 $$K_t = \frac{\sigma_{\max}}{\sigma_{\text{nom}}} \qquad K_{ts} = \frac{\tau_{\max}}{\tau_{\text{nom}}}$$
 
-Ce coefficient ne dépend que de la **forme** de l'entaille et du **type de sollicitation**, pas du matériau ni de la taille de la pièce, tant que le matériau reste élastique. On l'appelle « théorique » pour cette raison.
+Ce coefficient ne dépend que de la **forme** de l'entaille et du **type de sollicitation**, tant que le matériau reste élastique. Il ne dépend ni du matériau ni de la taille de la pièce. On l'appelle « théorique » pour cette raison.
+
+::: demonstration Kt ne dépend pas de la charge
+
+**Données.** Une pièce entaillée, élastique linéaire, en petites déformations, sous un chargement de forme fixe et d'intensité $F$.
+
+**On cherche.** Comment varie le rapport $\sigma_{\max}/\sigma_{\text{nom}}$ quand $F$ change.
+
+**Raisonnement.** Démonstration directe : la pièce est linéaire, donc toutes ses contraintes sont proportionnelles à $F$.
+
+:::: calcul Rapport de deux contraintes proportionnelles à la charge
+- [3] Au fond de l'entaille, la contrainte vaut $\sigma_{\max} = A\,F$, où $A$ ne dépend que de la forme de la pièce.
+- [3] La contrainte nominale des poutres est aussi proportionnelle à la charge : $\sigma_{\text{nom}} = B\,F$, avec $B \neq 0$.
+- [4] On fait le rapport ; $F$, non nul, se simplifie.
+- [1] Résultat :
+
+  $$K_t = \frac{\sigma_{\max}}{\sigma_{\text{nom}}} = \frac{A}{B}$$
+
+::::
+
+**Conclusion.** $K_t$ n'a pas d'unité et ne dépend pas de la charge. Si la matière plastifie, la proportionnalité disparaît et ce résultat ne s'applique plus.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « Notion de concentrations de contraintes », p. 49](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) : même définition, mêmes hypothèses.
+
+:::
 
 La contrainte nominale se calcule sur la **section nette**, celle qui reste au droit de l'entaille : pour un épaulement, le petit diamètre $d$.
 
@@ -89,13 +127,13 @@ La contrainte nominale se calcule sur la **section nette**, celle qui reste au d
 - **Données.** Épaulement de l'arbre du treuil, $d = 45$ mm, $M_f = 367\,875$ N·mm ; abaque : $K_t = 2{,}05$ en flexion pour un congé de 2 mm.
 - **Méthode.** Contrainte nominale sur le petit diamètre, puis multiplication par $K_t$ : $\sigma_{\text{nom}} = 32\,M_f/(\pi d^3) \approx 41{,}1$ MPa et $\sigma_{\max} = K_t\,\sigma_{\text{nom}} = 2{,}054 \times 41{,}12$.
 - **Résultat.** $\sigma_{\max} \approx 84{,}5$ MPa au pied du congé.
-- **Interprétation.** Le congé double presque la contrainte de flexion : c'est là, et pas au milieu du petit diamètre, que l'arbre se fissurera s'il se fissure.
+- **Interprétation.** Le congé double presque la contrainte de flexion : c'est là que l'arbre risque de se fissurer, et non au milieu du petit diamètre.
 
 ![Trois accidents de forme d'un arbre et le point de contrainte maximale (rouge) : 1. épaulement, diamètres D et d, congé de rayon r ; 2. gorge, diamètre d au fond, rayon r au fond de gorge ; 3. trou transversal de diamètre dt dans un arbre de diamètre D ; la contrainte nominale se calcule sur la section nette](img/kt-geometries.svg)
 
 ## Le cas de référence : le trou circulaire dans une plaque infinie
 
-Une plaque très large, tendue par la contrainte $\sigma$ loin du trou, est percée d'un trou circulaire de rayon $a$. Kirsch a résolu ce problème d'élasticité plane en 1898 ; on **admet** son résultat, démontré avec la fonction d'Airy dans les cours d'élasticité. Sur l'axe $y$ perpendiculaire à l'effort, à la distance $y \geq a$ du centre :
+Une plaque très large, tendue par la contrainte $\sigma$ loin du trou, est percée d'un trou circulaire de rayon $a$. L'ingénieur allemand Kirsch a résolu ce problème en 1898. Sur l'axe $y$ perpendiculaire à l'effort, à la distance $y \geq a$ du centre :
 
 $$\sigma_x(y) = \frac{\sigma}{2}\left(2 + \frac{a^2}{y^2} + \frac{3\,a^4}{y^4}\right)$$
 
@@ -106,23 +144,77 @@ $$\sigma_x(y) = \frac{\sigma}{2}\left(2 + \frac{a^2}{y^2} + \frac{3\,a^4}{y^4}\r
 - **Résultat.** $\sigma_x(a) = 3\,\sigma$, donc $K_t = 3$ ; à $y = 2\,a$, $\sigma_x = 1{,}22\,\sigma$ seulement.
 - **Interprétation.** Le pic vaut 3 fois la contrainte nominale, quelle que soit la taille du trou, mais il s'éteint à environ un rayon du bord.
 
-Voici le calcul au bord du trou et à un rayon du bord.
+La démonstration donne les contraintes dans toute la plaque. On repère un point par sa distance $r$ au centre du trou et par son angle $\theta$, mesuré depuis la direction de l'effort.
 
-:::: calcul Valeur de la fonction σx(y) au bord du trou et à y = 2a
-- [3] Au bord du trou, $y = a$ : chaque rapport vaut 1, car $a^2/a^2 = 1$ et $a^4/a^4 = 1$.
-- [4] On remplace dans la parenthèse, qui devient $2 + 1 + 3 \times 1$ :
+::: demonstration La formule de Kirsch
 
-  $$\sigma_x(a) = \frac{\sigma}{2} \times 6$$
+**Données.** Une plaque infinie, élastique, tendue par $\sigma$ dans la direction $\theta = 0$ ; un trou libre de rayon $a$.
 
-- [3] À un rayon du bord, $y = 2\,a$ : on calcule $a^2/y^2 = 1/4$ et $a^4/y^4 = 1/16$.
-- [4] On remplace dans la parenthèse : $2 + 0{,}25 + 3 \times 0{,}0625 = 2{,}4375$, puis on divise par 2.
+**On cherche.** Les contraintes radiale $\sigma_r$, tangentielle $\sigma_\theta$ et de cisaillement $\tau_{r\theta}$, puis $\sigma_x$ sur l'axe $y$.
+
+**Raisonnement.** Démonstration directe : on propose une fonction d'Airy $\varphi$. Les contraintes qu'on en tire respectent toujours l'équilibre. On vérifie ensuite la compatibilité des déformations, le bord du trou et l'infini.
+
+:::: calcul Vérifier la fonction d'Airy du trou circulaire
+- [3] Fonction proposée, avec $\ln$ le logarithme népérien :
+
+  $$\varphi = \frac{\sigma}{2}\left[\frac{r^2}{2} - a^2 \ln r + \left(a^2 - \frac{r^2}{2} - \frac{a^4}{2\,r^2}\right)\cos 2\theta\right]$$
+
+- [4] Compatibilité : il faut que le laplacien, appliqué deux fois à $\varphi$, donne 0. Le laplacien de $r^2$ vaut 4. Celui de $\ln r$, de $r^2\cos 2\theta$ et de $r^{-2}\cos 2\theta$ est nul. Celui de $\cos 2\theta$ vaut $-4\,r^{-2}\cos 2\theta$, dont le laplacien est nul. La condition est respectée.
+- [3] Contrainte radiale, tirée de $\varphi$ :
+
+  $$\sigma_r = \frac{1}{r}\frac{\partial \varphi}{\partial r} + \frac{1}{r^2}\frac{\partial^2 \varphi}{\partial \theta^2} = \frac{\sigma}{2}\left[1 - \frac{a^2}{r^2} + \left(1 - \frac{4a^2}{r^2} + \frac{3a^4}{r^4}\right)\cos 2\theta\right]$$
+
+- [3] Contrainte tangentielle :
+
+  $$\sigma_\theta = \frac{\partial^2 \varphi}{\partial r^2} = \frac{\sigma}{2}\left[1 + \frac{a^2}{r^2} - \left(1 + \frac{3a^4}{r^4}\right)\cos 2\theta\right]$$
+
+- [3] Cisaillement :
+
+  $$\tau_{r\theta} = -\frac{\partial}{\partial r}\left(\frac{1}{r}\frac{\partial \varphi}{\partial \theta}\right) = -\frac{\sigma}{2}\left(1 + \frac{2a^2}{r^2} - \frac{3a^4}{r^4}\right)\sin 2\theta$$
+
+- [4] Bord du trou, $r = a$ : $\sigma_r$ contient $1 - 1$ et $1 - 4 + 3$, et $\tau_{r\theta}$ contient $1 + 2 - 3$. Tout est nul : aucune force n'agit sur ce bord libre.
+- [4] Loin du trou, les termes en $a/r$ disparaissent. Il reste $\sigma_r = \sigma\,(1 + \cos 2\theta)/2$, $\sigma_\theta = \sigma\,(1 - \cos 2\theta)/2$ et $\tau_{r\theta} = -\sigma\sin(2\theta)/2$ : la traction simple, lue dans des axes tournés.
+- [4] Sur l'axe $y$, $\theta = \pi/2$ et $\cos 2\theta = -1$. La contrainte tangentielle y est parallèle à l'effort : c'est $\sigma_x$, avec $r = y$.
 - [1] Résultat :
 
-  $$\sigma_x(a) = 3\,\sigma \qquad \sigma_x(2a) \approx 1{,}22\,\sigma$$
+  $$\sigma_x(y) = \frac{\sigma}{2}\left(2 + \frac{a^2}{y^2} + \frac{3\,a^4}{y^4}\right)$$
 
 ::::
 
-Source : E. G. Kirsch, « Die Theorie der Elastizität und die Bedürfnisse der Festigkeitslehre », *Zeitschrift des Vereines deutscher Ingenieure*, vol. 42, 1898, p. 797-807 (référence et formule relevées sur [fracturemechanics.org](https://www.fracturemechanics.org/hole.html)).
+**Conclusion.** $\sigma_x$ est en MPa si $\sigma$ l'est. La solution qui respecte toutes ces conditions est unique (propriété admise) : c'est donc celle du problème.
+
+**Source.** [David Roylance, *Closed-Form Solutions*, MIT (Massachusetts Institute of Technology), 2001, « Stresses around a circular hole », p. 4 à 6](https://web.mit.edu/course/3/3.11/www/modules/airy.pdf) : fonction d'Airy, unicité et contraintes de Kirsch.
+
+:::
+
+Le même calcul donne la contrainte tout autour du trou.
+
+::: demonstration La contrainte maximale au bord du trou
+
+**Données.** Les contraintes de Kirsch, au bord du trou.
+
+**On cherche.** La plus grande contrainte du bord et sa position.
+
+**Raisonnement.** Démonstration directe : on écrit la contrainte tangentielle en $r = a$, puis on encadre le cosinus.
+
+:::: calcul Contrainte tangentielle le long du bord
+- [3] En $r = a$, la formule de $\sigma_\theta$ devient :
+
+  $$\sigma_\theta(a) = \frac{\sigma}{2}\,(2 - 4\cos 2\theta) = \sigma\,(1 - 2\cos 2\theta)$$
+
+- [4] $\cos 2\theta$ est compris entre $-1$ et $1$ : la contrainte est comprise entre $-\sigma$ et $3\,\sigma$.
+- [4] Le maximum est atteint pour $\cos 2\theta = -1$, soit $\theta = \pm\pi/2$ : les deux points du bord situés sur l'axe $y$.
+- [1] Résultat :
+
+  $$\sigma_{\max} = 3\,\sigma \qquad K_t = 3$$
+
+::::
+
+**Conclusion.** $K_t$ vaut 3, sans unité, quel que soit le rayon. En $\theta = 0$, face à l'effort, le bord est comprimé par $\sigma$.
+
+**Source.** [David Roylance, *Closed-Form Solutions*, MIT, 2001, p. 5 et 6](https://web.mit.edu/course/3/3.11/www/modules/airy.pdf) : facteur 3, indépendant de la taille du trou.
+
+:::
 
 ![Plaque infinie percée d'un trou de rayon a, tendue par σ : 1. le trou, l'axe y perpendiculaire à l'effort et les flèches de σx, plus longues au bord ; 2. graphe exact σx/σ = (2 + (a/y)² + 3 (a/y)⁴)/2 pour y/a de 1 à 5 : 3 au bord, 1,52 à y = 1,5 a, 1,22 à y = 2 a, 1,07 à y = 3 a, puis la courbe tend vers 1](img/kt-kirsch.svg)
 
@@ -130,13 +222,13 @@ Source : E. G. Kirsch, « Die Theorie der Elastizität und die Bedürfnisse der 
 
 Pour un arbre à épaulement, $K_t$ dépend de deux rapports sans dimension : $r/d$ (le rayon du congé rapporté au petit diamètre) et $D/d$ (la hauteur de la marche).
 
-Les valeurs de référence sont les **abaques** de Peterson, obtenus par photoélasticité (mesure optique des contraintes sur un modèle transparent) puis par éléments finis (W. D. Pilkey et D. F. Pilkey, *Peterson's Stress Concentration Factors*, 3e édition, Wiley, 2008, chapitre 3 « Shoulder fillets »).
+Les valeurs de référence sont les **abaques** de Peterson, obtenus par photoélasticité (mesure optique des contraintes sur un modèle transparent), puis complétés par le calcul. L'ouvrage de référence est *Peterson's Stress Concentration Factors*, de W. D. Pilkey et D. F. Pilkey (Wiley, 2008).
 
-Pour calculer sans lire une courbe, Pilkey publie des formules d'approximation de ces abaques. Avec la hauteur de marche $h$ :
+Pour calculer sans lire une courbe, Pilkey publie des formules d'approximation de ces abaques. Elles sont **empiriques** : on les ajuste sur les courbes, on ne les démontre pas. Avec la hauteur de marche $h$ :
 
 $$K_t = C_1 + C_2 \left(\frac{2h}{D}\right) + C_3 \left(\frac{2h}{D}\right)^2 + C_4 \left(\frac{2h}{D}\right)^3 \qquad h = \frac{D - d}{2}$$
 
-Les coefficients dépendent de $h/r$. Ils viennent de W. D. Pilkey, *Formulas for Stress, Strain, and Structural Matrices*, 2e édition, Wiley, 2005, relevés sur la calculatrice [AMESWeb](https://amesweb.info/StressConcentrationFactor/SteppedShaftWithShoulderFillet.aspx) ; contrainte nominale sur $d$ :
+Les coefficients dépendent de $h/r$. Ils viennent d'un autre ouvrage de W. D. Pilkey (Wiley, 2005) et sont relevés sur la calculatrice [AMESWeb](https://amesweb.info/StressConcentrationFactor/SteppedShaftWithShoulderFillet.aspx). La contrainte nominale est prise sur $d$ :
 
 | Sollicitation | Domaine | $C_1$ | $C_2$ | $C_3$ | $C_4$ |
 |---|---|---|---|---|---|
@@ -166,17 +258,19 @@ Les coefficients dépendent de $h/r$. Ils viennent de W. D. Pilkey, *Formulas fo
 
 Une **gorge** (logement de circlips, gorge de dégagement) se décrit par le diamètre $D$ de l'arbre, le diamètre $d$ au fond de la gorge et le rayon $r$ du fond. Un **trou transversal** (goupille, graissage) se décrit par son diamètre $d_t$ rapporté au diamètre $D$ de l'arbre.
 
-Leurs abaques sont dans les chapitres 2 (« Notches and grooves ») et 4 (« Holes ») de *Peterson's Stress Concentration Factors* (Pilkey et Pilkey, 2008). Les tendances sont les mêmes que pour l'épaulement :
+Leurs abaques sont dans le même ouvrage de Peterson. Les tendances sont les mêmes que pour l'épaulement :
 
 - $K_t$ augmente quand le rayon du fond de gorge diminue : une gorge de circlips, à fond presque vif, concentre fortement les contraintes ;
 - pour un petit trou, $K_t$ en traction tend vers 3, la valeur de Kirsch ([Rebora et Vernassa, *Materials*, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143624/), pour des tubes percés) ;
 - chaque abaque précise sa contrainte nominale : section brute ou section nette. On calcule $\sigma_{\text{nom}}$ comme le dit l'abaque utilisé.
 
+Ces valeurs concernent un trou **libre**. Quand un axe appuie sur le bord du trou, le chargement change et il faut un autre abaque. Un [rapport de la NASA](https://ntrs.nasa.gov/api/citations/19920016754/downloads/19920016754.pdf) (agence spatiale des États-Unis) traite les deux cas séparément.
+
 ## Matériau ductile ou fragile, en statique
 
 Le coefficient $K_t$ suppose un matériau élastique. Ce qu'on en fait dépend du matériau et du chargement.
 
-On note $s$ le coefficient de sécurité et $R_{pe} = R_e/s$ la résistance pratique à l'extension. La règle courante des bureaux d'études (Budynas et Nisbett, *Shigley's Mechanical Engineering Design*, [tutoriel 3-13 de l'éditeur McGraw-Hill](https://highered.mheducation.com/sites/dl/free/0071311130/365764/Ch03_Section13_Stress_Concentration.pdf)) s'écrit :
+On note $s$ le coefficient de sécurité et $R_{pe} = R_e/s$ la résistance pratique à l'extension. La règle courante des bureaux d'études est une règle de conception, pas un théorème ([tutoriel 3-13 du manuel de Shigley](https://highered.mheducation.com/sites/dl/free/0071311130/365764/Ch03_Section13_Stress_Concentration.pdf), p. 5 et 6) :
 
 $$\sigma_{\text{nom}} \leq R_{pe} \quad \text{(acier ductile, statique)} \qquad K_t\,\sigma_{\text{nom}} \leq \frac{R_m}{s} \quad \text{(matériau fragile)}$$
 
@@ -184,7 +278,7 @@ $$\sigma_{\text{nom}} \leq R_{pe} \quad \text{(acier ductile, statique)} \qquad 
 
 - **Données.** Une entaille de $K_t = 3$ et $\sigma_{\text{nom}} = 120$ MPa, dans un acier S235 ($R_e = 235$ MPa) ou dans une fonte grise.
 - **Méthode.** En élasticité, le pic vaudrait $\sigma_{\max} = K_t\,\sigma_{\text{nom}} = 3 \times 120 = 360$ MPa.
-- **Résultat.** L'acier plafonne à $R_e = 235$ MPa au fond de l'entaille ; la fonte, elle, reste élastique jusqu'à rompre.
+- **Résultat.** L'acier plafonne à $R_e = 235$ MPa au fond de l'entaille ; la fonte, elle, reste élastique jusqu'à la rupture : $\sigma_{\max} = 360$ MPa.
 - **Interprétation.** Pour l'acier ductile chargé une fois, on vérifie la contrainte nominale ; pour la fonte, la contrainte maximale.
 
 ![Allure de la contrainte σ dans la section nette en fonction de y/a (distance au centre du trou rapportée à son rayon), pour Kt = 3 et σnom = 120 MPa : en élastique (rouge), pic de 3 × 120 = 360 MPa ; acier ductile S235 (bleu, allure) plafonné à Re = 235 MPa avec une zone plastifiée (orange) au fond de l'entaille](img/kt-plastification.svg)
@@ -195,15 +289,15 @@ $$\sigma_{\text{nom}} \leq R_{pe} \quad \text{(acier ductile, statique)} \qquad 
 - **Courbe bleue.** L'allure en acier ductile : un plateau à $R_e$ sur une petite zone, puis la matière voisine porte un peu plus.
 - **Interprétation.** La plastification **écrête** le pic : c'est pourquoi on ignore souvent $K_t$ pour un acier ductile chargé une seule fois.
 
-Cette tolérance ne vaut **pas** en fatigue : à chaque tour d'un arbre, le pic se répète, même faible, et une fissure finit par s'amorcer au fond de l'entaille.
+Cette tolérance ne vaut **pas** en fatigue : à chaque tour d'un arbre, le pic se répète, et une fissure peut s'amorcer au fond de l'entaille.
 
 ## La sensibilité à l'entaille et le coefficient Kf
 
-En fatigue, l'essai montre qu'une entaille réduit moins la tenue que ne le prévoit $K_t$, surtout pour un petit rayon : le pic est si étroit qu'il ne touche que quelques grains de métal. On définit le **coefficient effectif** $K_f$ (de l'anglais *fatigue*) et la **sensibilité à l'entaille** $q$, comprise entre 0 (aucun effet) et 1 (effet complet) :
+En fatigue, l'essai montre qu'une entaille réduit moins la tenue que ne le prévoit $K_t$, surtout pour un petit rayon. Le pic est alors si étroit qu'il ne touche que quelques grains de métal. On définit le **coefficient effectif** $K_f$ (de l'anglais *fatigue*) et la **sensibilité à l'entaille** $q$, comprise entre 0 (aucun effet) et 1 (effet complet) :
 
 $$K_f = 1 + q\,(K_t - 1)$$
 
-Peterson propose, pour les aciers, une sensibilité qui ne dépend que du rayon $r$ de l'entaille et d'une longueur $a$ propre au matériau, qui diminue quand $R_m$ augmente ($R_m$ en MPa, $a$ en mm) :
+Peterson propose, pour les aciers, une sensibilité qui dépend du rayon $r$ de l'entaille et d'une longueur $a$ propre au matériau. Cette longueur diminue quand $R_m$ augmente ($R_m$ en MPa, $a$ en mm). Cette loi est **empirique**, tirée d'essais :
 
 $$q = \frac{1}{1 + a/r} \qquad a = 0{,}025 \left(\frac{2\,070}{R_m}\right)^{1{,}8}$$
 
@@ -216,51 +310,57 @@ On l'applique au congé **retenu** pour l'arbre du treuil à l'exercice 6, $r = 
 - **Résultat.** C45 : $q \approx 0{,}934$ et $K_f \approx 1{,}78$. 42CrMo4 : $q \approx 0{,}964$, $K_f \approx 1{,}81$, $q_s \approx 0{,}978$ et $K_{fs} \approx 1{,}47$.
 - **Interprétation.** Pour un congé de quelques millimètres dans un acier, $q$ est proche de 1 : on prend souvent $K_f \approx K_t$, ce qui est prudent.
 
-Voici le détail du calcul de la fonction $q(r)$ et des coefficients effectifs.
+Le détail des valeurs, pour le congé de 3 mm :
 
-:::: calcul Sensibilité q(r) et coefficients Kf pour r = 3 mm
-- [3] Longueur caractéristique du C45, avec $R_m = 630$ MPa :
+| Acier | $a$ | $q$ | $K_f$ | $a_s$ (torsion) | $q_s$ | $K_{fs}$ |
+|---|---|---|---|---|---|---|
+| C45, $R_m = 630$ MPa | 0,213 mm | 0,934 | 1,78 | 0,128 mm | 0,959 | 1,46 |
+| 42CrMo4, $R_m = 900$ MPa | 0,112 mm | 0,964 | 1,81 | 0,067 mm | 0,978 | 1,47 |
 
-  $$a = 0{,}025 \times \left(\frac{2\,070}{630}\right)^{1{,}8} \approx 0{,}025 \times 8{,}51 \approx 0{,}213 \text{ mm}$$
+La torsion utilise une constante 0,6 fois plus petite (McKelvey, Lee et Barkey, 2012). Cette forme de $q$ garantit un encadrement utile.
 
-- [4] Le rapport $2\,070/630 \approx 3{,}286$ est positif : sa puissance $1{,}8$ est bien définie, et $3{,}286^{1{,}8} = e^{1{,}8 \ln 3{,}286} \approx 8{,}51$.
-- [3] Sensibilité du C45 pour $r = 3$ mm :
+::: demonstration Kf est compris entre 1 et Kt
 
-  $$q = \frac{1}{1 + a/r} = \frac{1}{1 + 0{,}213/3} = \frac{1}{1{,}0709} \approx 0{,}934$$
+**Données.** $K_t \geq 1$ ; $a > 0$ ; $r > 0$ ; $q = 1/(1 + a/r)$ et $K_f = 1 + q\,(K_t - 1)$.
 
-- [4] On vérifie $0 < q < 1$ : $a/r > 0$, donc le dénominateur dépasse 1.
-- [3] Coefficient effectif du C45 en flexion, avec $K_t \approx 1{,}837$ :
+**On cherche.** Un encadrement de $K_f$, puis ses limites pour un très petit et un très grand rayon.
 
-  $$K_f = 1 + 0{,}934 \times (1{,}837 - 1) = 1 + 0{,}782 \approx 1{,}78$$
+**Raisonnement.** Démonstration directe : on encadre $q$, puis on reporte dans $K_f$.
 
-- [3] Même calcul pour le 42CrMo4 : $2\,070/900 = 2{,}3$, $a = 0{,}025 \times 2{,}3^{1{,}8} \approx 0{,}112$ mm, puis :
+:::: calcul Encadrer q puis Kf
+- [3] $a/r$ est positif, donc $1 + a/r$ dépasse 1 et son inverse est compris entre 0 et 1 :
 
-  $$q = \frac{1}{1 + 0{,}112/3} \approx 0{,}964$$
+  $$0 < q < 1$$
 
-- [3] En torsion, la constante de Peterson est 0,6 fois plus petite (McKelvey, Lee et Barkey, 2012) : $a_s = 0{,}015 \times 2{,}3^{1{,}8} \approx 0{,}0672$ mm, puis :
-
-  $$q_s = \frac{1}{1 + 0{,}0672/3} \approx 0{,}978 \qquad K_{fs} = 1 + 0{,}978 \times (1{,}478 - 1) \approx 1{,}47$$
-
-- [4] $a_s < a$, donc $a_s/r < a/r$ et $q_s > q$ : l'acier est un peu plus sensible à l'entaille en torsion.
-- [2] Coefficients effectifs du 42CrMo4 :
-
-  $$K_f = 1 + 0{,}964 \times (1{,}837 - 1) \approx 1{,}81 \qquad K_{fs} \approx 1{,}47$$
-
+- [4] On multiplie par $K_t - 1$, positif ou nul, puis on ajoute 1 : le sens des inégalités ne change pas.
+- [4] Quand $r$ tend vers 0, $a/r$ grandit sans limite et $q$ tend vers 0. Quand $r$ devient grand, $a/r$ tend vers 0 et $q$ tend vers 1.
 - [1] Résultat :
 
-  $$\text{C45 : } q \approx 0{,}934,\ K_f \approx 1{,}78 \qquad \text{42CrMo4 : } q \approx 0{,}964,\ K_f \approx 1{,}81,\ q_s \approx 0{,}978,\ K_{fs} \approx 1{,}47$$
+  $$1 \leq K_f \leq K_t$$
 
 ::::
 
+**Conclusion.** Ces coefficients n'ont pas d'unité. Prendre $K_f = K_t$ est donc toujours prudent. À $K_t$ égal, un petit rayon rend $K_f$ plus faible ; mais il augmente beaucoup $K_t$.
+
+**Source.** [Darrell Socie, *Fatigue of Notches*, université de l'Illinois, p. 16 à 21](https://fcp.mechse.illinois.edu/files/2014/07/1-Notches.pdf) : formule de $K_f$, effet nul pour un petit rayon et complet pour un grand rayon.
+
+:::
+
 ```python run
-FILLET = 3.0                   # mm, congé retenu (exercice 6)
-KT = 1.837                     # Pilkey, flexion, épaulement 55/45, r = 3 mm
-KTS = 1.478                    # Pilkey, torsion, même épaulement
-PETERSON_BENDING = 0.025       # mm, constante de Peterson en flexion
-PETERSON_TORSION = 0.015       # mm, en torsion (0,6 fois la précédente)
-PETERSON_RM = 2070.0           # MPa, résistance de référence de la loi
+FILLET = 3.0                   # mm, chosen fillet (exercise 6)
+KT = 1.837                     # Pilkey, bending, 55/45 shoulder, r = 3 mm
+KTS = 1.478                    # Pilkey, torsion, same shoulder
+PETERSON_BENDING = 0.025       # mm, Peterson constant in bending
+PETERSON_TORSION = 0.015       # mm, in torsion (0.6 times the former)
+PETERSON_RM = 2070.0           # MPa, reference strength of the law
 PETERSON_EXPONENT = 1.8
-STEELS = {"C45": 630.0, "42CrMo4": 900.0}   # Rm en MPa
+STEELS = {"C45": 630.0, "42CrMo4": 900.0}   # Rm in MPa
+
+
+def fr(value, digits=3):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
 
 for name, rm in STEELS.items():
     strength_factor = (PETERSON_RM / rm) ** PETERSON_EXPONENT
@@ -270,11 +370,11 @@ for name, rm in STEELS.items():
     length_torsion = PETERSON_TORSION * strength_factor
     q_s = 1 / (1 + length_torsion / FILLET)
     kfs = 1 + q_s * (KTS - 1)
-    print(f"{name} : a = {length:.3f} mm, q = {q:.3f}, Kf = {kf:.2f}, "
-          f"qs = {q_s:.3f}, Kfs = {kfs:.2f}")
+    print(f"{name} : a = {fr(length)} mm, q = {fr(q)}, Kf = {fr(kf, 2)}, "
+          f"as = {fr(length_torsion)} mm, qs = {fr(q_s)}, Kfs = {fr(kfs, 2)}")
 ```
 
-Sources : la forme de $q$ et la loi de $a$ sont celles de Peterson (*Notch sensitivity*, dans Sines et Waisman, *Metal Fatigue*, McGraw-Hill, 1959), relevées sur le support [Notches du Fracture Control Program de l'université de l'Illinois](https://fcp.mechse.illinois.edu/files/2014/07/1-Notches.pdf), pour $R_m$ de 500 à 2 000 MPa.
+La forme de $q$ et la loi de $a$ sont celles de Peterson (1959). Elles sont relevées sur le [support de Darrell Socie, université de l'Illinois](https://fcp.mechse.illinois.edu/files/2014/07/1-Notches.pdf), pour $R_m$ de 500 à 2 000 MPa.
 
 Neuber propose une forme voisine, $q = 1/(1 + \sqrt{\rho'/r})$, où $\rho'$ est une autre longueur propre au matériau.
 
@@ -291,13 +391,13 @@ Les valeurs de $R_m$ sont les minimums des fiches à l'état trempé et revenu, 
 - **Points orange.** Pour le congé de 3 mm, $q = 0{,}934$ pour le C45 et $q = 0{,}964$ pour le 42CrMo4.
 - **Interprétation.** Un acier à haute résistance est plus **sensible** à l'entaille : il gagne en résistance, mais perd une partie du gain si son congé est petit.
 
-Le cours [fatigue et courbe de Wöhler](fatigue-wohler.md) reprend $K_f \approx 1{,}78$ (C45) pour réduire la limite d'endurance de l'éprouvette lisse, puis retient le 42CrMo4 ($K_f \approx 1{,}81$) ; le cours [Haigh, Goodman et Miner](haigh-goodman-miner.md) y ajoute $K_{fs} \approx 1{,}47$ pour la torsion.
+Le cours [fatigue et courbe de Wöhler](fatigue-wohler.md) reprend $K_f \approx 1{,}78$ (C45) pour réduire la limite d'endurance de l'éprouvette lisse, puis retient le 42CrMo4 ($K_f \approx 1{,}81$). Le cours [Haigh, Goodman et Miner](haigh-goodman-miner.md) y ajoute $K_{fs} \approx 1{,}47$ pour la torsion.
 
 ## Les règles de conception
 
 Le meilleur $K_t$ est celui qu'on évite à la conception. Les règles suivantes viennent toutes du même principe : **laisser les lignes de force tourner doucement**.
 
-- **Grand congé.** Prendre le plus grand rayon que le montage accepte ; pour l'épaulement du treuil ($D/d = 1{,}22$), passer de $r/d = 0{,}03$ à $0{,}1$ fait passer $K_t$ de 2,32 à 1,68 en flexion, soit environ 28 % de moins.
+- **Grand congé.** Prendre le plus grand rayon que le montage accepte. Pour l'épaulement du treuil ($D/d = 1{,}22$), passer de $r/d = 0{,}03$ à $0{,}1$ fait passer $K_t$ de 2,32 à 1,68 en flexion, soit environ 28 % de moins.
 - **Gorge de décharge.** Si un roulement impose un petit rayon, creuser une gorge à grand rayon dans l'épaulement, ou monter une bague entretoise chanfreinée qui permet un grand congé.
 - **Trous de décharge.** Près d'un trou ou d'une rainure inévitable, de petites entailles de part et d'autre guident les lignes de force et réduisent le pic.
 - **Bon emplacement.** Éloigner les entailles des sections les plus chargées : une gorge de circlips loin du moment maximal.
@@ -325,12 +425,12 @@ flowchart TB
     C --> D["Haigh, Goodman<br/>et Miner"]
 ```
 
-Ce cours reprend les contraintes nominales des fils précédents :
+Ce cours reprend les contraintes nominales des cours précédents :
 
 - la [traction](../fil-1-bases/traction-compression.md), la [flexion](../fil-2-flexion/contraintes-flexion.md) et la [torsion](../fil-1-bases/torsion.md) donnent $\sigma_{\text{nom}}$ et $\tau_{\text{nom}}$ ;
-- la [flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) a dimensionné l'arbre du treuil à $d = 45$ mm, avec 41,1 MPa et 27,4 MPa au point A : on y ajoute ici un épaulement.
+- la [flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) a dimensionné l'arbre du treuil à $d = 45$ mm, avec 41,1 MPa et 27,4 MPa au point A. On y ajoute ici un épaulement.
 
-Il ouvre la fatigue. L'arbre du treuil **tourne** : sa flexion est alternée à chaque tour. Le [cours sur la fatigue et la courbe de Wöhler](fatigue-wohler.md) utilise $K_f$ pour corriger sa limite d'endurance, puis le cours [Haigh, Goodman et Miner](haigh-goodman-miner.md) ajoute la torsion moyenne et le spectre de charges du palan.
+Il ouvre la fatigue. L'arbre du treuil **tourne** : sa flexion est alternée à chaque tour. Le [cours sur la fatigue et la courbe de Wöhler](fatigue-wohler.md) utilise $K_f$ pour corriger sa limite d'endurance. Le cours [Haigh, Goodman et Miner](haigh-goodman-miner.md) ajoute la torsion moyenne et le spectre de charges du palan.
 
 # Exemple travaillé
 
@@ -338,7 +438,7 @@ Il ouvre la fatigue. L'arbre du treuil **tourne** : sa flexion est alternée à 
 
 ![Arbre du tambour du treuil, à l'échelle : épaulement de D = 55 mm (côté tambour) à d = 45 mm (côté réducteur), congé de rayon r = 2 mm près du point A, en bas de l'arbre ; zoom sur le congé : la contrainte maximale est au pied du congé, côté petit diamètre](img/kt-treuil.svg)
 
-**Étape 1, les contraintes nominales.** On les calcule sur la section nette, le petit diamètre $d = 45$ mm, avec les formules du [fil 3](../fil-3-composees/flexion-torsion-arbres.md), $M_f = 367\,875$ N·mm et $M_t = 490\,500$ N·mm :
+**Étape 1, les contraintes nominales.** On les calcule sur la section nette, le petit diamètre $d = 45$ mm, avec les formules du cours [flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md), $M_f = 367\,875$ N·mm et $M_t = 490\,500$ N·mm :
 
 $$\sigma_{\text{nom}} = \frac{32\,M_f}{\pi d^3} = \frac{32 \times 367\,875}{\pi \times 45^3} \approx 41{,}1 \text{ MPa}$$
 
@@ -368,7 +468,7 @@ Puis en torsion :
 
 $$\tau_{\max} = K_{ts}\,\tau_{\text{nom}} = 1{,}618 \times 27{,}41 \approx 44{,}3 \text{ MPa}$$
 
-**Étape 6, l'arbre en S235, chargé une fois.** L'acier S235 est ductile. En statique, on vérifie les contraintes nominales, comme au fil 3 : la contrainte équivalente de [Tresca](../fil-3-composees/criteres-tresca-von-mises.md), $\sqrt{\sigma_{\text{nom}}^2 + 4\,\tau_{\text{nom}}^2} \approx 68{,}5$ MPa, reste sous $R_{pe} \approx 78{,}3$ MPa. Le pic de 84,5 MPa plastifierait au pire un petit volume.
+**Étape 6, l'arbre en S235, chargé une fois.** L'acier S235 est ductile. En statique, on vérifie les contraintes nominales. La contrainte équivalente de [Tresca](../fil-3-composees/criteres-tresca-von-mises.md), $\sqrt{\sigma_{\text{nom}}^2 + 4\,\tau_{\text{nom}}^2} \approx 68{,}5$ MPa, reste sous $R_{pe} \approx 78{,}3$ MPa. Le pic de 84,5 MPa reste loin de $R_e = 235$ MPa : la matière ne plastifie même pas.
 
 **Étape 7, l'arbre qui tourne, en C45.** Le moment de flexion est fixe dans l'espace, mais l'arbre tourne : chaque fibre passe de la traction à la compression à chaque tour. C'est de la **fatigue**, et le pic compte.
 
@@ -391,21 +491,25 @@ L'amplitude effective de la flexion au pied du congé vaut donc $K_f\,\sigma_{\t
 
 # Pièges classiques
 
-> **Piège classique** : calculer la contrainte nominale sur le grand diamètre. Pour l'épaulement du treuil, $32\,M_f/(\pi \times 55^3) \approx 22{,}5$ MPa au lieu de 41,1 MPa : le pic tomberait à 46 MPa au lieu de 84,5 MPa. Les abaques d'épaulement prennent la contrainte nominale sur le **petit** diamètre $d$ ; lisez toujours la définition de $\sigma_{\text{nom}}$ sur l'abaque.
+> **Piège classique** : calculer la contrainte nominale sur le grand diamètre. **Copie fautive :** « exemple travaillé : $32\,M_f/(\pi \times 55^3) \approx 22{,}5$ MPa, donc $\sigma_{\max} \approx 46$ MPa ». **Diagnostic :** l'abaque d'épaulement prend le petit diamètre $d$. **Correction :** 41,1 MPa, puis 84,5 MPa au pied du congé.
 
-> **Piège n°2** : appliquer $K_t$ partout, ou nulle part. Pour un acier ductile chargé une fois, multiplier par $K_t$ surdimensionne la pièce sans raison. À l'inverse, oublier $K_t$ pour une fonte grise, ou en fatigue, laisse un pic de 2 à 3 fois la contrainte calculée : la pièce casse au fond de l'entaille.
+> **Piège n°2** : appliquer $K_t$ à un acier ductile chargé une fois. **Copie fautive :** « exercice 1 : $115{,}2 > 78{,}3$ MPa, le plat en S235 est refusé ». **Diagnostic :** l'acier ductile plastifie très localement et répartit l'effort. **Correction :** on compare la contrainte nominale, 50 MPa, à 78,3 MPa : le plat est admis.
 
-> **Piège n°3** : sortir du domaine de l'abaque. Quand $r$ tend vers 0, $K_t$ grandit sans limite : un angle vif n'a pas de $K_t$ fini. Les formules de Pilkey ne valent que dans leur domaine de $h/r$ (de 0,25 à 4 en torsion) ; au-delà, on lit l'abaque de Peterson ou on fait un calcul par éléments finis.
+> **Piège n°3** : oublier $K_t$ pour une fonte. **Copie fautive :** « exercice 3 : $63{,}7 \leq 83{,}3$ MPa, la tige en fonte est admise ». **Diagnostic :** la fonte est fragile, la fissure part du pic. **Correction :** on compare $K_t\,\sigma_{\text{nom}} \approx 128{,}5$ MPa à 83,3 MPa : la tige est refusée.
+
+> **Piège n°4** : sortir du domaine de la formule. **Copie fautive :** « exercice 4 avec $r = 0{,}2$ mm : $h/r = 20$, je prends la ligne de torsion ». **Diagnostic :** cette ligne s'arrête à $h/r = 4$. **Correction :** on lit l'abaque de Peterson, ou l'on fait un calcul par éléments finis. Un angle vif n'a pas de $K_t$ fini.
+
+> **Piège n°5** : confondre $K_f$ et $q\,K_t$. **Copie fautive :** « exercice 5 : $K_f = 0{,}61 \times 2{,}59 \approx 1{,}58$ ». **Diagnostic :** la sensibilité réduit le surcroît $K_t - 1$, pas $K_t$ entier. **Correction :** $K_f = 1 + 0{,}61 \times 1{,}59 \approx 1{,}96$.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le plat percé d'une chape
+## Exercice 1 — Le plat percé d'un passage de câble
 
 **Difficulté : 1/5**
 
-**Énoncé.** Une chape est un plat d'acier de largeur $W = 60$ mm et d'épaisseur $t = 8$ mm, percé au milieu d'un trou de $d = 20$ mm pour l'axe. Elle est tendue par $F = 16$ kN, une seule fois. Pour un trou dans une plaque de largeur finie, la formule d'approximation de Pilkey donne, avec la contrainte nominale sur la section nette :
+**Énoncé.** Un plat d'acier a une largeur $W = 60$ mm et une épaisseur $t = 8$ mm. Un câble électrique passe librement dans un trou de $d = 20$ mm, percé au milieu. Le plat est tendu par $F = 16$ kN, une seule fois. Pour un trou dans une plaque de largeur finie, une [formule empirique](https://www.fracturemechanics.org/hole.html) donne, avec la contrainte nominale sur la section nette :
 
 $$K_t = 3 - 3{,}14\,\frac{d}{W} + 3{,}667\left(\frac{d}{W}\right)^2 - 1{,}527\left(\frac{d}{W}\right)^3$$
 
@@ -425,27 +529,28 @@ $$K_t = 3 - 3{,}14\,\frac{d}{W} + 3{,}667\left(\frac{d}{W}\right)^2 - 1{,}527\le
 
 **On cherche.** $\sigma_{\text{nom}}$, $K_t$, $\sigma_{\max}$ et le verdict pour chaque matériau.
 
-**Raisonnement.** Démonstration directe : on calcule la contrainte nominale sur la section nette, on applique la formule de $K_t$, puis la règle du cours selon que le matériau est ductile ou fragile.
+**Raisonnement.** Démonstration directe : on calcule la contrainte nominale sur la section nette, puis on la multiplie par $K_t$. On applique enfin la règle du matériau, ductile ou fragile.
 
 :::: calcul Plat percé en traction
-- [3] Section nette, au droit du trou :
+- [3] Section nette au droit du trou, puis contrainte nominale :
 
-  $$S_{\text{net}} = (W - d)\,t = (60 - 20) \times 8 = 320 \text{ mm}^2$$
+  $$S_{\text{net}} = (W - d)\,t \qquad \sigma_{\text{nom}} = \frac{F}{S_{\text{net}}}$$
 
-- [4] Contrainte nominale : $\sigma_{\text{nom}} = 16\,000/320 = 50$ MPa.
-- [3] Coefficient de concentration, avec $d/W = 20/60 \approx 0{,}333$ :
+- [3] Contrainte maximale, avec $K_t$ fonction du seul rapport $d/W$ :
 
-  $$K_t = 3 - 3{,}14 \times 0{,}333 + 3{,}667 \times 0{,}111 - 1{,}527 \times 0{,}037 \approx 2{,}30$$
+  $$\sigma_{\max} = K_t\,\sigma_{\text{nom}}$$
 
-- [4] Contrainte maximale : $\sigma_{\max} = 2{,}304 \times 50 \approx 115{,}2$ MPa.
-- [4] Acier S235, ductile, chargé une fois : $50 \leq 78{,}3$ MPa ✓ ; fonte, fragile : $115{,}2 > 83{,}3$ MPa ✗.
+- [4] L'acier S235 est ductile et chargé une fois : on compare $\sigma_{\text{nom}}$ à $R_{pe}$. La fonte est fragile : on compare $\sigma_{\max}$ à $R_m/s$.
+- [2] $S_{\text{net}} = (60 - 20) \times 8 = 320$ mm² et $\sigma_{\text{nom}} = 16\,000/320 = 50$ MPa.
+- [2] $d/W \approx 0{,}333$, donc $K_t \approx 3 - 1{,}047 + 0{,}407 - 0{,}057 \approx 2{,}304$.
+- [2] $\sigma_{\max} = 2{,}304 \times 50 \approx 115{,}2$ MPa. Acier : $50 \leq 78{,}3$ MPa. Fonte : $115{,}2 > 83{,}3$ MPa.
 - [1] Résultat :
 
   $$\sigma_{\text{nom}} = 50 \text{ MPa} \qquad K_t \approx 2{,}30 \qquad \sigma_{\max} \approx 115{,}2 \text{ MPa}$$
 
 ::::
 
-**Conclusion.** Au bord du trou, la contrainte monte à 115,2 MPa, 2,3 fois la contrainte nominale de 50 MPa. Le plat en S235 convient, car l'acier ductile se plastifie localement ; en fonte, le même plat casserait.
+**Conclusion.** Au bord du trou, la contrainte monte à 115,2 MPa, 2,3 fois la contrainte nominale de 50 MPa. Le plat en S235 convient. En fonte, le même plat est refusé.
 
 :::
 
@@ -455,22 +560,25 @@ THICKNESS = 8       # mm
 HOLE = 20           # mm
 FORCE = 16000       # N
 STEEL_ALLOWED = 235 / 3     # MPa, S235
-CAST_ALLOWED = 250 / 3      # MPa, fonte grise
-COEFFS = [3.0, -3.14, 3.667, -1.527]    # Kt en puissances de d/W (Pilkey)
+CAST_ALLOWED = 250 / 3      # MPa, grey cast iron
+COEFFS = [3.0, -3.14, 3.667, -1.527]    # Kt in powers of d/W
 
 
 def fr(value, digits=1):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 ratio = HOLE / WIDTH
 kt = sum(c * ratio ** k for k, c in enumerate(COEFFS))
 nominal = FORCE / ((WIDTH - HOLE) * THICKNESS)
 peak = kt * nominal
-print(f"sigma nom = {fr(nominal)} MPa, Kt = {fr(kt, 3)}, sigma max = {fr(peak)} MPa")
-verdict = {True: "convient", False: "refusé"}
-print(f"acier : {fr(nominal)} MPa pour {fr(STEEL_ALLOWED)} MPa -> {verdict[nominal <= STEEL_ALLOWED]}")
-print(f"fonte : {fr(peak)} MPa pour {fr(CAST_ALLOWED)} MPa -> {verdict[peak <= CAST_ALLOWED]}")
+print(f"σnom = {fr(nominal)} MPa, Kt = {fr(kt, 3)}, σmax = {fr(peak)} MPa")
+verdict = {True: "admis", False: "refusé"}
+print(f"acier : {fr(nominal)} MPa pour {fr(STEEL_ALLOWED)} MPa,"
+      f" {verdict[nominal <= STEEL_ALLOWED]}")
+print(f"fonte : {fr(peak)} MPa pour {fr(CAST_ALLOWED)} MPa,"
+      f" {verdict[peak <= CAST_ALLOWED]}")
 ```
 
 ![Exercice 1 : plat de 60 × 8 mm percé d'un trou de 20 mm, tendu par F = 16 kN, à l'échelle ; à droite, barres : contrainte nominale 50 MPa sur la section nette de 320 mm², contrainte maximale au bord du trou Kt σnom ≈ 115,2 MPa (Kt ≈ 2,30) ; limites Rpe = 78,3 MPa (S235) et Rm/s = 83,3 MPa (fonte)](img/kt-plat-perce.svg)
@@ -480,13 +588,13 @@ print(f"fonte : {fr(peak)} MPa pour {fr(CAST_ALLOWED)} MPa -> {verdict[peak <= C
 - **Plat.** Les deux points rouges au bord du trou, sur la section nette, portent le pic de contrainte.
 - **Barre bleue.** La contrainte nominale, 50 MPa, sous la limite de l'acier.
 - **Barre rouge.** Le pic de 115,2 MPa, au-dessus des deux limites.
-- **Interprétation.** Le même trou est sans danger pour l'acier chargé une fois, et fatal pour la fonte : c'est le matériau qui décide si $K_t$ compte.
+- **Interprétation.** Le même trou est admis pour l'acier chargé une fois, et refusé pour la fonte : c'est le matériau qui décide si $K_t$ compte.
 
 ## Exercice 2 — Le trou de la platine
 
 **Difficulté : 2/5**
 
-Une platine de fixation de la potence est une tôle large de 200 mm, percée d'un trou de 10 mm de diamètre ($a = 5$ mm). Loin du trou, elle est tendue à $\sigma = 50$ MPa. Le trou est petit devant la largeur (rapport 0,05) : on la traite comme une plaque infinie.
+**Énoncé.** Une platine de fixation de la potence est une tôle large de 200 mm, percée d'un trou de 10 mm de diamètre ($a = 5$ mm). Loin du trou, elle est tendue à $\sigma = 50$ MPa. Le trou est petit devant la largeur (rapport 0,05) : on la traite comme une plaque infinie.
 
 1. Calculer la contrainte maximale au bord du trou.
 2. Calculer $\sigma_x$ sur l'axe perpendiculaire à l'effort à $y = 10$ mm et $y = 15$ mm du centre.
@@ -511,54 +619,58 @@ Une platine de fixation de la potence est une tôle large de 200 mm, percée d'u
 
   $$\sigma_x(y) = \frac{\sigma}{2}\left(2 + \frac{a^2}{y^2} + \frac{3\,a^4}{y^4}\right)$$
 
-- [4] Au bord, $y = a$ : la parenthèse vaut $2 + 1 + 3 = 6$, donc $\sigma_x(a) = 3\,\sigma = 150$ MPa.
-- [3] À $y = 10$ mm, $a^2/y^2 = 25/100 = 0{,}25$ et $a^4/y^4 = 0{,}0625$ :
+- [4] Au bord, $y = a$ : la parenthèse vaut $2 + 1 + 3 = 6$, donc $\sigma_x(a) = 3\,\sigma$.
+- [3] On note $\varepsilon$ le surcroît cherché : $\sigma_x(y) = (1 + \varepsilon)\,\sigma$. On divise par $\sigma/2$, non nul, et on retranche 2 :
 
-  $$\sigma_x(10) = 25 \times (2 + 0{,}25 + 0{,}1875) \approx 60{,}9 \text{ MPa}$$
+  $$\frac{a^2}{y^2} + \frac{3\,a^4}{y^4} = 2\,\varepsilon$$
 
-- [4] À $y = 15$ mm, $a^2/y^2 = 25/225 \approx 0{,}1111$ et $a^4/y^4 \approx 0{,}01235$, d'où $\sigma_x(15) = 25 \times 2{,}1481 \approx 53{,}7$ MPa.
-- [3] On cherche $\sigma_x(y) = 1{,}1\,\sigma$. On divise par $\sigma/2$, non nul, et on retranche 2 aux deux membres :
+- [4] On pose $w = a^2/y^2 > 0$ : l'équation devient $3\,w^2 + w - 2\,\varepsilon = 0$, du second degré. Le produit des racines est négatif : une seule est positive.
 
-  $$\frac{a^2}{y^2} + \frac{3\,a^4}{y^4} = 0{,}2$$
+  $$w = \frac{-1 + \sqrt{1 + 24\,\varepsilon}}{6} \qquad y = \frac{a}{\sqrt{w}}$$
 
-- [4] On pose $w = a^2/y^2 > 0$ : l'équation devient $3\,w^2 + w - 0{,}2 = 0$, du second degré, de discriminant $\Delta = 1 + 12 \times 0{,}2 = 3{,}4$.
-- [4] La seule racine positive est $w = (-1 + \sqrt{3{,}4})/6 \approx 0{,}1407$ : le produit des racines, $-0{,}2/3$, est négatif, donc l'autre racine est négative.
-- [3] On revient à $y$ : $y^2 = a^2/w$, et $y > 0$, donc $y = a/\sqrt{w}$.
+- [2] À 10 mm : $a^2/y^2 = 0{,}25$, donc $\sigma_x = 25 \times (2 + 0{,}25 + 0{,}1875) \approx 60{,}9$ MPa.
+- [2] À 15 mm : $a^2/y^2 \approx 0{,}111$, donc $\sigma_x = 25 \times 2{,}1481 \approx 53{,}7$ MPa.
+- [2] Avec $\varepsilon = 0{,}1$ : $w = (-1 + \sqrt{3{,}4})/6 \approx 0{,}1407$.
 - [1] Résultat :
 
   $$\sigma_x(a) = 150 \text{ MPa} \qquad y = \frac{5}{\sqrt{0{,}1407}} \approx 13{,}3 \text{ mm}$$
 
 ::::
 
-**Conclusion.** Le bord du trou porte 150 MPa, trois fois la contrainte nominale ; la contrainte tombe à 60,9 MPa à 10 mm du centre et à 53,7 MPa à 15 mm ; le surcroît n'est plus que de 10 % à $y \approx 13{,}3$ mm, soit 8,3 mm du bord.
+**Conclusion.** Le bord du trou porte 150 MPa, trois fois la contrainte nominale. La contrainte tombe à 60,9 MPa à 10 mm du centre et à 53,7 MPa à 15 mm. Le surcroît n'est plus que de 10 % à $y \approx 13{,}3$ mm, soit 8,3 mm du bord.
 
 :::
 
 ```python run
 import math
 
-SIGMA = 50.0      # MPa, contrainte loin du trou
-RADIUS = 5.0      # mm, rayon du trou
-EXCESS = 0.10     # surcroît cherché : sigma_x = 1,1 sigma
+SIGMA = 50.0      # MPa, stress far from the hole
+RADIUS = 5.0      # mm, hole radius
+EXCESS = 0.10     # wanted excess: sigma_x = 1.1 sigma
+
+
+def fr(value, digits=1):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 def kirsch(y):
-    """Contrainte sigma_x sur l'axe perpendiculaire à l'effort."""
+    """Stress sigma_x on the axis perpendicular to the load."""
     ratio = RADIUS ** 2 / y ** 2
     return SIGMA / 2 * (2 + ratio + 3 * ratio ** 2)
 
 
-# 3 w² + w - 2 EXCESS = 0, avec w = a²/y² > 0
+# 3 w² + w - 2 EXCESS = 0, with w = a²/y² > 0
 constant_term = -2 * EXCESS
 discriminant = 1 - 4 * 3 * constant_term
 w = (-1 + math.sqrt(discriminant)) / (2 * 3)
 y_excess = RADIUS / math.sqrt(w)
-print(f"sigma max (bord) = {kirsch(RADIUS):.1f} MPa")
-print(f"sigma à 10 mm = {kirsch(10):.1f} MPa")
-print(f"sigma à 15 mm = {kirsch(15):.1f} MPa")
-print(f"discriminant = {discriminant:.1f}, w = {w:.4f}")
-print(f"surcroît de 10 % à y = {y_excess:.1f} mm")
-print(f"soit {y_excess - RADIUS:.1f} mm du bord")
+print(f"σmax (bord) = {fr(kirsch(RADIUS))} MPa")
+print(f"σx à 10 mm = {fr(kirsch(10))} MPa")
+print(f"σx à 15 mm = {fr(kirsch(15))} MPa")
+print(f"discriminant = {fr(discriminant)}, w = {fr(w, 4)}")
+print(f"surcroît de 10 % à y = {fr(y_excess)} mm")
+print(f"soit {fr(y_excess - RADIUS)} mm du bord")
 ```
 
 ![Tôle large percée d'un trou de 10 mm (a = 5 mm), tendue à σ = 50 MPa : graphe exact de σx = σ (2 + (a/y)² + 3 (a/y)⁴)/2 pour y de 5 à 25 mm : 150 MPa au bord du trou (y = 5 mm), 60,9 MPa à y = 10 mm, 53,7 MPa à y = 15 mm, puis la courbe tend vers 50 MPa](img/kt-graphe-ex1.svg)
@@ -574,7 +686,7 @@ print(f"soit {y_excess - RADIUS:.1f} mm du bord")
 
 **Difficulté : 3/5**
 
-Une tige à épaulement, en traction, passe de $D = 24$ mm à $d = 20$ mm avec un congé de rayon $r = 1$ mm. Elle porte $F = 20$ kN, une seule fois (chargement statique). On compare deux matériaux, avec $s = 3$ :
+**Énoncé.** Une tige à épaulement, en traction, passe de $D = 24$ mm à $d = 20$ mm avec un congé de rayon $r = 1$ mm. Elle porte $F = 20$ kN, une seule fois (chargement statique). On compare deux matériaux, avec $s = 3$ :
 
 - acier S235, ductile : $R_{pe} = 235/3 \approx 78{,}3$ MPa ;
 - fonte grise EN-GJL-250, fragile : $R_m = 250$ MPa, d'où $R_p = 250/3 \approx 83{,}3$ MPa (fiche [Kipp, EN-GJL-250](https://www.kippwerk.de/en/en-gjl-250) : $R_m$ de 250 à 350 MPa, allongement inférieur à 1 %).
@@ -586,7 +698,7 @@ Une tige à épaulement, en traction, passe de $D = 24$ mm à $d = 20$ mm avec u
 **Solution**
 
 1. **Nominal et Kt.** $\sigma_{\text{nom}} = 20\,000/(\pi \times 10^2) \approx 63{,}7$ MPa ; $h/r = 2$ et $2h/D \approx 0{,}167$ donnent $K_t \approx 2{,}02$.
-2. **Vérifications.** Acier : $63{,}7 \leq 78{,}3$ MPa, la tige convient. Fonte : $\sigma_{\max} \approx 128{,}5$ MPa dépasse 83,3 MPa, la tige casserait.
+2. **Vérifications.** Acier : $63{,}7 \leq 78{,}3$ MPa, la tige convient. Fonte : $\sigma_{\max} \approx 128{,}5$ MPa dépasse 83,3 MPa, la tige est refusée.
 3. **Effort maximal en fonte.** $F \leq R_p\,S/K_t \approx 12{,}97$ kN avec $r = 1$ mm ; 17,9 kN avec $r = 4$ mm ($K_t \approx 1{,}46$), encore trop peu pour 20 kN.
 
 ::: demonstration
@@ -597,50 +709,31 @@ Une tige à épaulement, en traction, passe de $D = 24$ mm à $d = 20$ mm avec u
 
 **Raisonnement.** Démonstration directe : on calcule la contrainte nominale sur la section nette, $K_t$ par la formule de Pilkey, puis on applique la règle de chaque matériau.
 
-**Étape 1, la contrainte nominale.** La section nette est le disque de diamètre $d$ :
+:::: calcul Tige à épaulement, en acier puis en fonte
+- [3] La section nette est le disque de diamètre $d$ :
 
-$$S = \frac{\pi d^2}{4} = \frac{\pi \times 20^2}{4} \approx 314{,}2 \text{ mm}^2$$
+  $$S = \frac{\pi d^2}{4} \qquad \sigma_{\text{nom}} = \frac{F}{S}$$
 
-On divise l'effort par cette section :
+- [3] Avec $h = (D - d)/2$ et $x = 2h/D$, les coefficients $C_1$ à $C_4$ se lisent sur la ligne de traction qui contient $h/r$ :
 
-$$\sigma_{\text{nom}} = \frac{F}{S} = \frac{20\,000}{314{,}2} \approx 63{,}7 \text{ MPa}$$
+  $$K_t = C_1 + C_2\,x + C_3\,x^2 + C_4\,x^3$$
 
-**Étape 2, le coefficient Kt.** On évalue la fonction de Pilkey $K_t(r)$ en traction pour $r = 1$ mm.
+- [4] Acier ductile, chargé une fois : on vérifie $\sigma_{\text{nom}} \leq R_{pe}$. Fonte fragile : on vérifie $K_t\,\sigma_{\text{nom}} \leq R_p$.
+- [3] Pour la fonte, on isole $F$ dans $K_t\,F/S \leq R_p$ ; $S$ et $K_t$ sont positifs :
 
-:::: calcul Valeur de la fonction Kt(r) en traction pour r = 1 mm
-- [3] Hauteur de marche et rapports : $h = (24 - 20)/2 = 2$ mm, donc $h/r = 2$ et $2h/D = 4/24 \approx 0{,}167$.
-- [4] $h/r = 2$ est dans le domaine $0{,}1 \leq h/r \leq 2$ : on prend la **première** ligne de traction, avec $\sqrt{h/r} = \sqrt{2} \approx 1{,}414$.
-- [3] Coefficients de cette ligne :
+  $$F \leq \frac{R_p\,S}{K_t}$$
 
-  $$C_1 = 0{,}926 + 1{,}157 \times 1{,}414 - 0{,}099 \times 2 \approx 2{,}364$$
-
-- [4] De même, $C_2 = 0{,}012 - 3{,}036 \times 1{,}414 + 0{,}961 \times 2 \approx -2{,}360$, $C_3 \approx 1{,}834$ et $C_4 \approx -0{,}846$.
-- [2] On remplace dans le polynôme en $2h/D$ :
-
-  $$K_t = 2{,}364 - 2{,}360 \times 0{,}167 + 1{,}834 \times 0{,}167^2 - 0{,}846 \times 0{,}167^3$$
-
-- [4] Les quatre termes valent environ $2{,}364$ ; $-0{,}393$ ; $0{,}051$ ; $-0{,}004$.
+- [2] $S \approx 314{,}2$ mm² et $\sigma_{\text{nom}} = 20\,000/314{,}2 \approx 63{,}7$ MPa, sous $78{,}3$ MPa.
+- [2] $h = 2$ mm, $h/r = 2$ et $x \approx 0{,}167$. La première ligne donne $C_1 \approx 2{,}364$ ; $C_2 \approx -2{,}360$ ; $C_3 \approx 1{,}834$ ; $C_4 \approx -0{,}846$.
+- [2] $K_t \approx 2{,}364 - 0{,}393 + 0{,}051 - 0{,}004 \approx 2{,}018$, donc $\sigma_{\max} = 2{,}018 \times 63{,}66 \approx 128{,}5$ MPa, au-dessus de $83{,}3$ MPa.
+- [2] Congé de 1 mm : $F \leq 83{,}33 \times 314{,}2/2{,}018 \approx 12\,970$ N. Congé de 4 mm : $h/r = 0{,}5$ et $K_t \approx 1{,}461$, donc $F \leq 17\,920$ N.
 - [1] Résultat :
 
-  $$K_t \approx 2{,}02$$
+  $$K_t \approx 2{,}02 \qquad \sigma_{\max} \approx 128{,}5 \text{ MPa} \qquad F_{\max} \approx 12{,}97 \text{ kN ou } 17{,}92 \text{ kN}$$
 
 ::::
 
-**Étape 3, l'acier ductile.** En statique, on compare la contrainte nominale à $R_{pe}$ : $63{,}7 \leq 78{,}3$ MPa, la condition est vérifiée.
-
-**Étape 4, la fonte fragile.** On compare la contrainte maximale à $R_p$ :
-
-$$\sigma_{\max} = K_t\,\sigma_{\text{nom}} = 2{,}018 \times 63{,}66 \approx 128{,}5 \text{ MPa}$$
-
-Or $128{,}5 > 83{,}3$ MPa : la condition n'est pas vérifiée.
-
-**Étape 5, l'effort maximal en fonte.** On isole $F$ dans $K_t\,F/S \leq R_p$, en multipliant par $S$ et en divisant par $K_t$, tous deux positifs :
-
-$$F \leq \frac{R_p\,S}{K_t} = \frac{83{,}33 \times 314{,}2}{2{,}018} \approx 12\,970 \text{ N}$$
-
-Avec $r = 4$ mm, $h/r = 0{,}5$ et la même ligne de traction donne $K_t \approx 1{,}46$, d'où $F \leq 83{,}33 \times 314{,}2 / 1{,}461 \approx 17\,920$ N.
-
-**Conclusion.** La tige en S235 porte les 20 kN ($\sigma_{\text{nom}} \approx 63{,}7$ MPa). En fonte EN-GJL-250, le pic de 128,5 MPa la casserait : elle n'admet que 12,97 kN avec un congé de 1 mm, et 17,9 kN avec un congé de 4 mm, ce qui reste insuffisant.
+**Conclusion.** La tige en S235 porte les 20 kN ($\sigma_{\text{nom}} \approx 63{,}7$ MPa). En fonte EN-GJL-250, le pic de 128,5 MPa la fait refuser. Elle n'admet que 12,97 kN avec un congé de 1 mm. Un congé de 4 mm donne 17,9 kN, ce qui reste insuffisant.
 
 :::
 
@@ -650,7 +743,7 @@ import math
 FORCE = 20000.0          # N
 SMALL_D = 20.0           # mm
 BIG_D = 24.0             # mm
-SAFETY = 3.0             # coefficient de sécurité s
+SAFETY = 3.0             # safety factor s
 RE_STEEL = 235.0         # MPa, S235
 RM_CAST = 250.0          # MPa, EN-GJL-250
 RPE_STEEL = RE_STEEL / SAFETY
@@ -658,18 +751,23 @@ RP_CAST = RM_CAST / SAFETY
 N_PER_KN = 1000.0
 
 
+def fr(value, digits=1):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
+
 def kt_tension(r):
-    """Kt d'un épaulement en traction (Pilkey, 2005)."""
+    """Kt of a shoulder in tension (Pilkey, 2005)."""
     step = (BIG_D - SMALL_D) / 2
     step_ratio = step / r                  # h/r
     root = math.sqrt(step_ratio)
     height_ratio = 2 * step / BIG_D        # 2h/D
-    if step_ratio <= 2:                    # première ligne, 0,1 <= h/r <= 2
+    if step_ratio <= 2:                    # first row, 0.1 <= h/r <= 2
         c1 = 0.926 + 1.157 * root - 0.099 * step_ratio
         c2 = 0.012 - 3.036 * root + 0.961 * step_ratio
         c3 = -0.302 + 3.977 * root - 1.744 * step_ratio
         c4 = 0.365 - 2.098 * root + 0.878 * step_ratio
-    else:                                  # deuxième ligne, 2 < h/r <= 20
+    else:                                  # second row, 2 < h/r <= 20
         c1 = 1.200 + 0.860 * root - 0.022 * step_ratio
         c2 = -1.805 - 0.346 * root - 0.038 * step_ratio
         c3 = 2.198 - 0.486 * root + 0.165 * step_ratio
@@ -682,15 +780,15 @@ area = math.pi * SMALL_D ** 2 / 4
 sigma_nom = FORCE / area
 kt_1 = kt_tension(1.0)
 sigma_max = kt_1 * sigma_nom
-print(f"S = {area:.1f} mm², sigma nom = {sigma_nom:.1f} MPa "
-      f"(Rpe acier = {RPE_STEEL:.1f})")
-print(f"Kt (r = 1 mm) = {kt_1:.2f}")
-print(f"sigma max = {sigma_max:.1f} MPa (Rp fonte = {RP_CAST:.1f})")
+print(f"S = {fr(area)} mm², σnom = {fr(sigma_nom)} MPa "
+      f"(Rpe acier = {fr(RPE_STEEL)} MPa)")
+print(f"Kt (r = 1 mm) = {fr(kt_1, 2)}")
+print(f"σmax = {fr(sigma_max)} MPa (Rp fonte = {fr(RP_CAST)} MPa)")
 for radius in (1.0, 4.0):
     kt = kt_tension(radius)
     force_max = RP_CAST * area / kt / N_PER_KN
-    print(f"fonte, r = {radius:.0f} mm : Kt = {kt:.2f}, "
-          f"F max = {force_max:.2f} kN")
+    print(f"fonte, r = {radius:.0f} mm : Kt = {fr(kt, 2)}, "
+          f"Fmax = {fr(force_max, 2)} kN")
 ```
 
 ![Tige à épaulement en traction (D = 24 mm, d = 20 mm), effort maximal admissible en fonction du rayon r du congé de 0,5 à 5 mm : acier S235 ductile, Kt ignoré, F = Rpe S = 24,6 kN (droite verte) ; fonte EN-GJL-250 fragile, F = Rp S / Kt (courbe rouge) : 12,97 kN pour r = 1 mm (Kt = 2,02) et 17,92 kN pour r = 4 mm (Kt = 1,46) ; effort de service 20 kN](img/kt-graphe-ex2.svg)
@@ -729,25 +827,25 @@ On utilise la ligne « torsion » du tableau de Pilkey (domaine $0{,}25 \leq h/r
 **Raisonnement.** Démonstration directe : contrainte nominale de torsion d'un arbre plein, puis polynôme de Pilkey dans son domaine, puis comparaison à la limite.
 
 :::: calcul Épaulement en torsion
-- [3] Contrainte nominale de torsion sur le petit diamètre :
+- [3] Contrainte nominale de torsion, sur le petit diamètre :
 
-  $$\tau_{\text{nom}} = \frac{16\,M_t}{\pi\,d^3} = \frac{16 \times 150\,000}{\pi \times 32^3} \approx 23{,}3 \text{ MPa}$$
+  $$\tau_{\text{nom}} = \frac{16\,M_t}{\pi\,d^3}$$
 
-- [4] Hauteur de marche $h = (40 - 32)/2 = 4$ mm et $2h/D = 8/40 = 0{,}2$.
-- [4] Pour $r = 2$ mm, $h/r = 2$ et $\sqrt{2} \approx 1{,}414$ : $C_1 \approx 1{,}862$, $C_2 \approx -2{,}116$, $C_3 \approx 1{,}918$, $C_4 \approx -0{,}647$.
-- [3] Polynôme de Pilkey :
+- [3] Avec $h = (D - d)/2$ et $x = 2h/D$, le polynôme de Pilkey en torsion donne :
 
-  $$K_{ts} = 1{,}862 - 2{,}116 \times 0{,}2 + 1{,}918 \times 0{,}04 - 0{,}647 \times 0{,}008 \approx 1{,}51$$
+  $$K_{ts} = C_1 + C_2\,x + C_3\,x^2 + C_4\,x^3 \qquad \tau_{\max} = K_{ts}\,\tau_{\text{nom}}$$
 
-- [4] De même, $K_{ts} \approx 1{,}79$ pour $r = 1$ mm ($h/r = 4$, borne du domaine) et $1{,}32$ pour $r = 4$ mm ($h/r = 1$).
-- [4] Contraintes maximales : $1{,}791 \times 23{,}31 \approx 41{,}8$ MPa ; $1{,}511 \times 23{,}31 \approx 35{,}2$ MPa ; $1{,}318 \times 23{,}31 \approx 30{,}7$ MPa.
+- [4] $h$ et $x$ sont les mêmes pour les trois rayons. Seul $h/r$ change, et il reste dans le domaine de 0,25 à 4.
+- [2] $\tau_{\text{nom}} = 16 \times 150\,000/(\pi \times 32^3) \approx 23{,}31$ MPa ; $h = 4$ mm et $x = 0{,}2$.
+- [2] Pour $r = 2$ mm, $h/r = 2$ : $C_1 \approx 1{,}862$ ; $C_2 \approx -2{,}116$ ; $C_3 \approx 1{,}918$ ; $C_4 \approx -0{,}647$, d'où $K_{ts} \approx 1{,}862 - 0{,}423 + 0{,}077 - 0{,}005 \approx 1{,}511$.
+- [2] De même, $K_{ts} \approx 1{,}791$ pour $r = 1$ mm ($h/r = 4$, borne du domaine) et $1{,}318$ pour $r = 4$ mm ($h/r = 1$).
 - [1] Résultat :
 
   $$\tau_{\max} \approx 41{,}8 \;;\; 35{,}2 \;;\; 30{,}7 \text{ MPa pour } r = 1 \;;\; 2 \;;\; 4 \text{ mm}$$
 
 ::::
 
-**Conclusion.** Avec un congé de 1 mm, le pied du congé monte à 41,8 MPa, au-delà des 40 MPa admis. Un congé de 2 mm donne 35,2 MPa, un congé de 4 mm 30,7 MPa : doubler le rayon fait baisser la contrainte de 13 à 16 % à chaque fois.
+**Conclusion.** Avec un congé de 1 mm, le pied du congé monte à 41,8 MPa, au-delà des 40 MPa admis. Un congé de 2 mm donne 35,2 MPa, un congé de 4 mm 30,7 MPa. Doubler le rayon fait baisser la contrainte de 13 à 16 % à chaque fois.
 
 :::
 
@@ -759,26 +857,29 @@ BIG = 40                # mm
 SMALL = 32              # mm
 LIMIT = 40              # MPa
 RADII = [1, 2, 4]       # mm
-# Pilkey, torsion, 0,25 <= h/r <= 4 : (constante, coefficient de racine(h/r), coefficient de h/r)
+# Pilkey, torsion, 0.25 <= h/r <= 4:
+# (constant, factor of sqrt(h/r), factor of h/r)
 TORSION = [(0.905, 0.783, -0.075), (-0.437, -1.969, 0.553),
            (1.557, 1.073, -0.578), (-1.061, 0.171, 0.086)]
 
 
 def fr(value, digits=1):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 nominal = 16 * TORQUE / (math.pi * SMALL ** 3)
 step = (BIG - SMALL) / 2
 x = 2 * step / BIG
-print(f"tau nom = {fr(nominal)} MPa, h = {fr(step)} mm, 2h/D = {fr(x, 2)}")
+print(f"τnom = {fr(nominal)} MPa, h = {fr(step)} mm, 2h/D = {fr(x, 2)}")
 for radius in RADII:
     ratio = step / radius
     coeffs = [a + b * math.sqrt(ratio) + c * ratio for a, b, c in TORSION]
     kts = sum(coeff * x ** k for k, coeff in enumerate(coeffs))
     peak = kts * nominal
-    verdict = "convient" if peak <= LIMIT else "refusé"
-    print(f"r = {radius} mm : h/r = {fr(ratio)}, Kts = {fr(kts, 3)}, tau max = {fr(peak)} MPa ({verdict})")
+    verdict = "admis" if peak <= LIMIT else "refusé"
+    print(f"r = {radius} mm : h/r = {fr(ratio)}, Kts = {fr(kts, 3)},"
+          f" τmax = {fr(peak)} MPa ({verdict})")
 ```
 
 ![Exercice 4 : graphe exact du coefficient Kts de l'épaulement 40/32 mm en torsion (formule de Pilkey) et de τmax = Kts × 23,3 MPa en fonction du rayon r du congé, de 1 à 4 mm ; τmax ≈ 41,8 MPa pour r = 1 mm, 35,2 MPa pour r = 2 mm, 30,7 MPa pour r = 4 mm ; tirets rouges : limite 40 MPa, franchie vers r ≈ 1,2 mm](img/kt-torsion-epaulement.svg)
@@ -820,19 +921,20 @@ On calcule $K_t$ en flexion par les formules de Pilkey, puis $K_f$ avec la sensi
 **Raisonnement.** Démonstration directe : le polynôme de Pilkey donne $K_t$, qui ne dépend que de la forme ; la formule de Peterson donne $q$, qui dépend du rayon et de l'acier ; on combine.
 
 :::: calcul Coefficients effectifs de deux aciers
-- [3] Géométrie commune aux deux congés :
+- [3] Géométrie commune aux deux congés, puis coefficient théorique :
 
-  $$h = \frac{D - d}{2} = 2{,}5 \text{ mm} \qquad \frac{2h}{D} = \frac{5}{30} \approx 0{,}167$$
+  $$h = \frac{D - d}{2} \qquad x = \frac{2h}{D} \qquad K_t = C_1 + C_2\,x + C_3\,x^2 + C_4\,x^3$$
 
-- [4] Pilkey en flexion : $h/r = 5$ (ligne $2 \leq h/r \leq 20$) donne $K_t \approx 2{,}586$ ; $h/r = 1$ (ligne $0{,}1 \leq h/r \leq 2$) donne $K_t \approx 1{,}666$.
-- [3] Longueurs de Peterson, avec $2\,070/500 = 4{,}14$ et $2\,070/1\,100 \approx 1{,}882$ :
+- [3] Pour chaque acier, longueur de Peterson, sensibilité et coefficient effectif :
 
-  $$a_{500} = 0{,}025 \times 4{,}14^{1{,}8} \approx 0{,}323 \text{ mm} \qquad a_{1100} = 0{,}025 \times 1{,}882^{1{,}8} \approx 0{,}078 \text{ mm}$$
+  $$a = 0{,}025\left(\frac{2\,070}{R_m}\right)^{1{,}8} \qquad q = \frac{1}{1 + a/r} \qquad K_f = 1 + q\,(K_t - 1)$$
 
-- [4] Congé de 0,5 mm : $q = 1/(1 + 0{,}323/0{,}5) \approx 0{,}608$ et $q = 1/(1 + 0{,}078/0{,}5) \approx 0{,}865$.
-- [4] Donc $K_f = 1 + 0{,}608 \times 1{,}586 \approx 1{,}96$ et $K_f = 1 + 0{,}865 \times 1{,}586 \approx 2{,}37$.
-- [4] Congé de 2,5 mm : $q \approx 0{,}886$ et $0{,}970$, d'où $K_f \approx 1{,}59$ et $1{,}65$.
-- [4] Gain de l'acier allié : $(2{,}372 - 1{,}646)/2{,}372 \approx 0{,}31$, soit environ 30 %.
+- [4] $K_t$ ne dépend que de la forme. $a$ ne dépend que de l'acier. $q$ dépend des deux.
+- [2] $h = 2{,}5$ mm et $x \approx 0{,}167$. Pour $h/r = 5$ (deuxième ligne), $K_t \approx 2{,}586$ ; pour $h/r = 1$ (première ligne), $K_t \approx 1{,}666$.
+- [2] $a \approx 0{,}323$ mm pour 500 MPa et $a \approx 0{,}078$ mm pour 1 100 MPa.
+- [2] Congé de 0,5 mm : $q \approx 0{,}608$ et $0{,}865$, donc $K_f \approx 1{,}96$ et $2{,}37$.
+- [2] Congé de 2,5 mm : $q \approx 0{,}886$ et $0{,}970$, donc $K_f \approx 1{,}59$ et $1{,}65$.
+- [2] Gain de l'acier allié : $(2{,}372 - 1{,}646)/2{,}372 \approx 0{,}31$, soit environ 30 %.
 - [1] Résultat :
 
   $$K_f \approx 1{,}96 \text{ et } 2{,}37 \;(r = 0{,}5 \text{ mm}) \qquad K_f \approx 1{,}59 \text{ et } 1{,}65 \;(r = 2{,}5 \text{ mm})$$
@@ -849,11 +951,11 @@ import math
 BIG = 30                # mm
 SMALL = 25              # mm
 RADII = [0.5, 2.5]      # mm
-STRENGTHS = [500, 1100] # MPa
+STRENGTHS = [500, 1100]  # MPa
 PETERSON = 0.025        # mm
 REFERENCE = 2070        # MPa
 EXPONENT = 1.8
-SPLIT = 2               # h/r : changement de ligne du tableau de Pilkey
+SPLIT = 2               # h/r where Pilkey's table changes row
 BENDING_LOW = [(0.947, 1.206, -0.131), (0.022, -3.405, 0.915),
                (0.869, 1.777, -0.555), (-0.810, 0.422, -0.260)]
 BENDING_HIGH = [(1.232, 0.832, -0.008), (-3.813, 0.968, -0.260),
@@ -861,7 +963,8 @@ BENDING_HIGH = [(1.232, 0.832, -0.008), (-3.813, 0.968, -0.260),
 
 
 def fr(value, digits=3):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 step = (BIG - SMALL) / 2
@@ -875,7 +978,9 @@ for radius in RADII:
     for strength in STRENGTHS:
         length = PETERSON * (REFERENCE / strength) ** EXPONENT
         q = 1 / (1 + length / radius)
-        print(f"   Rm = {strength} MPa : a = {fr(length)} mm, q = {fr(q)}, Kf = {fr(1 + q * (kt - 1), 2)}")
+        kf = 1 + q * (kt - 1)
+        print(f"   Rm = {strength} MPa : a = {fr(length)} mm,"
+              f" q = {fr(q)}, Kf = {fr(kf, 2)}")
 ```
 
 ![Exercice 5 : graphe exact du coefficient effectif Kf = 1 + q (Kt − 1) de l'épaulement 30/25 mm en flexion en fonction du rayon r du congé, de 0,3 à 3 mm, pour Rm = 500 MPa (bleu) et Rm = 1 100 MPa (rouge), avec Kt de Pilkey (tirets gris) ; à r = 0,5 mm : Kt ≈ 2,59, Kf ≈ 1,96 et 2,37 ; à r = 2,5 mm : Kt ≈ 1,67, Kf ≈ 1,59 et 1,65](img/kt-kf-aciers.svg)
@@ -891,9 +996,9 @@ for radius in RADII:
 
 **Difficulté : 4/5**
 
-L'arbre du treuil (fil 3) reçoit un épaulement de $D = 55$ mm à $d = 45$ mm juste à gauche du tambour, au point A. L'arbre est en S235 avec $s = 3$, soit $R_{pe} \approx 78{,}3$ MPa. Au point A, $M_f = 367{,}9$ N·m et $M_t = 490{,}5$ N·m.
+**Énoncé.** L'[arbre du treuil](../fil-3-composees/flexion-torsion-arbres.md) reçoit un épaulement de $D = 55$ mm à $d = 45$ mm juste à gauche du tambour, au point A. L'arbre est en S235 avec $s = 3$, soit $R_{pe} \approx 78{,}3$ MPa. Au point A, $M_f = 367{,}9$ N·m et $M_t = 490{,}5$ N·m.
 
-![Exercice 6, montage à l'échelle : arbre du tambour sur deux paliers O et B distants de 300 mm, tambour de rayon 100 mm au milieu C, câble vertical F = 4 905 N, couple M_t appliqué par le réducteur ; épaulement de D = 55 mm à d = 45 mm avec un congé de rayon r à choisir, juste à gauche du tambour, au point A](img/kt-montage.svg)
+![Exercice 6, montage à l'échelle : arbre du tambour sur deux paliers O et B distants de 300 mm, tambour de rayon 100 mm au milieu C, câble vertical F = 4 905 N, couple Mt appliqué par le réducteur ; épaulement de D = 55 mm à d = 45 mm avec un congé de rayon r à choisir, juste à gauche du tambour, au point A](img/kt-montage.svg)
 
 L'arbre tourne : la flexion est alternée. En attendant le calcul en fatigue, le bureau d'études impose une règle prudente : la contrainte maximale de flexion au pied du congé, $K_t\,\sigma_{\text{nom}}$, ne doit pas dépasser $R_{pe}$.
 
@@ -918,50 +1023,51 @@ L'arbre tourne : la flexion est alternée. En attendant le calcul en fatigue, le
 **Raisonnement.** Démonstration directe : on transforme la règle en une condition sur $K_t$, puis on utilise la décroissance de la fonction $K_t(r)$ pour trouver le rayon limite.
 
 :::: calcul Rayon minimal du congé
-- [3] Contrainte nominale de flexion sur le petit diamètre :
+- [3] Contraintes nominales sur le petit diamètre :
 
-  $$\sigma_{\text{nom}} = \frac{32 \times 367\,875}{\pi \times 45^3} \approx 41{,}12 \text{ MPa}$$
+  $$\sigma_{\text{nom}} = \frac{32\,M_f}{\pi\,d^3} \qquad \tau_{\text{nom}} = \frac{16\,M_t}{\pi\,d^3}$$
 
-- [3] La règle s'écrit $K_t(r)\,\sigma_{\text{nom}} \leq R_{pe}$ ; on divise par $\sigma_{\text{nom}}$, positif, sans changer le sens :
+- [3] La règle s'écrit $K_t(r)\,\sigma_{\text{nom}} \leq R_{pe}$. On divise par $\sigma_{\text{nom}}$, positif, sans changer le sens :
 
-  $$K_t(r) \leq \frac{R_{pe}}{\sigma_{\text{nom}}} = \frac{78{,}33}{41{,}12} \approx 1{,}905$$
+  $$K_t(r) \leq \frac{R_{pe}}{\sigma_{\text{nom}}}$$
 
-- [4] Pour $r = 1{,}25$ mm, $h/r = 4$ : la deuxième ligne de flexion donne $K_t \approx 2{,}371$, donc $\sigma_{\max} \approx 97{,}5$ MPa.
-- [4] Pour $r = 2$ mm, $h/r = 2{,}5$ : $K_t \approx 2{,}054$ et $\sigma_{\max} \approx 84{,}5$ MPa.
-- [4] Pour $r = 3$ mm, $h/r \approx 1{,}667$ : la première ligne donne $C_1 \approx 2{,}286$, $C_2 \approx -2{,}849$, $C_3 \approx 2{,}238$, $C_4 \approx -0{,}699$, d'où $K_t \approx 1{,}837$ et $\sigma_{\max} \approx 75{,}6$ MPa.
-- [4] Pour $r = 5$ mm, $h/r = 1$ : $K_t \approx 1{,}639$ et $\sigma_{\max} \approx 67{,}4$ MPa.
-- [3] La fonction $K_t(r)$ décroît quand $r$ augmente (les quatre valeurs ci-dessus et le graphe le montrent), donc la condition équivaut à $r \geq r_{\min}$ ; elle vaut 1,922 en $r = 2{,}5$ mm et 1,837 en $r = 3$ mm, donc, continue, elle passe par 1,905 entre les deux.
-- [4] Par dichotomie sur cet intervalle (programme ci-dessous), $K_t(r) = 1{,}905$ pour $r \approx 2{,}59$ mm.
-- [3] Pour $r = 3$ mm en torsion, la ligne de torsion donne $K_{ts} \approx 1{,}478$, et $\tau_{\text{nom}} \approx 27{,}41$ MPa :
-
-  $$\tau_{\max} = 1{,}478 \times 27{,}41 \approx 40{,}5 \text{ MPa}$$
-
+- [4] La fonction $K_t(r)$ décroît quand $r$ augmente (constat sur les valeurs et sur le graphe). La condition équivaut donc à $r \geq r_{\min}$, où $r_{\min}$ donne l'égalité.
+- [2] $\sigma_{\text{nom}} \approx 41{,}12$ MPa et $\tau_{\text{nom}} \approx 27{,}41$ MPa. Il faut $K_t \leq 78{,}33/41{,}12 \approx 1{,}905$.
+- [2] $r = 1{,}25$ mm : $h/r = 4$, $K_t \approx 2{,}371$ et $\sigma_{\max} \approx 97{,}5$ MPa. $r = 2$ mm : $h/r = 2{,}5$, $K_t \approx 2{,}054$ et $84{,}5$ MPa.
+- [2] $r = 3$ mm : $h/r \approx 1{,}667$, $K_t \approx 1{,}837$ et $75{,}6$ MPa. $r = 5$ mm : $h/r = 1$, $K_t \approx 1{,}639$ et $67{,}4$ MPa.
+- [2] $K_t$ vaut 1,922 en $r = 2{,}5$ mm et 1,837 en $r = 3$ mm. Il passe par 1,905 entre les deux ; la dichotomie du programme donne $r \approx 2{,}59$ mm.
+- [2] En torsion, pour $r = 3$ mm : $K_{ts} \approx 1{,}478$ et $\tau_{\max} = 1{,}478 \times 27{,}41 \approx 40{,}5$ MPa.
 - [1] Résultat :
 
   $$r_{\min} \approx 2{,}59 \text{ mm} \qquad r = 3 \text{ mm} \qquad \sigma_{\max} \approx 75{,}6 \text{ MPa} \leq 78{,}3 \text{ MPa}$$
 
 ::::
 
-**Conclusion.** La règle impose $K_t \leq 1{,}905$, soit un congé d'au moins 2,59 mm ; avec $r = 3$ mm, $K_t \approx 1{,}84$ et la contrainte maximale de flexion vaut 75,6 MPa, sous $R_{pe} \approx 78{,}3$ MPa ; en torsion, $\tau_{\max} \approx 40{,}5$ MPa.
+**Conclusion.** La règle impose $K_t \leq 1{,}905$, soit un congé d'au moins 2,59 mm. Avec $r = 3$ mm, $K_t \approx 1{,}84$ et la contrainte maximale de flexion vaut 75,6 MPa, sous $R_{pe} \approx 78{,}3$ MPa. En torsion, $\tau_{\max} \approx 40{,}5$ MPa.
 
 :::
 
 ```python run
 import math
 
-MF = 367875.0            # N.mm, moment de flexion au point A
-MT = 490500.0            # N.mm, couple
+MF = 367875.0            # N·mm, bending moment at A
+MT = 490500.0            # N·mm, torque
 SMALL_D = 45.0           # mm
 BIG_D = 55.0             # mm
 RE = 235.0               # MPa, S235
-SAFETY = 3.0             # coefficient de sécurité s
+SAFETY = 3.0             # safety factor s
 RPE = RE / SAFETY        # MPa
-CHOSEN_RADIUS = 3.0      # mm, rayon rond retenu
+CHOSEN_RADIUS = 3.0      # mm, chosen round radius
 BISECTION_STEPS = 50
 
 
+def fr(value, digits=1):
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
+
+
 def shoulder_ratios(r):
-    """Rapports h/r, racine de h/r et 2h/D de l'épaulement."""
+    """Return h/r, its square root and 2h/D for the shoulder."""
     step = (BIG_D - SMALL_D) / 2
     step_ratio = step / r
     return step_ratio, math.sqrt(step_ratio), 2 * step / BIG_D
@@ -975,14 +1081,14 @@ def polynomial(coefficients, height_ratio):
 
 
 def kt_bending(r):
-    """Kt d'un épaulement en flexion (Pilkey, 2005)."""
+    """Kt of a shoulder in bending (Pilkey, 2005)."""
     step_ratio, root, height_ratio = shoulder_ratios(r)
-    if step_ratio <= 2:                    # première ligne, 0,1 <= h/r <= 2
+    if step_ratio <= 2:                    # first row, 0.1 <= h/r <= 2
         coefficients = (0.947 + 1.206 * root - 0.131 * step_ratio,
                         0.022 - 3.405 * root + 0.915 * step_ratio,
                         0.869 + 1.777 * root - 0.555 * step_ratio,
                         -0.810 + 0.422 * root - 0.260 * step_ratio)
-    else:                                  # deuxième ligne, 2 < h/r <= 20
+    else:                                  # second row, 2 < h/r <= 20
         coefficients = (1.232 + 0.832 * root - 0.008 * step_ratio,
                         -3.813 + 0.968 * root - 0.260 * step_ratio,
                         7.423 - 4.868 * root + 0.869 * step_ratio,
@@ -991,7 +1097,7 @@ def kt_bending(r):
 
 
 def kt_torsion(r):
-    """Kts d'un épaulement en torsion (Pilkey, 2005), 0,25 <= h/r <= 4."""
+    """Kts of a shoulder in torsion (Pilkey), 0.25 <= h/r <= 4."""
     step_ratio, root, height_ratio = shoulder_ratios(r)
     coefficients = (0.905 + 0.783 * root - 0.075 * step_ratio,
                     -0.437 - 1.969 * root + 0.553 * step_ratio,
@@ -1003,22 +1109,22 @@ def kt_torsion(r):
 sigma_nom = 32 * MF / (math.pi * SMALL_D ** 3)
 tau_nom = 16 * MT / (math.pi * SMALL_D ** 3)
 kt_limit = RPE / sigma_nom
-print(f"sigma nom = {sigma_nom:.2f} MPa, Kt limite = {kt_limit:.3f}")
+print(f"σnom = {fr(sigma_nom, 2)} MPa, Kt limite = {fr(kt_limit, 3)}")
 for radius in (1.25, 2.0, 3.0, 5.0):
     kt = kt_bending(radius)
-    print(f"r = {radius} mm : Kt = {kt:.3f}, sigma max = "
-          f"{kt * sigma_nom:.1f} MPa")
-low, high = 2.5, 3.0                       # Kt(2,5) > Kt limite > Kt(3)
+    print(f"r = {fr(radius, 2)} mm : Kt = {fr(kt, 3)}, σmax = "
+          f"{fr(kt * sigma_nom)} MPa")
+low, high = 2.5, 3.0                       # Kt(2.5) > Kt limit > Kt(3)
 for _ in range(BISECTION_STEPS):
     middle = (low + high) / 2
     if kt_bending(middle) > kt_limit:
         low = middle
     else:
         high = middle
-print(f"rayon minimal = {high:.2f} mm")
+print(f"rayon minimal = {fr(high, 2)} mm")
 kts = kt_torsion(CHOSEN_RADIUS)
-print(f"r = {CHOSEN_RADIUS:.0f} mm : tau nom = {tau_nom:.2f} MPa, "
-      f"Kts = {kts:.3f}, tau max = {kts * tau_nom:.1f} MPa")
+print(f"r = {CHOSEN_RADIUS:.0f} mm : τnom = {fr(tau_nom, 2)} MPa, "
+      f"Kts = {fr(kts, 3)}, τmax = {fr(kts * tau_nom)} MPa")
 ```
 
 ![Exercice 6, graphe exact de σmax = Kt(r) × 41,1 MPa au pied du congé de l'épaulement 55/45 mm en flexion, pour r de 1,25 à 8 mm : la courbe coupe Rpe = 78,3 MPa en r = 2,59 mm ; 97,5 MPa pour r = 1,25 mm, 84,5 MPa pour r = 2 mm, 75,6 MPa pour r = 3 mm (choix), 67,4 MPa pour r = 5 mm](img/kt-graphe-ex3.svg)
@@ -1030,24 +1136,26 @@ print(f"r = {CHOSEN_RADIUS:.0f} mm : tau nom = {tau_nom:.2f} MPa, "
 - **Point vert.** Le choix $r = 3$ mm donne 75,6 MPa, avec une petite marge.
 - **Interprétation.** Gagner 1 mm de rayon (de 2 à 3 mm) fait baisser le pic de 9 MPa ; au-delà de 5 mm, le gain devient faible.
 
-**Décision : on retient un congé de rayon $r = 3$ mm à l'épaulement 55/45 mm de l'arbre du treuil ; $K_t \approx 1{,}84$, la contrainte maximale de flexion vaut 75,6 MPa, sous $R_{pe} \approx 78{,}3$ MPa ; si un roulement impose un rayon plus petit, bague entretoise ou gorge de décharge.**
+**Décision : on retient un congé de rayon $r = 3$ mm à l'épaulement 55/45 mm de l'arbre du treuil. $K_t \approx 1{,}84$ et la contrainte maximale de flexion vaut 75,6 MPa, sous $R_{pe} \approx 78{,}3$ MPa. Si un roulement impose un rayon plus petit, on monte une bague entretoise ou l'on creuse une gorge de décharge.**
 
 En fatigue, ce congé donne $K_f \approx 1{,}78$ en C45 et $1{,}81$ en 42CrMo4, l'acier que retiennent les cours suivants.
 
-## Exercice 7 — La patte de fixation d'un vérin en fonte (exercice pivot : épaisseur d'une patte percée en matériau fragile)
+## Exercice 7 — La patte de fixation d'un vérin en fonte (exercice pivot : hydraulique et choix du matériau)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un vérin hydraulique de presse, d'alésage $D = 63$ mm, travaille à $p = 100$ bar. Il est fixé au bâti par une patte en fonte grise EN-GJL-250 ($R_m = 250$ MPa), percée pour l'axe. La patte a une largeur $W = 90$ mm ; l'axe impose un trou de $d = 30$ mm. Quand le vérin tire, la patte est tendue par l'effort du vérin. On prend $s = 3$.
+**Énoncé.** Un vérin hydraulique de presse, d'alésage $D = 63$ mm, travaille à $p = 100$ bar. Il est fixé au bâti par une patte en fonte grise EN-GJL-250 ($R_m = 250$ MPa). La patte a une largeur $W = 90$ mm. Elle est percée au milieu d'un trou libre de $d = 30$ mm, où passe un flexible hydraulique.
 
-Pour un trou dans une plaque de largeur finie, la contrainte nominale sur la section nette est $F/((W - d)\,t)$ et l'on utilise la formule de Pilkey $K_t = 3 - 3{,}14\,(d/W) + 3{,}667\,(d/W)^2 - 1{,}527\,(d/W)^3$.
+Quand le vérin tire, son effort tend la patte. Il monte lentement et l'on étudie la tenue statique, avec $s = 3$.
+
+Pour un trou dans une plaque de largeur finie, la contrainte nominale sur la section nette est $F/((W - d)\,t)$ et l'on utilise la formule de l'exercice 1, $K_t = 3 - 3{,}14\,(d/W) + 3{,}667\,(d/W)^2 - 1{,}527\,(d/W)^3$.
 
 1. Calculer l'effort $F$ du vérin.
 2. Calculer $K_t$ et l'épaisseur minimale $t$ de la patte en fonte ; choisir une épaisseur ronde.
-3. Avec un axe de 20 mm, quelle épaisseur suffirait ?
+3. Avec un trou de 20 mm, quelle épaisseur suffirait ?
 4. Quelle épaisseur faudrait-il pour une patte en acier S235 ($R_{pe} \approx 78{,}3$ MPa), chargée de même ?
 
-![Exercice 7 : vérin d'alésage 63 mm à 100 bar, F ≈ 31,2 kN, relié au bâti par une patte en fonte de largeur W = 90 mm, percée d'un trou de 30 mm pour l'axe, d'épaisseur t à choisir ; section nette de 2 × 30 mm de part et d'autre du trou ; points rouges : pic de contrainte au bord du trou, Kt ≈ 2,30](img/kt-patte-montage.svg)
+![Exercice 7 : vérin d'alésage 63 mm à 100 bar, F ≈ 31,2 kN, relié au bâti par une patte en fonte de largeur W = 90 mm, percée d'un trou libre de 30 mm, d'épaisseur t à choisir ; section nette de 2 × 30 mm de part et d'autre du trou ; points rouges : pic de contrainte au bord du trou, Kt ≈ 2,30](img/kt-patte-montage.svg)
 
 **Rappel.** [Puissance hydraulique et vérins](../../physique/fil-7-fluides/puissance-hydraulique-verins.md) : l'huile à la pression $p$ pousse le piston de surface $S$ avec la force $F = p \times S$ ; 1 bar vaut 0,1 MPa.
 
@@ -1057,39 +1165,46 @@ Pour un trou dans une plaque de largeur finie, la contrainte nominale sur la sec
 
 1. **Effort.** $p = 10$ MPa et $S = \pi \times 63^2/4 \approx 3\,117$ mm² : $F \approx 31\,172$ N.
 2. **Fonte.** $d/W = 1/3$ : $K_t \approx 2{,}30$. Il faut $K_t\,F/((W - d)\,t) \leq R_m/s \approx 83{,}3$ MPa, soit $t \geq 14{,}4$ mm ; on choisit $t = 16$ mm, avec $\sigma_{\max} \approx 74{,}8$ MPa.
-3. **Axe de 20 mm.** $K_t \approx 2{,}47$, mais la section nette passe à 70 mm : $t \geq 13{,}2$ mm, soit 14 mm ($\sigma_{\max} \approx 78{,}5$ MPa).
+3. **Trou de 20 mm.** $K_t \approx 2{,}47$, mais la section nette passe à 70 mm : $t \geq 13{,}2$ mm, soit 14 mm ($\sigma_{\max} \approx 78{,}5$ MPa).
 4. **Acier S235.** Ductile, en statique, on vérifie le nominal : $t \geq 31\,172/(60 \times 78{,}3) \approx 6{,}6$ mm, soit 8 mm.
 
-**Décision : on retient une patte en fonte de 16 mm d'épaisseur avec le trou de 30 mm imposé par l'axe ; le pic au bord du trou vaut 74,8 MPa, sous les 83,3 MPa admis. Une patte en acier S235 de 8 mm suffirait, deux fois plus mince.**
+**Décision : on retient une patte en fonte de 16 mm d'épaisseur avec le trou de 30 mm. Le pic au bord du trou vaut 74,8 MPa, sous les 83,3 MPa admis. Une patte en acier S235 de 8 mm suffirait, deux fois plus mince.**
+
+Si le vérin travaille en cycles répétés, cette vérification statique ne suffit plus : il faut un calcul en [fatigue](fatigue-wohler.md), y compris pour l'acier.
 
 ::: demonstration
 
 **Données.** $D = 63$ mm ; $p = 100$ bar $= 10$ MPa ; $W = 90$ mm ; $d = 30$ ou 20 mm ; fonte $R_m = 250$ MPa ; acier S235 $R_e = 235$ MPa ; $s = 3$.
 
-**On cherche.** $F$, $K_t$, l'épaisseur minimale pour la fonte avec chaque axe, puis pour l'acier.
+**On cherche.** $F$, $K_t$, l'épaisseur minimale pour la fonte avec chaque trou, puis pour l'acier.
 
-**Raisonnement.** Démonstration directe : la pression donne l'effort ; pour la fonte, fragile, on limite la contrainte maximale $K_t\,\sigma_{\text{nom}}$ ; pour l'acier, ductile en statique, la contrainte nominale ; chaque condition donne une épaisseur minimale.
+**Raisonnement.** Démonstration directe : la pression donne l'effort. Pour la fonte, fragile, on limite $K_t\,\sigma_{\text{nom}}$. Pour l'acier, ductile en statique, on limite $\sigma_{\text{nom}}$. Chaque condition donne une épaisseur minimale.
 
 :::: calcul Épaisseur de la patte du vérin
-- [3] Effort du vérin, avec $p$ en N/mm² :
+- [3] Effort du vérin, avec $p$ en N/mm², puis contrainte nominale :
 
-  $$F = p\,\frac{\pi\,D^2}{4} = 10 \times \frac{\pi \times 63^2}{4} \approx 31\,172 \text{ N}$$
+  $$F = p\,\frac{\pi\,D^2}{4} \qquad \sigma_{\text{nom}} = \frac{F}{(W - d)\,t}$$
 
-- [4] Coefficient de concentration pour $d/W = 1/3$ : $K_t = 3 - 1{,}047 + 0{,}407 - 0{,}057 \approx 2{,}304$.
-- [3] Fonte : la condition $K_t\,F/((W - d)\,t) \leq R_m/s$ se résout en $t$, positif :
+- [3] Fonte : la condition $K_t\,\sigma_{\text{nom}} \leq R_m/s$ se résout en $t$, positif :
 
-  $$t \geq \frac{K_t\,F}{(W - d)\,R_m/s} = \frac{2{,}304 \times 31\,172}{60 \times 83{,}33} \approx 14{,}4 \text{ mm}$$
+  $$t \geq \frac{K_t\,F}{(W - d)\,R_m/s}$$
 
-- [4] Avec $t = 16$ mm : $\sigma_{\max} = 2{,}304 \times 31\,172/(60 \times 16) \approx 74{,}8$ MPa $\leq 83{,}3$ MPa.
-- [4] Axe de 20 mm : $d/W \approx 0{,}222$, $K_t \approx 2{,}467$, section nette de 70 mm ; $t \geq 2{,}467 \times 31\,172/(70 \times 83{,}33) \approx 13{,}2$ mm, et 14 mm donnent 78,5 MPa.
-- [4] Acier S235 : $t \geq 31\,172/(60 \times 78{,}33) \approx 6{,}6$ mm ; avec 8 mm, $\sigma_{\text{nom}} \approx 64{,}9$ MPa.
+- [3] Acier ductile, en statique : la condition porte sur la contrainte nominale :
+
+  $$t \geq \frac{F}{(W - d)\,R_{pe}}$$
+
+- [4] Un trou plus petit augmente un peu $K_t$, mais agrandit la section nette : les deux effets s'opposent, il faut calculer.
+- [2] $F = 10 \times \pi \times 63^2/4 \approx 31\,172$ N. Pour $d/W = 1/3$, $K_t \approx 2{,}304$.
+- [2] Fonte, trou de 30 mm : $t \geq 2{,}304 \times 31\,172/(60 \times 83{,}33) \approx 14{,}4$ mm. Avec 16 mm, $\sigma_{\max} \approx 74{,}8$ MPa.
+- [2] Fonte, trou de 20 mm : $K_t \approx 2{,}467$ et $t \geq 13{,}2$ mm. Avec 14 mm, $\sigma_{\max} \approx 78{,}5$ MPa.
+- [2] Acier S235 : $t \geq 31\,172/(60 \times 78{,}33) \approx 6{,}6$ mm. Avec 8 mm, $\sigma_{\text{nom}} \approx 64{,}9$ MPa.
 - [1] Résultat :
 
-  $$F \approx 31{,}2 \text{ kN} \qquad t_{\text{fonte}} = 16 \text{ mm} \;(\sigma_{\max} \approx 74{,}8 \text{ MPa}) \qquad t_{\text{acier}} = 8 \text{ mm}$$
+  $$F \approx 31{,}2 \text{ kN} \qquad t_{\text{fonte}} = 16 \text{ mm} \qquad t_{\text{acier}} = 8 \text{ mm}$$
 
 ::::
 
-**Conclusion.** Le vérin tire avec 31,2 kN. En fonte, le pic au bord du trou impose 16 mm d'épaisseur ($\sigma_{\max} \approx 74{,}8$ MPa). Un axe de 20 mm ferait gagner 2 mm, car la section nette grandit plus vite que $K_t$. L'acier ductile, qui ne craint pas le pic en statique, se contente de 8 mm.
+**Conclusion.** Le vérin tire avec 31,2 kN. En fonte, le pic au bord du trou impose 16 mm d'épaisseur ($\sigma_{\max} \approx 74{,}8$ MPa). Un trou de 20 mm ferait gagner 2 mm, car la section nette grandit plus vite que $K_t$. L'acier ductile, en statique, se contente de 8 mm.
 
 :::
 
@@ -1103,13 +1218,14 @@ HOLES = [30, 20]        # mm
 SAFETY = 3
 CAST_STRENGTH = 250     # MPa, EN-GJL-250
 STEEL_YIELD = 235       # MPa, S235
-CHOSEN = {30: 16, 20: 14}   # mm, épaisseurs rondes retenues
+CHOSEN = {30: 16, 20: 14}   # mm, chosen round thicknesses
 STEEL_PLATE = 8         # mm
 COEFFS = [3.0, -3.14, 3.667, -1.527]
 
 
 def fr(value, digits=1):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    text = f"{value:,.{digits}f}".replace(",", " ")
+    return text.replace(".", ",").replace("-", "−")
 
 
 force = PRESSURE * math.pi * BORE ** 2 / 4
@@ -1121,11 +1237,13 @@ for hole in HOLES:
     net = WIDTH - hole
     t_min = kt * force / (net * cast_allowed)
     peak = kt * force / (net * CHOSEN[hole])
-    print(f"axe de {hole} mm : Kt = {fr(kt, 3)}, t mini fonte = {fr(t_min)} mm, "
-          f"t = {CHOSEN[hole]} mm -> sigma max = {fr(peak)} MPa")
+    print(f"trou de {hole} mm : Kt = {fr(kt, 3)},"
+          f" t mini fonte = {fr(t_min)} mm,"
+          f" avec {CHOSEN[hole]} mm σmax = {fr(peak)} MPa")
 net = WIDTH - HOLES[0]
-print(f"acier S235 : t mini = {fr(force / (net * steel_allowed))} mm, "
-      f"t = {STEEL_PLATE} mm -> sigma nom = {fr(force / (net * STEEL_PLATE))} MPa")
+steel_min = force / (net * steel_allowed)
+print(f"acier S235 : t mini = {fr(steel_min)} mm,"
+      f" avec {STEEL_PLATE} mm σnom = {fr(force / (net * STEEL_PLATE))} MPa")
 ```
 
 ![Exercice 7 : graphe exact de l'épaisseur minimale de la patte en fonction du diamètre d du trou, de 10 à 50 mm, pour W = 90 mm et F ≈ 31,2 kN : fonte EN-GJL-250 avec Kt (rouge), 14,4 mm pour d = 30 mm et 13,2 mm pour d = 20 mm ; acier S235 sur la contrainte nominale (bleu), 6,6 mm pour d = 30 mm ; points verts : choix de 16 mm (fonte) et 8 mm (acier)](img/kt-patte-graphe.svg)
@@ -1134,19 +1252,40 @@ print(f"acier S235 : t mini = {fr(force / (net * steel_allowed))} mm, "
 
 - **Courbe rouge.** En fonte, l'épaisseur minimale croît avec le trou : la section nette rétrécit, alors que $K_t$ baisse un peu.
 - **Courbe bleue.** En acier, seule la section nette compte : la courbe reste plus de deux fois plus basse.
-- **Points verts.** Les choix ronds : 16 mm en fonte, 8 mm en acier, pour l'axe de 30 mm.
+- **Points verts.** Les choix ronds : 16 mm en fonte, 8 mm en acier, pour le trou de 30 mm.
 - **Interprétation.** Pour un matériau fragile, le trou pèse deux fois : par la matière enlevée et par le pic de contrainte qu'il crée.
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. La contrainte nominale vaut 50 MPa et le coefficient théorique 2,4. Combien vaut la contrainte maximale ?
+2. Dans une plaque très large, on double le diamètre d'un petit trou. Que devient $K_t$ ?
+3. Une pièce en acier ductile est chargée une seule fois. Quelle contrainte compare-t-on à $R_{pe}$ ?
+4. Un congé a un coefficient théorique de 2 et une sensibilité de 0,9. Combien vaut son coefficient de fatigue ?
+5. Cette question vient du cours sur la flexion et la torsion des arbres. On double le diamètre d'un arbre, à moment égal. Par combien la contrainte de flexion est-elle divisée ?
+
+**Solution**
+
+1. **120 MPa.** Le produit 2,4 × 50. À revoir : [Le coefficient théorique](#le-coefficient-theorique-de-concentration-de-contrainte).
+2. **Il reste égal à 3.** Seule la forme compte. À revoir : [Le trou circulaire](#le-cas-de-reference-le-trou-circulaire-dans-une-plaque-infinie).
+3. **La contrainte nominale.** Le pic plastifie un tout petit volume. À revoir : [Matériau ductile ou fragile](#materiau-ductile-ou-fragile-en-statique).
+4. **1,9.** Un, plus 0,9 fois un. À revoir : [La sensibilité à l'entaille](#la-sensibilite-a-l-entaille-et-le-coefficient-kf).
+5. **Par 8.** Le module de flexion varie comme le cube du diamètre. À revoir : [Flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md#les-formules).
+
+## L'essentiel
+
 - Près d'une entaille, les lignes de force se resserrent et la contrainte dépasse la contrainte nominale, calculée sur la section nette :
   - $\boldsymbol{K_t = \sigma_{\max} / \sigma_{\text{nom}}}$
   - $\boldsymbol{K_{ts} = \tau_{\max} / \tau_{\text{nom}}}$
-- Un petit trou dans une plaque tendue triple la contrainte (solution de Kirsch, admise) :
+- Un petit trou dans une plaque tendue triple la contrainte (solution de Kirsch) :
   - $\boldsymbol{K_t = 3}$
-- Pour un épaulement, $K_t$ dépend de $r/d$ et de $D/d$ ; il diminue vite quand le congé grandit. On le lit sur les abaques de Peterson ou on le calcule par les formules de Pilkey, dans leur domaine.
-- Acier ductile en statique : on vérifie la contrainte nominale. Matériau fragile : on vérifie la contrainte maximale :
+- Pour un épaulement, $K_t$ dépend de $r/d$ et de $D/d$. Il diminue vite quand le congé grandit. On le lit sur un abaque ou on le calcule par une formule, dans son domaine.
+- Acier ductile en statique : on vérifie la contrainte nominale :
   - $\boldsymbol{\sigma_{\text{nom}} \leq R_{pe}}$
+- Matériau fragile : on vérifie la contrainte maximale :
   - $\boldsymbol{K_t\,\sigma_{\text{nom}} \leq R_m / s}$
 - En fatigue, l'entaille agit par le coefficient effectif, avec la sensibilité de Peterson :
   - $\boldsymbol{K_f = 1 + q\,(K_t - 1)}$
@@ -1167,10 +1306,18 @@ print(f"acier S235 : t mini = {fr(force / (net * steel_allowed))} mm, "
 
 # Ressources et liens
 
-- [YouTube — coefficient de concentration de contrainte Kt, cours de RDM](https://www.youtube.com/results?search_query=coefficient+concentration+de+contrainte+Kt+cours)
-- [YouTube — stress concentration factor, stepped shaft fillet](https://www.youtube.com/results?search_query=stress+concentration+factor+stepped+shaft+fillet)
-- [YouTube — notch sensitivity and fatigue stress concentration factor Kf](https://www.youtube.com/results?search_query=notch+sensitivity+fatigue+stress+concentration+factor+Kf)
-- [Fracturemechanics.org — Kirsch, plaque percée d'un trou rond](https://www.fracturemechanics.org/hole.html)
-- [AMESWeb — calcul de Kt d'un épaulement d'arbre (formules de Pilkey)](https://amesweb.info/StressConcentrationFactor/SteppedShaftWithShoulderFillet.aspx)
-- [Shigley, tutoriel 3-13 « Stress Concentration » (McGraw-Hill)](https://highered.mheducation.com/sites/dl/free/0071311130/365764/Ch03_Section13_Stress_Concentration.pdf)
+## Sources du cours
+
+- [David Roylance, *Closed-Form Solutions*, MIT (PDF, en anglais)](https://web.mit.edu/course/3/3.11/www/modules/airy.pdf) : fonction d'Airy, contraintes autour d'un trou circulaire (p. 3 à 6).
+- [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (PDF)](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) : notion de concentrations de contraintes (p. 49 et 50).
+- [Darrell Socie, *Fatigue of Notches*, université de l'Illinois (PDF, en anglais)](https://fcp.mechse.illinois.edu/files/2014/07/1-Notches.pdf) : coefficient de fatigue et loi de Peterson.
+- [Tutoriel 3-13 du manuel de Shigley, McGraw-Hill (PDF, en anglais)](https://highered.mheducation.com/sites/dl/free/0071311130/365764/Ch03_Section13_Stress_Concentration.pdf) : règle pour un matériau ductile ou fragile.
+- [Fracturemechanics.org, plaque percée (en anglais)](https://www.fracturemechanics.org/hole.html) : solution de Kirsch, formule pour une largeur finie.
+- [AMESWeb, épaulement d'arbre (en anglais)](https://amesweb.info/StressConcentrationFactor/SteppedShaftWithShoulderFillet.aspx) : coefficients de Pilkey.
+
+## Vidéos et liens
+
+- [Vidéo — Fabrice Detrez : concentration des contraintes](https://www.youtube.com/watch?v=wohbdF5phv0)
+- [Vidéo — Samuel Rey-Mermet : concentration de contraintes](https://www.youtube.com/watch?v=Xu37vJVXUYs)
+- [Vidéo — lelaidier david : abaque de concentration de contraintes](https://www.youtube.com/watch?v=iGf8qjeU_FY)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

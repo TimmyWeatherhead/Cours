@@ -28,7 +28,7 @@
 <line x1="680.0" y1="106.0" x2="680.0" y2="244.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="687.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="start" font-style="italic">D</text>
 <line x1="738.0" y1="87.0" x2="762.0" y2="87.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ay)" marker-start="url(#ay)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle">dt</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle">d<tspan font-size="12" baseline-shift="sub">t</tspan></text>
 <circle cx="737.0" cy="105.0" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="300.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">point rouge : contrainte maximale</text>
 </svg>

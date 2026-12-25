@@ -21,7 +21,7 @@
 <circle cx="220.0" cy="215.0" r="38" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
 <circle cx="220.0" cy="177.0" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="220.0" cy="253.0" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="167.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">σ max</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="167.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">max</tspan></text>
 <line x1="58.0" y1="130.0" x2="20.0" y2="130.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="382.0" y1="130.0" x2="420.0" y2="130.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="58.0" y1="215.0" x2="20.0" y2="215.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
@@ -47,7 +47,7 @@
 <line x1="500.0" y1="215.0" x2="860.0" y2="215.0" stroke="#2563eb" stroke-width="1.6"/>
 <circle cx="684.8" cy="140.2" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="684.8" cy="289.8" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="127.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">σ max</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="127.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">σ<tspan font-size="12" baseline-shift="sub">max</tspan></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">D</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="105.0" font-size="15" fill="#1f2937" text-anchor="middle" font-style="italic">d</text>
 <line x1="498.0" y1="215.0" x2="470.0" y2="215.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>

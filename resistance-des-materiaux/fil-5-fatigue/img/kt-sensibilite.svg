@@ -68,11 +68,11 @@
 <circle cx="411.4" cy="83.7" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
 <line x1="415.4" y1="87.7" x2="475.7" y2="151.1" stroke="#7c3aed" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="479.7" y="156.1" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">q = 0,964</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="150.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">Rm = 500 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="150.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">R<tspan font-size="12" baseline-shift="sub">m</tspan> = 500 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="168.0" font-size="13" fill="#059669" text-anchor="start">a = 0,323 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="206.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">C45, Rm = 630 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="206.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">C45, R<tspan font-size="12" baseline-shift="sub">m</tspan> = 630 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="224.0" font-size="13" fill="#2563eb" text-anchor="start">a = 0,213 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="262.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">42CrMo4, Rm = 900 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="262.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">42CrMo4, R<tspan font-size="12" baseline-shift="sub">m</tspan> = 900 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="280.0" font-size="13" fill="#7c3aed" text-anchor="start">a = 0,112 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="328.0" font-size="13" fill="#1f2937" text-anchor="start">point orange :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="712.0" y="346.0" font-size="13" fill="#1f2937" text-anchor="start">congé r = 3 mm</text>
