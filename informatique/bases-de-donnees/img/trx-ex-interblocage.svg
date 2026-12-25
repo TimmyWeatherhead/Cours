@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux transactions qui s&#x27;attendent</title>
+<rect x="1" y="1" width="738" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="40.0" y="120.0" width="170.0" height="80.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="154.5" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Transaction 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="177.5" font-size="15.5" fill="#1f2937" text-anchor="middle">déplace A vers B</text>
+<rect x="530.0" y="120.0" width="170.0" height="80.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="615.0" y="154.5" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">Transaction 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="615.0" y="177.5" font-size="15.5" fill="#1f2937" text-anchor="middle">déplace B vers A</text>
+<rect x="285.0" y="30.0" width="170.0" height="60.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="66.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">ligne A</text>
+<rect x="285.0" y="235.0" width="170.0" height="60.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="271.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">ligne B</text>
+<line x1="281.0" y1="66.0" x2="190.0" y2="116.0" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="80.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">tient</text>
+<line x1="459.0" y1="266.0" x2="560.0" y2="204.0" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="580.0" y="258.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">tient</text>
+<line x1="550.0" y1="116.0" x2="461.0" y2="66.0" stroke="#dc2626" stroke-width="2.8" stroke-dasharray="8 5" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="80.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">attend</text>
+<line x1="180.0" y1="204.0" x2="281.0" y2="266.0" stroke="#dc2626" stroke-width="2.8" stroke-dasharray="8 5" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="258.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">attend</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="170.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">personne</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="194.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">n&#x27;avance</text>
+</svg>

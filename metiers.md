@@ -372,6 +372,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Concevoir une base](informatique/bases-de-donnees/concevoir-une-base.md)
 - cours : [Normaliser une base](informatique/bases-de-donnees/normaliser-une-base.md)
 - cours : [Regrouper et comparer en SQL](informatique/bases-de-donnees/sql-groupes-fenetres-vues.md)
+- cours : [Transactions et accès simultanés](informatique/bases-de-donnees/transactions-acces-simultanes.md)
 
 ## Fonction : Développement avec l'IA
 

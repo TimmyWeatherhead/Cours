@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Graphes de précédence</title>
+<rect x="1" y="1" width="738" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="112.0" y1="90.0" x2="258.0" y2="90.0" stroke="#1f2937" stroke-width="2.8" marker-end="url(#m1f2937)"/>
+<line x1="270.0" y1="116.0" x2="209.0" y2="181.0" stroke="#1f2937" stroke-width="2.8" marker-end="url(#m1f2937)"/>
+<circle cx="80" cy="90" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="96.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T1</text>
+<circle cx="290" cy="90" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="96.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T2</text>
+<circle cx="185" cy="205" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="211.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="270.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">sans boucle : ordre 1, 2, 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="40.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">histoire A</text>
+<line x1="480.0" y1="80.0" x2="630.0" y2="80.0" stroke="#dc2626" stroke-width="2.8" marker-end="url(#mdc2626)"/>
+<line x1="630.0" y1="102.0" x2="480.0" y2="102.0" stroke="#dc2626" stroke-width="2.8" marker-end="url(#mdc2626)"/>
+<line x1="640.0" y1="116.0" x2="579.0" y2="181.0" stroke="#1f2937" stroke-width="2.8" marker-end="url(#m1f2937)"/>
+<circle cx="450" cy="90" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="450.0" y="96.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T1</text>
+<circle cx="660" cy="90" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="96.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T2</text>
+<circle cx="555" cy="205" r="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="211.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">T3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="270.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">boucle entre 1 et 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="40.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">histoire B</text>
+</svg>
