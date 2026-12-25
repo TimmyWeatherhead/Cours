@@ -98,6 +98,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
+- cours : [Suivre la fabrication chez le fournisseur](conception-industrielle/fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md)
 
 ## Fonction : Achats industriels
 
@@ -113,6 +114,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
 - cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 - cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
+- cours : [Suivre la fabrication chez le fournisseur](conception-industrielle/fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md)
 
 ## Fonction : Approvisionnement et logistique
 

@@ -68,6 +68,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 19 | [Réseaux industriels et supervision](../fil-3-acquisition-et-integration/reseaux-industriels-supervision.md) | BAC+2 | Calculer l'âge d'une valeur affichée, lire une table d'échange et prévoir une coupure |
 | 20 | [Maintenance prévisionnelle](../fil-3-acquisition-et-integration/maintenance-previsionnelle.md) | BAC+4 | Prévoir une date de panne avec sa fourchette, et compter les fausses alarmes |
 | 21 | [Jumeau numérique d'une machine](../fil-3-acquisition-et-integration/jumeau-numerique.md) | BAC+5 | Construire un modèle simple, le corriger avec une mesure et repérer une dérive |
+| 22 | [Suivre la fabrication chez le fournisseur](../fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md) | BAC+4 | Placer des contrôles, mesurer un avancement prouvé et prévoir la vraie date |
 
 # Par où commencer
 
@@ -76,6 +77,7 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Je découvre l'analyse fonctionnelle | [La bête à cornes](../fil-1-analyse-besoin/besoin-bete-a-cornes.md) |
 | Je reçois une demande de machine | [Réceptionner une demande](../fil-3-acquisition-et-integration/reception-demande-moyen.md) |
 | Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md), puis [Consulter les fournisseurs](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) |
+| La machine est commandée et je veux tenir la date | [Suivre la fabrication chez le fournisseur](../fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md) |
 | Je dois expliquer comment marche une machine | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) |
 | Je dois réduire les risques d'une fabrication | [L'AMDEC procédé](../fil-2-analyse-technique/amdec-processus-fabrication.md) |
 | Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), puis [Sécurité et marquage CE](../fil-3-acquisition-et-integration/securite-machine-marquage-ce.md) |
