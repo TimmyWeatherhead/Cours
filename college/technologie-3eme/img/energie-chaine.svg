@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 170" width="820" height="170" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L&#x27;énergie d&#x27;un vélo électrique</title>
+<rect x="1" y="1" width="818" height="168" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="18.0" y="45.0" width="130.0" height="60.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="83.0" y="81.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Alimenter</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="83.0" y="130.0" font-size="16" fill="#1f2937" text-anchor="middle">batterie</text>
+<line x1="148.0" y1="75.0" x2="192.0" y2="75.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="196.0" y="45.0" width="130.0" height="60.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="261.0" y="81.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">Distribuer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="261.0" y="130.0" font-size="16" fill="#1f2937" text-anchor="middle">circuit</text>
+<line x1="326.0" y1="75.0" x2="370.0" y2="75.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="374.0" y="45.0" width="130.0" height="60.0" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="439.0" y="81.0" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">Convertir</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="439.0" y="130.0" font-size="16" fill="#1f2937" text-anchor="middle">moteur</text>
+<line x1="504.0" y1="75.0" x2="548.0" y2="75.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="552.0" y="45.0" width="130.0" height="60.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="617.0" y="81.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">Transmettre</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="617.0" y="130.0" font-size="16" fill="#1f2937" text-anchor="middle">chaîne</text>
+<line x1="682.0" y1="75.0" x2="722.0" y2="75.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<circle cx="762" cy="75" r="36" fill="none" stroke="#1f2937" stroke-width="4"/>
+<line x1="726.0" y1="75.0" x2="798.0" y2="75.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="736.5" y1="49.5" x2="787.5" y2="100.5" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="762.0" y1="39.0" x2="762.0" y2="111.0" stroke="#1f2937" stroke-width="1.4"/>
+<line x1="787.5" y1="49.5" x2="736.5" y2="100.5" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="762.0" y="135.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">roue</text>
+</svg>

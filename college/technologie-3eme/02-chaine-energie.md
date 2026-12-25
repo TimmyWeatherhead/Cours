@@ -6,331 +6,471 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, technologie, cycle-4, chaîne d'énergie, travail, puissance, rendement, palettiseur]
 ordre: 2
-resume: Tout objet technique fait passer l'énergie par quatre fonctions — alimenter, distribuer, convertir, transmettre. On y calcule le travail W = F × d, la puissance P = W/t = F × v et le rendement η, en unités SI (J, W, V, A, Pa). Fil rouge : le convoyeur et les ventouses de la cellule de palettisation.
+resume: Vous appuyez sur les pédales d'un vélo électrique, et il s'élance. L'énergie part de la batterie, passe par le moteur, puis par la chaîne, et arrive à la roue. Ce cours suit ce trajet, étape par étape. On y apprend à trouver où l'énergie se perd, et à choisir un moteur et des engrenages.
 ---
 
-> **Fil rouge 2 (grandeurs & mesures SI)** · **Vient de** : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md) · **Sert à** : [l'énergie : sources, conversions, rendement](06-energie-sources-conversions-rendement.md) · [programmation et robotique](09-programmation-robotique.md)
+> **Fil rouge 2 (grandeurs et mesures)** · **Vient de** : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md) · **Sert à** : [la chaîne d'information](03-chaine-information.md), [énergie, sources et rendement](06-energie-sources-conversions-rendement.md), [programmation et robotique](09-programmation-robotique.md)
 
 > **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · fonctions, solutions et constituants de la chaîne d'énergie
 
+> **Au-delà du programme** · Les formules avec une force et le calcul du rendement préparent le lycée. En 3e, on attend surtout les quatre fonctions et leurs constituants.
+
+**À la fin de ce cours, vous saurez :**
+
+- nommer les quatre fonctions de la chaîne d'énergie (exercice 1) ;
+- calculer une puissance utile, une perte et un rendement (exercices 2 et 5) ;
+- prévoir la vitesse donnée par des engrenages (exercice 3) ;
+- vérifier qu'une ventouse ou un treuil est assez fort (exercices 4 et 6) ;
+- choisir un moteur et un réducteur (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Quatre fonctions pour faire passer l'énergie
+## Quatre fonctions, dans l'ordre
 
-La **chaîne d'énergie** d'un objet décrit le trajet de l'énergie, de la source jusqu'à l'action sur la matière. Elle comporte quatre fonctions, toujours dans le même ordre :
+Dans un vélo électrique, l'énergie suit un trajet :
 
-1. **ALIMENTER** : apporter l'énergie (le réseau électrique $230\,V$, l'air comprimé à $6\,bar$).
-2. **DISTRIBUER** : doser et acheminer l'énergie (variateur de vitesse, distributeur pneumatique).
-3. **CONVERTIR** : transformer l'énergie en mouvement (moteur électrique, vérin, ventouse).
-4. **TRANSMETTRE** : conduire le mouvement jusqu'à la matière (poulie-courroie, bras du robot).
+1. **Alimenter** : la batterie apporte l'énergie.
+2. **Distribuer** : un circuit électronique laisse passer plus ou moins de courant.
+3. **Convertir** : le moteur change l'électricité en mouvement.
+4. **Transmettre** : la chaîne et les pignons conduisent ce mouvement à la roue.
 
-![La chaîne d'énergie de la cellule : ALIMENTER (230 V~, air 6 bar), DISTRIBUER (variateur, distributeurs), CONVERTIR (moteur, vérins, ventouses), TRANSMETTRE (poulie, bras), jusqu'aux cartons de 12 kg déplacés avec W = 72 J par carton](img/02-chaine-energie.svg)
+On retrouve ces quatre fonctions dans un ascenseur, une perceuse ou un robot. Seuls les **constituants** changent.
+
+![Le trajet de l'énergie dans un vélo électrique : batterie, circuit de commande, moteur, chaîne, puis roue](img/energie-chaine.svg)
+
+**Sur le schéma.**
+
+- **Au-dessus.** La fonction : à quoi cela sert.
+- **Au-dessous.** Le constituant : ce qui le fait.
+- **Interprétation.** Si un seul maillon casse, la roue ne tourne plus. On cherche une panne en suivant le trajet.
 
 ::: facile
-L'énergie fait un trajet en quatre étapes.
-Alimenter : on branche la source.
-Distribuer : on dose.
-Convertir : on transforme en mouvement.
-Transmettre : le mouvement arrive sur la matière.
+Alimenter : la batterie donne l'énergie.
+Distribuer : le circuit règle la quantité.
+Convertir : le moteur la change en mouvement.
+Transmettre : la chaîne l'amène à la roue.
 :::
 
-## Travail, puissance, rendement
+## Distribuer, c'est ouvrir un robinet
 
-Quand le tapis exerce une force $F$ sur un carton qui avance de $d$, il fournit un **travail** :
-
-$$W = F \times d$$
-
-Plus ce travail est fait vite, plus la **puissance** est grande :
-
-$$P = \frac{W}{t} = F \times v$$
-
-car $d = v \times t$. Aucune conversion n'est parfaite : le **rendement** compare l'utile à l'absorbé :
-
-$$\eta = \frac{P_{utile}}{P_{absorbée}} \leq 1$$
+La fonction « distribuer » reçoit ses ordres de la [chaîne d'information](03-chaine-information.md). Un interrupteur ouvre ou ferme. Un **variateur** règle aussi la quantité, comme un robinet que l'on ouvre plus ou moins.
 
 ::: facile
-Travail W = F × d, en joules (N·m).
-Puissance P = W/t = F × v, en watts (J/s).
-Rendement η = utile / absorbé, sans unité, ≤ 1.
+Un ordre arrive.
+Le robinet s'ouvre un peu, ou beaucoup.
+Le moteur va plus ou moins vite.
+:::
+
+## Tout n'arrive pas au bout
+
+Touchez une perceuse qui vient de travailler : elle est chaude. Une partie de l'électricité a chauffé le moteur au lieu de tourner la mèche. Cette énergie n'a pas disparu, mais elle ne sert à rien ici. On l'appelle une **perte**.
+
+Le **rendement** est la part qui sert vraiment. Un rendement de 0,7 veut dire que 70 % de l'énergie est utile.
+
+::: facile
+Un moteur chauffe toujours un peu.
+Cette chaleur est une perte.
+Le rendement est la part utile.
+Il reste plus petit que 1.
+:::
+
+## Changer de vitesse
+
+Un moteur tourne vite, mais avec peu de force. Une roue de tapis doit tourner lentement, avec beaucoup de force. Des **engrenages** font l'échange, comme les vitesses d'un vélo dans une côte.
+
+::: facile
+Une petite roue dentée entraîne une grande.
+La grande tourne moins vite.
+Elle pousse plus fort.
 :::
 
 # Les formules
 
-| Grandeur | Symbole | Formule | Unité SI |
-|---|---|---|---|
-| Travail (énergie mécanique) | $W$ | $W = F \times d$ | joule (J) = N·m |
-| Puissance | $P$ | $P = \dfrac{W}{t} = F \times v$ | watt (W) = J/s |
-| Rendement | $\eta$ | $\eta = \dfrac{P_{utile}}{P_{absorbée}}$ | sans unité |
-| Pertes | $P_{pertes}$ | $P_{pertes} = P_{absorbée} - P_{utile}$ | W |
-| Intensité (récepteur purement résistif) | $I$ | $I = \dfrac{P}{U}$ | ampère (A) |
-| Force de préhension d'une ventouse | $F_v$ | $F_v = \Delta p \times S$ | N (Pa × m²) |
-| Poids | $P_g$ | $P_g = m \times g$ avec $g = 9{,}81\,m/s^{2}$ | N |
+## Le rendement
 
-## Le regard du Système international
+On note $P_a$ la puissance absorbée, prise à la source, et $P_u$ la puissance utile, celle qui sert. Le rendement se note $\eta$ (une lettre grecque, « êta ») :
 
-- $1\,J = 1\,N·m = 1\,kg·m^{2}/s^{2}$ et $1\,W = 1\,J/s$ : le travail et la puissance sont des unités dérivées du SI (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- Le bar n'est pas une unité SI : $1\,bar = 10^5\,Pa$. On convertit avant le calcul : $0{,}6\,bar = 60\,000\,Pa$. Le cm² non plus : $1\,cm^2 = 10^{-4}\,m^2$, donc $20\,cm^2 = 0{,}002\,m^2$ (conversions par puissances de 10 et préfixes : [chapitre maths 3](../mathematiques-3eme/03-puissances-prefixes-si-ecriture-scientifique.md)).
-- Tableau d'homogénéité :
+$$\eta = \frac{P_u}{P_a}$$
 
-| Formule | Vérification | Résultat |
-|---|---|---|
-| $W = F d$ | N × m | J ✓ |
-| $P = F v$ | N × m/s = J/s | W ✓ |
-| $I = P/U$ | W / V = (J/s)/(J/C) = C/s | A ✓ |
-| $F_v = \Delta p \, S$ | Pa × m² = N/m² × m² | N ✓ |
-| $P_g = m g$ | kg × m/s² | N ✓ |
+Les pertes valent $P_a - P_u$. Toutes ces puissances sont en watts (W).
+
+## La puissance d'une poussée
+
+Quand une force $F$, en newtons, pousse à la vitesse $v$, en mètres par seconde, sa puissance est :
+
+$$P = F \times v$$
+
+**Ce que cela représente.**
+
+- **Données.** Un tapis pousse un carton avec 120 N, à 0,3 m/s.
+- **Résultat.** $P = 120 \times 0{,}3 = 36$ W.
+- **Interprétation.** Pousser deux fois plus fort, ou deux fois plus vite, demande deux fois plus de puissance.
+
+## Les engrenages
+
+Une roue de $Z_1$ dents tourne à la vitesse $n_1$. Elle entraîne une roue de $Z_2$ dents, qui tourne à la vitesse :
+
+$$n_2 = n_1 \times \frac{Z_1}{Z_2}$$
+
+Les vitesses s'écrivent en tours par minute (tr/min).
+
+![Une roue de 15 dents entraîne une roue de 60 dents : quand la petite fait quatre tours, la grande en fait un](img/energie-engrenage.svg)
+
+**Sur le schéma.**
+
+- **Petite roue.** 15 dents, elle vient du moteur.
+- **Grande roue.** 60 dents, quatre fois plus.
+- **Interprétation.** La petite doit faire quatre tours pour que la grande en fasse un. Les deux tournent en sens contraire.
+
+::: demonstration La vitesse d'une roue dentée
+
+**Données.** Une roue de $Z_1$ dents fait $n_1$ tours par minute. Elle entraîne une roue de $Z_2$ dents. Aucune dent ne saute.
+
+**On cherche.** Le nombre $n_2$ de tours par minute de la seconde roue.
+
+**Raisonnement.** Démonstration directe : on compte les dents qui passent au point de contact en une minute.
+
+**Étape 1, la première roue.** À chaque tour, $Z_1$ dents passent. En une minute, il en passe $n_1 \times Z_1$.
+
+**Étape 2, la seconde roue.** De même, il en passe $n_2 \times Z_2$.
+
+**Étape 3, égaler.** Les dents s'emboîtent une par une, donc les deux nombres sont égaux : $n_1 \times Z_1 = n_2 \times Z_2$.
+
+**Étape 4, isoler.** On divise par $Z_2$ :
+
+$$n_2 = n_1 \times \frac{Z_1}{Z_2}$$
+
+**Conclusion.** La vitesse est en tours par minute, comme $n_1$. Plus la seconde roue a de dents, plus elle est lente.
+
+**Source.** [D. Rowell, *Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://web.mit.edu/2.151/www/Handouts/TwoPorts.pdf).
+
+:::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Besoin + CdCF<br/>(chapitre 1)"] --> B["Chaîne d'énergie<br/>W, P, η"]
-    B --> C["Bilan énergétique<br/>sources, conversions, pertes (ch. 6)"]
-    B --> D["Actionneurs pilotés<br/>par la chaîne d'information (ch. 3, 9)"]
+    B["Besoin et objet technique<br/>chapitre 1"] --> E["Chaîne d'énergie<br/>ce cours"]
+    E --> I["Chaîne d'information<br/>chapitre 3"]
+    E --> S["Énergie et coût<br/>chapitre 6"]
+    E --> R["Robotique<br/>chapitre 9"]
 ```
 
-La chaîne d'énergie est la partie « muscle » de la cellule de palettisation ; la chaîne d'information (chapitre 3) est sa partie « cerveau », qui envoie les ordres à la fonction DISTRIBUER.
+- **Avant.** Le [chapitre 1](01-objet-technique-besoin-bete-a-cornes.md) a dit à quoi l'objet doit servir.
+- **Après.** Le [chapitre 3](03-chaine-information.md) ajoute le cerveau. Le [chapitre 6](06-energie-sources-conversions-rendement.md) calcule ce que l'énergie coûte.
 
 # Exemple travaillé
 
-**Quelle puissance électrique le moteur du tapis absorbe-t-il ?** Le tapis exerce $F = 120\,N$ sur un carton, avance à $v = 0{,}30\,m/s$, le carton est déplacé de $d = 0{,}60\,m$. Le moteur a un rendement $\eta = 0{,}75$ et est alimenté sous $U = 230\,V$. Calculer le travail fourni par carton, la puissance mécanique, la puissance absorbée, les pertes et l'intensité du courant.
+**La situation.** Un moteur fait avancer un tapis. Le tapis pousse un carton avec une force de 120 N, à 0,3 m/s. Le rendement de l'ensemble est de 0,75. Quelle puissance le moteur prend-il à la prise ?
 
-**Étape 1, durée du déplacement.** $t = d/v$ :
+**Étape 1, nommer les fonctions.** La prise **alimente**, le variateur **distribue**, le moteur **convertit**, la courroie **transmet**.
 
-$$t = \frac{0{,}60}{0{,}30} = 2{,}0\,s$$
+**Étape 2, calculer la puissance utile.**
 
-**Étape 2, travail fourni.** On multiplie la force par le déplacement :
+$$P_u = 120 \times 0{,}3 = 36 \text{ W}$$
 
-$$W = F \times d = 120 \times 0{,}60 = 72\,J$$
+**Étape 3, remonter à la puissance absorbée.** Les 36 W ne sont que 75 % du total. On divise donc par 0,75 :
 
-Contrôle par l'autre chemin : $W = P \times t = (F \times v) \times t = 36 \times 2{,}0 = 72\,J$ ✓.
+$$P_a = \frac{36}{0{,}75} = 48 \text{ W}$$
 
-**Étape 3, puissance mécanique.** $P = F \times v$ :
+**Étape 4, calculer les pertes.** $48 - 36 = 12$ W.
 
-$$P_{utile} = 120 \times 0{,}30 = 36\,W$$
+**Étape 5, vérifier.** $36 \div 48 = 0{,}75$ : on retrouve le rendement. Et l'absorbé est bien plus grand que l'utile.
 
-**Étape 4, puissance absorbée et pertes.** On inverse le rendement, $\eta = P_{utile}/P_{absorbée}$ :
+![48 watts entrent dans le moteur : 36 watts poussent le carton, 12 watts deviennent de la chaleur](img/energie-pertes.svg)
 
-$$P_{absorbée} = \frac{P_{utile}}{\eta} = \frac{36}{0{,}75} = 48\,W \qquad P_{pertes} = 48 - 36 = 12\,W$$
+**Sur le schéma.**
 
-**Étape 5, intensité.** Pour un récepteur sous tension $U$ consommant $P$ : $I = P/U$ :
-
-$$I = \frac{48}{230} = 0{,}2087\,A \approx 0{,}21\,A \text{ (valeur approchée)}$$
+- **Largeur des flèches.** Elle est proportionnelle à la puissance.
+- **Flèche rouge.** Les pertes : un quart du total.
+- **Interprétation.** Pour améliorer la machine, on cherche d'abord ce qui chauffe.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-F, v, d, eta, U = 120, 0.30, 0.60, 0.75, 230
-t = d / v
-W = F * d
-P_meca = F * v
-P_abs = P_meca / eta
-I = P_abs / U
-print("t =", fr(t, 1), "s ; W = F x d =", fr(W, 0), "J ; controle W = P x t =", fr(P_meca * t, 0), "J")
-print("P meca = F x v =", fr(P_meca, 0), "W ; P abs = P/eta =", fr(P_abs, 0), "W ; pertes =", fr(P_abs - P_meca, 0), "W")
-print("I = P abs / U =", fr(I, 4), "A (valeur approchée :", fr(I, 2), "A)")
+force, speed, efficiency = 120, 0.3, 0.75
+useful = force * speed
+absorbed = useful / efficiency
+print("puissance utile    :", round(useful), "W")
+print("puissance absorbée :", round(absorbed), "W")
+print("pertes             :", round(absorbed - useful), "W")
 ```
-
-![Bilan de puissance : 48 W absorbés se répartissent en 12 W de pertes et 36 W utiles (rendement 0,75 ; contrôle 48 = 36 + 12)](img/02-bilan-puissance.svg)
-
-![La droite W = F × d (F = 120 N) : le point (0,6 m ; 72 J) correspond au déplacement d'un carton](img/02-graphe-travail.svg)
-
-**Sur le graphe.**
-
-- **Droite.** $W = F \times d = 120 \times d$ : une droite passant par l'origine, de pente $120\,J/m$.
-- **Lecture.** Au déplacement $d = 0{,}6\,m$, on lit $W = 72\,J$ : c'est le travail fourni par carton.
-- **Interprétation.** La pente, c'est la force : plus elle est raide, plus il faut d'énergie par mètre parcouru.
 
 # Pièges classiques
 
-> **Piège 1 — Confondre travail et puissance.** $W$ se mesure en joules (une quantité d'énergie), $P$ en watts (un débit d'énergie). « Le moteur fait 36 J » est faux ; il développe $36\,W$. **Détection** : vérifier l'unité avant de conclure.
+> **Piège classique** : multiplier par le rendement dans le mauvais sens.
+>
+> **Copie fautive.** « $P_a = 36 \times 0{,}75 = 27$ W. »
+>
+> **Diagnostic.** Le moteur prendrait moins qu'il ne donne : c'est impossible.
+>
+> **Correction.** On divise : $36 \div 0{,}75 = 48$ W. L'absorbé est toujours le plus grand.
 
-> **Piège 2 — Oublier de convertir le bar et le cm².** Avec $\Delta p = 0{,}6$ (bar) et $S = 20$ (cm²), le calcul $F = 0{,}6 \times 20 = 12$ est faux : il faut $60\,000\,Pa \times 0{,}002\,m^2 = 120\,N$. **Détection** : convertir d'abord, calculer ensuite.
+> **Piège n°2** : dire que l'énergie perdue disparaît.
+>
+> **Copie fautive.** « 12 W ont disparu. »
+>
+> **Diagnostic.** L'énergie change de forme, elle ne s'efface pas.
+>
+> **Correction.** Ces 12 W **chauffent** le moteur et l'air autour.
 
-> **Piège 3 — Inverser le rendement.** $\eta = P_{utile}/P_{absorbée}$, donc $P_{absorbée} = P_{utile}/\eta$ et non $P_{utile} \times \eta$. Avec $\eta = 0{,}75$, $36 \times 0{,}75 = 27\,W$ serait faux (c'est $48\,W$). **Détection** : le rendement est toujours $\leq 1$, donc l'absorbé est toujours $\geq$ l'utile.
+> **Piège n°3** : confondre convertir et transmettre.
+>
+> **Copie fautive.** « La courroie convertit l'énergie. »
+>
+> **Diagnostic.** Le mouvement entre dans la courroie, et le mouvement en sort.
+>
+> **Correction.** Elle **transmet**. Le moteur convertit : l'électricité y entre, le mouvement en sort.
 
-> **Piège 4 — Mélanger m/s et km/h.** $v = 0{,}30\,m/s$ vaut $1{,}08\,km/h$ ; dans $P = F \times v$, il faut des m/s. **Détection** : le SI demande m/s.
+> **Piège n°4** : inverser les dents.
+>
+> **Copie fautive.** « La grande roue a quatre fois plus de dents, elle tourne quatre fois plus vite. »
+>
+> **Diagnostic.** À chaque dent de la petite roue, la grande n'avance que d'une dent.
+>
+> **Correction.** Elle tourne quatre fois **moins** vite.
 
-> **Piège 5 — Oublier g dans le poids.** La masse $12\,kg$ n'est pas une force : le poids est $P_g = m \times g = 12 \times 9{,}81 = 117{,}72\,N$ (proportionnel à la masse, coefficient g : [proportionnalité, maths ch. 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md)). **Détection** : kg est une masse, N est une force.
+> **Piège n°5** : confondre masse et poids.
+>
+> **Copie fautive.** « Le carton fait 12 kg, il faut 12 N pour le porter. »
+>
+> **Diagnostic.** Une force se mesure en newtons. La Terre attire chaque kilogramme avec environ 9,8 N.
+>
+> **Correction.** $12 \times 9{,}8 \approx 118$ N.
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de lire la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 (×1) — Travail d'une poussée
+## Exercice 1 — Retrouver les fonctions
 
-On pousse un carton avec une force $F = 150\,N$ sur $d = 0{,}50\,m$. Calculer le travail $W$ en joules.
+**Difficulté : 1/5**
 
-**Solution.** $W = F \times d = 150 \times 0{,}50 = 75\,J$. Unités : N × m = J ✓.
+**Énoncé.** Complétez le tableau avec : moteur, variateur, vis, batterie, hélice, gâchette électronique.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-F, d = 150, 0.50
-print("W = F x d =", fr(F * d, 0), "J")
-```
+| Objet | Alimenter | Distribuer | Convertir | Transmettre ou agir |
+|---|---|---|---|---|
+| perceuse sans fil | ? | ? | moteur | mandrin |
+| store électrique | prise de courant | relais | ? | ? |
+| drone | batterie | ? | moteur | ? |
 
-::: demonstration
-**Données.** Une force $F$ (N) et un déplacement $d$ (m) dans la direction de la force.
-**On cherche.** Le travail $W$.
-**Raisonnement.** Définition du travail d'une force constante colinéaire au déplacement : $W = F \, d$.
-**Conclusion.** $W = F d$ (J). Analyse d'unités : N × m = kg·m/s² × m = kg·m²/s² = J ✓.
-:::
+**Solution**
 
-## Exercice 2 (×2) — Puissance, deux chemins
+| Objet | Alimenter | Distribuer | Convertir | Transmettre ou agir |
+|---|---|---|---|---|
+| perceuse sans fil | **batterie** | **gâchette électronique** | moteur | mandrin |
+| store électrique | prise de courant | relais | **moteur** | **vis** |
+| drone | batterie | **variateur** | moteur | **hélice** |
 
-Le travail de l'exercice 1 ($W = 75\,J$) est fourni en $t = 2{,}5\,s$. Calculer la puissance par $P = W/t$, puis vérifier par $P = F \times v$ avec $v = 0{,}20\,m/s$.
+## Exercice 2 — La perceuse
 
-**Solution.** Chemin 1 : $P = W/t = 75/2{,}5 = 30\,W$. Chemin 2 : $P = F \times v = 150 \times 0{,}20 = 30\,W$ ✓. Les deux chemins coïncident car $d = v \times t$.
+**Difficulté : 2/5**
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-W, t, F, v = 75, 2.5, 150, 0.20
-print("P = W/t =", fr(W / t, 0), "W ; chemin 2 : P = F x v =", fr(F * v, 0), "W")
-```
+**Énoncé.** Une perceuse absorbe 600 W. La mèche reçoit 420 W.
 
-::: demonstration
-**Données.** $W$, $t$, $F$, $v$ avec $d = v t$.
-**On cherche.** $P$.
-**Raisonnement.** $P = W/t = F d / t = F (v t)/t = F v$.
-**Conclusion.** $P = W/t = F v$ (W). Analyse d'unités : J/s = W ; N × m/s = W ✓.
-:::
+1. Calculez les pertes.
+2. Calculez le rendement.
+3. Que deviennent les pertes ? Comment les sent-on ?
 
-## Exercice 3 (×2) — Rendement d'un moteur
+**Solution**
 
-Un moteur fournit $P_{utile} = 36\,W$ avec un rendement $\eta = 0{,}75$. Calculer la puissance absorbée et les pertes.
+1. $600 - 420 = 180$ W.
+2. $\eta = 420 \div 600 = 0{,}7$, soit 70 %.
+3. Elles deviennent surtout de la **chaleur**, et un peu de **bruit**. La poignée chauffe, et le moteur souffle de l'air tiède.
 
-**Solution.** $\eta = P_{utile}/P_{absorbée}$ donc $P_{absorbée} = P_{utile}/\eta = 36/0{,}75 = 48\,W$. Pertes : $P_{pertes} = 48 - 36 = 12\,W$. Contrôle : $\eta = 36/48 = 0{,}75$ ✓.
+## Exercice 3 — Le tapis trop rapide
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-P_u, eta = 36, 0.75
-P_a = P_u / eta
-print("P abs = P utile / eta =", fr(P_a, 0), "W ; pertes =", fr(P_a - P_u, 0), "W")
-```
+**Difficulté : 2/5**
 
-::: demonstration
-**Données.** $P_{utile}$, $\eta \leq 1$.
-**On cherche.** $P_{absorbée}$ et $P_{pertes}$.
-**Raisonnement.** $\eta = P_{utile}/P_{absorbée} \Rightarrow P_{absorbée} = P_{utile}/\eta$ ; conservation de l'énergie : $P_{absorbée} = P_{utile} + P_{pertes}$.
-**Conclusion.** $P_{absorbée} = P_{utile}/\eta$ et $P_{pertes} = P_{utile}(1/\eta - 1)$. Analyse d'unités : W/W = sans unité ✓.
-:::
+**Énoncé.** Un moteur tourne à 1 500 tr/min. Une roue de 15 dents entraîne une roue de 60 dents.
 
-## Exercice 4 (×3) — Une ventouse tient-elle le carton ?
+1. À quelle vitesse tourne la grande roue ?
+2. On veut 300 tr/min. Combien de dents faut-il à la grande roue ?
+3. Les deux roues tournent-elles dans le même sens ?
 
-Une ventouse a une section $S = 20\,cm^2$ et règne une dépression $\Delta p = 0{,}6\,bar$. Le carton a une masse $m = 12\,kg$. Calculer la force de préhension d'une ventouse, le poids du carton, et dire combien de ventouses il faut (coefficient de sécurité visé : au moins 2).
+**Solution**
 
-**Solution.** Conversions SI d'abord : $\Delta p = 0{,}6\,bar = 60\,000\,Pa$ ; $S = 20\,cm^2 = 0{,}002\,m^2$. Force d'une ventouse :
+1. $n_2 = 1\,500 \times 15 \div 60 = 375$ tr/min.
+2. Il faut diviser la vitesse par $1\,500 \div 300 = 5$. La grande roue doit avoir $5 \times 15 = 75$ dents.
+3. **Non**, en sens contraire. Avec une chaîne, comme sur un vélo, elles tourneraient dans le même sens.
 
-$$F_v = \Delta p \times S = 60\,000 \times 0{,}002 = 120\,N$$
+## Exercice 4 — Une ventouse suffit-elle ?
 
-Poids du carton : $P_g = m \times g = 12 \times 9{,}81 = 117{,}72\,N$. Une ventouse donne un coefficient $120/117{,}72 \approx 1{,}02 < 2$ : insuffisant. Avec deux ventouses : $F = 240\,N$, coefficient $240/117{,}72 \approx 2{,}04 \geq 2$ ✓. **Décision** : deux ventouses.
+**Difficulté : 3/5**
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-dp_bar, S_cm2, m, g = 0.6, 20, 12, 9.81
-dp = dp_bar * 1e5
-S = S_cm2 * 1e-4
-F_v = dp * S
-P_g = m * g
-print("dp =", fr(dp, 0), "Pa ; S =", fr(S, 3), "m2 ; F ventouse = dp x S =", fr(F_v, 0), "N")
-print("poids du carton P_g = m x g =", fr(P_g, 2), "N ; 2 ventouses :", fr(2 * F_v, 0), "N ; coef =", fr(2 * F_v / P_g, 2))
-```
+**Énoncé.** Une ventouse a une surface de 20 cm². La dépression est de 60 000 pascals. Un pascal est une force de 1 newton sur 1 m². On veut porter un carton de 12 kg.
 
-::: demonstration
-**Données.** $\Delta p$ (Pa), $S$ (m²), $m$ (kg), $g$ (m/s²).
-**On cherche.** $F_v$, $P$, le nombre de ventouses $n$.
-**Raisonnement.** $F_v = \Delta p \, S$ ; $P_g = m g$ ; condition $n \, F_v \geq 2 P_g$.
-**Conclusion.** $n \geq \dfrac{2 m g}{\Delta p \, S}$. Analyse d'unités : Pa × m² = N ; kg × m/s² = N ✓.
-:::
+1. Convertissez la surface en m².
+2. Calculez la force de la ventouse.
+3. Calculez le poids du carton, avec 9,8 N par kilogramme.
+4. Une ventouse suffit-elle ? Par sécurité, on veut une force au moins **deux fois** plus grande que le poids.
 
-## Exercice 5 (×3) — Intensité du courant
+**Solution**
 
-Calculer l'intensité $I = P/U$ pour un récepteur de $48\,W$ sous $230\,V$, puis pour un récepteur de $1150\,W$ sous $230\,V$. Arrondir à $2$ décimales en annonçant « valeur approchée ».
+1. Un mètre carré contient 10 000 cm². $20 \div 10\,000 = 0{,}002$ m².
+2. $60\,000 \times 0{,}002 = 120$ N.
+3. $12 \times 9{,}8 = 117{,}6$ N.
+4. **Non.** Elle porte le carton de justesse : au moindre mouvement, il tombe. Il faut $2 \times 117{,}6 = 235{,}2$ N. **Deux ventouses** donnent 240 N : cela suffit.
 
-**Solution.** $I_1 = 48/230 = 0{,}2087\,A \approx 0{,}21\,A$ (valeur approchée) ; $I_2 = 1150/230 = 5\,A$ exactement.
+## Exercice 5 — L'autonomie du vélo
+
+**Difficulté : 3/5**
+
+**Énoncé.** La batterie d'un vélo électrique contient 400 wattheures (Wh) : elle peut fournir 400 W pendant 1 heure. L'énergie traverse trois étages : le circuit (rendement 0,95), le moteur (0,8) et la chaîne (0,9).
+
+1. Quelle part de l'énergie arrive à la roue ?
+2. Combien de wattheures arrivent à la roue ?
+3. La roue a besoin de 100 W pour rouler à 20 km/h. Combien de temps, et quelle distance ?
+4. Quel étage améliorer en premier ?
+
+**Solution**
+
+1. Chaque étage prend une part de ce qui reste : $0{,}95 \times 0{,}8 \times 0{,}9 = 0{,}684$, soit 68,4 %.
+2. $400 \times 0{,}684 = 273{,}6$ Wh.
+3. $273{,}6 \div 100 \approx 2{,}7$ heures, donc $2{,}7 \times 20 \approx 55$ km. En pédalant aussi, on va plus loin.
+4. **Le moteur** : c'est lui qui a le plus petit rendement.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-for P, U in ((48, 230), (1150, 230)):
-    print("P =", P, "W sous U =", U, "V : I = P/U =", fr(P / U, 4), "A (approche", fr(P / U, 2), "A)")
+energy = 400
+for name, efficiency in (("circuit", 0.95), ("moteur", 0.8), ("chaîne", 0.9)):
+    lost = energy * (1 - efficiency)
+    energy = energy - lost
+    text = f"{name} : perd {lost:.1f} Wh, il reste {energy:.1f} Wh"
+    print(text.replace(".", ","))
 ```
 
-::: demonstration
-**Données.** Puissance $P$ (W), tension $U$ (V).
-**On cherche.** $I$.
-**Raisonnement.** Pour un récepteur résistif, $P = U \, I$, donc $I = P/U$.
-**Conclusion.** $I = P/U$ (A). Analyse d'unités : W/V = (J/s)/(J/C) = C/s = A ✓.
-:::
+## Exercice 6 — Monter une charge
 
-## Exercice 6 (×4) — Pivot SI : tout convertir avant de calculer
+**Difficulté : 4/5**
 
-Reprendre la ventouse de l'exercice 4 en partant des unités usuelles ($0{,}6\,bar$, $20\,cm^2$) et montrer, par le tableau d'homogénéité, que $F_v$ s'exprime bien en newtons. Vérifier aussi que le travail $W = 72\,J$ de l'exemple travaillé est bien homogène à des N·m.
+**Énoncé.** Un treuil monte une charge de 50 kg sur 6 m, en 10 secondes. Son moteur absorbe au plus 370 W, et le rendement de l'ensemble est de 0,75.
 
-**Solution.** Conversions : $1\,bar = 10^5\,Pa$ donc $\Delta p = 60\,000\,Pa$ ; $1\,cm^2 = 10^{-4}\,m^2$ donc $S = 0{,}002\,m^2$. Alors $F_v = 60\,000 \times 0{,}002 = 120\,N$ ; homogénéité : Pa × m² = (N/m²) × m² = N ✓. Travail : $W = F d = 120\,N \times 0{,}60\,m = 72\,N·m = 72\,J$ car $1\,J = 1\,N·m$ ✓.
+1. Quelle force faut-il pour porter la charge ?
+2. À quelle vitesse monte-t-elle ?
+3. Quelle puissance utile faut-il ?
+4. Le moteur suffit-il ?
+5. On ne veut pas changer de moteur. Que proposez-vous ?
+
+**Solution**
+
+1. $50 \times 9{,}8 = 490$ N.
+2. $6 \div 10 = 0{,}6$ m/s.
+3. $P = 490 \times 0{,}6 = 294$ W.
+4. Il donne au plus $370 \times 0{,}75 = 277{,}5$ W : **non**, il manque un peu de puissance.
+5. **Monter plus lentement.** En 12 secondes, la vitesse est de 0,5 m/s, et il suffit de $490 \times 0{,}5 = 245$ W. On obtient cette vitesse en changeant les engrenages.
+
+## Exercice 7 — Choisir le moteur du tapis (exercice pivot : conception)
+
+**Difficulté : 5/5**
+
+**Rappel.** À chaque tour, une roue avance de $\pi$ fois son diamètre. Voir l'exercice 3 du cours [programmation et robotique](09-programmation-robotique.md).
+
+**Énoncé.** Un tapis doit porter trois cartons à la fois. Chacun demande une poussée de 120 N. La vitesse doit rester entre 0,28 et 0,35 m/s. Le tapis est entraîné par un rouleau de 10 cm de diamètre. Le moteur tourne à 1 430 tr/min. Le réducteur, une boîte d'engrenages, a un rendement de 0,8.
+
+- **Réducteurs disponibles :** ils divisent la vitesse par 20, 25 ou 30.
+- **Moteurs disponibles :** 90, 120 ou 180 W.
+
+1. De combien le tapis avance-t-il à chaque tour du rouleau ?
+2. Pour chaque réducteur, calculez la vitesse du tapis. Lequel choisir ?
+3. Quelle puissance utile faut-il à 0,3 m/s ?
+4. Quelle puissance le moteur doit-il fournir au réducteur ? Lequel choisir ?
+5. Un collègue propose le moteur de 120 W, « car 108 est plus petit que 120 ». Que répondre ?
+
+**Solution**
+
+1. $\pi \times 0{,}1 \approx 0{,}314$ m.
+
+2. On divise la vitesse du moteur, puis on convertit les minutes en secondes :
+
+| Réducteur | Rouleau (tr/min) | Tapis (m/s) | Dans les limites ? |
+|---|---|---|---|
+| 20 | 71,5 | 0,37 | non, trop rapide |
+| 25 | 57,2 | 0,30 | **oui** |
+| 30 | 47,7 | 0,25 | non, trop lent |
+
+   On choisit **25**.
+
+3. Trois cartons : $3 \times 120 = 360$ N. $P = 360 \times 0{,}3 = 108$ W.
+
+4. $108 \div 0{,}8 = 135$ W. On choisit le moteur de **180 W**.
+
+5. Il a oublié les pertes du réducteur. Le moteur de 120 W ne donnerait au tapis que $120 \times 0{,}8 = 96$ W. Avec trois cartons, il ralentirait, chaufferait, puis se couperait.
 
 ```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-F, d, U = 120, 0.60, 230
-print("W =", fr(F * d, 0), "J =", fr(F * d, 0), "N.m (homogene : 1 J = 1 N.m)")
-print("0,6 bar =", fr(0.6 * 1e5, 0), "Pa ; 20 cm2 =", fr(20 * 1e-4, 4), "m2 ; F =", fr(0.6 * 1e5 * 20 * 1e-4, 0), "N")
+from math import pi
+
+for ratio in (20, 25, 30):
+    speed = 1430 / ratio / 60 * pi * 0.10
+    verdict = "convient" if 0.28 <= speed <= 0.35 else "hors limites"
+    print("réducteur", ratio, ":", f"{speed:.2f} m/s".replace(".", ","), verdict)
+
+needed = 3 * 120 * 0.3 / 0.8
+for motor in (90, 120, 180):
+    verdict = "suffit" if motor >= needed else "trop faible"
+    print("moteur", motor, "W :", verdict, f"(il faut {needed:.0f} W)")
 ```
 
-::: demonstration
-**Données.** $\Delta p$ en bar, $S$ en cm², $F$ en N, $d$ en m.
-**On cherche.** $F_v$ en N, $W$ en J, par les unités.
-**Raisonnement.** $1\,bar = 10^5\,Pa$ ; $1\,cm^2 = 10^{-4}\,m^2$ ; $1\,J = 1\,N·m$.
-**Conclusion.** $F_v = \Delta p_{bar} \times 10^5 \times S_{cm^2} \times 10^{-4}$ N et $W = F d$ J. Analyse d'unités : le produit des conversions ramène exactement aux unités SI.
-:::
-
-## Exercice 7 (×5) — Généralisation littérale
-
-Un tapis exerce une force $F$ à la vitesse $v$, le moteur a un rendement $\eta$, l'alimentation est $U$. Donner littéralement : la puissance mécanique $P_{utile}$, la puissance absorbée $P_{absorbée}$, les pertes, l'intensité $I$, et le travail $W$ fourni pendant une durée $t$. Application : retrouver l'exemple travaillé.
-
-**Solution.** $P_{utile} = F v$ ; $P_{absorbée} = F v / \eta$ ; $P_{pertes} = F v (1/\eta - 1)$ ; $I = F v / (\eta U)$ ; $W = F v t$. Application : $F = 120\,N$, $v = 0{,}30\,m/s$, $\eta = 0{,}75$, $U = 230\,V$, $t = 2{,}0\,s$ → $P_{utile} = 36\,W$, $P_{absorbée} = 48\,W$, $I \approx 0{,}21\,A$, $W = 72\,J$ : on retrouve l'exemple. **Ouverture** : sur une journée, cette puissance devient une énergie en kWh — chapitre 6.
-
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-def P_abs(F, v, eta):
-    return F * v / eta
-print("P meca = F x v ; P abs = F v / eta ; pour F = 120 N, v = 0,30 m/s, eta = 0,75 :", fr(P_abs(120, 0.30, 0.75), 0), "W")
-```
-
-::: demonstration
-**Données.** $F$, $v$, $\eta$, $U$, $t$.
-**On cherche.** $P_{utile}$, $P_{absorbée}$, $P_{pertes}$, $I$, $W$.
-**Raisonnement.** $P_{utile} = F v$ ; $\eta = P_{utile}/P_{absorbée}$ ; $P = U I$ ; $W = P t$.
-**Conclusion.** $P_{absorbée} = Fv/\eta$, $P_{pertes} = Fv(1-\eta)/\eta$, $I = Fv/(\eta U)$, $W = F v t$. Analyse d'unités : N·m/s = W ; W/V = A ; W·s = J ✓.
-:::
+**La leçon.** On part de ce que l'on veut au bout de la chaîne, puis on remonte vers la source, sans oublier une seule perte.
 
 # Ce qu'il faut retenir
 
-- La chaîne d'énergie : **alimenter → distribuer → convertir → transmettre**.
-- $W = F \times d$ (J) ; $P = W/t = F \times v$ (W) ; $\eta = P_{utile}/P_{absorbée} \leq 1$ ; $I = P/U$ (A) ; $F_v = \Delta p \times S$ (N) ; $P_g = m g$ (N).
-- Convertir dans le SI **avant** : $1\,bar = 10^5\,Pa$, $1\,cm^2 = 10^{-4}\,m^2$, $1\,J = 1\,N·m$, $1\,W = 1\,J/s$.
-- Deux chemins de calcul (ex. $W = F d$ et $W = P t$) doivent coïncider : c'est le contrôle.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Citez les quatre fonctions de la chaîne d'énergie, dans l'ordre.
+2. Un appareil absorbe 200 W et en utilise 150. Quel est son rendement ?
+3. Une roue de 20 dents tourne à 600 tr/min et entraîne une roue de 40 dents. À quelle vitesse ?
+4. Une force de 50 N pousse à 2 m/s. Quelle est sa puissance ?
+5. Cette question vient du chapitre 1. À quoi sert la bête à cornes ?
+
+**Solution**
+
+1. **Alimenter, distribuer, convertir, transmettre.** À revoir : [Quatre fonctions, dans l'ordre](#quatre-fonctions-dans-l-ordre).
+2. **0,75**, car $150 \div 200 = 0{,}75$. À revoir : [Le rendement](#le-rendement).
+3. **300 tr/min**, car $600 \times 20 \div 40 = 300$. À revoir : [Les engrenages](#les-engrenages).
+4. **100 W.** À revoir : [La puissance d'une poussée](#la-puissance-d-une-poussee).
+5. **À exprimer le besoin** : à qui l'objet rend service, sur quoi il agit, et dans quel but. À revoir : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md).
+
+## L'essentiel
+
+- L'énergie est alimentée, distribuée, convertie, puis transmise.
+- Une partie devient de la chaleur, et le rendement mesure la part utile :
+  - $\boldsymbol{\eta = \dfrac{P_u}{P_a}}$
+- La puissance d'une poussée dépend de la force et de la vitesse :
+  - $\boldsymbol{P = F \times v}$
+- Les engrenages échangent de la vitesse contre de la force :
+  - $\boldsymbol{n_2 = n_1 \times \dfrac{Z_1}{Z_2}}$
+- On calcule en remontant du résultat voulu vers la source.
+- Image mentale : un seau percé que l'on se passe de main en main. Pour qu'il en arrive assez, il faut en verser un peu plus au départ.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Formule | Unité | Section |
-|---|---|---|---|
-| Travail d'une force | $W = F d$ | J | Exemple travaillé |
-| Puissance mécanique | $P = F v = W/t$ | W | Exemple, ex. 2 |
-| Puissance absorbée | $P_{abs} = P_{utile}/\eta$ | W | Ex. 3 |
-| Intensité | $I = P/U$ | A | Ex. 5 |
-| Force d'une ventouse | $F_v = \Delta p \, S$ (SI d'abord) | N | Ex. 4, 6 |
-| Poids | $P_g = m g$ | N | Ex. 4 |
-| Bilan | $P_{abs} = P_{utile} + P_{pertes}$ | W | Exemple |
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Nommer une fonction | qu'est-ce qui entre, qu'est-ce qui sort ? | Exercice 1 |
+| Calculer un rendement | utile ÷ absorbé | Exercice 2 |
+| Prévoir une vitesse | $n_1 \times Z_1 \div Z_2$ | Exercice 3 |
+| Vérifier une ventouse | pression × surface, comparée à deux fois le poids | Exercice 4 |
+| Combiner des étages | multiplier les rendements | Exercice 5 |
+| Choisir un moteur | puissance utile ÷ rendement | Exercice 7 |
 
 # Ressources et liens
 
-- [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [Unités dérivées du SI : J, W, Pa, V, A (BIPM)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Cours de technologie — chaîne d'énergie (recherche YouTube)](https://www.youtube.com/results?search_query=technologie+3eme+cha%C3%AEne+d%27%C3%A9nergie+travail+puissance)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : fonctions et constituants de la chaîne d'énergie.
+- [Delphine Chareyron, Hélène Horsin Molinaro et Bernard Multon, *Comment définir le rendement d'un convertisseur d'énergie ?*, École normale supérieure Paris-Saclay, Éduscol, 2021](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/12858/12858-les-chiffres-de-lenergie-comment-definir-le-rendement-dun-convertisseur-denergie-ensps.pdf) : le rendement.
+- [D. Rowell, *Linear Graph Modeling*, MIT (en anglais)](https://web.mit.edu/2.151/www/Handouts/TwoPorts.pdf) : la vitesse des roues dentées.
+
+## Vidéos et liens
+
+- [Vidéo — Technologie au collège : chaîne d'énergie et transmission](https://youtu.be/8wsUz6OB4TE)
+- [Vidéo — Sciences et Techno de Monsieur B : la chaîne d'énergie au brevet](https://youtu.be/o1GYJP_RS4E)
+- [Vidéo — Papotechno : comprendre les engrenages](https://youtu.be/oi1g6w8ZqyE)
+- [Programmes et ressources du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
