@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="840" height="270" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux badges différents, deux billets de même valeur</title>
+<rect x="1" y="1" width="838" height="268" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="34.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">entité</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="34.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">objet-valeur</text>
+<line x1="420.0" y1="20.0" x2="420.0" y2="250.0" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="40.0" y="65.0" width="145.0" height="100.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.5" y="109.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Alice Martin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.5" y="130.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">T-07</text>
+<rect x="235.0" y="65.0" width="145.0" height="100.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="307.5" y="109.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Alice Martin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="307.5" y="130.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">T-12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="124.0" font-size="28" fill="#dc2626" text-anchor="middle" font-weight="bold">≠</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">deux personnes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="230.0" font-size="13" fill="#6b7280" text-anchor="middle">on compare l&#x27;identifiant</text>
+<rect x="455.0" y="75.0" width="150.0" height="80.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="120.0" font-size="20" fill="#059669" text-anchor="middle" font-weight="bold">10 €</text>
+<rect x="655.0" y="75.0" width="150.0" height="80.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="730.0" y="120.0" font-size="20" fill="#059669" text-anchor="middle" font-weight="bold">10 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="124.0" font-size="28" fill="#059669" text-anchor="middle" font-weight="bold">=</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">la même valeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="230.0" font-size="13" fill="#6b7280" text-anchor="middle">on compare la valeur</text>
+</svg>

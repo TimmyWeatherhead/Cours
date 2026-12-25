@@ -3,16 +3,32 @@ id: Timmy-INF-CLO-EOBJ-001
 titre: Entités, objets-valeurs et agrégats
 niveau: intermediaire
 classe: BAC+2
+filiere: [BUT]
 tags: [but-informatique, ddd, entite, objet-valeur, agregat, invariant, evenement-de-domaine, fabrique]
+metiers: [Automatisme, Développement avec l'IA]
 ordre: 2
-resume: Le modèle du domaine se construit avec trois briques. L'entité a une identité qui dure, l'objet-valeur se compare par sa valeur et ne change jamais, l'agrégat regroupe des objets derrière une racine qui garde ses invariants. Appliqué au bon de travail de la GMAO, il refuse une intervention qui dépasse le budget de 480 min et annonce sa clôture par un événement de domaine.
+resume: Votre meilleur ami change de coiffure ; il reste votre ami. Un billet de 10 €, lui, vaut n'importe quel autre billet de 10 €. Un logiciel doit faire la même différence. Ce cours apprend à reconnaître ces deux sortes d'objets, puis à les regrouper derrière une seule porte qui fait respecter les règles.
 ---
 
-> **Fil rouge (conception logicielle pilotée par le domaine)** · **Référentiel : Eric Evans, *Domain-Driven Design* (2003) ; Vaughn Vernon, *Implementing Domain-Driven Design* (2013)** · **Vient de** : [Langage omniprésent et contextes délimités](ddd-langage-et-contextes.md), [Programmation orientée objet en Python](../python/poo.md) · **Sert à** : [Les tests d'abord](tests-d-abord.md), [Architecture hexagonale](architecture-hexagonale.md), [Design patterns](../design-patterns/design-patterns.md)
+> **Fil rouge Conception logicielle** · **Vient de** : [langage omniprésent et contextes délimités](ddd-langage-et-contextes.md), [les objets en Python](../python/poo.md) · **Sert à** : [les tests d'abord](tests-d-abord.md), [architecture hexagonale](architecture-hexagonale.md), [patrons de conception](../design-patterns/design-patterns.md)
 
 > **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · compétence « Réaliser », niveau 2 « Partir des exigences et aller jusqu'à une application complète », apprentissage critique « AC21.03 : Adopter de bonnes pratiques de conception et de programmation » ; ressources R4.01 « Architecture logicielle » et R3.04 « Qualité de développement » ; référentiel du métier : Eric Evans (2003) et Vaughn Vernon (2013)
 
-# Ce que la méthode représente
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître une entité et un objet-valeur (exercice 1) ;
+- écrire un objet-valeur sûr (exercices 2 et 3) ;
+- faire respecter une règle par la racine d'un agrégat (exercice 4) ;
+- choisir la taille d'un agrégat (exercice 5) ;
+- annoncer un fait par un événement, et fermer un agrégat (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
+# Ce que la notion représente
 
 ## Le problème : un bon de travail qui déborde
 
@@ -24,6 +40,12 @@ Un technicien veut ajouter 180 min. Dans un programme mal construit, n'importe q
 
 La conception pilotée par le domaine, Domain-Driven Design (DDD), donne trois briques pour l'empêcher : l'**entité**, l'**objet-valeur** et l'**agrégat**. Elles viennent du livre d'Eric Evans (2003).
 
+::: facile
+Une boîte a 1 seule ouverture, avec 1 gardien.
+Le gardien vérifie tout ce qui entre.
+Ce cours apprend à construire cette boîte.
+:::
+
 ## Entité : un objet suivi par son identité
 
 La technicienne Alice Martin porte le badge `T-07`. Si elle change de nom, elle reste la même personne pour l'atelier. Ce qui la désigne, c'est son badge, pas ses attributs.
@@ -31,6 +53,11 @@ La technicienne Alice Martin porte le badge `T-07`. Si elle change de nom, elle 
 Une **entité** est un objet du domaine défini par son **identité** : un identifiant qui ne change pas pendant toute sa vie. Deux entités sont égales si, et seulement si, elles ont le même identifiant.
 
 Ses autres attributs peuvent changer. Le bon de travail est une entité : son identifiant `WO-2026-014` reste le même quand on y ajoute une intervention.
+
+::: facile
+Votre chat grandit : c'est toujours votre chat.
+On le reconnaît à sa puce, pas à son poids.
+:::
 
 ## Objet-valeur : un objet défini par ce qu'il vaut
 
@@ -42,6 +69,20 @@ Un **objet-valeur** est un objet du domaine défini par ses seuls attributs. Il 
 - **Immuabilité.** Une fois créé, il ne change plus ; toute opération renvoie un nouvel objet.
 
 Dans la GMAO, la durée s'écrit `Duration`, en minutes entières. Elle refuse une valeur négative et sait s'additionner.
+
+![À gauche, deux badges T-07 et T-12 portent le même nom : deux personnes ; à droite, deux billets de 10 euros : la même valeur](img/eva-egalite.svg)
+
+**Sur le schéma.**
+
+- **À gauche, l'entité.** Le nom est le même, le badge diffère : ce sont deux personnes.
+- **À droite, l'objet-valeur.** Les billets sont interchangeables : seule la valeur compte.
+- **Interprétation.** La question à poser : « si j'échange les deux, le métier voit-il une différence ? »
+
+::: facile
+2 billets de 10 € valent pareil.
+On prend l'un ou l'autre.
+Pour changer de valeur, on prend un autre billet.
+:::
 
 ## Agrégat, racine et invariant
 
@@ -72,6 +113,12 @@ flowchart TB
 - **Flèche en pointillés.** À la clôture, la racine publie l'événement `WorkOrderClosed`.
 - **Interprétation.** Aucun chemin ne contourne la racine : l'invariant du budget ne peut pas être violé.
 
+::: facile
+L'**agrégat** est la boîte.
+La **racine** est le gardien à l'entrée.
+L'**invariant** est la règle qu'il fait respecter.
+:::
+
 ## Événement de domaine et fabrique
 
 Quand le bon est clos, le magasin doit le savoir pour sortir les pièces facturées. Le bon ne connaît pas le magasin : il annonce seulement ce qui s'est passé.
@@ -80,9 +127,17 @@ Un **événement de domaine** est un objet-valeur qui enregistre un fait du mét
 
 Créer un bon suit aussi des règles : un identifiant bien formé, un budget positif, aucune intervention au départ. Une **fabrique** est l'objet ou la fonction qui crée un agrégat complet et valide en une seule opération.
 
+> **À retenir** : l'entité a une identité, l'objet-valeur a une valeur, l'agrégat a une porte. L'événement raconte ce qui s'est passé ; la fabrique garantit un bon départ.
+
+::: facile
+La cloche sonne : le cours est fini. C'est un **événement**.
+Chacun réagit comme il veut.
+La **fabrique** donne un objet complet dès le début.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Une entité se compare par son identifiant
+## Règle 1 : comparer une entité par son identifiant
 
 On écrit l'égalité d'une entité à la main : elle ne compare que l'identifiant. Les classes Python sont présentées dans le cours de [programmation orientée objet](../python/poo.md), avec les classes de données (`dataclass`).
 
@@ -120,7 +175,39 @@ same = alice == Technician("T-07", "Alice Martin")
 print("Nom changé, même badge, même personne :", yes_no(same))
 ```
 
-## Règle 2 — Un objet-valeur est figé et se valide à sa création
+**Pourquoi un seul identifiant ?** Une égalité doit rester logique : si le bon A est le bon B, et si B est C, alors A est C. Comparer un identifiant le garantit toujours.
+
+::: demonstration Comparer les identifiants donne une vraie égalité
+
+**Données.** Une fonction $f$ donne à chaque entité son identifiant. On dit que $a$ et $b$ sont la même entité, noté $a \sim b$, quand $f(a) = f(b)$.
+
+**On cherche.** Une preuve que cette comparaison a les trois propriétés d'une égalité : réflexive, symétrique, transitive.
+
+**Raisonnement.** Démonstration directe : chaque propriété se ramène à l'égalité ordinaire des identifiants.
+
+:::: calcul Les trois propriétés
+- [3] On remplace chaque $\sim$ par sa définition, une égalité entre deux identifiants. Cette égalité ordinaire a déjà les trois propriétés.
+- [4] **Réflexive.** Pour toute entité $a$, on a $f(a) = f(a)$, donc $a \sim a$.
+- [4] **Symétrique.** Si $f(a) = f(b)$, alors $f(b) = f(a)$, donc $b \sim a$.
+- [4] **Transitive.** Si $f(a) = f(b)$ et $f(b) = f(c)$, alors $f(a) = f(c)$, donc $a \sim c$.
+- [1] La comparaison des identifiants est donc une relation d'équivalence :
+
+  $$a \sim b \text{ équivaut à } f(a) = f(b)$$
+
+::::
+
+**Conclusion.** L'égalité par identifiant range les objets en groupes sans mélange, un groupe par identifiant (sans unité).
+
+**Source.** [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT (Massachusetts Institute of Technology), 2018, p. 446](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : relation définie par une fonction.
+
+:::
+
+::: facile
+Même badge : même personne.
+Autre badge : autre personne, même avec le même nom.
+:::
+
+## Règle 2 : figer un objet-valeur et le valider
 
 On écrit un objet-valeur avec `@dataclass(frozen=True)`. Python lui donne alors une égalité champ par champ et interdit toute affectation.
 
@@ -160,7 +247,13 @@ except ValueError as error:
     print("Création refusée :", error)
 ```
 
-## Règle 3 — On ne touche l'agrégat que par sa racine, qui garde l'invariant
+::: facile
+On vérifie la valeur au moment de la créer.
+Ensuite, elle est gravée.
+Pour une autre valeur, on crée un autre objet.
+:::
+
+## Règle 3 : passer par la racine de l'agrégat
 
 La racine `WorkOrder` est la seule porte d'entrée. Elle applique trois règles d'écriture.
 
@@ -239,7 +332,47 @@ remaining_minutes = BUDGET_MINUTES - total_minutes
 print(f"Total : {total_minutes} min ; reste : {remaining_minutes} min")
 ```
 
-## Règle 4 — La racine enregistre ses événements de domaine
+![L'agrégat vu comme une pièce : la demande passe par la porte add_intervention, qui contrôle T + d ≤ B ; l'accès direct à la liste est barré](img/eva-porte.svg)
+
+**Sur le schéma.**
+
+- **Flèche verte.** La demande passe par la racine, qui contrôle le budget.
+- **Flèche rouge.** L'accès direct à la liste est fermé : la racine ne prête qu'une copie.
+- **Interprétation.** Une seule porte à surveiller suffit pour garantir la règle.
+
+::: demonstration Un invariant gardé à chaque porte est toujours vrai
+
+**Données.** Un agrégat dont une règle $R$ est vraie à la création. Chaque méthode qui part d'un état où $R$ est vraie laisse un état où $R$ est vraie. Aucun code extérieur ne modifie l'intérieur.
+
+**On cherche.** Une preuve que $R$ est vraie après toute suite d'appels.
+
+**Raisonnement.** Démonstration par récurrence sur le nombre $k$ d'appels de méthodes.
+
+:::: calcul De la création à l'appel suivant
+- [4] Après $0$ appel, l'agrégat $A_0$ sort de sa création : $R$ est vraie.
+- [3] Supposons $R$ vraie pour l'agrégat $A_k$, après $k$ appels.
+- [4] L'intérieur ne change que par une méthode. L'agrégat $A_{k+1}$ vient donc d'un appel depuis $A_k$, et cet appel conserve $R$.
+- [1] De proche en proche, pour tout entier $k \geq 0$ :
+
+  $$R \text{ est vraie pour } A_k$$
+
+::::
+
+**Conclusion.** Trois contrôles suffisent : la création, chaque méthode, et l'absence de fuite (sans unité).
+
+**Source.** [*Abstraction Functions & Rep Invariants*, cours *Software Construction*, MIT, 2022](https://web.mit.edu/6.031/www/sp22/classes/11-abstraction-functions-rep-invariants/) : l'invariant est contrôlé à la création et à chaque modification, et l'intérieur reste caché.
+
+:::
+
+Appliquée au bon, la règle $R$ s'écrit $T \leq B$. Elle est vraie au départ, car $T = 0$, et `add_intervention` la vérifie avant d'ajouter.
+
+::: facile
+On demande au gardien.
+Il calcule d'abord, il accepte ensuite.
+S'il refuse, rien ne change.
+:::
+
+## Règle 4 : enregistrer les événements de domaine
 
 La clôture change l'état du bon et produit un fait du métier. La racine le note dans une liste d'événements. Le service d'application vient ensuite la relever.
 
@@ -307,7 +440,13 @@ except ValueError as error:
     print("Seconde clôture refusée :", error)
 ```
 
-## Règle 5 — Une fabrique crée un agrégat valide d'un seul coup
+::: facile
+Le bon annonce : « je suis clos ».
+Le magasin écoute et réagit.
+Le bon ignore qui l'écoute.
+:::
+
+## Règle 5 : créer un agrégat par une fabrique
 
 La fabrique rassemble les règles de création. Le motif *Factory* est présenté dans le cours de [design patterns](../design-patterns/design-patterns.md).
 
@@ -353,6 +492,11 @@ except ValueError as error:
     print("Création refusée :", error)
 ```
 
+::: facile
+On sort de l'usine avec 4 roues et 1 moteur.
+Un objet incomplet reste à l'usine.
+:::
+
 ## Tableau des termes
 
 | Terme | Définition | Exemple dans la GMAO |
@@ -385,21 +529,21 @@ Ce dépôt charge et enregistre toujours l'agrégat entier. L'adaptateur SQL (St
 
 Le chef d'atelier ouvre le bon de la presse le matin. Il suit la journée dans la GMAO, jusqu'à la clôture.
 
-**Étape 1 — Ouvrir le bon.** La fabrique crée `WO-2026-014` pour `PRESSE-03`, avec un budget $B = 480$ min et aucune intervention.
+**Étape 1, ouvrir le bon.** La fabrique crée `WO-2026-014` pour `PRESSE-03`, avec un budget $B = 480$ min et aucune intervention.
 
-**Étape 2 — Noter les interventions.** Le service d'application `RecordIntervention` demande à la racine d'ajouter 90, puis 150, puis 120 min. Chaque ajout respecte l'invariant :
+**Étape 2, noter les interventions.** Le service d'application `RecordIntervention` demande à la racine d'ajouter 90, puis 150, puis 120 min. Chaque ajout respecte l'invariant :
 
 $$T = d_1 + d_2 + d_3 = 90 + 150 + 120 = 360 \leq 480$$
 
-**Étape 3 — Refuser le dépassement.** Un technicien demande 180 min. La racine calcule le nouveau total :
+**Étape 3, refuser le dépassement.** Un technicien demande 180 min. La racine calcule le nouveau total :
 
 $$T + d_4 = 360 + 180 = 540 > 480$$
 
 Elle refuse l'ajout, et le bon reste à 360 min.
 
-**Étape 4 — Clore le bon.** Le chef d'atelier clôt le bon le 7 décembre 2026. La racine enregistre l'événement `WorkOrderClosed`, avec un total de 360 min.
+**Étape 4, clore le bon.** Le chef d'atelier clôt le bon le 7 décembre 2026. La racine enregistre l'événement `WorkOrderClosed`, avec un total de 360 min.
 
-**Étape 5 — Refuser l'ajout tardif.** Un ajout de 30 min arrive après la clôture. Le bon est clos, donc l'ajout est refusé, même si $T + d_5 = 360 + 30 = 390 \leq 480$.
+**Étape 5, refuser l'ajout tardif.** Un ajout de 30 min arrive après la clôture. Le bon est clos, donc l'ajout est refusé, même si $T + d_5 = 360 + 30 = 390 \leq 480$.
 
 **Ce que cela représente.**
 
@@ -413,79 +557,93 @@ Elle refuse l'ajout, et le bon reste à 360 min.
 - **Résultat.** Total final $T = 360$ min, reste $B - T = 480 - 360 = 120$ min, un seul événement publié.
 - **Interprétation.** Deux règles différentes ont joué : le budget refuse 180 min, la clôture refuse 30 min.
 
-Le programme de la règle 4 rejoue la clôture de cette journée. L'exercice 3 en donne une variante : la demande de 180 min y est ramenée à 120 min avant la clôture.
+Le programme de la règle 4 rejoue la clôture de cette journée. L'exercice 7 en donne une variante : la demande de 180 min y est ramenée à 120 min avant la clôture.
 
 # Pièges classiques
 
-> **Piège classique** : écrire un objet-valeur modifiable. Deux bons partagent le même objet `Duration(120)` ; un développeur écrit `duration.minutes = 200` pour le premier.
->
-> Le second bon change aussi, sans que sa racine ait rien vérifié : son invariant peut être faux.
->
-> Moyen de détection : tout objet-valeur porte `@dataclass(frozen=True)` ; une affectation lève alors `FrozenInstanceError`.
+> **Piège classique** : écrire un objet-valeur modifiable. **Copie fautive :** « `duration.minutes = 200` », alors que deux bons partagent cette durée. **Diagnostic :** le second bon change aussi, sans que sa racine ait rien vérifié. **Correction :** `@dataclass(frozen=True)`, puis on remplace l'objet par un autre (exercice 2).
 
-> **Piège n°2** : rendre la liste interne de l'agrégat. Si la racine expose `self._interventions`, un appel `order.interventions.append(...)` ajoute 180 min sans passer par le contrôle du budget.
->
-> Le total passe à 540 min pour 480 min de budget, et aucune erreur n'apparaît.
->
-> Moyen de détection : la racine ne rend qu'un `tuple` ; toute modification passe par une méthode de la racine, qui vérifie l'invariant.
+> **Piège n°2** : prêter la liste interne. **Copie fautive :** « `return self._interventions` ». **Diagnostic :** un appel à `append` ajoute 180 min sans contrôle ; le total passe à 540 min pour un budget de 480. **Correction :** la racine rend un `tuple`, et toute modification passe par une de ses méthodes.
 
-> **Piège n°3** : faire un agrégat trop gros. On range dans la machine `PRESSE-03` tous ses bons de travail et toutes ses pièces du magasin.
->
-> Chaque ajout charge alors des années d'historique. Deux techniciens qui notent des bons différents modifient le même agrégat : l'enregistrement de l'un bloque ou annule celui de l'autre.
->
-> Moyen de détection : un agrégat ne contient que ce qu'un invariant oblige à modifier ensemble ; il désigne les autres agrégats par leur identifiant, `"PRESSE-03"`, jamais par l'objet.
+> **Piège n°3** : faire un agrégat trop gros. **Copie fautive :** « la machine contient tous ses bons et toutes ses pièces. » **Diagnostic :** deux techniciens qui notent des bons différents se gênent. **Correction :** un agrégat contient ce qu'une règle oblige à modifier ensemble. Il cite les autres par leur identifiant, `"PRESSE-03"` (exercice 5).
+
+> **Piège n°4** : comparer deux entités champ par champ. **Copie fautive :** « `@dataclass class Technician` », sans `eq=False`. **Diagnostic :** Alice change de nom ; comparée à son ancienne fiche, elle devient une inconnue. **Correction :** `__eq__` compare le badge, et lui seul.
+
+> **Piège n°5** : traiter deux fois le même événement. **Copie fautive :** « à chaque message reçu, on retire les pièces du stock. » **Diagnostic :** un message peut arriver en double ; le stock baisse deux fois. **Correction :** on retient les numéros déjà traités (exercice 6).
 
 # Exercices corrigés
 
-Essayez chaque exercice avant de regarder la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Entité ou objet-valeur ?
 
-La GMAO manipule quatre notions :
+**Difficulté : 1/5**
 
-- la durée d'une intervention, 90 min ;
-- le technicien Alice Martin, badge `T-07` ;
-- la machine `PRESSE-03`, suivie en Maintenance depuis son achat ;
-- la quantité de joints sortie du magasin, 12 pièces.
+**Énoncé.** Classez ces six notions : entité ou objet-valeur ?
 
-1. Classez chaque notion : entité ou objet-valeur ?
-2. Vérifiez en Python deux cas : deux durées de 90 min, puis deux techniciens nommés Alice Martin, de badges `T-07` et `T-12`.
+1. Une durée de 90 min.
+2. La technicienne Alice Martin, badge `T-07`.
+3. La machine `PRESSE-03`, suivie depuis son achat.
+4. Une quantité de 12 joints.
+5. La couleur d'une peinture, « rouge 3020 ».
+6. Un compte bancaire.
 
 **Solution**
 
-La durée et la quantité sont des objets-valeurs : on ne suit pas « cette durée-là », seule sa valeur compte. Le technicien et la machine sont des entités : on les suit dans le temps par leur badge ou leur numéro.
+On pose la question : si je l'échange contre un exemplaire identique, le métier voit-il une différence ?
 
-Les deux durées de 90 min sont égales. Les deux techniciens ne le sont pas, malgré le même nom, car leurs badges diffèrent.
+| Notion | Réponse | Classe |
+|---|---|---|
+| durée de 90 min | non | objet-valeur |
+| Alice Martin, `T-07` | oui, on suit cette personne | entité |
+| `PRESSE-03` | oui, elle a son histoire | entité |
+| 12 joints | non | objet-valeur |
+| rouge 3020 | non | objet-valeur |
+| compte bancaire | oui, même avec le même solde | entité |
 
-La quantité de joints se traite comme la durée : 12 joints valent 12 joints, quel que soit le carton d'où ils sortent.
+## Exercice 2 — La durée partagée
 
-::: demonstration
+**Difficulté : 2/5**
 
-**Données.** Quatre notions ; les durées $d = 90$ min et $d' = 90$ min ; les badges `T-07` et `T-12`.
+**Énoncé.** Deux bons ont chacun un budget de 480 min. Le bon A contient 200 et 120 min ; le bon B contient 300 et 120 min. Un développeur range dans les deux bons **le même objet** `Duration(120)`, qui est modifiable. Il corrige ensuite le bon A : `shared.minutes = 200`.
 
-**On cherche.** La nature de chaque notion, et le résultat des deux comparaisons.
+1. Calculez les totaux des deux bons avant la correction.
+2. Calculez-les après. Quel bon dépasse son budget ? Quelle racine a vérifié ?
+3. Proposez une correction.
 
-**Raisonnement.** Raisonnement par disjonction de cas : la notion a une vie suivie dans le temps, ou elle n'en a pas ; ces deux cas couvrent toutes les possibilités.
+**Solution**
 
-**Étape 1, le critère.** On pose une question à chaque notion : deux exemplaires aux mêmes attributs désignent-ils la même chose pour le métier ? Si oui, c'est un objet-valeur ; sinon, une entité.
+:::: calcul Totaux avant et après
+- [3] Notons $a$ et $b$ les durées propres à chaque bon, $s$ la durée partagée :
 
-**Étape 2, les deux cas.** On applique le critère, puis on compare.
+  $$T_A = a + s \qquad T_B = b + s$$
 
-:::: calcul Classement et comparaisons
-- [3] Cas sans vie suivie : la durée et la quantité. Deux durées de 90 min sont interchangeables, donc objets-valeurs.
-- [4] L'égalité d'un objet-valeur compare chaque attribut ; ici le seul attribut est `minutes`, et $90 = 90$.
-- [3] Cas avec vie suivie : le technicien et la machine. On compare leurs identifiants, pas leurs noms.
-- [4] Les badges diffèrent, `T-07` contre `T-12` : les deux techniciens sont distincts, même si leurs noms sont identiques.
-- [1] Résultat : $d = d'$ pour les durées ; deux techniciens différents.
+- [2] Avant, $s = 120$ min : $T_A = 200 + 120 = 320$ min et $T_B = 300 + 120 = 420$ min.
+- [4] La correction change $s$ pour les **deux** bons, puisque c'est le même objet.
+- [2] Après, $s = 200$ min : $T_A = 200 + 200 = 400$ min.
+- [1] Et pour le bon B, que personne ne voulait changer :
+
+  $$T_B = 300 + 200 = 500 \text{ min} > 480 \text{ min}$$
 
 ::::
 
-**Conclusion.** La durée et la quantité sont des objets-valeurs ; le technicien et la machine sont des entités. Les deux durées de 90 min sont égales, les deux Alice Martin ne le sont pas.
+![Avant et après la correction : la durée partagée passe de 120 à 200 min, le bon A passe à 400 min, le bon B à 500 min et dépasse 480](img/eva-partage.svg)
 
-:::
+**Sur le graphe.**
+
+- **Partie violette.** La durée partagée : elle grandit dans les deux barres à la fois.
+- **Ligne orange.** Le budget de 480 min, franchi par le bon B.
+- **Interprétation.** Aucune racine n'a été appelée : aucune n'a pu refuser.
+
+**La correction.** On fige `Duration` avec `frozen=True`. L'affectation lève une erreur. Le bon A doit alors remplacer sa durée par une nouvelle, en passant par sa racine.
 
 ```python run
-from dataclasses import dataclass
+from dataclasses import FrozenInstanceError, dataclass
+
+
+@dataclass
+class MutableDuration:
+    minutes: int
 
 
 @dataclass(frozen=True)
@@ -493,203 +651,328 @@ class Duration:
     minutes: int
 
 
-@dataclass(eq=False)
-class Technician:
-    badge: str
-    name: str
-
-    def __eq__(self, other):
-        return isinstance(other, Technician) and self.badge == other.badge
-
-    def __hash__(self):
-        return hash(self.badge)
-
-
-def verdict(flag):
-    return "égaux" if flag else "différents"
+def totals(kind):
+    shared = kind(120)
+    order_a = [kind(200), shared]
+    order_b = [kind(300), shared]
+    try:
+        shared.minutes = 200
+    except FrozenInstanceError:
+        order_a[1] = kind(200)           # replace, do not modify
+    return [sum(d.minutes for d in order) for order in (order_a, order_b)]
 
 
-print("Durées de 90 min et 90 min :",
-      verdict(Duration(90) == Duration(90)))
-print("Techniciens T-07 et T-12 :",
-      verdict(Technician("T-07", "Alice Martin")
-              == Technician("T-12", "Alice Martin")))
+for kind in (MutableDuration, Duration):
+    total_a, total_b = totals(kind)
+    print(f"{kind.__name__} : A = {total_a} min, B = {total_b} min")
 ```
 
-## Exercice 2 — L'invariant tient après chaque ajout
+## Exercice 3 — Un prix juste au centime
 
-Le bon `WO-2026-014` a un budget $B = 480$ min et part vide. On lui demande, dans l'ordre, 90, 150, 120 puis 180 min. La racine n'accepte un ajout $d$ que si $T + d \leq B$.
+**Difficulté : 2/5**
 
-1. Démontrez que le total reste au plus égal au budget, quel que soit le nombre de demandes.
-2. Donnez le total après chaque demande, puis le reste.
-3. Écrivez trois tests de l'invariant, sans base de données.
+**Énoncé.** Le magasin veut un objet-valeur `Money`, avec un montant et une devise.
+
+1. En Python, `0.10 + 0.20 == 0.30` est faux. Pourquoi est-ce gênant pour une facture ? Que stocker à la place ?
+2. Que doit faire l'addition de 5 € et de 5 $ ?
+3. Calculez le prix de 3 joints à 19,90 € l'un, en centimes, puis en euros.
 
 **Solution**
 
-Le total vaut 90, puis 240, puis 360 min. La demande de 180 min mènerait à 540 min, donc elle est refusée : le total reste 360 min et le reste vaut 120 min.
+1. **Des nombres entiers.** Un nombre à virgule est arrondi en mémoire. Les petits écarts s'ajoutent d'une ligne à l'autre. On stocke donc un nombre entier de centimes.
+2. **Un refus.** Ajouter deux devises n'a pas de sens sans taux de change. `Money` lève une erreur.
+3. **Le prix.** On multiplie des centimes entiers.
 
-Le contrôle fait avant chaque ajout garantit l'invariant. La preuve se fait par récurrence sur le nombre de demandes.
+:::: calcul Prix de plusieurs pièces
+- [3] Avec un prix unitaire $p$ en centimes et une quantité $q$ :
 
-Les trois tests partent d'un bon à 360 min, fabriqué en mémoire sans base de données. Ils vérifient le total de 360 min, le refus de 180 min et l'acceptation d'un ajout qui atteint juste le budget, 120 min.
+  $$P = p\,q$$
 
-::: demonstration
+- [2] Ici, $p = 1\,990$ centimes et $q = 3$ :
 
-**Données.** $B = 480$ min ; total de départ $T_0 = 0$ ; demandes $d_1 = 90$, $d_2 = 150$, $d_3 = 120$, $d_4 = 180$ min.
+  $$P = 1\,990 \times 3 = 5\,970 \text{ centimes}$$
 
-**On cherche.** Une preuve que $T_k \leq B$ pour tout $k$, puis les totaux $T_1$ à $T_4$.
-
-**Raisonnement.** Démonstration par récurrence sur le nombre $k$ de demandes traitées, avec la propriété $P(k)$ : $T_k \leq B$. On sait que tout ajout passe par la racine (règle 3) : aucun autre chemin ne change le total.
-
-**Étape 1, initialisation.** Le bon sort vide de la fabrique, donc $T_0 = 0$. Or $0 \leq 480$, donc $P(0)$ est vraie.
-
-**Étape 2, hérédité.** Supposons que $P(k)$ est vraie : $T_k \leq B$. La racine traite la demande $d_{k+1}$ ainsi :
-
-$$T_{k+1} = T_k + d_{k+1} \text{ si } T_k + d_{k+1} \leq B, \text{ sinon } T_{k+1} = T_k$$
-
-Dans le premier cas, $T_{k+1} = T_k + d_{k+1}$ et $T_k + d_{k+1} \leq B$ par la condition d'acceptation, donc $T_{k+1} \leq B$. Dans le second, la racine lève `BudgetExceededError` sans rien ajouter, donc $T_{k+1} = T_k$ ; or $T_k \leq B$ par hypothèse de récurrence, donc $T_{k+1} \leq B$. Ainsi $P(k+1)$ est vraie.
-
-**Étape 3, conclusion de la récurrence.** $P(0)$ est vraie et $P(k)$ entraîne $P(k+1)$ : alors $P(k)$ est vraie pour tout entier $k \geq 0$.
-
-**Étape 4, application numérique.** On suit les quatre demandes.
-
-:::: calcul Totaux successifs
-- [3] Première demande : $T_0 + d_1 = 0 + 90 = 90$ et $90 \leq 480$, donc elle est acceptée : $T_1 = 90$ min.
-- [3] Deuxième demande : $T_1 + d_2 = 90 + 150 = 240$ et $240 \leq 480$, donc elle est acceptée : $T_2 = 240$ min.
-- [3] Troisième demande : $T_2 + d_3 = 240 + 120 = 360$ et $360 \leq 480$, donc elle est acceptée : $T_3 = 360$ min.
-- [4] Quatrième demande : $T_3 + d_4 = 360 + 180 = 540$ et $540 > 480$, donc elle est refusée ; le total ne change pas, $T_4 = T_3 = 360$ min.
-- [4] Le reste est la différence entre le budget et le total : $B - T_4 = 480 - 360 = 120$ min.
+- [4] Un euro vaut 100 centimes : on divise par 100, seulement pour l'affichage.
 - [1] Résultat :
 
-  $$T_4 = 360 \text{ min} \leq 480 \text{ min, reste } 120 \text{ min}$$
+  $$P = 59{,}70 \text{ €}$$
 
 ::::
 
-**Conclusion.** Par récurrence, $T_k \leq 480$ min après toute suite de demandes. Ici le total final vaut 360 min, et il reste 120 min.
-
-:::
-
 ```python run
-BUDGET_MINUTES = 480
-FIRST_REQUESTS = (90, 150, 120)
-EXPECTED_TOTAL = 360
-OVER_BUDGET_REQUEST = 180
-LAST_FITTING_REQUEST = 120
+from dataclasses import dataclass
 
 
-class BudgetExceededError(Exception):
-    """The intervention would exceed the work order budget."""
+@dataclass(frozen=True)
+class Money:
+    """Value object: a whole number of cents in one currency."""
+
+    cents: int
+    currency: str = "€"
+
+    def __add__(self, other):
+        if self.currency != other.currency:
+            raise ValueError("devises différentes")
+        return Money(self.cents + other.cents, self.currency)
+
+    def __mul__(self, quantity):
+        return Money(self.cents * quantity, self.currency)
+
+    def __str__(self):
+        return f"{self.cents // 100},{self.cents % 100:02d} {self.currency}"
 
 
-class WorkOrder:
-    def __init__(self, budget_minutes):
-        self.budget_minutes = budget_minutes
-        self.total_minutes = 0
-
-    def add_intervention(self, minutes):
-        new_total = self.total_minutes + minutes
-        if new_total > self.budget_minutes:
-            raise BudgetExceededError(f"{new_total} min")
-        self.total_minutes = new_total
-
-
-def make_order():
-    """Builds the work order in memory, without any database."""
-    order = WorkOrder(BUDGET_MINUTES)
-    for minutes in FIRST_REQUESTS:
-        order.add_intervention(minutes)
-    return order
-
-
-def test_total_after_three_interventions():
-    assert make_order().total_minutes == EXPECTED_TOTAL
-
-
-def test_over_budget_is_refused():
-    order = make_order()
-    try:
-        order.add_intervention(OVER_BUDGET_REQUEST)
-    except BudgetExceededError:
-        assert order.total_minutes == EXPECTED_TOTAL
-    else:
-        raise AssertionError("540 min auraient dû être refusées")
-
-
-def test_exact_budget_is_accepted():
-    order = make_order()
-    order.add_intervention(LAST_FITTING_REQUEST)
-    assert order.total_minutes == BUDGET_MINUTES
-
-
-TESTS = (test_total_after_three_interventions,
-         test_over_budget_is_refused, test_exact_budget_is_accepted)
-for test in TESTS:
-    test()
-print(f"{len(TESTS)} tests réussis")
-total = make_order().total_minutes
-print(f"Total {total} min, reste {BUDGET_MINUTES - total} min")
+print("0,10 + 0,20 = 0,30 avec float :",
+      "vrai" if 0.10 + 0.20 == 0.30 else "faux")
+print("Avec Money :",
+      "vrai" if Money(10) + Money(20) == Money(30) else "faux")
+print("3 joints :", Money(1990) * 3)
+try:
+    Money(500) + Money(500, "$")
+except ValueError as error:
+    print("5 € + 5 $ refusé :", error)
 ```
 
-## Exercice 3 — Clore le bon de la presse (exercice pivot : invariant et clôture)
+## Exercice 4 — L'ordre des demandes compte-t-il ?
 
-Le bon `WO-2026-014` de `PRESSE-03` en est à 360 min sur 480 min. En fin de journée, trois choses arrivent.
+**Difficulté : 3/5**
 
-- **Demande refusée ?** Un technicien demande 180 min ; le chef d'atelier ramène la demande à 120 min.
-- **Clôture.** Le chef d'atelier clôt le bon le 7 décembre 2026.
-- **Ajout tardif.** Une intervention de 30 min arrive après la clôture.
+**Énoncé.** Un bon vide a un budget de 480 min. Quatre demandes arrivent : 90, 150, 120 et 180 min. La racine accepte une demande $d$ si $T + d \leq B$ ; sinon, elle la refuse et le total ne change pas.
+
+1. Calculez le total final si les demandes arrivent dans l'ordre 90, 150, 120, 180.
+2. Même question dans l'ordre 180, 150, 120, 90.
+3. La racine doit-elle choisir le meilleur ordre ?
+
+**Solution**
+
+:::: calcul Deux ordres, deux totaux
+- [3] Après chaque demande, le total devient :
+
+  $$T' = T + d \text{ si } T + d \leq B, \text{ sinon } T' = T$$
+
+- [2] Premier ordre : 90, puis 240, puis 360 min. La demande de 180 min donnerait $540 > 480$ : refus.
+- [2] Second ordre : 180, puis 330, puis 450 min. La demande de 90 min donnerait $540 > 480$ : refus.
+- [4] L'invariant est vrai dans les deux cas ; seul le total change.
+- [1] Résultat :
+
+  $$T_1 = 360 \text{ min} \qquad T_2 = 450 \text{ min}$$
+
+::::
+
+![Deux courbes en escalier du total sous le budget de 480 min : l'ordre croissant s'arrête à 360 min, l'ordre décroissant à 450 min](img/eva-ordre.svg)
+
+**Sur le graphe.**
+
+- **En bleu.** L'ordre 90, 150, 120, 180 : la dernière demande est refusée à 360 min.
+- **En vert.** L'ordre 180, 150, 120, 90 : la dernière est refusée à 450 min.
+- **Interprétation.** Les deux escaliers restent sous le budget : l'invariant ne dépend pas de l'ordre.
+
+**Le rôle de la racine.** Elle garantit une règle, elle ne cherche pas le meilleur total. Choisir l'ordre est le travail du planificateur, dans un autre contexte.
+
+```python run
+from itertools import permutations
+
+BUDGET = 480
+REQUESTS = (90, 150, 120, 180)
+
+
+def final_total(requests):
+    total = 0
+    for request in requests:
+        if total + request <= BUDGET:
+            total += request
+    return total
+
+
+print("Ordre de l'énoncé :", final_total(REQUESTS), "min")
+print("Ordre inverse des tailles :",
+      final_total(sorted(REQUESTS, reverse=True)), "min")
+every = {final_total(order) for order in permutations(REQUESTS)}
+print("Totaux possibles :", sorted(every))
+print("Invariant toujours vrai :",
+      "oui" if max(every) <= BUDGET else "non")
+```
+
+## Exercice 5 — Un grand agrégat ou plusieurs petits ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Six techniciens travaillent en même temps sur une machine. Elle a trois bons ouverts, et deux techniciens notent leur temps sur chaque bon. Deux enregistrements simultanés du même agrégat se gênent : l'un des deux est à refaire.
+
+- **Choix 1.** Un seul agrégat, la machine, contient les trois bons.
+- **Choix 2.** Chaque bon est un agrégat, qui cite la machine par son identifiant.
+
+1. Pour chaque choix, combien de paires de techniciens peuvent se gêner ?
+2. Une règle dit : « le total d'un bon ne dépasse pas son budget ». Le choix 2 permet-il de la garantir ?
+3. Quelle nouvelle règle obligerait à revoir ce choix ?
+
+**Solution**
+
+:::: calcul Paires qui se gênent
+- [3] Parmi $k$ personnes, le nombre de paires est :
+
+  $$N = \frac{k\,(k-1)}{2}$$
+
+- [4] Chacune des $k$ personnes forme une paire avec les $k-1$ autres ; on divise par 2, car chaque paire est comptée deux fois.
+- [2] Choix 1 : les six partagent le même agrégat, donc $N_1 = 6 \times 5 / 2 = 15$ paires.
+- [2] Choix 2 : deux personnes par bon, donc $2 \times 1 / 2 = 1$ paire par bon.
+- [1] Résultat, pour trois bons :
+
+  $$N_2 = 3 \times 1 = 3 \text{ paires au lieu de } 15$$
+
+::::
+
+**La règle du budget.** Oui : elle ne regarde qu'un seul bon. La racine de ce bon suffit.
+
+**Une règle qui changerait tout.** « Le total de **tous** les bons d'une machine ne dépasse pas 960 min par jour. » Cette règle porte sur plusieurs bons. Il faut alors un objet qui les voit ensemble, ou accepter de la vérifier un peu plus tard, par un événement.
+
+```python run
+from itertools import combinations
+
+TEAM = {"T-01": "WO-1", "T-02": "WO-1", "T-03": "WO-2",
+        "T-04": "WO-2", "T-05": "WO-3", "T-06": "WO-3"}
+
+
+def conflicts(aggregate_of):
+    """Pairs of technicians who would save the same aggregate."""
+    return sum(aggregate_of(a) == aggregate_of(b)
+               for a, b in combinations(TEAM, 2))
+
+
+print("Agrégat machine :", conflicts(lambda badge: "PRESSE-03"), "paires")
+print("Agrégat bon :", conflicts(lambda badge: TEAM[badge]), "paires")
+```
+
+## Exercice 6 — L'événement reçu deux fois
+
+**Difficulté : 4/5**
+
+**Énoncé.** À la clôture d'un bon, le magasin reçoit un événement et retire du stock les joints utilisés. Le stock est de 40 joints ; le bon en a utilisé 12. À cause d'une panne de réseau, le même événement arrive deux fois.
+
+1. Quel stock le magasin affiche-t-il s'il traite chaque message reçu ?
+2. Quel est le bon stock ?
+3. Un traitement est **idempotent** si le faire deux fois donne le même résultat que le faire une fois : $f(f(x)) = f(x)$. Le retrait $f(S) = S - q$ l'est-il ?
+4. Proposez un traitement idempotent.
+
+**Solution**
+
+:::: calcul Stock après deux messages
+- [3] Traiter deux fois le retrait donne :
+
+  $$f(f(S)) = (S - q) - q = S - 2\,q$$
+
+- [2] Avec $S = 40$ et $q = 12$ : $40 - 24 = 16$ joints affichés.
+- [2] Le bon stock est $f(S) = 40 - 12 = 28$ joints.
+- [4] On a $f(f(S)) = f(S)$ seulement si $S - 2q = S - q$, c'est-à-dire $q = 0$.
+- [1] Pour toute quantité non nulle :
+
+  $$f(f(S)) \neq f(S)$$
+
+::::
+
+**Un traitement idempotent.** Chaque événement porte un numéro unique. Le magasin garde la liste des numéros déjà traités. Il ignore un numéro connu.
+
+![Stock après chaque message : sans numéro, il passe de 40 à 28 puis 16 ; avec le numéro retenu, il reste à 28](img/eva-evenement.svg)
+
+**Sur le graphe.**
+
+- **En rouge.** Le second message retire encore 12 joints, à tort.
+- **En vert.** Le second message est reconnu ; le stock ne bouge plus.
+- **Interprétation.** L'événement est un fait passé : l'entendre deux fois ne le fait pas arriver deux fois.
+
+```python run
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class WorkOrderClosed:
+    event_id: str
+    seals_used: int
+
+
+class Store:
+    def __init__(self, stock, remember):
+        self.stock = stock
+        self.remember = remember
+        self._seen = set()
+
+    def handle(self, event):
+        if self.remember and event.event_id in self._seen:
+            return
+        self._seen.add(event.event_id)
+        self.stock -= event.seals_used
+
+
+event = WorkOrderClosed("EVT-001", 12)
+for remember in (False, True):
+    store = Store(40, remember)
+    levels = []
+    for message in (event, event):
+        store.handle(message)
+        levels.append(store.stock)
+    label = "avec numéro retenu" if remember else "sans contrôle"
+    print(f"{label} : stock {levels[0]}, puis {levels[1]}")
+```
+
+## Exercice 7 — Clore le bon de la presse (exercice pivot : invariant et clôture)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le bon `WO-2026-014` de `PRESSE-03` en est à 360 min sur 480 min. En fin de journée, trois choses arrivent :
+
+- un technicien demande 180 min, puis ramène sa demande à 120 min ;
+- le chef d'atelier clôt le bon le 7 décembre 2026 ;
+- une intervention de 30 min arrive après la clôture.
+
+**Rappel.** La [machine à états du bon](../uml/uml-diagrammes-comportement.md) ne contient aucune flèche qui parte de « Clos ».
 
 1. Dites si chaque demande est acceptée, et donnez le total.
 2. Donnez le contenu de l'événement `WorkOrderClosed`.
 3. Démontrez qu'aucune intervention ne peut être ajoutée après la clôture.
+4. Le chef veut pouvoir « rouvrir » un bon. Quelle hypothèse de la preuve devient fausse ? Que décider avec lui ?
 
 **Solution**
 
-La demande de 180 min est refusée, car $360 + 180 = 540 > 480$. Celle de 120 min est acceptée : $360 + 120 = 480$, et $480 \leq 480$. Le budget est atteint, sans être dépassé.
+1. **Les demandes.** La racine teste d'abord l'état, puis le budget.
 
-La clôture publie l'événement `WorkOrderClosed` : bon `WO-2026-014`, total de 480 min, clos le 7 décembre 2026. L'ajout de 30 min est refusé, car le bon est clos.
+| Demande | Vérification | Réponse | Total |
+|---|---|---|---|
+| 180 min | $360 + 180 = 540 > 480$ | refusée, budget | 360 min |
+| 120 min | $360 + 120 = 480 \leq 480$ | acceptée | 480 min |
+| 30 min | bon clos | refusée, clôture | 480 min |
 
-Contre-calcul : même ouvert, le bon refuserait ces 30 min, car $T + d = 480 + 30 = 510 > 480$. La racine teste pourtant l'état clos en premier : c'est la clôture qui donne le motif du refus.
+2. **L'événement.** Bon `WO-2026-014`, total 480 min, clos le 7 décembre 2026.
+3. **La preuve.** On suppose qu'un ajout a eu lieu, et on cherche une contradiction.
 
 ::: demonstration
 
-**Données.** $B = 480$ min ; $T = 360$ min ; demandes de 180 min puis de 120 min ; clôture le 7 décembre 2026 ; ajout tardif de 30 min.
+**Données.** Un bon clos, de total $T_c$. La racine est la seule porte. `add_intervention` teste l'état avant tout ; aucune méthode ne rouvre un bon.
 
-**On cherche.** Le total final, l'événement publié, puis une preuve qu'aucun ajout ne suit la clôture.
+**On cherche.** Une preuve que le total reste $T_c$.
 
-**Raisonnement.** Démonstration par l'absurde pour la question 3, après un calcul direct des totaux.
+**Raisonnement.** Démonstration par l'absurde : supposons qu'une durée $d > 0$ soit ajoutée après la clôture.
 
-**Étape 1, les deux demandes.** La racine compare chaque nouveau total au budget.
+:::: calcul Contradiction sur l'état du bon
+- [3] Le total est devenu $T_c + d$. Seule `add_intervention` peut le changer : elle a donc été exécutée jusqu'au bout.
+- [4] Or elle s'arrête par une erreur si le bon est clos. Le bon était donc ouvert à cet instant.
+- [4] Le bon a été clos avant, et aucune méthode ne le rouvre : il était clos à cet instant.
+- [1] Le bon serait à la fois ouvert et clos : c'est impossible. La supposition est fausse, donc le total reste :
 
-:::: calcul Total en fin de journée
-- [3] Demande $d = 180$ min : nouveau total $T + d = 360 + 180 = 540$ min.
-- [4] On compare au budget : $540 > 480$, donc la racine refuse ; le total reste 360 min.
-- [3] Demande ramenée à $d' = 120$ min : nouveau total $T + d' = 360 + 120 = 480$ min.
-- [4] On compare au budget : $480 \leq 480$, l'égalité est permise par l'invariant, donc la racine accepte.
-- [4] Reste après l'ajout : $B - (T + d') = 480 - 480 = 0$ min.
-- [1] Résultat :
-
-  $$T = 480 \text{ min}, \text{ reste } 0 \text{ min}$$
+  $$T = T_c$$
 
 ::::
 
-**Étape 2, l'événement.** `close()` passe le bon à l'état clos et enregistre `WorkOrderClosed`, avec l'identifiant `WO-2026-014`, le total de 480 min et la date du 7 décembre 2026.
-
-**Étape 3, l'absurde.** Supposons qu'une intervention d'une durée $d$ quelconque, par exemple $d = 30$ min, soit ajoutée après la clôture. Tout ajout passe par la racine, seule porte de l'agrégat (règle 3) : il passe donc par `add_intervention`.
-
-Or `close()` a mis l'état à clos, et aucune méthode de la racine ne le rouvre. Alors `add_intervention`, qui commence par tester l'état clos, lève une erreur avant de toucher au total. L'ajout n'a donc pas eu lieu : cela contredit la supposition, qui est fausse.
-
-**Conclusion.** Le bon se clôt à 480 min, reste 0 min, avec l'événement `WorkOrderClosed` du 7 décembre 2026 ; aucune intervention ne peut plus lui être ajoutée.
+**Conclusion.** Après la clôture, le total, en min, ne change plus.
 
 :::
+
+4. **Rouvrir un bon.** L'hypothèse « aucune méthode ne rouvre un bon » devient fausse, et la preuve avec elle. Il faut décider qui peut rouvrir, jusqu'à quand, et que faire de l'événement déjà envoyé. On ne l'efface pas : on en publie un autre, `WorkOrderReopened`.
 
 ```python run
 from dataclasses import dataclass
 from datetime import date
 
 BUDGET_MINUTES = 480
-CURRENT_TOTAL = 360
-END_OF_DAY_REQUESTS = (180, 120)
-LATE_REQUEST = 30
-CLOSING_DAY = date(2026, 12, 7)
 
 
 @dataclass(frozen=True)
@@ -723,12 +1006,11 @@ class WorkOrder:
         if self.closed:
             raise ValueError("bon déjà clos")
         self.closed = True
-        event = WorkOrderClosed(self.order_id, self.total_minutes, closed_on)
-        self._events.append(event)
+        self._events.append(
+            WorkOrderClosed(self.order_id, self.total_minutes, closed_on))
 
     def pull_events(self):
-        events = tuple(self._events)
-        self._events = []
+        events, self._events = tuple(self._events), []
         return events
 
 
@@ -740,55 +1022,90 @@ def record(order, minutes):
         print(f"{minutes} min refusé : {error}")
 
 
-order = WorkOrder("WO-2026-014", BUDGET_MINUTES, CURRENT_TOTAL)
-for minutes in END_OF_DAY_REQUESTS:
-    record(order, minutes)
-order.close(CLOSING_DAY)
+order = WorkOrder("WO-2026-014", BUDGET_MINUTES, 360)
+record(order, 180)
+record(order, 120)
+order.close(date(2026, 12, 7))
 for event in order.pull_events():
     print(f"Événement : {event.order_id}, {event.total_minutes} min, "
           f"{event.closed_on:%d/%m/%Y}")
-record(order, LATE_REQUEST)
-print(f"Reste : {BUDGET_MINUTES - order.total_minutes} min")
+record(order, 30)
+print("Événements restants :", len(order.pull_events()))
 ```
+
+**Ce que cela représente.**
+
+- **Données.** Budget $B = 480$ min, total $T = 360$ min, trois demandes et une clôture.
+- **Méthode.** On teste l'état, puis le budget : $T + d = 360 + 120 = 480 \leq 480$.
+- **Résultat.** Le bon se clôt à $T = 480$ min, avec un seul événement.
+- **Interprétation.** Même ouvert, le bon refuserait les 30 min, faute de budget. La racine donne pourtant le motif le plus utile : « bon clos ».
 
 # Ce qu'il faut retenir
 
-- Une entité se reconnaît à son identité, qui ne change pas ; son égalité compare l'identifiant seul.
+## Cinq questions pour vérifier
 
-- Un objet-valeur se compare par ses attributs, ne change jamais et se valide à sa création : `@dataclass(frozen=True)`.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Un agrégat se modifie comme un tout, par sa racine seulement ; la racine vérifie l'invariant avant d'agir.
+1. Une adresse postale imprimée sur un colis : entité ou objet-valeur ? Et le colis ?
+2. Pourquoi un objet-valeur ne doit-il jamais changer ?
+3. Une commande interdit plus de 10 articles. Où écrire ce contrôle ?
+4. `CloseOrder` ou `OrderClosed` : lequel est un événement de domaine ?
+5. Un panier vide a un budget de 100 €. On demande, dans l'ordre, 60, 50 et 40 €.
+   - **Question a.** Quel est le total final ?
+   - **Question b.** Quelle demande est refusée ?
 
-  - $\boldsymbol{T = \sum d_i \leq B}$, ici $\boldsymbol{360 \leq 480}$ min
+**Solution**
 
-- Un événement de domaine nomme un fait accompli, au participe passé : `WorkOrderClosed`.
+1. **L'adresse est un objet-valeur, le colis est une entité.** On suit le colis par son numéro. À revoir : [Objet-valeur](#objet-valeur-un-objet-defini-par-ce-qu-il-vaut).
+2. **Il peut être partagé.** Le changer pour l'un le changerait pour tous. À revoir : [Figer et valider](#regle-2-figer-un-objet-valeur-et-le-valider).
+3. **Dans la racine `Order`, avant l'ajout.** À revoir : [Passer par la racine](#regle-3-passer-par-la-racine-de-l-agregat).
+4. **`OrderClosed`.** Le participe passé dit un fait accompli ; `CloseOrder` est un ordre. À revoir : [Enregistrer les événements](#regle-4-enregistrer-les-evenements-de-domaine).
+5. **On teste avant d'ajouter.** À revoir : l'exercice 4.
+   - **Réponse a.** 60, puis 60, puis 100 €.
+   - **Réponse b.** Celle de 50 €, car $60 + 50 = 110 > 100$.
 
-- Une fabrique crée un agrégat complet et valide en une seule opération.
+## L'essentiel
 
-- Un agrégat désigne les autres agrégats par leur identifiant ; il reste petit.
+- Une entité a une identité qui dure ; son égalité compare l'identifiant seul.
+- Un objet-valeur se compare par ses attributs, se valide à sa création et ne change jamais : `@dataclass(frozen=True)`.
+- Un agrégat se modifie comme un tout, par sa racine ; elle vérifie l'invariant avant d'agir :
+  - $\boldsymbol{T + d \leq B}$
+- Un invariant vrai à la création et gardé par chaque méthode reste toujours vrai, si rien ne fuit.
+- Un événement de domaine nomme un fait accompli : `WorkOrderClosed`. On sait le reconnaître s'il arrive deux fois.
+- Une fabrique crée un agrégat complet et valide en une opération.
+- Un agrégat reste petit et cite les autres par leur identifiant.
+- Image mentale : une pièce avec une seule porte, et un gardien qui calcule avant d'ouvrir.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle | Section |
 |---|---|---|
-| Suivre un objet dans le temps | entité, `__eq__` sur l'identifiant | Règle 1 |
-| Représenter une mesure, une quantité | objet-valeur, `@dataclass(frozen=True)` | Règle 2 |
+| Suivre un objet dans le temps | entité, `__eq__` sur l'identifiant | Règle 1, exercice 1 |
+| Représenter une mesure, un prix | objet-valeur, `@dataclass(frozen=True)` | Règle 2, exercice 3 |
 | Refuser une valeur absurde | contrôle dans `__post_init__` | Règle 2 |
-| Garder une règle du métier vraie | invariant vérifié par la racine | Règle 3 |
-| Empêcher une modification de côté | liste privée, copie en `tuple` | Règle 3, piège 2 |
-| Prévenir un autre contexte | événement de domaine relevé par le service | Règle 4 |
+| Garder une règle du métier vraie | $T + d \leq B$, vérifié par la racine | Règle 3, exercice 4 |
+| Empêcher une modification de côté | liste privée, copie en `tuple` | Règle 3, piège n°2 |
+| Choisir la taille d'un agrégat | ce qu'une règle oblige à changer ensemble | Exercice 5 |
+| Prévenir un autre contexte | événement de domaine, avec un numéro | Règle 4, exercice 6 |
 | Créer un objet complet | fabrique | Règle 5 |
-| Prouver que l'invariant tient toujours | récurrence sur les ajouts | Exercice 2 |
-| Prouver qu'un bon clos ne bouge plus | démonstration par l'absurde | Exercice 3 |
+| Prouver qu'un bon clos ne bouge plus | démonstration par l'absurde | Exercice 7 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Eric Lehman, Tom Leighton et Albert Meyer, *Mathematics for Computer Science*, MIT, 2018](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) : p. 446 pour l'égalité par identifiant.
+- [*Abstraction Functions & Rep Invariants*, cours *Software Construction*, MIT, 2022](https://web.mit.edu/6.031/www/sp22/classes/11-abstraction-functions-rep-invariants/) : l'invariant et ses portes.
+- [*Equality*, cours *Software Construction*, MIT, 2022](https://web.mit.edu/6.031/www/sp22/classes/15-equality/) : égalité des objets figés et des objets modifiables.
 - [Eric Evans, *DDD Reference*, résumé gratuit des motifs du livre (Domain Language)](https://www.domainlanguage.com/ddd/reference/)
+
+## Vidéos et liens
+
+- [Vidéo — Zerofiltre tech : qu'est-ce que le Domain-Driven Design ?](https://youtu.be/zvyED3wfxfs)
+- [Vidéo — Drawing Boxes : les briques du modèle, en anglais](https://youtu.be/xFl-QQZJFTA)
 - [Vaughn Vernon, *Implementing Domain-Driven Design* (InformIT)](https://www.informit.com/store/implementing-domain-driven-design-9780321834577)
 - [Vaughn Vernon, *Effective Aggregate Design*, trois articles sur la taille des agrégats](https://www.dddcommunity.org/library/vernon_2011/)
 - [Martin Fowler, *DDD Aggregate*](https://martinfowler.com/bliki/DDD_Aggregate.html)
 - [Martin Fowler, *Value Object*](https://martinfowler.com/bliki/ValueObject.html)
-- [Martin Fowler, *Evans Classification* : entités, objets-valeurs, services](https://martinfowler.com/bliki/EvansClassification.html)
 - [Martin Fowler, *Domain Event*](https://martinfowler.com/eaaDev/DomainEvent.html)
 - [Documentation Python : `dataclasses`, classes de données](https://docs.python.org/fr/3/library/dataclasses.html)
-- [Documentation Python : `typing`, annotations de type](https://docs.python.org/fr/3/library/typing.html)

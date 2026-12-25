@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une durée partagée modifiée change deux bons</title>
+<rect x="1" y="1" width="838" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="180.0" y1="45.0" x2="180.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="246.0" y1="45.0" x2="246.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<line x1="312.0" y1="45.0" x2="312.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="312.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">120</text>
+<line x1="378.0" y1="45.0" x2="378.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">180</text>
+<line x1="444.0" y1="45.0" x2="444.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">240</text>
+<line x1="510.0" y1="45.0" x2="510.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">300</text>
+<line x1="576.0" y1="45.0" x2="576.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="576.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">360</text>
+<line x1="642.0" y1="45.0" x2="642.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="642.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">420</text>
+<line x1="708.0" y1="45.0" x2="708.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="708.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">480</text>
+<line x1="774.0" y1="45.0" x2="774.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="774.0" y="304.0" font-size="12" fill="#374151" text-anchor="middle">540</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="477.0" y="328.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">minutes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="78.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A avant</text>
+<rect x="180.0" y="55.0" width="220.0" height="34.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="78.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">200</text>
+<rect x="400.0" y="55.0" width="132.0" height="34.0" rx="0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="466.0" y="78.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">120</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">320</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="123.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">B avant</text>
+<rect x="180.0" y="100.0" width="330.0" height="34.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="123.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">300</text>
+<rect x="510.0" y="100.0" width="132.0" height="34.0" rx="0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="576.0" y="123.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">120</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="650.0" y="123.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">420</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="198.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A après</text>
+<rect x="180.0" y="175.0" width="220.0" height="34.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="198.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">200</text>
+<rect x="400.0" y="175.0" width="220.0" height="34.0" rx="0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="198.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">200</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="628.0" y="198.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">400</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="243.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">B après</text>
+<rect x="180.0" y="220.0" width="330.0" height="34.0" rx="0" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="243.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">300</text>
+<rect x="510.0" y="220.0" width="220.0" height="34.0" rx="0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.0" y="243.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">200</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="756.0" y="243.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">500</text>
+<line x1="708.0" y1="40.0" x2="708.0" y2="285.0" stroke="#ea580c" stroke-width="3" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="708.0" y="32.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">budget : 480</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="160.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">shared.minutes = 200</text>
+</svg>

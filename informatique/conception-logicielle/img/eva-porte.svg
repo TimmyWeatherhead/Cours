@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La racine est la seule porte de l&#x27;agrégat</title>
+<rect x="1" y="1" width="838" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="400.0" y="40.0" width="400.0" height="250.0" rx="12" fill="#f8fafc" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="30.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">agrégat bon de travail</text>
+<rect x="30.0" y="75.0" width="170.0" height="56.0" rx="8" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="115.0" y="97.5" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">service</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="115.0" y="118.5" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">d&#x27;application</text>
+<rect x="330.0" y="65.0" width="230.0" height="76.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="97.5" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">add_intervention(d)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="118.5" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">T + d ≤ B ?</text>
+<line x1="200.0" y1="103.0" x2="326.0" y2="103.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="92.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">demande</text>
+<rect x="610.0" y="65.0" width="165.0" height="76.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="692.5" y="97.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">_interventions</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="692.5" y="118.5" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">90, 150, 120</text>
+<line x1="560.0" y1="103.0" x2="606.0" y2="103.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="583.0" y="60.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">oui</text>
+<rect x="30.0" y="215.0" width="170.0" height="50.0" rx="8" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="115.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">autre code</text>
+<line x1="200.0" y1="240.0" x2="690.0" y2="240.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+<line x1="690.0" y1="240.0" x2="690.0" y2="146.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#mdc2626)"/>
+<line x1="386.0" y1="226.0" x2="414.0" y2="254.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="386.0" y1="254.0" x2="414.0" y2="226.0" stroke="#dc2626" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="230.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">append(180)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="228.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">accès fermé</text>
+</svg>
