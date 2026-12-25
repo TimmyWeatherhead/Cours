@@ -55,5 +55,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="425.0" y="412.5" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">parabole : −0,889 m⁻² partout</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="729.5" y="293.5" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">mode : 0 aux appuis</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : Rayleigh avec une parabole</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="540.0" font-size="13" fill="#374151" text-anchor="middle">IPE 120, L = 3 m : f1 = 44,21 Hz exacte, 49,07 Hz par Rayleigh (+11,0 %)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="540.0" font-size="13" fill="#374151" text-anchor="middle">IPE 120, L = 3 m : f<tspan font-size="12" baseline-shift="sub">1</tspan> = 44,21 Hz exacte, 49,07 Hz par Rayleigh (+11,0 %)</text>
 </svg>

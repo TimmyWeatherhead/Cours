@@ -48,5 +48,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="707.1" y="105.1" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3T</text>
 <line x1="707.1" y1="117.1" x2="707.1" y2="340.0" stroke="#059669" stroke-width="1.4" stroke-dasharray="5 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le capteur lâché à 1 mm de son équilibre</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">ω0 = 49,72 rad/s ; f0 = 7,91 Hz ; sans amortissement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">ω<tspan font-size="12" baseline-shift="sub">0</tspan> = 49,72 rad/s ; f<tspan font-size="12" baseline-shift="sub">0</tspan> = 7,91 Hz ; sans amortissement</text>
 </svg>
