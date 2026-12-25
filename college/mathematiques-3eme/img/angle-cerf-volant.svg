@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le cosinus au sol, le sinus en hauteur</title>
+<rect x="1" y="1" width="818" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="60.0" y1="280.0" x2="760.0" y2="280.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="130.0" y1="280.0" x2="409.6" y2="45.4" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="130.0" y1="280.0" x2="409.6" y2="280.0" stroke="#059669" stroke-width="5"/>
+<line x1="409.6" y1="45.4" x2="409.6" y2="280.0" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="393.6" y="264.0" width="16.0" height="16.0" rx="0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<path d="M188.0 280.0 A58 58 0 0 0 174.4 242.7" fill="none" stroke="#ea580c" stroke-width="4"/>
+<polygon points="409.59,21.396134119144335 429.59,45.396134119144335 409.59,71.39613411914434 389.59,45.396134119144335" fill="#fde68a" stroke="#ea580c" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="196.0" y="264.0" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">40°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="150.0" font-size="19" fill="#2563eb" text-anchor="end" font-weight="bold">fil : 50 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="269.8" y="308.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">50 × cos(40°) ≈ 38,3 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="425.6" y="182.7" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">50 × sin(40°) ≈ 32,1 m</text>
+</svg>

@@ -1,355 +1,438 @@
 ---
 id: Timmy-MAT-3EM-TCOS-001
-titre: Trigonométrie : cosinus d'un angle aigu
+titre: "Trigonométrie : cosinus d'un angle aigu"
 niveau: debutant
 classe: 3ème
 filiere: [collège]
 tags: [3eme, trigonométrie, cosinus, triangle rectangle, pente, échelle, queue d'aronde]
 ordre: 11
-resume: Dans un triangle rectangle, le cosinus d'un angle aigu est le rapport « côté adjacent sur hypoténuse » — un nombre sans unité entre 0 et 1. Il permet de calculer un côté ou un angle quand on connaît les autres, par exemple la hauteur atteinte par une échelle, ou la pente d'une rampe.
+resume: Il y a mille ans, un savant est monté sur une montagne, a mesuré un seul angle vers l'horizon et en a déduit la taille de la Terre. Son outil est au programme de 3e. Ce cours apprend à passer d'un angle à une longueur, et d'une longueur à un angle, dans un triangle rectangle.
 ---
 
-> **Fil rouge 3 (géométrie & formes)** · **Vient de** : [Thalès](10-theoreme-de-thales.md) (ch. 10, rapports) et [racines carrées](04-racines-carrees.md) (ch. 4, Pythagore) · **Sert à** : [géométrie dans l'espace](12-geometrie-dans-l-espace.md) (ch. 12) → 2de : sinus, cercle trigonométrique
+> **Fil rouge 3 (géométrie)** · **Vient de** : [théorème de Thalès](10-theoreme-de-thales.md), [racines carrées](04-racines-carrees.md) · **Sert à** : [géométrie dans l'espace](12-geometrie-dans-l-espace.md), [transformations](13-transformations-rotation.md)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · lignes trigonométriques dans le triangle rectangle (cosinus, sinus, tangente) ; ce chapitre traite le cosinus
 
-> **Pour le sinus et la tangente**, aussi au programme de 3ème, voir le cours [Trigonométrie dans le triangle rectangle : cosinus, sinus, tangente](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md).
+**À la fin de ce cours, vous saurez :**
+
+- nommer les côtés d'un triangle rectangle et calculer un cosinus (exercice 1) ;
+- trouver un angle (exercices 2 et 4) ;
+- trouver une longueur (exercices 3 et 5) ;
+- utiliser aussi le sinus et la tangente (exercices 3 et 6) ;
+- mesurer la Terre avec un angle (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
-## Le triangle rectangle et ses trois côtés
+## Trois côtés, trois noms
 
-Dans un triangle rectangle, le côté le plus long, en face de l'angle droit, s'appelle l'**hypoténuse**. Pour un angle aigu $\theta$ donné, les deux autres côtés se répartissent : celui qui **touche** l'angle (autre que l'hypoténuse) est le côté **adjacent** ; celui qui est **en face** est le côté **opposé**.
+Dans un triangle **rectangle**, on choisit un des deux angles aigus. Les côtés portent alors un nom :
 
-![Triangle rectangle ABC en B : AB = 4 (adjacent), BC = 3 (opposé), AC = 5 (hypoténuse) ; cos θ = AB/AC = 4/5 = 0,8](img/trigo-triangle.svg)
+- l'**hypoténuse** : le plus long, en face de l'angle droit ;
+- le côté **adjacent** : il touche l'angle choisi, sans être l'hypoténuse ;
+- le côté **opposé** : il est en face de l'angle choisi.
 
-Le **cosinus** de l'angle $\theta$ est le rapport :
+Si l'on change d'angle, l'adjacent et l'opposé échangent leurs noms.
 
-$$\cos\theta = \frac{\text{côté adjacent}}{\text{hypoténuse}}$$
+![Un triangle rectangle avec un angle marqué : hypoténuse, côté adjacent et côté opposé](img/angle-cotes.svg)
 
-Sur la figure : $\cos\theta = AB/AC = 4/5 = 0{,}8$. Le cosinus est un **nombre sans unité**, toujours compris entre 0 et 1.
+**Sur le schéma.**
+
+- **Angle orange.** C'est lui qui décide des noms.
+- **Petit carré.** Il marque l'angle droit.
+- **Interprétation.** On se place à l'angle : ce que l'on touche est adjacent, ce que l'on voit en face est opposé.
 
 ::: facile
-Triangle rectangle : hypoténuse = plus grand côté.
-Pour un angle θ : adjacent (touche θ), opposé (en face).
-cos θ = adjacent / hypoténuse, entre 0 et 1, sans unité.
+Je me place dans l'angle choisi.
+Le côté que je touche est adjacent.
+Le côté en face est opposé.
+Le plus long s'appelle l'hypoténuse.
 :::
 
-## cos θ dépend de l'angle seul, pas de la taille du triangle
+## Le cosinus : quelle part reste au sol ?
 
-Si on agrandit le triangle (chapitre 10), les trois côtés sont multipliés par le même $k$, donc le rapport adjacent/hypoténuse **ne change pas** : $\cos\theta$ ne dépend que de l'angle $\theta$. C'est pourquoi on peut le lire dans une table (ou avec la calculatrice, touche cos) une fois pour toutes.
+Posez une règle de 1 m sur une table, puis relevez-la peu à peu, avec une lampe juste au-dessus. Son ombre sur la table raccourcit. Règle couchée : ombre de 1 m. Règle inclinée à 60° : ombre de 0,5 m. Règle debout : plus d'ombre.
 
-![Courbe de cos θ de 0° à 90° : cos 0° = 1, cos 60° = 0,5, cos 90° = 0 ; décroissante](img/trigo-courbe.svg)
-
-**Lecture de la courbe.** $\cos 0° = 1$, $\cos 60° = 0{,}5$, $\cos 90° = 0$ : plus l'angle est grand, plus son cosinus est petit. Entre 0° et 90°, cos θ parcourt tous les nombres de 1 à 0.
+Le **cosinus** de l'angle est la longueur de cette ombre, pour une règle de 1 m. Avec une règle de 3 m, l'ombre est 3 fois plus longue : le quotient reste le même.
 
 ::: facile
-cos θ ne dépend que de l'angle, pas du triangle.
-cos 0° = 1, cos 60° = 0,5, cos 90° = 0.
-Plus l'angle est grand, plus cos θ est petit.
+La règle mesure 1 m.
+Elle est inclinée de 60 degrés.
+Son ombre mesure 0,5 m.
+Le cosinus de 60 degrés est 0,5.
 :::
 
-## À quoi sert le cosinus ? Deux usages
+## La touche qui fait le retour
 
-- **Connaissant un angle et un côté, trouver un autre côté** : adjacent = hypoténuse × cos θ (ou hypoténuse = adjacent / cos θ).
-- **Connaissant deux côtés, trouver l'angle** : on calcule cos θ, puis on lit l'angle avec la touche « arccos » (ou cos⁻¹) de la calculatrice.
+La touche `cos` donne le cosinus d'un angle. La touche `arccos`, ou `cos⁻¹`, fait le chemin inverse : elle rend l'angle. Vérifiez d'abord que la calculatrice est en **degrés** : `cos(60)` doit afficher 0,5.
 
 ::: facile
-adjacent = hypoténuse × cos θ.
-hypoténuse = adjacent ÷ cos θ.
-θ = arccos(cos θ) à la calculatrice.
+La touche cos part de l'angle.
+La touche arccos retrouve l'angle.
+cos(60) affiche 0,5.
+arccos(0,5) affiche 60.
 :::
 
 # Les formules
 
-## Le cosinus dans un triangle rectangle
+## Le cosinus
 
-$$\cos\theta = \frac{\text{adjacent}}{\text{hypoténuse}} \qquad\Longrightarrow\qquad \text{adjacent} = \text{hypoténuse} \times \cos\theta$$
+$$\cos(\text{angle}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$$
 
-et, si $\cos\theta 
-eq 0$ :
+L'adjacent est toujours plus court que l'hypoténuse. Le cosinus d'un angle aigu est donc entre 0 et 1.
 
-$$\text{hypoténuse} = \frac{\text{adjacent}}{\cos\theta}$$
+**Ce que cela représente.**
 
-**Ce que cela représente.** Le cosinus est un **rapport de deux longueurs** : comme l'échelle de Thalès (ch. 10), c'est un nombre **sans unité** (m/m = 1). Il dit « quelle fraction de l'hypoténuse projette le côté adjacent ».
+- **Données.** Une planche de 2 m est inclinée de 35°.
+- **Résultat.** Au sol, elle couvre $2 \times \cos(35°) \approx 1{,}64$ m.
+- **Interprétation.** Elle garde environ 82 % de sa longueur.
 
-## Retrouver l'angle : arccos
+## Le sinus et la tangente
 
-Si $\cos\theta = c$ avec $0 \leq c \leq 1$, alors $\theta = \arccos(c)$ (touche cos⁻¹ de la calculatrice, en degrés). Exemple : $\cos\theta = 0{,}8$ donne $\theta \approx 36{,}87°$.
+Deux autres quotients complètent la famille :
 
-## Lien avec Pythagore
+$$\sin(\text{angle}) = \frac{\text{côté opposé}}{\text{hypoténuse}}$$
 
-Dans un triangle rectangle, $adjacent^2 + opposé^2 = hypoténuse^2$ (chapitre 4). En divisant par $hypoténuse^2$ :
+La **tangente** est le quotient du côté opposé par le côté adjacent. C'est la pente : on la lit sur les panneaux routiers, en pourcentage.
 
-$$\cos^2\theta + \left(\frac{\text{opposé}}{\text{hypoténuse}}\right)^2 = 1$$
+Pour choisir, écrivez ce que vous **avez** et ce que vous **cherchez** : une seule formule contient les deux.
 
-ce qui permet de calculer un cosinus à partir du rapport opposé/hypoténuse, sans mesurer l'angle.
+::: demonstration Le cosinus ne dépend pas de la taille du triangle
 
-## Le regard du Système international
+**Données.** Deux triangles sont rectangles et ont un même angle aigu. On les superpose : ils ont le sommet $A$ en commun. Le petit a pour côtés $AB$, adjacent, et $AC$, hypoténuse. Le grand a pour côtés $AD$ et $AE$.
 
-Le cosinus est **sans unité** (BIPM, [unités de base](https://www.bipm.org/fr/measurement-units/si-base-units)) : c'est un rapport de deux longueurs exprimées dans la même unité. Les **angles** se mesurent en **degrés** (°) en 3e ; l'unité du SI pour les angles est le **radian** (rad), vu au lycée : un arc de cercle de rayon $r$ et d'angle $\theta$ (en rad) a pour longueur $r \times \theta$. Une pente en % est aussi un rapport sans unité : 8 % = 0,8 m montés pour 10 m parcourus (rapport vertical/horizontal).
+**On cherche.** À comparer les deux quotients « adjacent sur hypoténuse ».
 
-| Formule | Grandeurs | Homogénéité |
-|---|---|---|
-| $\cos\theta = adjacent/hypoténuse$ | deux longueurs (m) | m/m = 1 : sans unité, entre 0 et 1 ✓ |
-| $adjacent = hypoténuse \times \cos\theta$ | hypoténuse en m | m × 1 = m ✓ |
-| pente 8 % = 0,08 | vertical/horizontal (m/m) | sans unité ✓ |
-| arc = r × θ(rad) | r en m, θ en rad | m × 1 = m ✓ |
+**Raisonnement.** Démonstration directe : on trouve deux droites parallèles, puis on applique Thalès.
 
-::: facile
-cos θ = adjacent / hypoténuse : sans unité.
-adjacent = hypoténuse × cos θ (m × 1 = m).
-θ = arccos(c) en degrés.
-Pente % : rapport sans unité. Le radian se voit au lycée.
+**Étape 1, les parallèles.** Les droites $(BC)$ et $(DE)$ sont toutes les deux perpendiculaires à $(AD)$. Elles sont donc parallèles.
+
+**Étape 2, Thalès.** Les triangles sont emboîtés :
+
+$$\frac{AB}{AD} = \frac{AC}{AE}$$
+
+**Étape 3, réorganiser.** On multiplie les deux membres par $AD$, puis on les divise par $AC$ :
+
+$$\frac{AB}{AC} = \frac{AD}{AE}$$
+
+**Conclusion.** Les deux quotients sont égaux : le cosinus ne dépend que de l'angle. C'est un nombre sans unité, car on divise des mètres par des mètres.
+
+**Source.** [Ministère de l'Éducation nationale, *Utiliser les notions de géométrie plane pour démontrer*, ressource de mathématiques du cycle 4, page 2](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathgeoplanedocmaitre574312pdf-77673.pdf) : les rapports trigonométriques et le théorème de Thalès.
+
 :::
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Ch. 10 · Thalès<br/>rapports de longueurs"] --> B["Ch. 11 · Cosinus<br/>adjacent/hypoténuse"]
-    B --> C["Ch. 12 · Espace<br/>pyramide, cône"]
-    C --> D["Lycée · Cercle<br/>trigonométrique"]
-    B --> E["Physique · Travail<br/>d'une force (cos θ)"]
+    T["Thalès<br/>chapitre 10"] --> C["Cosinus<br/>ce cours"]
+    R["Racines carrées<br/>chapitre 4"] --> C
+    C --> G["Espace<br/>chapitre 12"]
+    C --> O["Rotation<br/>chapitre 13"]
 ```
 
-Thalès (ch. 10) disait que dans deux triangles semblables, les rapports de côtés sont égaux. Le cosinus précise ce rapport pour l'angle aigu d'un triangle rectangle : il ne dépend que de l'angle. En physique, le travail d'une force inclinée fait intervenir cos θ — exactement le travail $W = F \times d$ de la [chaîne d'énergie](../technologie-3eme/02-chaine-energie.md) pour une force inclinée ; en 2de, on complétera avec le sinus et le cercle trigonométrique.
+- **Avant.** [Thalès](10-theoreme-de-thales.md) assure que deux triangles de même angle ont les mêmes rapports.
+- **Après.** On retrouve des triangles rectangles cachés dans les [solides](12-geometrie-dans-l-espace.md).
 
 # Exemple travaillé
 
-**Jusqu'où monte une échelle ?** Une échelle de $5\ \text{m}$ est posée contre un mur vertical ; son pied est à $1{,}5\ \text{m}$ du mur. **a)** Quel est l'angle $\theta$ entre l'échelle et le sol ? **b)** À quelle hauteur $h$ monte-t-elle sur le mur ?
+**La situation.** Un cerf-volant est au bout d'un fil bien tendu de 50 m. Le fil fait un angle de 40° avec le sol. À quelle hauteur vole-t-il ? Jusqu'où faut-il marcher pour être juste en dessous ?
 
-**Étape 1, reconnaître le triangle rectangle.** Le mur est vertical, le sol horizontal : le triangle (sol, mur, échelle) est rectangle. L'hypoténuse est l'échelle ($5\ \text{m}$) ; le côté adjacent à $\theta$ (angle au sol) est la distance pied-mur ($1{,}5\ \text{m}$).
+**Étape 1, dessiner.** Le fil est l'hypoténuse. La distance au sol est le côté adjacent. La hauteur est le côté opposé.
 
-**Étape 2, calculer le cosinus.**
+**Étape 2, choisir la formule pour la distance.** On a l'hypoténuse, on cherche l'adjacent : c'est le cosinus.
 
-$$\cos\theta = \frac{1{,}5}{5} = 0{,}3$$
+$$\cos(40°) = \frac{\text{distance}}{50}$$
 
-**Étape 3, trouver l'angle.** À la calculatrice : $\theta = \arccos(0{,}3) \approx 72{,}54°$, arrondi à $72{,}5°$. (Chemin de contrôle : $\tan\theta = h/1{,}5$ et on vérifie après.)
+**Étape 3, calculer.** Distance : $50 \times \cos(40°) \approx 38{,}3$ m.
 
-**Étape 4, calculer la hauteur par Pythagore** (chapitre 4) :
+**Étape 4, la hauteur.** On a l'hypoténuse, on cherche l'opposé : c'est le sinus. Hauteur : $50 \times \sin(40°) \approx 32{,}1$ m.
 
-$$h = \sqrt{5^2 - 1{,}5^2} = \sqrt{25 - 2{,}25} = \sqrt{22{,}75} \approx 4{,}77\ \text{m}$$
+**Étape 5, vérifier.** Avec Pythagore, on doit retrouver le fil : $38{,}3^2 + 32{,}1^2 \approx 2\,497$, et $50^2 = 2\,500$. La petite différence vient des arrondis.
 
-**Étape 5, vérifier en avant.** $1{,}5^2 + 4{,}77^2 = 2{,}25 + 22{,}75 = 25 = 5^2$ ✓ (aux arrondis près). Et $\cos(72{,}5°) \approx 0{,}30$ ✓.
+**Étape 6, interpréter.** Il vole à la hauteur d'un immeuble de dix étages. En vrai, le fil se courbe sous son poids : le cerf-volant est un peu plus bas.
+
+![Un cerf-volant au bout d'un fil de 50 m, angle de 40 degrés, distance au sol 38,3 m et hauteur 32,1 m](img/angle-cerf-volant.svg)
+
+**Sur le schéma.**
+
+- **En bleu.** Le fil, l'hypoténuse.
+- **En vert.** La distance au sol, liée au cosinus.
+- **En rouge.** La hauteur, liée au sinus.
+- **Interprétation.** Plus l'angle est grand, plus le rouge gagne et plus le vert diminue.
 
 ```python run
-import math
-c = 1.5 / 5
-theta = math.degrees(math.acos(c))              # chemin 1 : acos
-h = math.sqrt(5**2 - 1.5**2)                    # Pythagore
-h2 = 5 * math.sin(math.radians(theta))          # chemin 2 : sinus
-print("cos θ =", c, "| θ =", round(theta, 2), "deg")
-print("h =", round(h, 4), "m | h par sin =", round(h2, 4), "m")
-print("vérif : 1,5² + h² =", 1.5**2 + h**2, "= 5² =", 25)
+from math import cos, radians, sin
+
+string = 50
+for angle in (0, 20, 40, 60, 80, 90):
+    ground = string * cos(radians(angle))
+    height = string * sin(radians(angle))
+    text = f"{angle:2}° : sol {ground:.1f} m, hauteur {height:.1f} m"
+    print(text.replace(".", ","))
 ```
 
-![Échelle de 5 m contre un mur, pied à 1,5 m : cos θ = 1,5/5 = 0,3, θ ≈ 72,5°, hauteur h ≈ 4,77 m](img/trigo-echelle.svg)
-
-**Sur le graphe.** Le pied de l'échelle est à 1,5 m du mur ; l'échelle (hypoténuse, 5 m) fait un angle θ ≈ 72,5° avec le sol ; la hauteur atteinte vaut h = √(25 − 2,25) = √22,75 ≈ 4,77 m.
+L'ordinateur compte les angles dans une autre unité : `radians` fait la conversion.
 
 # Pièges classiques
 
-> **Piège 1 — Prendre le mauvais rapport.** cos θ = adjacent/hypoténuse, **pas** opposé/hypoténuse (c'est le sinus) ni adjacent/opposé. Détection : avant d'écrire le rapport, nommer à voix haute « adjacent » (côté qui touche l'angle, sans l'hypoténuse) et « opposé » (en face).
+> **Piège classique** : utiliser le cosinus sans angle droit.
+>
+> **Copie fautive.** « Dans un triangle quelconque, $\cos(A) = AB \div AC$. »
+>
+> **Diagnostic.** Les mots « adjacent » et « hypoténuse » n'ont de sens que dans un triangle rectangle.
+>
+> **Correction.** On vérifie d'abord qu'il y a un angle droit.
 
-> **Piège 2 — Oublier dans quel triangle on est.** Le cosinus exige un **triangle rectangle**. Dans un triangle quelconque, le rapport adjacent/hypoténuse n'existe pas. Détection : chercher l'angle droit d'abord.
+> **Piège n°2** : prendre l'hypoténuse pour l'adjacent.
+>
+> **Copie fautive.** « L'adjacent est l'hypoténuse, car elle touche l'angle. »
+>
+> **Diagnostic.** Deux côtés touchent l'angle.
+>
+> **Correction.** On repère d'abord l'hypoténuse, en face de l'angle droit. L'adjacent est l'**autre**.
 
-> **Piège 3 — La calculatrice en radians.** La touche cos donne un nombre, mais arccos (cos⁻¹) renvoie l'angle dans l'unité réglée de la calculatrice : degrés (DEG) ou radians (RAD). Un résultat de 1,27 « rad » vaut 72,5°. Détection : vérifier DEG en haut de l'écran avant arccos.
+> **Piège n°3** : une calculatrice en radians.
+>
+> **Copie fautive.** « $\cos(60°) = -0{,}95$. »
+>
+> **Diagnostic.** Le cosinus d'un angle aigu n'est jamais négatif.
+>
+> **Correction.** On passe en degrés, puis on teste : $\cos(60°) = 0{,}5$.
 
-> **Piège 4 — Confondre pente en % et angle.** Une pente de 8 % ne fait pas un angle de 8° : l'angle vaut arctan(0,08) ≈ 4,57°. La pente est un rapport (vertical/horizontal), l'angle se lit en degrés. Détection : % = rapport sans unité ; ° = angle.
+> **Piège n°4** : multiplier au lieu de diviser.
+>
+> **Copie fautive.** « L'adjacent vaut 4, l'angle 30° : l'hypoténuse vaut $4 \times \cos(30°) \approx 3{,}5$. »
+>
+> **Diagnostic.** L'hypoténuse serait plus courte que l'adjacent.
+>
+> **Correction.** $4 \div \cos(30°) \approx 4{,}6$.
 
-> **Piège 5 — Diviser par cos θ = 0.** Si θ = 90°, cos θ = 0 et la formule hypoténuse = adjacent/cos θ est impossible : à 90°, le côté adjacent est nul. Détection : cos θ doit être non nul pour diviser.
+> **Piège n°5** : croire que le cosinus est proportionnel à l'angle.
+>
+> **Copie fautive.** « $\cos(60°) = 0{,}5$, donc $\cos(30°) = 1$. »
+>
+> **Diagnostic.** Un angle deux fois plus petit ne donne pas un cosinus deux fois plus grand.
+>
+> **Correction.** $\cos(30°) \approx 0{,}87$.
 
 # Exercices corrigés
 
-Sept exercices, de ×1 à ×5. Chaque solution est suivie d'un bloc `::: demonstration` **100 % symbolique** testé par le bloc `python run`.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 (×1) — Cosinus dans un triangle rectangle
+## Exercice 1 — Les bons noms
 
-$ABC$ est un triangle rectangle en $B$, avec $AB = 6\ \text{cm}$ et $AC = 10\ \text{cm}$. Calculer $\cos A$. Quelle est la mesure de l'angle $A$ (au degré près) ?
+**Difficulté : 1/5**
 
-**Solution.** L'angle droit est en $B$, donc l'hypoténuse est $AC = 10\ \text{cm}$. Pour l'angle $A$, le côté adjacent est $AB = 6\ \text{cm}$ :
+**Énoncé.** Le triangle $ABC$ est rectangle en $B$. On donne $AB = 6$ cm, $BC = 8$ cm et $AC = 10$ cm.
 
-$$\cos A = \frac{AB}{AC} = \frac{6}{10} = 0{,}6$$
+1. Quelle est l'hypoténuse ?
+2. Pour l'angle en $A$, quel est le côté adjacent ? Et pour l'angle en $C$ ?
+3. Calculez $\cos(A)$ et $\cos(C)$.
 
-Angle : $A = \arccos(0{,}6) \approx 53{,}13°$, soit **53°** au degré près.
+**Solution**
 
-```python run
-import math
-c = 6 / 10
-print("cos A =", c, "| A =", round(math.degrees(math.acos(c)), 2), "deg")
-```
+1. $[AC]$ : il est en face de l'angle droit.
+2. $[AB]$ pour l'angle en $A$, $[BC]$ pour l'angle en $C$.
+3. $\cos(A) = 6 \div 10 = 0{,}6$ et $\cos(C) = 8 \div 10 = 0{,}8$.
 
-::: demonstration
-**Cosinus en lettres.** Dans un triangle rectangle d'hypoténuse $h$ et de côté adjacent à l'angle $\theta$ noté $a$, on a $\cos\theta = a/h$. **Analyse d'unités** : $a$ et $h$ en m (ou cm) → rapport sans unité, entre 0 et 1.
-:::
+## Exercice 2 — De la longueur à l'angle
 
-## Exercice 2 (×2) — Retrouver un angle
+**Difficulté : 2/5**
 
-Dans un triangle rectangle, on mesure $\cos\theta = 0{,}8$. Donner la valeur de $\theta$ au centième de degré, puis vérifier que $\cos$ de cet angle redonne bien 0,8.
+**Énoncé.** Avec la calculatrice :
 
-**Solution.** $\theta = \arccos(0{,}8) \approx 36{,}8699°$, soit **36,87°**. Vérification : $\cos(36{,}87°) \approx 0{,}8000$ ✓.
+1. calculez $\cos(0°)$, $\cos(25°)$ et $\cos(90°)$ ;
+2. trouvez l'angle dont le cosinus vaut 0,8 ;
+3. trouvez les deux angles aigus du triangle de l'exercice 1. Vérifiez leur somme.
 
-```python run
-import math
-theta = math.degrees(math.acos(0.8))
-print("θ =", round(theta, 4), "deg | cos(θ) =", round(math.cos(math.radians(theta)), 6))
-```
+**Solution**
 
-::: demonstration
-**arccos en lettres.** La fonction arccos est la réciproque de cos sur $[0°\,;\,90°]$ : si $\cos\theta = c$ avec $0 \leq c \leq 1$, alors $\theta = \arccos(c)$, unique dans $[0°\,;\,90°]$ car cos y est strictement décroissante. **Unités** : $c$ sans unité, $\theta$ en degrés.
-:::
+1. 1, puis environ 0,91, puis 0.
+2. `arccos(0,8)` donne environ **36,9°**.
+3. $\arccos(0{,}6) \approx 53{,}1°$ et $\arccos(0{,}8) \approx 36{,}9°$. Leur somme est **90°** : avec l'angle droit, on trouve bien 180°.
 
-## Exercice 3 (×3) — Hauteur atteinte par une échelle
+## Exercice 3 — L'échelle contre le mur
 
-Une échelle de $5\ \text{m}$ fait un angle de $60°$ avec le sol. **a)** À quelle distance du mur se trouve son pied ? **b)** À quelle hauteur monte-t-elle ?
+**Difficulté : 3/5**
 
-**Solution.** Triangle rectangle, hypoténuse = échelle = $5\ \text{m}$, angle au sol $\theta = 60°$.
+**Énoncé.** Une échelle de 5 m est appuyée contre un mur vertical. Elle fait un angle de 60° avec le sol.
 
-**a)** Le pied-mur est le côté adjacent : $d = 5 \times \cos 60° = 5 \times 0{,}5 = 2{,}5\ \text{m}$.
+1. À quelle distance du mur se trouve son pied ?
+2. À quelle hauteur arrive-t-elle ?
+3. Pour plus de sécurité, on conseille un angle d'environ 75°. Où faut-il placer le pied ?
 
-**b)** Hauteur par Pythagore : $h = \sqrt{5^2 - 2{,}5^2} = \sqrt{25 - 6{,}25} = \sqrt{18{,}75} \approx 4{,}33\ \text{m}$.
+**Solution**
 
-```python run
-import math
-d = 5 * math.cos(math.radians(60))
-h = math.sqrt(5**2 - d**2)
-h2 = 5 * math.sin(math.radians(60))   # chemin 2
-print("d =", d, "m | h =", round(h, 4), "m | h par sin =", round(h2, 4), "m")
-```
+1. $5 \times \cos(60°) = 2{,}5$ m.
+2. $5 \times \sin(60°) \approx 4{,}33$ m. On peut aussi utiliser Pythagore : $\sqrt{25 - 6{,}25} \approx 4{,}33$.
+3. $5 \times \cos(75°) \approx 1{,}29$ m du mur.
 
-::: demonstration
-**Côtés d'un triangle rectangle en lettres.** Hypoténuse $h$, angle $\theta$ au sommet : adjacent $= h \cos\theta$, et par Pythagore l'autre cathète vaut $\sqrt{h^2 - (h\cos\theta)^2} = h\sqrt{1 - \cos^2\theta}$. **Analyse d'unités** : m × 1 = m ✓.
-:::
+## Exercice 4 — La pente du toit
 
-## Exercice 4 (×4) — Pente du toit d'un atelier (exercice pivot : bâtiment)
+**Difficulté : 3/5**
 
-Le toit d'un atelier a un rampant de $6\ \text{m}$ ; sa projection horizontale mesure $5{,}2\ \text{m}$. **a)** Calculer cos θ de la pente et l'angle θ au degré près. **b)** Quelle hauteur le toit élève-t-il au-dessus du mur ?
+**Énoncé.** Un côté de toit mesure 6 m de long. Vu du dessus, il couvre 5,20 m.
 
-**Solution.**
+1. Calculez l'angle du toit avec l'horizontale, au degré près.
+2. Quelle hauteur gagne-t-on entre le bas et le haut du toit ?
+3. En France, un panneau solaire produit bien quand il est incliné d'environ 30 à 35°. Ce toit convient-il ?
 
-**a)** $\cos\theta = 5{,}2/6 \approx 0{,}8667$, donc $\theta = \arccos(0{,}8667) \approx 29{,}93°$, soit **30°** au degré près.
+**Solution**
 
-**b)** Hauteur : $h = \sqrt{6^2 - 5{,}2^2} = \sqrt{36 - 27{,}04} = \sqrt{8{,}96} \approx 2{,}99\ \text{m}$ (≈ 3 m).
+1. $\cos(\text{angle}) = 5{,}2 \div 6 \approx 0{,}867$. L'angle est d'environ **30°**.
+2. Avec Pythagore : $\sqrt{36 - 27{,}04} \approx 2{,}99$ m.
+3. **Oui**, tout juste.
 
-```python run
-import math
-c = 5.2 / 6
-th = math.degrees(math.acos(c))
-h = math.sqrt(6**2 - 5.2**2)
-print("cos θ =", round(c, 4), "| θ =", round(th, 2), "deg | h =", round(h, 4), "m")
-print("vérif : 5,2² + h² =", 5.2**2 + h**2, "≈ 36")
-```
+## Exercice 5 — Traverser en biais
 
-::: demonstration
-**Pente d'un toit en lettres.** Rampant $r$ (hypoténuse), projection horizontale $p$ (adjacent) : $\cos\theta = p/r$, et la hauteur est $\sqrt{r^2 - p^2}$ (Pythagore). **Analyse d'unités** : m/m = 1 pour cos θ ; m pour la hauteur ✓.
-:::
+**Difficulté : 3/5**
 
-## Exercice 5 (×3) — Les angles du triangle 3-4-5
+**Énoncé.** Une nageuse veut traverser un lac large de 80 m. Elle nage tout droit, mais elle a dévié de 25° par rapport au chemin le plus court.
 
-Un triangle a pour côtés $3\ \text{cm}$, $4\ \text{cm}$, $5\ \text{cm}$. **a)** Montrer que ce triangle est rectangle. **b)** Calculer ses deux angles aigus avec le cosinus. **c)** Vérifier leur somme.
+1. Faites un dessin. Quel côté mesure 80 m : l'adjacent ou l'hypoténuse ?
+2. Quelle distance a-t-elle parcourue ?
+3. De combien son trajet est-il plus long, en pourcentage ?
 
-**Solution.**
+**Solution**
 
-**a)** Le plus grand côté mesure 5 cm. On compare les carrés : $3^2 + 4^2 = 9 + 16 = 25$ et $5^2 = 25$. D'après la réciproque du théorème de Pythagore, le triangle est rectangle, et l'angle droit est entre les côtés de 3 cm et 4 cm.
+1. Le chemin le plus court touche l'angle de 25° et l'angle droit : c'est l'**adjacent**.
+2. $\cos(25°) = 80 \div d$, donc $d = 80 \div \cos(25°) \approx 88{,}3$ m.
+3. $88{,}3 \div 80 \approx 1{,}10$ : environ **10 %** de plus.
 
-**b)** L'hypoténuse mesure 5 cm. L'angle entre les côtés de 3 cm et 5 cm a pour cosinus $3/5 = 0{,}6$ : il mesure environ 53,13°. L'angle entre les côtés de 4 cm et 5 cm a pour cosinus $4/5 = 0{,}8$ : il mesure environ 36,87°.
+## Exercice 6 — La rampe et le panneau
 
-**c)** $53{,}13° + 36{,}87° = 90{,}00°$ : les deux angles aigus d'un triangle rectangle sont bien complémentaires ✓.
+**Difficulté : 4/5**
 
-```python run
-import math
-a = math.degrees(math.acos(3/5))
-b = math.degrees(math.acos(4/5))
-print("angles aigus :", round(a, 2), "+", round(b, 2), "=", round(a + b, 2), "deg")
-print("troisième angle :", 180 - round(a + b, 2), "deg")
-```
+**Énoncé.** Une rampe pour fauteuil roulant doit monter de 60 cm avec une pente de 5 % : on monte de 5 cm quand on avance de 100 cm à l'horizontale.
 
-::: demonstration
-**Somme des angles aigus d'un triangle rectangle, en lettres.** Si un triangle a pour hypoténuse $h$ et cathètes $a$ et $b$, les deux angles aigus $\alpha$ et $\beta$ vérifient $\cos\alpha = a/h$ et $\cos\beta = b/h$. Comme $a^2 + b^2 = h^2$ (Pythagore), on a $\cos^2\alpha + \cos^2\beta = 1$, ce qui caractérise deux angles complémentaires : $\alpha + \beta = 90°$. **Unités** : rapports sans unité ; angles en degrés.
-:::
+1. Quelle longueur horizontale faut-il ?
+2. Calculez l'angle de la rampe avec la touche `arctan`.
+3. Calculez la longueur de la rampe elle-même. Comparez-la à la longueur horizontale.
+4. Sur un panneau de montagne, on lit « 12 % ». Quel est l'angle ? Et pour une pente de 100 % ?
+5. Un ami dit : « 100 %, c'est vertical. » Répondez-lui.
 
-## Exercice 6 (×4) — Rampe d'accès PMR (exercice pivot : accessibilité)
+**Solution**
 
-Une rampe d'accès PMR a une pente maximale de 5 % (critère chiffré vérifié à la recette, comme dans le [CdCF](../technologie-3eme/10-projet-technique-cdcf-maquettage.md)) et une longueur horizontale de $12\ \text{m}$. **a)** Quel dénivelé cette rampe franchit-elle ? **b)** Quel est son angle avec l'horizontale ? **c)** cos de cet angle ?
+1. $60 \div 0{,}05 = 1\,200$ cm, soit **12 m**.
+2. La tangente vaut 0,05. $\arctan(0{,}05) \approx 2{,}9°$.
+3. $12 \div \cos(2{,}9°) \approx 12{,}01$ m : à peine 1 cm de plus. Pour une pente faible, les deux longueurs se confondent.
+4. $\arctan(0{,}12) \approx 6{,}8°$. Pour 100 %, la tangente vaut 1 et l'angle est de **45°**.
+5. Avec 100 %, on monte de 1 m quand on avance de 1 m : c'est une diagonale de carré. Un mur vertical aurait une pente infinie.
 
-**Solution.** Pente 5 % = 0,05 = rapport vertical/horizontal.
+## Exercice 7 — Mesurer la Terre depuis une montagne (exercice pivot : mesurer)
 
-**a)** Dénivelé : $h = 12 \times 0{,}05 = 0{,}6\ \text{m}$.
+**Difficulté : 5/5**
 
-**b)** L'angle $\theta$ vérifie $\tan\theta = 0{,}05$ (rapport opposé/adjacent), donc $\theta \approx 2{,}86°$. En 3e, on calcule plutôt le cosinus : l'hypoténuse (longueur de la rampe) vaut $\sqrt{12^2 + 0{,}6^2} = \sqrt{144{,}36} \approx 12{,}015\ \text{m}$, donc $\cos\theta = 12/12{,}015 \approx 0{,}9988$, et $\theta = \arccos(0{,}9988) \approx 2{,}86°$ ✓.
+**Rappel.** Quand l'inconnue est des deux côtés d'une égalité, on regroupe les termes, puis on divise. Voir [équations](06-equations-calcul-litteral.md).
 
-**c)** $\cos\theta \approx 0{,}9988$ (sans unité) : la rampe est presque horizontale.
+**Énoncé.** Vers l'an 1000, le savant Al-Biruni imagine une méthode pour mesurer la Terre. On monte sur une montagne de hauteur $h$, au bord d'une plaine ou de la mer. On vise l'horizon. Le regard descend d'un petit angle sous l'horizontale. On note $R$ le rayon de la Terre.
 
-![Rampe à 8 % (exemple de la section SI) : monte de 0,8 m pour 10 m parcourus ; angle ≈ 4,57° ; cos ≈ 0,997 — même calcul qu'ici avec une pente de 5 %](img/trigo-pente.svg)
+1. Sur le dessin, le rayon qui arrive à l'horizon est perpendiculaire au regard. Quel triangle est rectangle ? Quelle est son hypoténuse ?
+2. L'angle au centre de la Terre est égal à l'angle mesuré. Écrivez son cosinus avec $R$ et $h$.
+3. Montrez que $R \times (1 - \cos(\text{angle})) = h \times \cos(\text{angle})$.
+4. Avec $h = 1$ km et un angle de 1°, calculez $R$. On donne $\cos(1°) \approx 0{,}999\,848$.
+5. Comparez au rayon réel, 6 370 km.
+6. Un autre observateur mesure 1,1° au lieu de 1°. Que trouve-t-il ? On donne $\cos(1{,}1°) \approx 0{,}999\,816$. Qu'est-ce qui était difficile dans cette expérience ?
 
-```python run
-import math
-pente = 0.05
-h = 12 * pente
-rampe = math.sqrt(12**2 + h**2)
-c = 12 / rampe
-print("dénivelé =", h, "m | rampe =", round(rampe, 4), "m | cos θ =", round(c, 4))
-print("θ =", round(math.degrees(math.acos(c)), 2), "deg (atan :",
-      round(math.degrees(math.atan(pente)), 2), "deg)")
-```
+**Solution**
 
-::: demonstration
-**Pente en lettres.** Une pente de $p$ (sans unité, ex. : 0,05 = 5 %) sur une longueur horizontale $L$ donne un dénivelé $h = pL$ et une rampe (hypoténuse) $r = \sqrt{L^2 + h^2}$, d'où $\cos\theta = L/r$. **Analyse d'unités** : $L$ et $h$ en m → $r$ en m, cos θ sans unité ✓.
-:::
+1. Le triangle formé par le centre de la Terre, l'horizon et l'observateur. L'angle droit est à l'horizon. L'hypoténuse va du centre à l'observateur : elle mesure $R + h$.
 
-## Exercice 7 (×5) — cos²θ + (opposé/hypoténuse)² = 1, démontré (synthèse)
+2. Le côté adjacent est le rayon :
 
-**Énoncé.** Dans un triangle rectangle d'hypoténuse $h$, de côté adjacent $a$ et de côté opposé $b$ à l'angle $\theta$ : **1.** Démontrer en lettres que $\cos^2\theta + \left(\dfrac{b}{h}\right)^2 = 1$. **2.** Application : $b = 3$, $h = 5$ — calculer $\cos\theta$ sans mesurer l'angle. **3.** Ouverture : en 2de, le rapport $b/h$ s'appellera **sinus** de $\theta$, et on écrira $\cos^2\theta + \sin^2\theta = 1$ sur le cercle trigonométrique.
+$$\cos(\text{angle}) = \frac{R}{R + h}$$
 
-**Solution.**
+3. On multiplie par $R + h$, puis on développe : $R\cos(\text{angle}) + h\cos(\text{angle}) = R$. On regroupe les $R$ : $h\cos(\text{angle}) = R - R\cos(\text{angle})$. On factorise, et l'on trouve l'égalité demandée.
 
-1. Voir la démonstration ci-dessous.
-2. $\cos^2\theta = 1 - (3/5)^2 = 1 - 9/25 = 16/25$, donc $\cos\theta = 4/5 = 0{,}8$ (cos θ > 0 pour un angle aigu).
+4. $1 - 0{,}999\,848 = 0{,}000\,152$. Donc $R \approx 0{,}999\,848 \div 0{,}000\,152 \approx 6\,580$ km.
+
+5. L'écart est d'environ 200 km, soit **3 %**. Pour une seule montagne et un seul angle, c'est remarquable.
+
+6. $0{,}999\,816 \div 0{,}000\,184 \approx 5\,430$ km : l'erreur atteint 15 %. Un dixième de degré suffit à tout changer. Le calcul était simple, c'est la **mesure de l'angle** qui demandait un grand instrument et beaucoup de soin.
+
+![Le triangle d'Al-Biruni : le centre de la Terre, l'horizon où se trouve l'angle droit, et l'observateur en haut de la montagne](img/angle-horizon.svg)
+
+**Sur le schéma.**
+
+- **En bleu.** Le rayon de la Terre, qui arrive à l'horizon.
+- **En vert.** Le regard, qui touche la Terre sans la couper.
+- **Montagne.** Elle est très exagérée : à la bonne échelle, on ne la verrait pas.
+- **Interprétation.** Plus la planète est petite, plus l'horizon descend vite.
 
 ```python run
-import math
-b, h = 3, 5
-c = math.sqrt(1 - (b/h)**2)
-print("cos θ =", c, "| vérif : a =", math.sqrt(h**2 - b**2), "et a/h =",
-      math.sqrt(h**2 - b**2)/h)
-print("cos²θ + (b/h)² =", c**2 + (b/h)**2)
+from math import cos, radians
+
+
+def planet_radius(height, angle):
+    cosine = cos(radians(angle))
+    return height * cosine / (1 - cosine)
+
+
+for angle in (0.9, 1.0, 1.015, 1.1):
+    radius = planet_radius(1, angle)
+    print(f"angle {angle}° : rayon".replace(".", ","), round(radius), "km")
 ```
 
-::: demonstration
-**Identité fondamentale, en lettres.** Pythagore : $a^2 + b^2 = h^2$. On divise par $h^2$ (non nul) :
+L'ordinateur trouve 6565 km pour 1° : il garde plus de décimales que nous. L'angle exact serait 1,015°.
 
-$$\frac{a^2}{h^2} + \frac{b^2}{h^2} = 1 \quad\Longrightarrow\quad \left(\frac{a}{h}\right)^2 + \left(\frac{b}{h}\right)^2 = 1$$
-
-Or $\dfrac{a}{h} = \cos\theta$, donc $\cos^2\theta + \left(\dfrac{b}{h}\right)^2 = 1$. Comme $\cos\theta \geq 0$ pour un angle aigu, $\cos\theta = \sqrt{1 - \left(\dfrac{b}{h}\right)^2}$. **Analyse d'unités** : $a$, $b$, $h$ en m → rapports sans unité ✓.
-:::
+**La leçon.** Un angle bien mesuré remplace un voyage. Mais plus le calcul amplifie les erreurs, plus la mesure doit être fine.
 
 # Ce qu'il faut retenir
 
-- Triangle rectangle : **hypoténuse** (en face de l'angle droit), **adjacent** (touche l'angle), **opposé** (en face).
-- $\cos\theta = \dfrac{\text{adjacent}}{\text{hypoténuse}}$, nombre **sans unité** entre 0 et 1 ; cos 0° = 1, cos 60° = 0,5, cos 90° = 0 (décroissant).
-- adjacent = hypoténuse × cos θ ; hypoténuse = adjacent ÷ cos θ (si cos θ ≠ 0).
-- θ = arccos(cos θ) à la calculatrice (**en degrés**, vérifier DEG).
-- Pythagore : $\cos^2\theta + (opposé/hypoténuse)^2 = 1$. Pente % = rapport sans unité, pas un angle.
-- Atelier GMP : échelles, rampes, toits, queues d'aronde se calculent avec cos θ.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Où se trouve l'hypoténuse ?
+2. Quels côtés utilise le cosinus ?
+3. Une planche de 4 m est inclinée de 60°. Quelle longueur couvre-t-elle au sol ?
+4. L'adjacent mesure 3 cm et l'hypoténuse 5 cm. Quel est l'angle ?
+5. Cette question vient du chapitre 10. On double les longueurs d'un triangle. Par combien son aire est-elle multipliée ?
+
+**Solution**
+
+1. **En face de l'angle droit.** À revoir : [Trois côtés, trois noms](#trois-cotes-trois-noms).
+2. **L'adjacent et l'hypoténuse.** À revoir : [Le cosinus](#le-cosinus).
+3. **2 m**, car $4 \times 0{,}5 = 2$. À revoir : [Le cosinus : quelle part reste au sol ?](#le-cosinus-quelle-part-reste-au-sol)
+4. **Environ 53°**, avec `arccos(0,6)`. À revoir : [La touche qui fait le retour](#la-touche-qui-fait-le-retour).
+5. **4.** À revoir : [théorème de Thalès](10-theoreme-de-thales.md).
+
+## L'essentiel
+
+- La trigonométrie du collège vit dans les triangles **rectangles**.
+- On repère d'abord l'hypoténuse, puis l'adjacent et l'opposé.
+- Le cosinus est le quotient de l'adjacent par l'hypoténuse. Il est entre 0 et 1.
+- Le sinus utilise l'opposé et l'hypoténuse. La tangente utilise l'opposé et l'adjacent.
+- `cos` part de l'angle, `arccos` y revient.
+- On vérifie la calculatrice : `cos(60)` affiche 0,5.
+- Image mentale : l'ombre d'une règle inclinée. Plus elle se redresse, plus l'ombre raccourcit.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Outil / formule | Où |
+| Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| cos d'un angle aigu | cos θ = adjacent/hypoténuse | Ex. 1 |
-| Angle depuis cos | θ = arccos(c) en degrés | Ex. 2, 4 |
-| Côté adjacent | adjacent = hypoténuse × cos θ | Ex. 3 |
-| Hauteur (Pythagore) | h = √(hyp² − adj²) | Exemple ; ex. 3, 4 |
-| Vérifier un angle droit | cos des 2 angles aigus → somme 90° | Ex. 5 |
-| Pente % → angle | cos θ = L/√(L² + (pL)²) | Ex. 6 (pivot) |
-| Identité | cos²θ + (opp/hyp)² = 1 | Ex. 7 |
+| Nommer les côtés | se placer dans l'angle | Exercice 1 |
+| Trouver un angle | `arccos(adjacent ÷ hypoténuse)` | Exercice 2 |
+| Trouver l'adjacent | hypoténuse × cosinus | Exercice 3 |
+| Trouver l'hypoténuse | adjacent ÷ cosinus | Exercice 5 |
+| Passer d'une pente à un angle | `arctan` | Exercice 6 |
+| Contrôler un résultat | Pythagore | Exemple travaillé |
 
 # Ressources et liens
 
-- [éduscol — enseigner au cycle 4 (programme de mathématiques)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [BIPM — les unités de base du SI](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Mathovore — cosinus en 3e (triangle rectangle)](https://mathovore.fr/la-trigonometrie-dans-le-triangle-rectangle-cours-maths-32)
-- [Vidéo — Yvan Monka : cosinus, triangle rectangle (3e)](https://www.youtube.com/results?search_query=yvan+monka+cosinus+triangle+rectangle+3%C3%A8me)
-- [Annuaire des sites de maths (cours, exercices, annales)](../../mathematiques/parcours/ressources.md)
-- Chapitre précédent : [Thalès](10-theoreme-de-thales.md) · suivant : [géométrie dans l'espace](12-geometrie-dans-l-espace.md)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Utiliser les notions de géométrie plane pour démontrer*, ressource de mathématiques du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathgeoplanedocmaitre574312pdf-77673.pdf) : rapports trigonométriques.
+
+## Vidéos et liens
+
+- [Vidéo — Yvan Monka : la trigonométrie, le cours de 3e](https://youtu.be/DfgUYXB5_jg)
+- [Vidéo — Yvan Monka : calculer une longueur](https://youtu.be/BscM5Iti3zI)
+- [Vidéo — Yvan Monka : calculer un angle](https://youtu.be/md7hgVVKVI0)
+- [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

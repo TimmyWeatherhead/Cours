@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Même base, même hauteur</title>
+<rect x="1" y="1" width="818" height="268" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<path d="M33 210 A62 17 0 0 0 157 210 L95 60 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M33 210 A62 17 0 0 1 157 210" fill="none" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="173.0" y="150.0" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">+</text>
+<path d="M188 210 A62 17 0 0 0 312 210 L250 60 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M188 210 A62 17 0 0 1 312 210" fill="none" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="328.0" y="150.0" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold">+</text>
+<path d="M343 210 A62 17 0 0 0 467 210 L405 60 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M343 210 A62 17 0 0 1 467 210" fill="none" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="520.0" y="150.0" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">=</text>
+<path d="M598 60 V210 A62 17 0 0 0 722 210 V60" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="660.0" cy="60.0" rx="62.0" ry="17.0" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="254.0" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">3 cônes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="660.0" y="254.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">1 cylindre</text>
+</svg>

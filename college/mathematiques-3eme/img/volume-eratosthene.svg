@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le même angle, deux fois</title>
+<rect x="1" y="1" width="818" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<ellipse cx="210.0" cy="195.0" rx="165.0" ry="165.0" fill="#dbeafe" stroke="#60a5fa" stroke-width="2.6"/>
+<line x1="740.0" y1="195.0" x2="381.0" y2="195.0" stroke="#ca8a04" stroke-width="2.6" marker-end="url(#mca8a04)"/>
+<line x1="740.0" y1="122.7" x2="362.3" y2="122.7" stroke="#ca8a04" stroke-width="2.6" marker-end="url(#mca8a04)"/>
+<line x1="740.0" y1="97.2" x2="414.4" y2="97.2" stroke="#ca8a04" stroke-width="2.6" marker-end="url(#mca8a04)"/>
+<line x1="210.0" y1="195.0" x2="375.0" y2="195.0" stroke="#1f2937" stroke-width="2.2"/>
+<line x1="210.0" y1="195.0" x2="358.3" y2="122.7" stroke="#1f2937" stroke-width="2.2"/>
+<line x1="358.3" y1="122.7" x2="410.4" y2="97.2" stroke="#dc2626" stroke-width="5"/>
+<path d="M280 195 A70 70 0 0 0 272.9 164.3" fill="none" stroke="#ea580c" stroke-width="4"/>
+<path d="M374.5 114.8 A40 40 0 0 1 370.4 97.2" fill="none" stroke="#ea580c" stroke-width="4"/>
+<line x1="410.4" y1="97.2" x2="362.4" y2="97.2" stroke="#ca8a04" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="292.0" y="181.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">7,2°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="356.4" y="103.2" font-size="17" fill="#ea580c" text-anchor="end" font-weight="bold">7,2°</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.4" y="83.2" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">bâton, Alexandrie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="385.0" y="221.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">puits, Syène</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="415.0" y="164.8" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">800 km entre les deux villes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="740.0" y="221.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">rayons du Soleil</text>
+<circle cx="210.0" cy="195.0" r="5" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="219.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">centre</text>
+<circle cx="375.0" cy="195.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="358.3" cy="122.7" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+</svg>

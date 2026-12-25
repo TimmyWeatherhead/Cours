@@ -1,334 +1,469 @@
 ---
 id: Timmy-MAT-3EM-GESP-001
-titre: Géométrie dans l'espace : solides usuels, volumes et sections
+titre: "Géométrie dans l'espace : solides usuels, volumes et sections"
 niveau: debutant
 classe: 3ème
 filiere: [collège]
 tags: [3eme, géométrie dans l'espace, volume, cylindre, cône, pyramide, boule, section plane, litres]
 ordre: 12
-resume: L'espace a trois dimensions : les solides usuels (pavé, cylindre, pyramide, cône, boule) ont un volume en m³. Couper un solide par un plan parallèle à sa base donne une réduction de Thalès : aires en k², volumes en k³. À l'atelier : réservoirs en cylindres, cônes de copeaux, trémies en pyramides.
+resume: Une boule de glace est posée sur son cornet, et le soleil tape. Si elle fond entièrement, est-ce que tout tient dans le cornet ? Et un verre conique rempli à mi-hauteur, est-il à moitié plein ? Ce cours apprend à calculer des volumes, à couper des solides et à se repérer sur la Terre.
 ---
 
-> **Fil rouge 3 (géométrie & formes)** · **Vient de** : [Thalès](10-theoreme-de-thales.md) (ch. 10, agrandissements k²/k³) et [cosinus](11-trigonometrie-cosinus.md) (ch. 11, triangle rectangle) · **Sert à** : [rotation](13-transformations-rotation.md) (ch. 13) → 2de : géométrie dans l'espace (vecteurs, droites et plans)
+> **Fil rouge 3 (géométrie)** · **Vient de** : [théorème de Thalès](10-theoreme-de-thales.md), [cosinus](11-trigonometrie-cosinus.md) · **Sert à** : [transformations](13-transformations-rotation.md), [masse volumique](../physique-chimie-3eme/01-constitution-matiere-masse-volumique.md)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · volumes et aires de solides usuels (pavé, cylindre, pyramide, cône, boule) ; sections planes de solides usuels
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer un volume et le convertir en litres (exercices 1 et 2) ;
+- utiliser les formules de la pyramide, du cône et de la boule (exercices 2, 3 et 4) ;
+- comparer des solides emboîtés (exercice 5) ;
+- couper un solide parallèlement à sa base (exercice 6) ;
+- mesurer et se repérer sur une sphère (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). La démonstration est repliée : vous pouvez la sauter, les exercices se font sans elle.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Trois dimensions, un volume
+## Empiler des couches
 
-Une feuille de tôle a une **aire** (en m²) ; une pièce pleine a un **volume** (en m³) : c'est l'espace qu'elle occupe. Le volume se mesure en « pavés unités » : un pavé de 1 m × 1 m × 1 m fait 1 m³. C'est l'unité du SI pour les volumes (avec le litre : 1 L = 1 dm³ = 10⁻³ m³).
-
-Les solides usuels de l'atelier et du laboratoire :
-
-![Solides usuels et volumes : pavé V = L×l×h ; cylindre V = π r² h ; pyramide V = B h/3 ; cône V = π r² h/3 ; boule V = 4/3 π r³ et sphère S = 4 π r²](img/espace-solides.svg)
+Une pile de feuilles forme un **pavé**. Une pile de CD forme un **cylindre**. Toutes les couches sont identiques. Le volume est donc l'aire d'une couche, multipliée par la hauteur de la pile.
 
 ::: facile
-Un volume se mesure en m³ (ou en L : 1 L = 1 dm³).
-Pavé : V = L × l × h. Cylindre : V = π r² h.
-Pyramide et cône : V = (aire de la base) × h / 3.
-Boule : V = 4/3 π r³ ; sphère (surface) : S = 4 π r².
+Une couche a une aire de 10 cm².
+La pile a une hauteur de 5 cm.
+Le volume est 10 × 5 = 50 cm³.
 :::
 
-## Le cylindre et le cône : le tiers
+## Les solides pointus : un tiers
 
-Un **cylindre** a deux bases qui sont des disques de rayon $r$, et une hauteur $h$ : $V = \pi r^2 h$. Un **cône** a la même base et la même hauteur, mais il « rétrécit » vers son sommet : son volume vaut **le tiers** du cylindre : $V = \pi r^2 h / 3$. Même règle pour la pyramide : $V = B h / 3$ où $B$ est l'aire de la base. C'est le même « /3 » que dans l'aire d'un triangle (base × hauteur / 2) : on passe d'une surface à un volume, le facteur 1/3 remplace le 1/2.
+Une **pyramide** et un **cône** finissent en pointe. Remplissez d'eau un cône en papier, puis versez-le dans un cylindre de même base et de même hauteur. Il faut **trois** cônes pour remplir le cylindre.
 
-![Réservoir cylindrique : r = 0,4 m, h = 1,2 m ; V = π × 0,4² × 1,2 = 0,192 π ≈ 0,603 m³ = 603 L](img/espace-cylindre.svg)
+![Un cylindre et trois cônes de même base et de même hauteur : les trois cônes remplissent le cylindre](img/volume-tiers.svg)
+
+**Sur le schéma.**
+
+- **Même base, même hauteur.** C'est la condition de la comparaison.
+- **Trois cônes.** Ils remplissent exactement un cylindre.
+- **Interprétation.** Le cône vaut un tiers du cylindre, et non la moitié.
 
 ::: facile
-Cylindre : V = π r² h. Cône : V = π r² h / 3.
-Le cône vaut le tiers du cylindre de même base et hauteur.
-Pyramide : V = B h / 3.
+Le cône et le cylindre ont la même base.
+Ils ont la même hauteur.
+3 cônes remplissent 1 cylindre.
+Le cône vaut 1 tiers.
 :::
 
 ## La boule et la sphère
 
-La **boule** est le solide plein limité par une **sphère** (la surface). Rayon $r$ : volume $V = \frac{4}{3}\pi r^3$, aire de la sphère $S = 4\pi r^2$. La sphère est la surface, la boule est le plein.
-
-![Boule de rayon 0,5 m : S = 4 π r² = π ≈ 3,14 m² ; V = 4/3 π r³ ≈ 0,524 m³ = 524 L](img/espace-boule.svg)
+Une balle de ping-pong est creuse : c'est une **sphère**, une surface. Une bille est pleine : c'est une **boule**. On calcule l'aire d'une sphère, et le volume d'une boule.
 
 ::: facile
-Boule de rayon r : V = 4/3 π r³.
-Sphère (surface seule) : S = 4 π r².
-La sphère est la coque ; la boule est le plein.
+La sphère, c'est la peau de l'orange.
+La boule, c'est l'orange entière.
+On peint une sphère.
+On remplit une boule.
 :::
 
-## Section par un plan parallèle à la base
+## Couper un solide
 
-Couper une pyramide ou un cône par un plan **parallèle à la base** donne une section semblable à la base : c'est une **réduction** de coefficient $k$ (chapitre 10). Si le plan est à la distance $h'$ du sommet sur une hauteur totale $h$, alors $k = h'/h$ : les longueurs de la section sont ×$k$, son aire ×$k^2$, et le volume du petit solide coupé ×$k^3$.
-
-![Cône de fraisage R = 30 mm, H = 80 mm, coupé à h = 20 mm du sommet : r = 7,5 mm car r/R = h/H = 0,25 (Thalès)](img/espace-cone.svg)
+Coupez un concombre bien droit : la **section** est un disque. Coupez un solide pointu parallèlement à sa base : la section a la même forme que la base, en plus petit. Coupez une boule n'importe comment : la section est toujours un disque.
 
 ::: facile
-Section // base : réduction de coefficient k = h'/h.
-Aire de la section × k² ; volume du petit solide × k³.
-Le cône tronqué = grand cône − petit cône.
+La section, c'est la forme de la coupe.
+Un concombre coupé droit donne un disque.
+Une orange coupée donne aussi un disque.
 :::
 
 # Les formules
 
-| Solide | Volume | Surface (si utile) | Patron / repérage |
-|---|---|---|---|
-| Pavé droit (L, l, h) | $V = L\times l\times h$ | aire totale $S = 2(Ll + Lh + lh)$ | 12 arêtes, 6 faces |
-| Cylindre (rayon $r$, hauteur $h$) | $V = \pi r^2 h$ | aire latérale $S_{lat} = 2\pi r h$ | 2 bases = disques |
-| Pyramide (base d'aire $B$, hauteur $h$) | $V = \frac{B\times h}{3}$ | — | sommet au-dessus du centre |
-| Cône (rayon $r$, hauteur $h$) | $V = \frac{\pi r^2 h}{3}$ | aire latérale $S_{lat} = \pi r g$ avec $g = \sqrt{r^2+h^2}$ | génératrice $g$ |
-| Boule (rayon $r$) | $V = \frac{4}{3}\pi r^3$ | sphère $S = 4\pi r^2$ | centre = centre de la sphère |
-| Section // base (coefficient $k$) | $V_{petit} = k^3 V_{grand}$ | aire de section $S_{section} = k^2 S_{base}$ | $k = h'/h$ (ch. 10) |
+## Les volumes
 
-Conversions usuelles : $1\ \text{m}^3 = 1000\ \text{L}$ ; $1\ \text{L} = 1\ \text{dm}^3 = 1000\ \text{cm}^3 = 1000\ \text{mL}$ ; $1\ \text{cm}^3 = 1\ \text{mL}$ — mêmes conversions avant le calcul que kWh ↔ MJ : [énergie, conversions et rendement](../technologie-3eme/06-energie-sources-conversions-rendement.md).
+- **Pavé et cylindre.** Aire de la base × hauteur.
+- **Pyramide et cône.** Aire de la base × hauteur ÷ 3.
 
-## Le regard du Système international
+Pour un cylindre de rayon $r$ et de hauteur $h$ :
 
-Le **mètre cube** (symbole m³) est l'unité SI de volume (BIPM, [SI](https://www.bipm.fr/fr/publications/si-brochure/)). Le **litre** (L) n'est pas une unité SI mais est accepté avec le SI : par définition $1\ \text{L} = 1\ \text{dm}^3 = 10^{-3}\ \text{m}^3$ (comité international des poids et mesures). Conséquence pratique : un réservoir de 603 L contient 0,603 m³ d'huile de coupe.
+$$V = \pi r^2 h$$
 
-| Grandeur | Unité SI | Symbole | Équivalences atelier |
-|---|---|---|---|
-| Volume | mètre cube | m³ | 1 m³ = 1000 L = 10⁶ cm³ |
-| Capacité | litre (accepté) | L | 1 L = 1 dm³ = 1000 cm³ = 1000 mL |
-| Aire (sphère, base) | mètre carré | m² | 1 m² = 10⁴ cm² |
-| Longueur (rayon, hauteur) | mètre | m | 1 m = 100 cm = 1000 mm |
+Pour un cône :
 
-::: facile
-Volume en m³. Capacité en L : 1 L = 1 dm³ = 10⁻³ m³.
-Cône = cylindre / 3. Boule : V = 4/3 π r³, S = 4 π r².
-Section // base : × k² en aire, × k³ en volume.
+$$V = \frac{1}{3}\,\pi r^2 h$$
+
+Pour une boule :
+
+$$V = \frac{4}{3}\,\pi r^3$$
+
+L'aire d'une sphère vaut $4\pi r^2$ : exactement quatre disques de même rayon.
+
+**Les litres.** Un litre est le volume d'un cube de 10 cm de côté : $1 \text{ L} = 1\,000 \text{ cm}^3$. Donc 1 cm³ fait 1 mL, et 1 m³ fait 1 000 L.
+
+## Section parallèle à la base
+
+Si l'on coupe une pyramide ou un cône parallèlement à la base, le petit solide du haut est une **réduction** du grand. Son rapport est $k$ = petite hauteur ÷ grande hauteur. Son volume est celui du grand, multiplié par $k^3$.
+
+::: demonstration Le petit cône vaut k au cube fois le grand
+
+**Données.** Un cône a pour rayon $r$ et pour hauteur $h$. On le coupe parallèlement à la base. Le petit cône du haut a une hauteur $kh$.
+
+**On cherche.** Le volume du petit cône.
+
+**Raisonnement.** Démonstration directe : on trouve le petit rayon, puis on applique la formule du cône.
+
+**Étape 1, le rayon.** On regarde le cône de profil. Le petit rayon et le grand sont parallèles. D'après le théorème de Thalès, le petit rayon vaut $kr$.
+
+**Étape 2, le volume.**
+
+$$V' = \frac{1}{3}\,\pi (kr)^2 (kh)$$
+
+**Étape 3, sortir les $k$.** Il y en a deux avec le rayon et un avec la hauteur :
+
+$$V' = k^3 \times \frac{1}{3}\,\pi r^2 h$$
+
+**Conclusion.** Le petit volume est $k^3$ fois le grand. Avec $k = 0{,}5$, un cône de 80 cm³ donne un petit cône de 10 cm³.
+
+**Source.** [Ministère de l'Éducation nationale, *Grandeurs et mesures*, ressource de mathématiques du cycle 4, page 2](https://eduscol.education.gouv.fr/sites/default/files/document/ra16mathc4docmaitregrandmesu610527pdf-77661.pdf) : l'effet d'une réduction sur les longueurs, les aires et les volumes.
+
 :::
+
+## Se repérer sur la Terre
+
+Deux angles suffisent à placer un point sur le globe :
+
+- la **latitude**, de 0° à 90°, au nord ou au sud de l'équateur ;
+- la **longitude**, de 0° à 180°, à l'est ou à l'ouest du méridien de Greenwich.
+
+Paris se trouve à environ 49° nord et 2° est.
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-  A["3e ch.10<br/>Thalès : k, k², k³"] --> B["3e ch.12<br/>Espace : sections // base, volumes"]
-  C["3e ch.11<br/>cosinus : triangle rectangle"] --> B
-  B --> D["3e ch.13<br/>Rotation"]
-  B --> E["2de : géométrie dans l'espace"]
+    T["Thalès<br/>chapitre 10"] --> V["Espace<br/>ce cours"]
+    C["Cosinus<br/>chapitre 11"] --> V
+    V --> M["Masse volumique<br/>physique-chimie, chapitre 1"]
+    V --> R["Transformations<br/>chapitre 13"]
 ```
 
-Le chapitre 10 donnait les rapports $k$, $k^2$, $k^3$ pour les agrandissements dans le plan ; ici on les applique en **volume** pour les sections d'un solide. Le cosinus (ch. 11) sert à calculer la génératrice $g = \sqrt{r^2+h^2}$ d'un cône (Pythagore dans le triangle rectangle axial).
+- **Avant.** [Thalès](10-theoreme-de-thales.md) explique les sections, et l'effet d'une réduction sur un volume.
+- **Après.** Avec le volume et la [masse volumique](../physique-chimie-3eme/01-constitution-matiere-masse-volumique.md), on calcule la masse d'un objet sans balance.
 
 # Exemple travaillé
 
-**Énoncé (atelier GMP).** Le réservoir d'huile de coupe d'une fraiseuse CNC est un cylindre de rayon $r = 0,4\ \text{m}$ et de hauteur $h = 1,2\ \text{m}$. Quel volume d'huile contient-il, en m³ puis en litres ? (passer du volume à la masse avec la masse volumique : [matériaux et essais](../technologie-3eme/05-materiaux-essais.md))
+**La situation.** Un cornet a la forme d'un cône de rayon 3 cm et de hauteur 12 cm. On pose dessus une boule de glace de rayon 3 cm. Il fait très chaud, et la boule fond entièrement dans le cornet vide. Est-ce que ça déborde ?
 
-**Étape 1 — identifier le solide.** Deux bases circulaires identiques, un axe vertical : c'est un cylindre droit.
+**Étape 1, le volume du cornet.**
 
-**Étape 2 — écrire la formule.** $V = \pi r^2 h$.
+$$V = \frac{1}{3} \times \pi \times 3^2 \times 12 = 36\pi$$
 
-**Étape 3 — convertir et calculer.** $r = 0,4$ m et $h = 1,2$ m sont déjà en mètres (SI) : $V = \pi \times 0,4^2 \times 1,2 = \pi \times 0,16 \times 1,2 = 0,192\pi\ \text{m}^3$.
+Cela fait environ 113 cm³.
 
-**Étape 4 — valeur approchée.** $V \approx 0,192 \times 3,141593 = 0,603186\ \text{m}^3$, soit environ $0,603\ \text{m}^3$.
+**Étape 2, le volume de la boule.**
 
-**Étape 5 — convertir en litres.** $1\ \text{m}^3 = 1000\ \text{L}$, donc $V \approx 603,186\ \text{L} \approx 603\ \text{L}$.
+$$V = \frac{4}{3} \times \pi \times 3^3 = 36\pi$$
+
+C'est exactement la même chose !
+
+**Étape 3, conclure.** La glace fondue remplit le cornet **à ras bord**, sans déborder.
+
+**Étape 4, généraliser.** Ce n'est pas un hasard : la hauteur du cornet est 4 fois le rayon. Avec un cornet plus court, cela déborderait.
+
+**Étape 5, critiquer.** Une vraie glace contient beaucoup d'air. En fondant, elle prend moins de place. Il resterait donc un peu de marge.
+
+![Une boule de rayon 3 cm sur un cornet de hauteur 12 cm : les deux volumes sont égaux à 113 cm³](img/volume-cornet.svg)
+
+**Sur le schéma.**
+
+- **En rose.** La boule entière, même la partie cachée dans le cornet.
+- **En orange.** Le cornet vide.
+- **Interprétation.** Les deux volumes sont égaux, alors que leurs formes n'ont rien à voir.
 
 ```python run
-# Deux chemins indépendants : m³ direct, puis dm³ (1 L = 1 dm³)
-import math
-r, h = 0.4, 1.2                      # en m (SI)
-V_m3 = math.pi * r**2 * h            # chemin 1 : formule SI
-print(f"V = {V_m3:.6f} m³")
-V_dm3 = V_m3 * 1000                  # 1 m³ = 1000 dm³
-print(f"V = {V_dm3:.3f} dm³ = {V_dm3:.3f} L")   # chemin 2 : 1 dm³ = 1 L
-# contre-vérification : r et h en dm dès le départ
-r_dm, h_dm = 4.0, 12.0
-V_L = math.pi * r_dm**2 * h_dm
-print(f"contre-vérif en dm : V = {V_L:.3f} L")
+from math import pi
+
+
+def cone(radius, height):
+    return pi * radius**2 * height / 3
+
+
+def ball(radius):
+    return 4 * pi * radius**3 / 3
+
+
+print(f"boule : {ball(3):.0f} cm³")
+for height in (9, 12, 15):
+    space = cone(3, height) - ball(3)
+    print(f"cornet de {height} cm : {cone(3, height):.0f} cm³,",
+          f"place restante {space:.0f} cm³")
 ```
 
-![Réservoir cylindrique r = 0,4 m, h = 1,2 m : V = 0,192 π ≈ 0,603 m³ ≈ 603 L](img/espace-cylindre.svg)
-
-**Sur le graphe.** Le volume croît comme le carré du rayon : doubler le rayon quadruple le volume (chapitre 10, rapport $k^2$ appliqué à l'aire de la base).
+Un nombre négatif signifie que la glace déborde : de 28 cm³ avec le cornet de 9 cm.
 
 # Pièges classiques
 
-> **Piège 1 — confondre sphère et boule.** La sphère est la surface ($S = 4\pi r^2$, en m²) ; la boule est le solide plein ($V = \frac{4}{3}\pi r^3$, en m³). « La boule de pétanque » = le plein ; « sa surface » = la sphère **Détection :** surface = sphère (m²), volume = boule (m³) ; regarder l'unité demandée.
+> **Piège classique** : oublier de diviser par 3.
+>
+> **Copie fautive.** « Le cône : $\pi \times 3^2 \times 12 \approx 339$ cm³. »
+>
+> **Diagnostic.** C'est le volume du **cylindre**.
+>
+> **Correction.** $339 \div 3 = 113$ cm³.
 
-> **Piège 2 — oublier le tiers pour le cône.** Le cône de même base et même hauteur que le cylindre vaut **un tiers** de son volume, pas la moitié. $V_{cône} = \frac{\pi r^2 h}{3}$ **Détection :** cône de même base et même hauteur = cylindre ÷ 3.
+> **Piège n°2** : prendre le diamètre pour le rayon.
+>
+> **Copie fautive.** « Diamètre 6 cm, donc $r = 6$. »
+>
+> **Diagnostic.** Le volume de la boule serait 8 fois trop grand.
+>
+> **Correction.** On divise d'abord le diamètre par 2.
 
-> **Piège 3 — mélanger les unités.** Si $r$ est en cm et $h$ en m, convertir d'abord (tout en cm ou tout en m). Un volume en cm × m n'a pas de sens : $V = \pi \times 40^2 \times 1,2$ avec des unités mélangées est faux ; $r = 0,40$ m d'abord **Détection :** on convertit d'abord, tout dans la même unité ; un volume cm × m n'a pas de sens.
+> **Piège n°3** : convertir les volumes comme des longueurs.
+>
+> **Copie fautive.** « 1 m³ = 100 cm³. »
+>
+> **Diagnostic.** Il faut multiplier par 100 dans les **trois** directions.
+>
+> **Correction.** 1 m³ = 1 000 000 cm³ = 1 000 L.
 
-> **Piège 4 — confondre m³ et L.** $1\ \text{m}^3 = 1000\ \text{L}$, et $1\ \text{L} = 1\ \text{dm}^3 = 1000\ \text{cm}^3$. Un réservoir de 603 L fait 0,603 m³, pas 603 m³ **Détection :** $1\ \text{L} = 1\ \text{dm}^3 = 10^{-3}\ \text{m}^3$ ; 603 L = 0,603 m³.
+> **Piège n°4** : croire que la mi-hauteur donne la moitié.
+>
+> **Copie fautive.** « Le verre conique est rempli à mi-hauteur : il est à moitié plein. »
+>
+> **Diagnostic.** Le bas du cône est étroit.
+>
+> **Correction.** $0{,}5^3 = 0{,}125$ : il contient un **huitième** du total.
 
-> **Piège 5 — section non parallèle.** Le rapport $k = h'/h$ (et les $k^2$, $k^3$) ne vaut que si le plan de coupe est **parallèle à la base**. Une coupe inclinée ne donne pas une réduction de Thalès **Détection :** le rapport k = h'/h ne vaut que pour une section parallèle à la base.
+> **Piège n°5** : confondre $r^2$ et $r^3$.
+>
+> **Copie fautive.** « Volume de la boule : $4\pi r^2$. »
+>
+> **Diagnostic.** Avec $r$ en cm, on obtient des cm² : c'est une aire.
+>
+> **Correction.** Un volume contient toujours **trois** longueurs multipliées.
 
 # Exercices corrigés
 
-## Exercice 1 (×1)
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-**Énoncé.** La cuve d'un poste de soudure est un cylindre de rayon $r = 0,5\ \text{m}$ et de hauteur $h = 2\ \text{m}$. Quel est son volume en m³ puis en litres ?
+## Exercice 1 — L'aquarium
 
-**Solution.** C'est un cylindre : $V = \pi r^2 h = \pi \times 0,5^2 \times 2 = \pi \times 0,25 \times 2 = 0,5\pi\ \text{m}^3$. Soit $V \approx 0,5 \times 3,141593 = 1,570796\ \text{m}^3 \approx 1,57\ \text{m}^3$. En litres : $1,570796\ \text{m}^3 = 1570,796\ \text{L} \approx 1570,8\ \text{L}$.
+**Difficulté : 1/5**
 
-::: demonstration
-$V = \pi r^2 h = \pi \times (0,5)^2 \times 2 = 0,5\pi\ \text{m}^3 \approx 1,571\ \text{m}^3 = 1570,8\ \text{L}$.
-:::
+**Énoncé.** Un aquarium mesure 60 cm sur 30 cm, et 40 cm de haut.
+
+1. Calculez son volume en cm³, puis en litres.
+2. On le remplit jusqu'à 5 cm du bord. Combien de litres d'eau faut-il ?
+
+**Solution**
+
+1. $60 \times 30 \times 40 = 72\,000$ cm³, soit **72 L**.
+2. $60 \times 30 \times 35 = 63\,000$ cm³, soit **63 L**.
+
+## Exercice 2 — Cylindre et cône
+
+**Difficulté : 2/5**
+
+**Énoncé.**
+
+1. Un ballon d'eau chaude est un cylindre de rayon 0,25 m et de hauteur 1,02 m. Combien de litres contient-il ?
+2. Un tas de sable forme un cône de rayon 0,3 m et de hauteur 0,9 m. Calculez son volume en litres.
+3. Quel serait le volume d'un cylindre de même base et de même hauteur que le tas ?
+
+**Solution**
+
+1. $\pi \times 0{,}25^2 \times 1{,}02 \approx 0{,}200$ m³, soit **200 L**.
+2. $\pi \times 0{,}3^2 \times 0{,}9 \div 3 \approx 0{,}085$ m³, soit **85 L**.
+3. Trois fois plus : environ **254 L**. On garde les décimales jusqu'à la fin.
+
+## Exercice 3 — Le ballon de foot
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un ballon de football a un rayon de 11 cm.
+
+1. Calculez l'aire de sa surface.
+2. Calculez le volume d'air qu'il contient, en litres.
+3. Un ballon pour enfants a un rayon deux fois plus petit. Par combien l'aire est-elle divisée ? Et le volume ?
+
+**Solution**
+
+1. $4 \times \pi \times 11^2 \approx 1\,521$ cm².
+2. $4 \div 3 \times \pi \times 11^3 \approx 5\,575$ cm³, soit environ **5,6 L**.
+3. L'aire est divisée par **4**, le volume par **8**.
+
+## Exercice 4 — La pyramide de verre
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une grande pyramide de verre a une base carrée de 35 m de côté et une hauteur de 21 m.
+
+1. Calculez son volume.
+2. On compare avec un appartement de 60 m², haut de 2,50 m. Combien d'appartements rempliraient la pyramide ?
+3. En vrai, pourrait-on y loger autant d'appartements ?
+
+**Solution**
+
+1. $35^2 \times 21 \div 3 = 8\,575$ m³.
+2. Un appartement occupe $60 \times 2{,}5 = 150$ m³. $8\,575 \div 150 \approx 57$.
+3. **Non** : les murs penchés laissent des coins trop bas, et il faut des couloirs. Le calcul donne une limite, pas un plan.
+
+## Exercice 5 — Les balles dans le tube
+
+**Difficulté : 4/5**
+
+**Énoncé.** Trois balles de tennis de rayon $r$ sont rangées dans un tube cylindrique. Elles touchent les bords, le fond et le couvercle.
+
+1. Exprimez le rayon et la hauteur du tube avec $r$.
+2. Calculez le volume du tube et celui des trois balles, avec $r$ et $\pi$.
+3. Quelle part du tube est occupée par les balles ?
+4. Avec $r = 3{,}3$ cm, combien de mL d'eau peut-on verser dans le tube, balles comprises ?
+5. Le tube est-il plus haut que son tour ? Devinez, puis calculez.
+
+**Solution**
+
+1. Rayon $r$, hauteur $6r$.
+2. Tube : $\pi r^2 \times 6r = 6\pi r^3$. Balles : $3 \times 4 \div 3 \times \pi r^3 = 4\pi r^3$.
+3. $4 \div 6 = 2/3$. Archimède a découvert ce rapport, il y a plus de 2 000 ans.
+4. Il reste $2\pi r^3 = 2 \times \pi \times 3{,}3^3 \approx 226$ mL.
+5. Hauteur : $6r$. Tour : $2\pi r \approx 6{,}28r$. Le tour est **plus long** que la hauteur, contrairement à ce que l'œil croit.
+
+## Exercice 6 — Le verre à moitié plein
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un verre a la forme d'un cône, la pointe en bas. Il mesure 10 cm de haut et 4 cm de rayon en haut.
+
+1. Calculez son volume.
+2. On verse du jus jusqu'à 5 cm de hauteur. Quel est le rapport de réduction ? Quel est le volume de jus ?
+3. On verse jusqu'à 8 cm. Quelle part du verre est remplie ?
+4. À quelle hauteur le verre est-il vraiment à moitié plein ? Cherchez par essais, au millimètre près.
+
+**Solution**
+
+1. $\pi \times 4^2 \times 10 \div 3 \approx 168$ cm³.
+2. $k = 5 \div 10 = 0{,}5$ et $k^3 = 0{,}125$. $168 \times 0{,}125 \approx 21$ cm³.
+3. $0{,}8^3 = 0{,}512$ : un peu plus de la **moitié**.
+4. On cherche $k$ avec $k^3 = 0{,}5$. $0{,}79^3 \approx 0{,}493$ et $0{,}80^3 = 0{,}512$. La hauteur est d'environ **7,9 cm** : le verre paraît presque plein.
+
+![Le même verre conique rempli à 5 cm puis à 7,9 cm : un huitième, puis la moitié du volume](img/volume-verre.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Mi-hauteur : un huitième du volume.
+- **À droite.** Moitié du volume : le niveau est tout près du bord.
+- **Interprétation.** Dans un cône, presque tout se trouve en haut.
+
+## Exercice 7 — Le tour de la Terre avec un puits (exercice pivot : mesurer)
+
+**Difficulté : 5/5**
+
+**Rappel.** Si deux grandeurs sont proportionnelles, on peut passer par l'unité ou utiliser un coefficient. Voir [proportionnalité](01-proportionnalite-pourcentages-fonctions-lineaires.md).
+
+**Énoncé.** Il y a plus de 2 200 ans, Ératosthène compare deux villes d'Égypte. À Syène, le jour du solstice d'été à midi, le Soleil éclaire le fond d'un puits : il est juste au-dessus.
+
+Au même moment, à Alexandrie, un bâton vertical a une ombre. Les rayons du Soleil y font un angle de 7,2° avec le bâton. Les deux villes sont à environ 800 km l'une de l'autre, et Alexandrie est au nord.
+
+1. Les rayons du Soleil arrivent parallèles. Pourquoi la même observation est-elle impossible sur une Terre plate ?
+2. L'angle au centre de la Terre, entre les deux villes, est aussi de 7,2°. Quelle part du tour complet cela représente-t-il ?
+3. Calculez le tour de la Terre, puis son rayon.
+4. Syène est à 24° de latitude nord. Quelle est la latitude d'Alexandrie, d'après ces mesures ?
+5. Calculez l'aire de la Terre. Les océans en couvrent 71 %. Quelle surface de terres émergées reste-t-il ?
+6. À quelle distance de l'équateur se trouve Paris, à 49° nord ?
+
+**Solution**
+
+1. Sur une Terre plate, des rayons parallèles feraient le même angle partout. Les deux bâtons auraient la même ombre.
+
+2. $7{,}2 \div 360 = 0{,}02$, soit **un cinquantième**.
+
+3. $800 \times 50 = 40\,000$ km. Le rayon vaut $40\,000 \div (2\pi) \approx 6\,366$ km. La valeur admise est 6 371 km.
+
+4. $24 + 7{,}2 = 31{,}2°$ nord. C'est bien la latitude d'Alexandrie.
+
+5. $4\pi \times 6\,366^2 \approx 5{,}1 \times 10^8$ km². Il reste 29 % : environ $1{,}5 \times 10^8$ km², soit 150 millions de km².
+
+6. Un degré de latitude représente $40\,000 \div 360 \approx 111$ km. $49 \times 111 \approx 5\,440$ km.
+
+![La Terre coupée par un plan : les rayons du Soleil arrivent parallèles, l'angle de 7,2 degrés se retrouve au centre](img/volume-eratosthene.svg)
+
+**Sur le schéma.**
+
+- **Flèches jaunes.** Les rayons du Soleil, tous parallèles.
+- **Angle orange.** Il est le même à Alexandrie et au centre : ce sont deux angles entre parallèles.
+- **Interprétation.** L'angle est dessiné plus grand que 7,2° pour rester lisible.
 
 ```python run
-import math
-r, h = 0.5, 2.0
-V = math.pi * r**2 * h
-print(f"V = {V:.6f} m³ = {V*1000:.1f} L")          # chemin 1 : m³ puis L
-r_dm, h_dm = 5.0, 20.0
-print(f"contre-vérif : V = {math.pi*r_dm**2*h_dm:.1f} L")  # chemin 2 : dm dès le départ
+from math import pi
+
+angle, distance = 7.2, 800
+tour = distance * 360 / angle
+radius = tour / (2 * pi)
+area = 4 * pi * radius**2
+print("tour :", round(tour), "km")
+print("rayon :", round(radius), "km")
+print("aire :", round(area / 1e6), "millions de km²")
+print("terres émergées :", round(area * 0.29 / 1e6), "millions de km²")
+print("Paris - équateur :", round(49 * tour / 360), "km")
 ```
 
-## Exercice 2 (×2)
-
-**Énoncé.** Un cône de copeaux a pour base un disque de rayon $r = 0,3\ \text{m}$ et pour hauteur $h = 0,9\ \text{m}$. Quel est son volume ? Vérifier qu'il vaut le tiers du cylindre de même base et de même hauteur.
-
-**Solution.** $V_{cône} = \frac{\pi r^2 h}{3} = \frac{\pi \times 0,3^2 \times 0,9}{3} = \frac{0,081\pi}{3} = 0,027\pi\ \text{m}^3 \approx 0,084823\ \text{m}^3 \approx 84,8\ \text{L}$. Le cylindre correspondant vaut $\pi \times 0,09 \times 0,9 = 0,081\pi \approx 0,254469\ \text{m}^3$ : le rapport vaut bien $0,027/0,081 = 1/3$.
-
-::: demonstration
-$V_{cône} = \frac{\pi r^2 h}{3}$ et $V_{cyl} = \pi r^2 h$, donc $\frac{V_{cône}}{V_{cyl}} = \frac{1}{3}$ ; avec $r = 0,3$ m, $h = 0,9$ m : $V_{cône} = 0,027\pi \approx 0,0848\ \text{m}^3 = 84,8\ \text{L}$.
-:::
-
-```python run
-import math
-r, h = 0.3, 0.9
-V_cone = math.pi * r**2 * h / 3
-V_cyl  = math.pi * r**2 * h
-print(f"V cône = {V_cone:.6f} m³ = {V_cone*1000:.1f} L")
-print(f"V cylindre = {V_cyl:.6f} m³ ; rapport = {V_cone/V_cyl:.6f} (= 1/3)")
-```
-
-## Exercice 3 (×3)
-
-**Énoncé.** Une sphère de décoration (type ballon de baudruche gonflé) a un rayon $r = 0,5\ \text{m}$. Calculer l'aire de la sphère (en m²) et le volume de la boule (en m³ puis en L).
-
-**Solution.** Aire : $S = 4\pi r^2 = 4\pi \times 0,5^2 = 4\pi \times 0,25 = \pi\ \text{m}^2 \approx 3,141593\ \text{m}^2 \approx 3,14\ \text{m}^2$. Volume : $V = \frac{4}{3}\pi r^3 = \frac{4}{3}\pi \times 0,125 = \frac{\pi}{6}\ \text{m}^3 \approx 0,523599\ \text{m}^3 = 523,599\ \text{L} \approx 523,6\ \text{L}$.
-
-::: demonstration
-$S = 4\pi r^2 = 4\pi(0,5)^2 = \pi \approx 3,1416\ \text{m}^2$ ; $V = \frac{4}{3}\pi r^3 = \frac{4}{3}\pi(0,5)^3 = \frac{\pi}{6} \approx 0,5236\ \text{m}^3 = 523,6\ \text{L}$.
-:::
-
-```python run
-import math
-r = 0.5
-S = 4 * math.pi * r**2
-V = 4/3 * math.pi * r**3
-print(f"S = {S:.6f} m² ; V = {V:.6f} m³ = {V*1000:.1f} L")
-# contre-vérif : formules littérales évaluées symboliquement avec fractions
-from fractions import Fraction
-Vf = Fraction(4,3) * math.pi * Fraction(1,2)**3
-print(f"contre-vérif (Fraction) : V = pi/6 = {float(Vf):.6f} m³")
-```
-
-## Exercice 4 (×4, pivot atelier)
-
-**Énoncé.** On remplit le réservoir de l'exemple travaillé ($V \approx 603,186\ \text{L}$) avec un débit de $25\ \text{L/min}$. Quelle est la durée de remplissage, en minutes puis en minutes et secondes ?
-
-**Solution.** $t = V/d = 603,186/25 = 24,12744\ \text{min}$. Partie entière : 24 min ; reste $0,12744 \times 60 = 7,6464\ \text{s} \approx 8\ \text{s}$. Durée : environ **24 min 8 s**.
-
-::: demonstration
-$t = \frac{V}{d} = \frac{603,186}{25} = 24,12744\ \text{min} = 24\ \text{min} + 0,12744 \times 60\ \text{s} \approx 24\ \text{min}\ 8\ \text{s}$.
-:::
-
-```python run
-V_L, d = 603.186, 25.0            # L et L/min
-t_min = V_L / d
-print(f"t = {t_min:.5f} min")
-minutes = int(t_min)
-secondes = (t_min - minutes) * 60
-print(f"soit {minutes} min {secondes:.4f} s")          # chemin 1 : min -> min+s
-# chemin 2 : tout en mL et secondes (25 L/min = 25000 mL/min = 25000/60 mL/s)
-V_mL = 603186.0
-t_s = V_mL / (25000/60)
-print(f"contre-vérif : t = {t_s:.4f} s = {int(t_s//60)} min {t_s%60:.4f} s")
-```
-
-## Exercice 5 (×3)
-
-**Énoncé.** Une trémie de fraiseuse a la forme d'une pyramide à base carrée de côté $6\ \text{cm}$ et de hauteur $10\ \text{cm}$. Quel volume de copeaux peut-elle contenir (en cm³ puis en mL) ?
-
-**Solution.** Aire de la base : $B = 6 \times 6 = 36\ \text{cm}^2$. Volume : $V = \frac{B h}{3} = \frac{36 \times 10}{3} = \frac{360}{3} = 120\ \text{cm}^3$. Or $1\ \text{cm}^3 = 1\ \text{mL}$ : la trémie contient **120 mL** de copeaux.
-
-::: demonstration
-$V = \frac{B h}{3} = \frac{36 \times 10}{3} = 120\ \text{cm}^3 = 120\ \text{mL}$ (car $1\ \text{cm}^3 = 1\ \text{mL}$).
-:::
-
-```python run
-B = 6 * 6          # cm²
-h = 10.0           # cm
-V = B * h / 3
-print(f"V = {V:.1f} cm³ = {V:.1f} mL")
-# contre-vérif : pyramide = 1/3 du pavé englobant 6 x 6 x 10
-print(f"contre-vérif : pavé = {6*6*10} cm³, tiers = {6*6*10/3:.1f} cm³")
-```
-
-## Exercice 6 (×4, pivot atelier)
-
-**Énoncé.** Un cône de fraisage a un rayon de base $R = 30\ \text{mm}$ et une hauteur totale $H = 80\ \text{mm}$. On le coupe par un plan parallèle à la base situé à $h = 20\ \text{mm}$ du sommet. Calculer le volume du cône tronqué restant (en mm³ puis en cm³).
-
-**Solution.** Par Thalès (chapitre 10), le rayon de la section vaut $r = R \times \frac{h}{H} = 30 \times \frac{20}{80} = 30 \times 0,25 = 7,5\ \text{mm}$ (coefficient $k = 0,25$). Volume du grand cône : $V_G = \frac{\pi R^2 H}{3} = \frac{\pi \times 900 \times 80}{3} = 24000\pi\ \text{mm}^3$. Volume du petit cône coupé : $V_P = \frac{\pi r^2 h}{3} = \frac{\pi \times 56,25 \times 20}{3} = 375\pi\ \text{mm}^3$. Le tronqué vaut $V = V_G - V_P = 23625\pi\ \text{mm}^3 \approx 74220,1\ \text{mm}^3 = 74,2\ \text{cm}^3$.
-
-::: demonstration
-$k = h/H = 20/80 = 0,25$ donc $r = kR = 7,5$ mm. $V = \frac{\pi R^2 H}{3} - \frac{\pi (kR)^2 (kH)}{3} = \frac{\pi R^2 H}{3}(1 - k^3) = 24000\pi \times (1 - 0,25^3) = 23625\pi \approx 74220,1\ \text{mm}^3 = 74,2\ \text{cm}^3$.
-:::
-
-```python run
-import math
-R, H, h = 30.0, 80.0, 20.0
-k = h / H
-r = k * R
-V_G = math.pi * R**2 * H / 3
-V_P = math.pi * r**2 * h / 3
-print(f"k = {k}, r = {r} mm")
-print(f"V tronqué (soustraction) = {V_G - V_P:.1f} mm³ = {(V_G-V_P)/1000:.2f} cm³")
-# chemin 2 : formule k³ directe
-V_k3 = V_G * (1 - k**3)
-print(f"contre-vérif (1-k³) : {V_k3:.1f} mm³ ; écart = {abs(V_k3-(V_G-V_P)):.2e} mm³")
-```
-
-## Exercice 7 (×5, généralisation)
-
-**Énoncé.** Soit une pyramide de base d'aire $B$ et de hauteur $h$, coupée par un plan parallèle à la base à la distance $h'$ du sommet. Montrer que le volume du petit solide au sommet vaut $k^3 V$ avec $k = h'/h$, puis l'appliquer à $B = 100\ \text{cm}^2$, $h = 12\ \text{cm}$, coupe à mi-hauteur.
-
-**Solution.** La section est une réduction de la base de coefficient $k = h'/h$ (Thalès, chapitre 10) : son aire vaut $B' = k^2 B$ et la hauteur du petit solide vaut $h' = k h$. Donc $V' = \frac{B' h'}{3} = \frac{k^2 B \times k h}{3} = k^3 \frac{B h}{3} = k^3 V$. Application : $k = 0,5$, $V = \frac{100 \times 12}{3} = 400\ \text{cm}^3$, donc $V' = 0,5^3 \times 400 = 0,125 \times 400 = 50\ \text{cm}^3$. Vérification directe : $B' = 0,25 \times 100 = 25\ \text{cm}^2$, $h' = 6\ \text{cm}$, $V' = \frac{25 \times 6}{3} = 50\ \text{cm}^3$.
-
-::: demonstration
-$V' = \frac{B' h'}{3} = \frac{(k^2 B)(k h)}{3} = k^3 \frac{B h}{3} = k^3 V$ ; avec $k = 0,5$, $V = 400\ \text{cm}^3$ : $V' = 0,125 \times 400 = 50\ \text{cm}^3$ (et $B' = 25\ \text{cm}^2$, $h' = 6$ cm redonnent $\frac{25 \times 6}{3} = 50$).
-:::
-
-```python run
-B, h, k = 100.0, 12.0, 0.5
-V = B * h / 3
-V_prime = k**3 * V
-print(f"V = {V:.1f} cm³ ; V' = k³ V = {V_prime:.1f} cm³")
-# contre-vérif : on recalcule la section directement (B' = k²B, h' = kh)
-Bp, hp = k**2 * B, k * h
-print(f"contre-vérif : B' = {Bp} cm², h' = {hp} cm, V' = {Bp*hp/3:.1f} cm³")
-```
+**La leçon.** Un puits, un bâton et une proportion ont suffi pour mesurer une planète. L'instrument le plus puissant était le **raisonnement**.
 
 # Ce qu'il faut retenir
 
-- Un volume s'exprime en **m³** (SI) ; la capacité en **L** avec $1\ \text{L} = 1\ \text{dm}^3 = 10^{-3}\ \text{m}^3$.
-- Cylindre : $V = \pi r^2 h$ ; cône et pyramide : $V = \frac{B h}{3}$ (le tiers !) ; boule : $V = \frac{4}{3}\pi r^3$, sphère : $S = 4\pi r^2$.
-- Section par un plan **parallèle à la base** : réduction de coefficient $k = h'/h$ ; aire ×$k^2$, volume ×$k^3$ (Thalès, chapitre 10).
-- Toujours vérifier les unités avant de calculer (tout convertir en m, ou tout en cm) ; le résultat porte une unité.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Combien de litres font 3 m³ ?
+2. Un cylindre a un volume de 60 cm³. Quel est le volume du cône de même base et de même hauteur ?
+3. Quelle est la section d'une boule par un plan ?
+4. On coupe une pyramide au tiers de sa hauteur, en partant du sommet. Quelle part du volume se trouve dans le petit morceau ?
+5. Cette question vient du chapitre 11. L'hypoténuse mesure 10 cm et l'angle 60°. Combien mesure le côté adjacent ?
+
+**Solution**
+
+1. **3 000 L.** À revoir : [Les volumes](#les-volumes).
+2. **20 cm³.** À revoir : [Les solides pointus : un tiers](#les-solides-pointus-un-tiers).
+3. **Un disque.** À revoir : [Couper un solide](#couper-un-solide).
+4. **1/27.** À revoir : [Section parallèle à la base](#section-parallele-a-la-base).
+5. **5 cm.** À revoir : [cosinus](11-trigonometrie-cosinus.md).
+
+## L'essentiel
+
+- Pavé et cylindre : aire de la base fois hauteur.
+- Pyramide et cône : la même chose, divisée par 3.
+- Pour une boule :
+  - $\boldsymbol{V = \frac{4}{3}\,\pi r^3}$
+- 1 L vaut 1 000 cm³, et 1 m³ vaut 1 000 L.
+- Une section parallèle à la base donne une réduction : le volume est multiplié par $k^3$.
+- Latitude et longitude repèrent un point sur la Terre.
+- Image mentale : un cornet de glace. Trois cornets remplissent un cylindre.
 
 # Récapitulatif / antisèche
 
-| Solide | Formule du volume | Formule de la surface | Unité SI |
-|---|---|---|---|
-| Pavé (L, l, h) | $V = L l h$ | $S = 2(Ll+Lh+lh)$ | m³, m² |
-| Cylindre (r, h) | $V = \pi r^2 h$ | latérale : $2\pi r h$ | m³, m² |
-| Cône (r, h) | $V = \frac{\pi r^2 h}{3}$ | latérale : $\pi r g$, $g=\sqrt{r^2+h^2}$ | m³, m² |
-| Pyramide (B, h) | $V = \frac{B h}{3}$ | — | m³ |
-| Boule (r) | $V = \frac{4}{3}\pi r^3$ | sphère : $S = 4\pi r^2$ | m³, m² |
-| Section // base | $V' = k^3 V$ | $S' = k^2 S$, $k = h'/h$ | — |
-
-| Conversion | Équivalence |
-|---|---|
-| 1 m³ | 1000 L = 10⁶ cm³ |
-| 1 L | 1 dm³ = 1000 cm³ = 1000 mL |
-| 1 cm³ | 1 mL |
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Convertir en litres | diviser les cm³ par 1 000 | Exercice 1 |
+| Volume d'un cône | cylindre ÷ 3 | Exercice 2 |
+| Aire et volume d'un ballon | $4\pi r^2$, puis $\frac{4}{3}\pi r^3$ | Exercice 3 |
+| Volume d'une pyramide | base × hauteur ÷ 3 | Exercice 4 |
+| Volume après une coupe | multiplier par $k^3$ | Exercice 6 |
+| Distance sur un méridien | 111 km par degré | Exercice 7 |
 
 # Ressources et liens
 
-- Programme de mathématiques cycle 4, classe de 3e : [éduscol — enseigner au cycle 4](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- Unités SI (m³, litre accepté) : [BIPM — brochure SI](https://www.bipm.fr/fr/publications/si-brochure/)
-- Chapitre précédent : [trigonométrie, cosinus](11-trigonometrie-cosinus.md) · [Thalès](10-theoreme-de-thales.md)
-- Chapitre suivant : [transformations, rotation](13-transformations-rotation.md)
-- Annuaire des ressources du parcours : [ressources](../../mathematiques/parcours/ressources.md)
-- Exercices d'entraînement : [Mathovore 3e — géométrie dans l'espace](https://mathovore.fr/geometrie-dans-l-espace-et-sections-cours-maths-301)
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Représenter l'espace*, ressource de mathématiques du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16c4mathgeoespacedocmaitre567469pdf-77667.pdf) : solides, sections, repérage sur la sphère.
+- [Ministère de l'Éducation nationale, *Grandeurs et mesures*, ressource de mathématiques du cycle 4](https://eduscol.education.gouv.fr/sites/default/files/document/ra16mathc4docmaitregrandmesu610527pdf-77661.pdf) : volumes et changements d'unité.
+
+## Vidéos et liens
+
+- [Vidéo — Yvan Monka : l'espace, le cours de 3e](https://youtu.be/Wsv2pp5Ytx8)
+- [Vidéo — Yvan Monka : se repérer sur la sphère](https://youtu.be/cNi_4U6tFWQ)
+- [Vidéo — Mathlab : calculer le volume d'une boule](https://youtu.be/aGMCLDvRXyw)
+- [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
