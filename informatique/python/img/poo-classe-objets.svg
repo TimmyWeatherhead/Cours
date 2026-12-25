@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La classe WorkOrder donne la liste des attributs et des méthodes ; à droite, deux objets avec leurs valeurs</title>
+<rect x="1" y="1" width="798" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="40.0" y="90.0" width="250.0" height="182.0" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="40.0" y="90.0" width="250.0" height="32.0" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="111.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">classe WorkOrder</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="144.0" font-size="13" fill="#1f2937" text-anchor="start">order_id</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="168.0" font-size="13" fill="#1f2937" text-anchor="start">machine</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="192.0" font-size="13" fill="#1f2937" text-anchor="start">budget_minutes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="216.0" font-size="13" fill="#1f2937" text-anchor="start">total_minutes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="240.0" font-size="13" fill="#1f2937" text-anchor="start">add_intervention(minutes)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="start">remaining()</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="70.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">le moule</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="34.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">les pièces : deux objets</text>
+<rect x="440.0" y="50.0" width="300.0" height="134.0" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="440.0" y="50.0" width="300.0" height="32.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="71.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">premier objet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="104.0" font-size="13" fill="#1f2937" text-anchor="start">order_id : WO-2026-014</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="128.0" font-size="13" fill="#1f2937" text-anchor="start">machine : PRESSE-03</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="start">budget_minutes : 480</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="176.0" font-size="13" fill="#1f2937" text-anchor="start">total_minutes : 360</text>
+<rect x="440.0" y="220.0" width="300.0" height="134.0" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="440.0" y="220.0" width="300.0" height="32.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="241.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">second objet</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="274.0" font-size="13" fill="#1f2937" text-anchor="start">order_id : WO-2026-015</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="298.0" font-size="13" fill="#1f2937" text-anchor="start">machine : TOUR-01</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="322.0" font-size="13" fill="#1f2937" text-anchor="start">budget_minutes : 240</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="454.0" y="346.0" font-size="13" fill="#1f2937" text-anchor="start">total_minutes : 0</text>
+<line x1="290.0" y1="160.0" x2="436.0" y2="116.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m7c3aed)"/>
+<line x1="290.0" y1="210.0" x2="436.0" y2="286.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="358.0" y="118.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">crée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="358.0" y="270.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">crée</text>
+</svg>

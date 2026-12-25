@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois noms et deux objets : first et alias désignent le même objet Duration de 90 min ; second désigne un autre objet Duration de 90 min</title>
+<rect x="1" y="1" width="718" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="60.0" y="55.0" width="130.0" height="38.0" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="79.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">first</text>
+<rect x="60.0" y="120.0" width="130.0" height="38.0" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="144.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">alias</text>
+<rect x="60.0" y="205.0" width="130.0" height="38.0" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="229.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">second</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="36.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">noms</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="36.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">objets</text>
+<rect x="410.0" y="70.0" width="250.0" height="62.0" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="410.0" y="70.0" width="250.0" height="32.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="91.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">objet Duration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="424.0" y="124.0" font-size="13" fill="#1f2937" text-anchor="start">minutes : 90</text>
+<rect x="410.0" y="195.0" width="250.0" height="62.0" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<rect x="410.0" y="195.0" width="250.0" height="32.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="216.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">autre objet Duration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="424.0" y="249.0" font-size="13" fill="#1f2937" text-anchor="start">minutes : 90</text>
+<line x1="190.0" y1="75.0" x2="406.0" y2="92.0" stroke="#2563eb" stroke-width="2" marker-end="url(#m2563eb)"/>
+<line x1="190.0" y1="140.0" x2="406.0" y2="114.0" stroke="#2563eb" stroke-width="2" marker-end="url(#m2563eb)"/>
+<line x1="190.0" y1="225.0" x2="406.0" y2="225.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+</svg>
