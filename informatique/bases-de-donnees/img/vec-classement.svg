@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux classements des mêmes fiches</title>
+<rect x="1" y="1" width="738" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="34.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">cosinus</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="34.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">produit scalaire</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="83.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">roulement usé</text>
+<rect x="200.0" y="55.0" width="192.0" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="402.0" y="83.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">0,96</text>
+<rect x="500.0" y="55.0" width="110.4" height="42.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="620.4" y="83.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">24</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="149.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">courroie détendue</text>
+<rect x="200.0" y="121.0" width="186.6" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="396.6" y="149.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">0,93</text>
+<rect x="500.0" y="121.0" width="128.8" height="42.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="638.8" y="149.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">28</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="215.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">surchauffe et fuite</text>
+<rect x="200.0" y="187.0" width="110.8" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.8" y="215.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">0,55</text>
+<rect x="500.0" y="187.0" width="165.6" height="42.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="675.6" y="215.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">36</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="185.0" y="281.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">joint percé</text>
+<rect x="200.0" y="253.0" width="2.0" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="281.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">0,00</text>
+<rect x="500.0" y="253.0" width="2.0" height="42.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="281.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="342.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">le plus proche : roulement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="342.0" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">la plus longue gagne</text>
+</svg>

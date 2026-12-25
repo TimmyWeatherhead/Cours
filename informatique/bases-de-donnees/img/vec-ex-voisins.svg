@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Chercher en sautant de voisin en voisin</title>
+<rect x="1" y="1" width="738" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="60.0" y1="330.0" x2="150.0" y2="250.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="60.0" y1="330.0" x2="240.0" y2="320.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="150.0" y1="250.0" x2="120.0" y2="130.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="150.0" y1="250.0" x2="260.0" y2="190.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="150.0" y1="250.0" x2="240.0" y2="320.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="120.0" y1="130.0" x2="230.0" y2="70.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="120.0" y1="130.0" x2="260.0" y2="190.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="240.0" y1="320.0" x2="360.0" y2="270.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="260.0" y1="190.0" x2="360.0" y2="270.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="260.0" y1="190.0" x2="380.0" y2="130.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="230.0" y1="70.0" x2="380.0" y2="130.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="360.0" y1="270.0" x2="470.0" y2="330.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="360.0" y1="270.0" x2="490.0" y2="210.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="380.0" y1="130.0" x2="490.0" y2="210.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="380.0" y1="130.0" x2="500.0" y2="70.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="470.0" y1="330.0" x2="600.0" y2="290.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="490.0" y1="210.0" x2="600.0" y2="290.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="490.0" y1="210.0" x2="610.0" y2="150.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="500.0" y1="70.0" x2="610.0" y2="150.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="500.0" y1="70.0" x2="680.0" y2="70.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="600.0" y1="290.0" x2="690.0" y2="220.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="610.0" y1="150.0" x2="690.0" y2="220.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="610.0" y1="150.0" x2="680.0" y2="70.0" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="74.0" y1="329.2" x2="225.0" y2="320.8" stroke="#ea580c" stroke-width="4" marker-end="url(#mea580c)"/>
+<line x1="252.9" y1="314.6" x2="346.2" y2="275.8" stroke="#ea580c" stroke-width="4" marker-end="url(#mea580c)"/>
+<line x1="372.7" y1="264.1" x2="476.4" y2="216.3" stroke="#ea580c" stroke-width="4" marker-end="url(#mea580c)"/>
+<line x1="502.5" y1="203.7" x2="596.6" y2="156.7" stroke="#ea580c" stroke-width="4" marker-end="url(#mea580c)"/>
+<circle cx="60.0" cy="330.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="150.0" cy="250.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="120.0" cy="130.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="240.0" cy="320.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="260.0" cy="190.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="230.0" cy="70.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="360.0" cy="270.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="380.0" cy="130.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="470.0" cy="330.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="490.0" cy="210.0" r="12" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="500.0" cy="70.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="600.0" cy="290.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="610.0" cy="150.0" r="12" fill="#059669" stroke="#ffffff" stroke-width="1"/>
+<circle cx="690.0" cy="220.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="680.0" cy="70.0" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="632.0" cy="132.0" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="646.0" y="128.0" font-size="16.5" fill="#dc2626" text-anchor="start" font-weight="bold">question</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="362.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">départ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="597.0" y="136.0" font-size="16.5" fill="#059669" text-anchor="end" font-weight="bold">trouvée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="300.0" y="30.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">4 sauts du départ à la fiche la plus proche</text>
+</svg>

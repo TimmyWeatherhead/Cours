@@ -86,8 +86,9 @@ Ranger les données, puis les retrouver.
 | 10 | [Répartir une base sur plusieurs serveurs](../bases-de-donnees/repartir-une-base.md) | BAC+3 | Copier, découper et survivre à une panne |
 | 11 | [Entrepôt de données, faire des bilans sans ralentir le travail](../bases-de-donnees/entrepot-de-donnees.md) | BAC+3 | Construire des bilans justes et rapides |
 | 12 | [Mesures en continu, ranger, résumer et alerter](../bases-de-donnees/mesures-en-continu.md) | BAC+3 | Suivre des capteurs et régler une alerte |
-| 13 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
-| 14 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 13 | [Recherche par le sens, comparer des vecteurs](../bases-de-donnees/recherche-par-le-sens.md) | BAC+3 | Retrouver un document sans connaître ses mots |
+| 14 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 15 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
 
 # Développement web
 
