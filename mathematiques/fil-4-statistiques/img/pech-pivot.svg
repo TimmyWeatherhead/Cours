@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 250" width="740" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux lots voisins devant le même plan</title>
+<rect x="1" y="1" width="738" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="24.0" y="36.0" width="180.0" height="66.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="76.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">lot A : 4,5 %</text>
+<line x1="208.0" y1="69.0" x2="276.0" y2="125.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="464.0" y1="125.0" x2="526.0" y2="69.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="530.0" y="36.0" width="190.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="64.0" font-size="16" fill="#1f2937" text-anchor="middle">accepté</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="90.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">0,773</text>
+<rect x="24.0" y="136.0" width="180.0" height="66.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="176.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">lot B : 6 %</text>
+<line x1="208.0" y1="169.0" x2="276.0" y2="125.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="464.0" y1="125.0" x2="526.0" y2="169.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="530.0" y="136.0" width="190.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="164.0" font-size="16" fill="#1f2937" text-anchor="middle">accepté</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="625.0" y="190.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">0,660</text>
+<rect x="280.0" y="84.0" width="180.0" height="82.0" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="118.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">même plan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="146.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">n = 20, c = 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="228.0" font-size="16" fill="#1f2937" text-anchor="middle">1,5 point de défauts en plus, 11 points de chances en moins</text>
+</svg>

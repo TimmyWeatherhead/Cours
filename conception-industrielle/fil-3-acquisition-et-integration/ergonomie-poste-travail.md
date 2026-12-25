@@ -125,7 +125,7 @@ Ces valeurs supposent de bonnes conditions : deux mains, une prise toutes les 5 
 
 **Et la loi ?** L'employeur évite d'abord la manutention manuelle ([article R4541-3](https://code.travail.gouv.fr/code-du-travail/r4541-3)). S'il ne le peut pas, il évalue et réduit le risque.
 
-Le Code fixe aussi des maxima, pour les cas où aucune aide mécanique n'est possible ([article R4541-9](https://code.travail.gouv.fr/code-du-travail/r4541-9)). C'est 25 kg pour une femme. Pour un homme, un port habituel au-delà de 55 kg demande un avis médical d'aptitude. Ces nombres sont des interdictions, pas des objectifs de conception.
+Le Code fixe aussi des maxima, pour les cas où aucune aide mécanique n'est possible ([article R4541-9](https://code.travail.gouv.fr/code-du-travail/r4541-9)). C'est 25 kg pour une femme. Pour un homme, un port habituel au-delà de 55 kg demande un avis médical d'aptitude, et 105 kg reste la limite dans tous les cas. Ces nombres sont des interdictions, pas des objectifs de conception.
 
 ## Règle 3 : additionner sur l'heure
 

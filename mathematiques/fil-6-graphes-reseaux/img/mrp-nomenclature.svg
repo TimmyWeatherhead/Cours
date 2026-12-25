@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Nomenclature du chariot</title>
+<rect x="1" y="1" width="718" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="65.0" font-size="15" fill="#6b7280" text-anchor="start" font-weight="bold">niveau 0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="195.0" font-size="15" fill="#6b7280" text-anchor="start" font-weight="bold">niveau 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="20.0" y="335.0" font-size="15" fill="#6b7280" text-anchor="start" font-weight="bold">niveau 2</text>
+<line x1="330.0" y1="84.0" x2="230.0" y2="164.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="390.0" y1="84.0" x2="450.0" y2="164.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<line x1="450.0" y1="214.0" x2="440.0" y2="304.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#m7c3aed)"/>
+<line x1="436.0" y1="70.0" x2="610.0" y2="120.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="610.0" y1="120.0" x2="610.0" y2="250.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="610.0" y1="250.0" x2="518.0" y2="310.0" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#m7c3aed)"/>
+<rect x="285.0" y="36.0" width="150.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="66.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">chariot</text>
+<rect x="125.0" y="166.0" width="150.0" height="48.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="196.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">châssis</text>
+<rect x="375.0" y="166.0" width="150.0" height="48.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="450.0" y="196.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">roulette</text>
+<rect x="365.0" y="306.0" width="150.0" height="48.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="336.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">vis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="120.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="434.0" y="130.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="458.0" y="264.0" font-size="20" fill="#7c3aed" text-anchor="start" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="622.0" y="190.0" font-size="20" fill="#7c3aed" text-anchor="start" font-weight="bold">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="382.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">4 + 4 × 2 = 12 vis par chariot</text>
+</svg>

@@ -89,6 +89,8 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 | BAC+2 | [Transmissions, engrenages et vibrations : l'angle dans la machine](../fil-3-trigonometrie/transmissions-engrenages-vibrations.md) | — |
 | BAC+2 | [Fiabilité : R(t), MTBF et la courbe en baignoire](../fil-4-statistiques/fiabilite.md) | — |
 | BAC+2 | [MSP et capabilité : piloter la production par les statistiques](../fil-4-statistiques/msp-capabilite.md) | — |
+| BAC+2 | [Plans d'échantillonnage : accepter ou refuser un lot](../fil-4-statistiques/plans-echantillonnage-controle-reception.md) | — |
+| BAC+2 | [Calcul des besoins (MRP) : quoi commander, combien et quand](../fil-6-graphes-reseaux/calcul-besoins-mrp.md) | — |
 | BAC+2 | [Files d'attente : dimensionner un poste de contrôle](../fil-6-graphes-reseaux/files-attente-dimensionnement.md) | — |
 | BAC+2 | [Gestion des stocks : le lot économique de Wilson](../fil-6-graphes-reseaux/gestion-stocks-wilson.md) | — |
 | BAC+2 | [Arbres couvrants, coloration, couplages : les graphes au service de l'usine](../fil-6-graphes-reseaux/graphes-applications-industrielles.md) | — |

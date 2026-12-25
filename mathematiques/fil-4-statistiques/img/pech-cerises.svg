@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 250" width="740" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cent acheteurs goûtent cinq cerises d&#x27;un cageot où une cerise sur dix est abîmée</title>
+<rect x="1" y="1" width="738" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="42.0" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">100 acheteurs, 5 cerises goûtées chacun</text>
+<rect x="30.0" y="64.0" width="401.2" height="70.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<rect x="431.2" y="64.0" width="278.8" height="70.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.6" y="106.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">59 ne voient rien</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.6" y="106.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">41 voient un défaut</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="176.0" font-size="16" fill="#1f2937" text-anchor="start">Dans le cageot : 1 cerise abîmée sur 10</text>
+<circle cx="46.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="80.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="114.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="148.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="182.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="216.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="250.0" cy="208.0" r="12" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="284.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="318.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="352.0" cy="208.0" r="12" fill="#f9a8d4" stroke="#ffffff" stroke-width="1"/>
+</svg>

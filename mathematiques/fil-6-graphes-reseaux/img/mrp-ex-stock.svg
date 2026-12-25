@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 260" width="740" height="260" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Stock affiché et stock libre</title>
+<rect x="1" y="1" width="738" height="258" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="72.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">écran : 120</text>
+<rect x="130.0" y="40.0" width="234.0" height="50.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="247.0" y="71.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">65 libres</text>
+<rect x="364.0" y="40.0" width="108.0" height="50.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.0" y="71.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">30 réservés</text>
+<rect x="472.0" y="40.0" width="90.0" height="50.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.0" y="71.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">25 contrôle</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="182.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">besoin : 150</text>
+<rect x="130.0" y="150.0" width="234.0" height="50.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="247.0" y="181.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">65 libres</text>
+<rect x="364.0" y="150.0" width="144.0" height="50.0" rx="0" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="436.0" y="181.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">40 attendus</text>
+<rect x="508.0" y="150.0" width="162.0" height="50.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="589.0" y="181.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">45 manquent</text>
+</svg>

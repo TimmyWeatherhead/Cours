@@ -213,6 +213,8 @@ Le guide [ED 950 de l'INRS](https://ressources.inrs.fr/visionneuse/ED%20950/publ
 
 Au-dessus, on garde 2,20 m libres, ou la hauteur de l'engin chargé plus 0,30 m.
 
+Dans un bâtiment neuf ou rénové, le Code fixe aussi la largeur des dégagements d'évacuation, selon le nombre de personnes ([article R4216-5](https://code.travail.gouv.fr/code-du-travail/r4216-5)). Elle se compte en unités de passage : 0,90 m pour une unité, 1,40 m pour deux.
+
 **Ce que cela représente.**
 
 - **Données.** Un chariot de 1,10 m porte une palette de 1,20 m de large.

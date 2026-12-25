@@ -236,7 +236,7 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 
 ## MSP et capabilité *(via métrologie-qualité — fil 4)*
 
-> **Cours** : [MSP et capabilité : piloter la production par les statistiques](../fil-4-statistiques/msp-capabilite.md)
+> **Cours** : [MSP et capabilité : piloter la production par les statistiques](../fil-4-statistiques/msp-capabilite.md), [Plans d'échantillonnage : accepter ou refuser un lot](../fil-4-statistiques/plans-echantillonnage-controle-reception.md)
 
 - **Prérequis** : F115 (estimation, tests).
 - **Formule clé** : $C_p = \dfrac{\text{IT}}{6\sigma}$, $C_{pk} = \min\left(\dfrac{\text{IT}_{\max} - \mu}{3\sigma} \,; \dfrac{\mu - \text{IT}_{\min}}{3\sigma}\right)$, seuil $1{,}33$.
@@ -285,7 +285,7 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 
 ## Organisation et pilotage industriel *(R2.09 — fil 6)*
 
-> **Cours** : [PERT et chemin critique](../fil-6-graphes-reseaux/graphes-ordonnancement-pert.md), [Gestion des stocks : le lot économique de Wilson](../fil-6-graphes-reseaux/gestion-stocks-wilson.md), [Programmation linéaire](../fil-6-graphes-reseaux/programmation-lineaire.md), [Files d'attente](../fil-6-graphes-reseaux/files-attente-dimensionnement.md), [Arbres couvrants, coloration, couplages](../fil-6-graphes-reseaux/graphes-applications-industrielles.md)
+> **Cours** : [PERT et chemin critique](../fil-6-graphes-reseaux/graphes-ordonnancement-pert.md), [Gestion des stocks : le lot économique de Wilson](../fil-6-graphes-reseaux/gestion-stocks-wilson.md), [Calcul des besoins (MRP)](../fil-6-graphes-reseaux/calcul-besoins-mrp.md), [Programmation linéaire](../fil-6-graphes-reseaux/programmation-lineaire.md), [Files d'attente](../fil-6-graphes-reseaux/files-attente-dimensionnement.md), [Arbres couvrants, coloration, couplages](../fil-6-graphes-reseaux/graphes-applications-industrielles.md)
 
 - **Prérequis** : graphes (P2.14), dérivée et minimum d'une fonction (F111), systèmes linéaires (F212).
 - **Formule clé** : lot économique de Wilson $Q^* = \sqrt{\dfrac{2\,D\,C_L}{p_u\,t}}$ ($D$ demande annuelle, $C_L$ coût d'un lancement, $p_u$ prix unitaire, $t$ taux de possession annuel).

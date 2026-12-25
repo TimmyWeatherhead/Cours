@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 370" width="740" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Stock de vis en fin de semaine</title>
+<rect x="1" y="1" width="738" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="80.0" y1="290.0" x2="640.0" y2="290.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="294.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="80.0" y1="242.0" x2="640.0" y2="242.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="246.0" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="80.0" y1="194.0" x2="640.0" y2="194.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="198.0" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="80.0" y1="146.0" x2="640.0" y2="146.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="150.0" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="80.0" y1="98.0" x2="640.0" y2="98.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="102.0" font-size="12" fill="#374151" text-anchor="end">400</text>
+<line x1="80.0" y1="50.0" x2="640.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">500</text>
+<line x1="80.0" y1="290.0" x2="662.0" y2="290.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="80.0" y1="290.0" x2="80.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="668.0" y="295.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">vis</text>
+<rect x="100.0" y="50.0" width="64.0" height="240.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="132.0" y="41.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">500</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="132.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle">début S4</text>
+<rect x="208.0" y="184.4" width="64.0" height="105.6" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="175.4" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">220</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle">S4</text>
+<rect x="316.0" y="194.0" width="64.0" height="96.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="348.0" y="185.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">200</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="348.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle">S5</text>
+<rect x="424.0" y="270.8" width="64.0" height="19.2" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="456.0" y="261.8" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">40</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="456.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle">S6</text>
+<rect x="532.0" y="126.8" width="64.0" height="163.2" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="564.0" y="117.8" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">340</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="564.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle">S7</text>
+<line x1="296.0" y1="285.2" x2="296.0" y2="64.4" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="304.0" y="68.4" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">+ 500 en S5</text>
+<line x1="512.0" y1="285.2" x2="512.0" y2="64.4" stroke="#059669" stroke-width="3" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="520.0" y="68.4" font-size="16" fill="#059669" text-anchor="start" font-weight="bold">+ 500 en S7</text>
+<rect x="316.0" y="322.0" width="64.0" height="34.0" rx="0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="345.0" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">sans la commande : il manque 300 vis</text>
+</svg>

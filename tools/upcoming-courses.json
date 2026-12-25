@@ -1,7 +1,4 @@
 {
   "$comment": "Classement des cours annoncés « - à venir : Nom » (tools/upcoming_courses.py) : matière (nom d'un index.md), classe (une des classes de index.md) et, s'il y en a, les cours du dépôt qui semblent déjà les traiter. Matières et classes proposées le 2026-12-14, à valider par Timmy.",
-  "courses": [
-    {"name": "Calcul des besoins (MRP)", "subject": "Mathématiques", "grade": "BAC+2"},
-    {"name": "Plans d'échantillonnage pour le contrôle de réception", "subject": "Mathématiques", "grade": "BAC+2"}
-  ]
+  "courses": []
 }

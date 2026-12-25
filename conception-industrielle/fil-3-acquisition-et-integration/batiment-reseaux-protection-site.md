@@ -181,7 +181,7 @@ $$N = n_1\,j_1 + n_2\,j_2 + \dots$$
 | Catégorie | Chantier | Conséquence |
 |---|---|---|
 | 1 | plus de 10 000 hommes-jours, avec au moins 10 entreprises en bâtiment ou 5 en génie civil | un collège réunit les entreprises |
-| 2 | plus de 500 hommes-jours, ou plus de 30 jours avec plus de 20 personnes à un moment | déclaration préalable |
+| 2 | plus de 500 hommes-jours, ou plus de 30 jours ouvrés avec plus de 20 personnes à un moment | déclaration préalable |
 | 3 | les autres chantiers | coordination, avec un plan simplifié si les risques l'exigent |
 
 La déclaration préalable part avec le permis de construire. Sans permis, elle part au moins **30 jours avant** les travaux ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F32295)).

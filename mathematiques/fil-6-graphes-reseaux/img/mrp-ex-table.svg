@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Nomenclature de la table</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="330.0" y1="84.0" x2="220.0" y2="164.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="118.0" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<line x1="390.0" y1="84.0" x2="480.0" y2="164.0" stroke="#6b7280" stroke-width="2.4" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="452.0" y="118.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<line x1="200.0" y1="214.0" x2="330.0" y2="304.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.0" y="270.0" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">6</text>
+<line x1="470.0" y1="214.0" x2="400.0" y2="304.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.0" y="250.0" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">4</text>
+<line x1="520.0" y1="214.0" x2="590.0" y2="304.0" stroke="#6b7280" stroke-width="2.4" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="574.0" y="250.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<line x1="360.0" y1="84.0" x2="362.0" y2="304.0" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.0" y="190.0" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">8</text>
+<rect x="285.0" y="36.0" width="150.0" height="48.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="66.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">table</text>
+<rect x="115.0" y="166.0" width="150.0" height="48.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="196.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">plateau</text>
+<rect x="425.0" y="166.0" width="150.0" height="48.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="500.0" y="196.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">cadre</text>
+<rect x="285.0" y="306.0" width="150.0" height="48.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="336.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">vis</text>
+<rect x="525.0" y="306.0" width="150.0" height="48.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="336.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">tube</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="382.0" font-size="18" fill="#7c3aed" text-anchor="middle" font-weight="bold">8 + 1 × 6 + 2 × 4 = 22 vis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="382.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">2 × 4 = 8 tubes</text>
+</svg>

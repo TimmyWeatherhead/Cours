@@ -126,7 +126,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Loi normale et échantillonnage](mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md)
 - cours : [Lot économique de Wilson](mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md)
 - cours : [Plus court chemin (Dijkstra)](mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md)
-- à venir : Calcul des besoins (MRP)
+- cours : [Calcul des besoins (MRP)](mathematiques/fil-6-graphes-reseaux/calcul-besoins-mrp.md)
 
 ## Fonction : Qualité fournisseurs
 
@@ -138,7 +138,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [MSP et capabilité](mathematiques/fil-4-statistiques/msp-capabilite.md)
 - cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 - cours : [Kaizen](management-de-projet/fil-3-qualite-lean/kaizen.md)
-- à venir : Plans d'échantillonnage pour le contrôle de réception
+- cours : [Plans d'échantillonnage](mathematiques/fil-4-statistiques/plans-echantillonnage-controle-reception.md)
 
 ## Fonction : Conception mécanique et calcul
 
