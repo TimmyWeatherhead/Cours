@@ -504,7 +504,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - Le temps de réponse de l'automate a une borne :
   - $\boldsymbol{T_{réponse} \leq 2\,T_{scan}}$
 - Le temps de cycle donne la cadence :
-  - $\boldsymbol{T_{cycle} = \displaystyle\sum T_i + n_{transitions}\,T_{scan}}$ ; $\boldsymbol{C = \dfrac{60}{T_{cycle}}$
+  - $\boldsymbol{T_{cycle} = \displaystyle\sum T_i + n_{transitions}\,T_{scan}}$ ; $\boldsymbol{C = \dfrac{60}{T_{cycle}}}$
 - Les **catégories d'arrêt** : 0 = coupure immédiate, 1 = arrêt contrôlé puis coupure, 2 = arrêt contrôlé sans coupure. L'arrêt d'urgence est de catégorie 0 ou 1. Un freinage régulier prend $S = v \, t/2$.
 - Image mentale : le bouton rouge, 20 ms de réponse, puis le freinage.
 - En GMP : toute fonction de sécurité est indépendante de la commande normale.

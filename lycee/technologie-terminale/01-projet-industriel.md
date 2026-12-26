@@ -561,7 +561,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - Le **TRS** mesure les pertes de la ligne :
   - $\boldsymbol{TRS = A \times P \times Q}$
 - La **rentabilité** se juge par le ROI et le délai de récupération :
-  - $\boldsymbol{ROI = \dfrac{n_{an}\, G_{an} - I}{I} \times 100}$ ; $\boldsymbol{DR = \dfrac{I}{G_{an}}$
+  - $\boldsymbol{ROI = \dfrac{n_{an}\, G_{an} - I}{I} \times 100}$ ; $\boldsymbol{DR = \dfrac{I}{G_{an}}}$
 - Image mentale : le V du projet dont la branche montante (recette) seule prouve que le système tient son CdCF.
 - En GMP : tout projet se chiffre (PERT, TRS, ROI) avant d'être lancé.
 

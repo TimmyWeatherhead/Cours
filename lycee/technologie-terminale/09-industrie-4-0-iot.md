@@ -320,7 +320,7 @@ print("f_e min = 2 x 500 =", 2 * 500, "Hz ; 1024 suffit :", 1024 > 1000)
 
 **Raisonnement.** Démonstration directe : théorème de Shannon $f_e > 2 f_{max}$.
 
-**Conclusion.** $f_e \geq 1\,000\,\text{Hz}$ ; 1 024 Hz convient. Analyse d'unités : Hz ✓.
+**Conclusion.** $f_e > 1\,000\,\text{Hz}$ ; 1 024 Hz convient. Analyse d'unités : Hz ✓.
 :::
 
 ## Exercice 4 — Conversion tr/min en Hz

@@ -34,7 +34,7 @@
 <circle cx="605.4" cy="71.8" r="9" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="617.4" y="95.8" font-size="19" fill="#dc2626" text-anchor="start" font-weight="bold">acier</text>
 <circle cx="457.0" cy="141.0" r="9" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="451.0" y="125.0" font-size="19" fill="#ea580c" text-anchor="start" font-weight="bold">aluminium</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="489.0" y="169.0" font-size="19" fill="#ea580c" text-anchor="end" font-weight="bold">aluminium</text>
 <circle cx="525.8" cy="110.2" r="9" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="513.8" y="100.2" font-size="19" fill="#7c3aed" text-anchor="end" font-weight="bold">titane</text>
 <circle cx="384.3" cy="141.0" r="9" fill="#059669" stroke="#ffffff" stroke-width="1"/>

@@ -115,7 +115,7 @@ $$N_s = \frac{60 \, f}{p} \qquad g = \frac{N_s - N}{N_s} \qquad N = N_s (1 - g)$
 **Étape 1, la période du champ.** $T_{champ} = p / f$ (s par tour).
 **Étape 2, la fréquence de rotation.** $N_s = 60 / T_{champ} = 60 f / p$ (tr/min).
 
-**Conclusion.** $N_s = 60 f / p\,tr/min$. Analyse d'unités : 1/s × s/min = tr/min ✓.
+**Conclusion.** $N_s = 60 f / p$ en tr/min. Analyse d'unités : 1/s × s/min = tr/min ✓.
 
 **Source.** [Thierry Nowak, « Moteur asynchrone, étude des grandeurs caractéristiques », École nationale d'ingénieurs de Metz, université de Lorraine, 2021](https://opale.enim.univ-lorraine.fr/nowak2/motorisations_6KEL1M01/publications/650321F1_web.publi/auroraW/co/mas_modele_1.html)
 :::
