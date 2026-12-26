@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le jumeau du convoyeur à t = 10 s</title>
+<rect x="1" y="1" width="658" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le jumeau du convoyeur à t = 10 s</text>
+<rect x="40.0" y="170.0" width="580.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="60.7" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="102.1" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="143.6" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="185.0" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="226.4" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="267.9" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="309.3" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="350.7" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="392.1" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="433.6" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="475.0" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="516.4" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="557.9" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="599.3" cy="183.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<rect x="430.0" y="124.0" width="60.0" height="46.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="460.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">12 kg</text>
+<rect x="536.0" y="96.0" width="60.0" height="30.0" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="116.0" font-size="14" fill="#1f2937" text-anchor="middle">capteur</text>
+<line x1="534.0" y1="112.0" x2="496.0" y2="134.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<line x1="300.0" y1="146.0" x2="370.0" y2="146.0" stroke="#ea580c" stroke-width="2.2" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="150.0" font-size="15" fill="#b45309" text-anchor="end" font-weight="bold">0,30 m/s</text>
+<line x1="40.0" y1="214.0" x2="460.0" y2="214.0" stroke="#dc2626" stroke-width="1.5" marker-end="url(#mdc2626)" marker-start="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="236.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">mesure : 2,68 m</text>
+<rect x="40.0" y="262.0" width="580.0" height="102.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="288.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Le modèle prévoit 2,70 m : écart de 20 mm, soit 0,75 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="314.0" font-size="15" fill="#1f2937" text-anchor="middle">Plus petit écart lisible par le capteur : 1,22 mm</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="340.0" font-size="15" fill="#1f2937" text-anchor="middle">L&#x27;écart de 20 mm est donc réel : ce n&#x27;est pas un arrondi.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">Freinage de 0,30 m/s à l&#x27;arrêt : 150 mm à 0,30 m/s².</text>
+</svg>

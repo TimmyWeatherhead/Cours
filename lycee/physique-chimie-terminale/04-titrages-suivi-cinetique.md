@@ -162,7 +162,7 @@ Les unités dérivées de ce chapitre sont le siemens par mètre ($1\ \text{S/m}
 | $\dfrac{C_A V_E}{a} = \dfrac{C_B V_B}{b}$ | $C$ en mol/L, $V$ en L | (mol/L) × L = mol des deux côtés ✓ |
 | $v = \dfrac{1}{V}\dfrac{\mathrm{d}x}{\mathrm{d}t}$ | $V$ en L (ou m³), $x$ en mol, $t$ en s | mol/(m³·s) = mol·m⁻³·s⁻¹ ✓ |
 | $t_{1/2} = \ln 2/k$ | $k$ en s⁻¹ | 1/(s⁻¹) = s ✓ |
-| $\sigma = \sum \lambda_i \,|z_i|\, c_i$ | $\lambda$ en S·m²·mol⁻¹, $c$ en mol/m³ | (S·m²·mol⁻¹) × (mol/m³) = S/m ✓ |
+| $\sigma = \sum \lambda_i \,\lvert z_i \rvert \, c_i$ | $\lambda$ en S·m²·mol⁻¹, $c$ en mol/m³ | (S·m²·mol⁻¹) × (mol/m³) = S/m ✓ |
 | $x(t) = x_f(1 - e^{-kt})$ | $k$ en s⁻¹, $t$ en s | kt sans unité, $x$ en mol ✓ |
 
 **Règle.** On ne peut additionner ou égaler que des grandeurs de **même unité**. Dans $\sigma = \sum \lambda_i |z_i| c_i$, les concentrations doivent être en mol/m³ si $\lambda$ est en S·m²·mol⁻¹ (sinon convertir : $0{,}10\ \text{mol/L} = 100\ \text{mol/m}^3$). Convertir **avant** de calculer, jamais après.

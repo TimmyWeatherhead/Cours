@@ -570,7 +570,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 | Vitesse d'arrivée en chute libre | $v = \sqrt{2gh}$ | Exemple, exercice 3 |
 | Énergie cinétique | $E_c = \frac{1}{2}mv^2 = mgh$ en chute | Exercice 3 |
 | Altitude en fonction du temps | $z = z_0 + v_{0z}t - \frac{1}{2}gt^2$ | Exercice 4 |
-| Distance d'arrêt à accélération constante | $d = v_0^2/(2|a|)$ | Exercice 5 |
+| Distance d'arrêt à accélération constante | $d = v_0^2/(2\lvert a \rvert )$ | Exercice 5 |
 | Accélération par le PFD | $a = \sum F / m$ | Exercice 6 |
 | Force d'arrêt d'un pare-chocs | $F = m v^2/(2d)$ | Exercice 7 (pivot) |
 

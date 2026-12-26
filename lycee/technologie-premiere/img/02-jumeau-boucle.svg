@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La boucle du jumeau numérique</title>
+<rect x="1" y="1" width="658" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La boucle du jumeau numérique</text>
+<rect x="30.0" y="60.0" width="240.0" height="96.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Convoyeur réel</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">il transporte les cartons</text>
+<rect x="390.0" y="60.0" width="240.0" height="96.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Capteurs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">position, courant, vide</text>
+<rect x="390.0" y="250.0" width="240.0" height="96.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="274.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Jumeau numérique</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="300.0" font-size="14" fill="#374151" text-anchor="middle">il calcule et compare</text>
+<rect x="30.0" y="250.0" width="240.0" height="96.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="274.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Décision</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="300.0" font-size="14" fill="#374151" text-anchor="middle">réglage, entretien</text>
+<line x1="272.0" y1="108.0" x2="386.0" y2="108.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="510.0" y1="158.0" x2="510.0" y2="246.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="388.0" y1="298.0" x2="274.0" y2="298.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="150.0" y1="248.0" x2="150.0" y2="160.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="329.0" y="98.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">mesure</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="522.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">valeurs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="331.0" y="288.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">prévision</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="162.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">action</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">À t = 10 s : le modèle prévoit 2,70 m, le capteur mesure 2,68 m.</text>
+</svg>

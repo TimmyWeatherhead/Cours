@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Où va la puissance du moteur ?</title>
+<rect x="1" y="1" width="658" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Où va la puissance du moteur ?</text>
+<path d="M30 70 H230 V251.9 H30 z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="154.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">absorbée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="178.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">2 021,6 W</text>
+<path d="M230 70 H560 V56 L630 137.5 L560 219.0 V205.0 H230 z" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="430.0" y="132.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">utile, à l&#x27;arbre</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="430.0" y="156.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">1 500 W, soit 74,2 %</text>
+<line x1="290.0" y1="207.0" x2="290.0" y2="290.0" stroke="#dc2626" stroke-width="28.169999999999998"/>
+<path d="M267.9 288 h44.2 l-22.1 20 z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">pertes Joule</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">313 W</text>
+<line x1="410.0" y1="207.0" x2="410.0" y2="290.0" stroke="#dc2626" stroke-width="7.038"/>
+<path d="M398.5 288 h23.0 l-11.5 20 z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">pertes fer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">78,2 W</text>
+<line x1="530.0" y1="207.0" x2="530.0" y2="290.0" stroke="#dc2626" stroke-width="11.736"/>
+<path d="M516.1 288 h27.7 l-13.9 20 z" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">pertes mécaniques</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle">130,4 W</text>
+<line x1="230.0" y1="205.0" x2="230.0" y2="251.9" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="300.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">521,6 W perdus</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">La chaleur emporte 26 % de la puissance absorbée.</text>
+</svg>

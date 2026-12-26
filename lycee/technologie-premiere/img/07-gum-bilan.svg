@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 450" width="660" height="450" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">D&#x27;où vient l&#x27;incertitude sur la pression ?</title>
+<rect x="1" y="1" width="658" height="448" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">D&#x27;où vient l&#x27;incertitude sur la pression ?</text>
+<rect x="14.0" y="54.0" width="200.0" height="106.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Le courant</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="105.0" font-size="15" fill="#374151" text-anchor="middle">0,0108 mA</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="132.0" font-size="15" fill="#374151" text-anchor="middle">→ 0,68 mbar</text>
+<line x1="114.0" y1="162.0" x2="250.0" y2="206.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="230.0" y="54.0" width="200.0" height="106.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La pente a</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="105.0" font-size="15" fill="#374151" text-anchor="middle">0,02 mA/bar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="132.0" font-size="15" fill="#374151" text-anchor="middle">→ 0,63 mbar</text>
+<line x1="330.0" y1="162.0" x2="330.0" y2="206.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="446.0" y="54.0" width="200.0" height="106.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;ordonnée b</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="105.0" font-size="15" fill="#374151" text-anchor="middle">0,01 mA</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="132.0" font-size="15" fill="#374151" text-anchor="middle">→ 0,63 mbar</text>
+<line x1="546.0" y1="162.0" x2="410.0" y2="206.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="130.0" y="210.0" width="400.0" height="66.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="236.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">racine de la somme des carrés</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="260.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">incertitude composée : 1,12 mbar</text>
+<line x1="330.0" y1="278.0" x2="330.0" y2="312.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="344.0" y="302.0" font-size="16" fill="#b45309" text-anchor="start" font-weight="bold">× 2</text>
+<rect x="130.0" y="316.0" width="400.0" height="66.0" rx="10" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="342.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">incertitude élargie : 2,24 mbar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="366.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">p = 0,505 bar, à 0,002 bar près</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="434.0" font-size="14" fill="#374151" text-anchor="middle">Élargir avec un facteur 2 donne environ 95 % de confiance.</text>
+</svg>

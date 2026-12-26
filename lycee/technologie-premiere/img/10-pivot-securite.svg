@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le scrutateur laser autour du robot</title>
+<rect x="1" y="1" width="678" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le scrutateur laser autour du robot</text>
+<path d="M560 250 L130 236 V264 z" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="30.0" y1="274.0" x2="650.0" y2="274.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="100" cy="190" r="11" fill="#ffffff" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="100.0" y1="201.0" x2="100.0" y2="242.0" stroke="#1f2937" stroke-width="2.6"/>
+<line x1="100.0" y1="214.0" x2="124.0" y2="222.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="100.0" y1="214.0" x2="84.0" y2="230.0" stroke="#1f2937" stroke-width="2.4"/>
+<line x1="100.0" y1="242.0" x2="88.0" y2="272.0" stroke="#1f2937" stroke-width="2.6"/>
+<line x1="100.0" y1="242.0" x2="114.0" y2="272.0" stroke="#1f2937" stroke-width="2.6"/>
+<line x1="126.0" y1="150.0" x2="196.0" y2="150.0" stroke="#ea580c" stroke-width="2.2" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="136.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">1 600 mm/s</text>
+<rect x="540.0" y="240.0" width="36.0" height="34.0" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle">scrutateur, à 300 mm du sol</text>
+<rect x="596.0" y="214.0" width="44.0" height="60.0" rx="3" fill="#d1d5db" stroke="#6b7280" stroke-width="1.6"/>
+<line x1="618.0" y1="214.0" x2="590.0" y2="150.0" stroke="#2563eb" stroke-width="10"/>
+<line x1="590.0" y1="150.0" x2="520.0" y2="136.0" stroke="#2563eb" stroke-width="10"/>
+<circle cx="590.0" cy="150.0" r="7" fill="#1e3a8a" stroke="#ffffff" stroke-width="1"/>
+<rect x="484.0" y="146.0" width="44.0" height="34.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<line x1="506.0" y1="138.0" x2="506.0" y2="146.0" stroke="#2563eb" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="112.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">bras : 1,2 m/s</text>
+<line x1="114.0" y1="304.0" x2="506.0" y2="304.0" stroke="#059669" stroke-width="1.5" marker-end="url(#m059669)" marker-start="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="310.0" y="296.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">S = 2 520 mm</text>
+<rect x="30.0" y="322.0" width="620.0" height="50.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="353.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">S = 1 600 × 0,9 + (1 200 − 0,4 × 300) = 1 440 + 1 080</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Un faisceau proche du sol voit les jambes, pas le bras tendu : on ajoute 1 080 mm.</text>
+</svg>

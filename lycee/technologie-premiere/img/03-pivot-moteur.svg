@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le moteur du robot et son variateur</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le moteur du robot et son variateur</text>
+<rect x="14.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Réseau</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">400 V</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">50 Hz</text>
+<line x1="156.5" y1="104.0" x2="176.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="177.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Variateur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">règle tension</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">et fréquence</text>
+<line x1="320.0" y1="104.0" x2="340.0" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="341.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Moteur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">4 pôles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">1 500 W</text>
+<line x1="483.5" y1="104.0" x2="503.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="504.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Réducteur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">vitesse ÷ 20</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">couple × 18</text>
+<rect x="20.0" y="182.0" width="620.0" height="34.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">pleine vitesse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">mi-vitesse</text>
+<rect x="20.0" y="216.0" width="620.0" height="34.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="239.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Tension</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="239.0" font-size="15" fill="#1f2937" text-anchor="middle">400 V</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="239.0" font-size="15" fill="#1f2937" text-anchor="middle">200 V</text>
+<rect x="20.0" y="250.0" width="620.0" height="34.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="273.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Fréquence</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="273.0" font-size="15" fill="#1f2937" text-anchor="middle">50 Hz</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="273.0" font-size="15" fill="#1f2937" text-anchor="middle">25 Hz</text>
+<rect x="20.0" y="284.0" width="620.0" height="34.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="307.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Champ tournant</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="307.0" font-size="15" fill="#1f2937" text-anchor="middle">1 500 tr/min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="307.0" font-size="15" fill="#1f2937" text-anchor="middle">750 tr/min</text>
+<rect x="20.0" y="318.0" width="620.0" height="34.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="341.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Rotor</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="341.0" font-size="15" fill="#1f2937" text-anchor="middle">1 425 tr/min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="341.0" font-size="15" fill="#1f2937" text-anchor="middle">675 tr/min</text>
+<rect x="20.0" y="352.0" width="620.0" height="34.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="34.0" y="375.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Puissance absorbée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="375.0" font-size="15" fill="#1f2937" text-anchor="middle">2 021,6 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="375.0" font-size="15" fill="#1f2937" text-anchor="middle">1 010,8 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">Tension et fréquence baissent ensemble : le moteur garde son couple.</text>
+</svg>

@@ -401,7 +401,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 | Conversion km/h ↔ m/s | ÷ 3,6 ou × 3,6 | — | Ex. 1 |
 | MRU | $d = v\,t$ ; $t = d/v$ | m, s | Exemple, ex. 2-3 |
 | Accélération | $a = \Delta v/\Delta t$ | m/s² | Ex. 4 (pivot) |
-| Distance de freinage | $d = v_0^2/(2|a|)$ | m | Ex. 4 |
+| Distance de freinage | $d = v_0^2/(2\lvert a \rvert )$ | m | Ex. 4 |
 | Chute libre | $t = \sqrt{2h/g}$ ; $v = \sqrt{2gh}$ | s, m/s | Exemple, ex. 5-7 |
 
 # Ressources et liens

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" width="660" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les capteurs de la cellule</title>
+<rect x="1" y="1" width="658" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les capteurs de la cellule</text>
+<rect x="14.0" y="54.0" width="310.0" height="106.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Tout ou rien</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="105.0" font-size="15" fill="#374151" text-anchor="middle">carton présent ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="132.0" font-size="15" fill="#374151" text-anchor="middle">oui : 24 V · non : 0 V</text>
+<rect x="336.0" y="54.0" width="310.0" height="106.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4-20 mA</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="105.0" font-size="15" fill="#374151" text-anchor="middle">quelle dépression ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="132.0" font-size="15" fill="#374151" text-anchor="middle">4 mA : 0 · 20 mA : 1 bar</text>
+<rect x="14.0" y="176.0" width="310.0" height="106.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="200.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Codeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="227.0" font-size="15" fill="#374151" text-anchor="middle">où est le carton ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="254.0" font-size="15" fill="#374151" text-anchor="middle">des impulsions à compter</text>
+<rect x="336.0" y="176.0" width="310.0" height="106.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="200.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">PT100</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="227.0" font-size="15" fill="#374151" text-anchor="middle">quelle température ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="254.0" font-size="15" fill="#374151" text-anchor="middle">100 °C : 138,5 Ω</text>
+<rect x="14.0" y="298.0" width="310.0" height="106.0" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="322.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ultrasons</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="349.0" font-size="15" fill="#374151" text-anchor="middle">à quelle distance ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="376.0" font-size="15" fill="#374151" text-anchor="middle">durée de l&#x27;écho</text>
+<rect x="336.0" y="298.0" width="310.0" height="106.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="322.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">IO-Link</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="349.0" font-size="15" fill="#374151" text-anchor="middle">que dit l&#x27;appareil ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="376.0" font-size="15" fill="#374151" text-anchor="middle">mesure et diagnostic</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="454.0" font-size="14" fill="#374151" text-anchor="middle">Un capteur tout ou rien donne un oui ou un non. Les autres donnent une valeur.</text>
+</svg>

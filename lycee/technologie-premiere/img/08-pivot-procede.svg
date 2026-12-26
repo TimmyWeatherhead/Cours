@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quel procédé pour le support ?</title>
+<rect x="1" y="1" width="658" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quel procédé pour le support ?</text>
+<rect x="14.0" y="56.0" width="632.0" height="46.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="28.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">coût</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">durée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">rugosité Ra</text>
+<rect x="14.0" y="102.0" width="632.0" height="46.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="28.0" y="131.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Filament (PLA)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="131.0" font-size="15" fill="#1f2937" text-anchor="middle">3,94 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="131.0" font-size="15" fill="#1f2937" text-anchor="middle">55 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="131.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 15 µm</text>
+<rect x="14.0" y="148.0" width="632.0" height="46.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="28.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Usinage (aluminium)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="middle">5,65 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="middle">4 min 11 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="middle">≈ 0,1 µm</text>
+<rect x="14.0" y="194.0" width="632.0" height="46.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="28.0" y="223.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Résine</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="223.0" font-size="15" fill="#1f2937" text-anchor="middle">34,63 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="223.0" font-size="15" fill="#1f2937" text-anchor="middle">3 h 20</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="223.0" font-size="15" fill="#1f2937" text-anchor="middle">≈ 1 µm</text>
+<rect x="14.0" y="258.0" width="308.0" height="104.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="282.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Le prototype</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="308.0" font-size="15" fill="#374151" text-anchor="middle">filament : le moins cher,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="334.0" font-size="15" fill="#374151" text-anchor="middle">l&#x27;aspect importe peu</text>
+<rect x="338.0" y="258.0" width="308.0" height="104.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="282.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La pièce définitive</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="308.0" font-size="15" fill="#374151" text-anchor="middle">usinage : la rugosité exigée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="334.0" font-size="15" fill="#374151" text-anchor="middle">est de 3,2 µm au plus</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">Le filament dépasse la rugosité permise. La résine coûte trop cher.</text>
+</svg>
