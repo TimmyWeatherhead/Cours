@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Du fichier CSV au calcul</title>
+<rect x="1" y="1" width="658" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Du fichier CSV au calcul</text>
+<rect x="14.0" y="54.0" width="170.0" height="190.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Le fichier</text>
+<text x="50" y="108" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">nom;note</text>
+<text x="50" y="134" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">Alice;14</text>
+<text x="50" y="160" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">Bruno;9</text>
+<text x="50" y="186" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">Chloé;16</text>
+<text x="50" y="212" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">…</text>
+<line x1="188.0" y1="150.0" x2="222.0" y2="150.0" stroke="#1f2937" stroke-width="2.4" marker-end="url(#m1f2937)"/>
+<rect x="226.0" y="54.0" width="200.0" height="190.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="326.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La table en Python</text>
+<rect x="244.0" y="92.0" width="84.0" height="28.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.0" y="111.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">nom</text>
+<rect x="328.0" y="92.0" width="84.0" height="28.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="111.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">note</text>
+<rect x="244.0" y="120.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.0" y="139.0" font-size="14" fill="#1f2937" text-anchor="middle">Alice</text>
+<rect x="328.0" y="120.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="139.0" font-size="14" fill="#1f2937" text-anchor="middle">14</text>
+<rect x="244.0" y="148.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.0" y="167.0" font-size="14" fill="#1f2937" text-anchor="middle">Bruno</text>
+<rect x="328.0" y="148.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="167.0" font-size="14" fill="#1f2937" text-anchor="middle">9</text>
+<rect x="244.0" y="176.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle">Chloé</text>
+<rect x="328.0" y="176.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle">16</text>
+<rect x="244.0" y="204.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.0" y="223.0" font-size="14" fill="#1f2937" text-anchor="middle">…</text>
+<rect x="328.0" y="204.0" width="84.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="223.0" font-size="14" fill="#1f2937" text-anchor="middle">…</text>
+<line x1="430.0" y1="150.0" x2="464.0" y2="150.0" stroke="#1f2937" stroke-width="2.4" marker-end="url(#m1f2937)"/>
+<rect x="468.0" y="54.0" width="178.0" height="190.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="557.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les calculs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="557.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">6 élèves</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="557.0" y="138.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">moyenne : 11,83</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="557.0" y="168.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">médiane : 12</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="557.0" y="198.0" font-size="14" fill="#374151" text-anchor="middle">4 notes ≥ 10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="294.0" font-size="14" fill="#374151" text-anchor="middle">Tout est du texte dans le fichier : int(&quot;14&quot;) donne le nombre 14.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="314.0" font-size="14" fill="#374151" text-anchor="middle">Le fichier pèse 61 octets, car é en prend 2.</text>
+</svg>

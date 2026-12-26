@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La boucle for ajoute les nombres un par un</title>
+<rect x="1" y="1" width="658" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La boucle for ajoute les nombres un par un</text>
+<rect x="130.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="164.0" y1="108.0" x2="164.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="130.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<line x1="199.0" y1="162.0" x2="213.0" y2="162.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="214.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<line x1="248.0" y1="108.0" x2="248.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="214.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="283.0" y1="162.0" x2="297.0" y2="162.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="298.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="332.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<line x1="332.0" y1="108.0" x2="332.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="298.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="332.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<line x1="367.0" y1="162.0" x2="381.0" y2="162.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="382.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="416.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<line x1="416.0" y1="108.0" x2="416.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="382.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="416.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<line x1="451.0" y1="162.0" x2="465.0" y2="162.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="466.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="500.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">…</text>
+<line x1="500.0" y1="108.0" x2="500.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="466.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="500.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">…</text>
+<line x1="535.0" y1="162.0" x2="549.0" y2="162.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="550.0" y="66.0" width="68.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="91.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">100</text>
+<line x1="584.0" y1="108.0" x2="584.0" y2="138.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="550.0" y="142.0" width="68.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">5050</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="91.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">i</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="118.0" y="167.0" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">somme</text>
+<text x="130" y="222" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">for i in range(1, 101): somme = somme + i</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="284.0" font-size="14" fill="#374151" text-anchor="middle">La formule donne le même total : 100 × 101 / 2 = 5050</text>
+</svg>

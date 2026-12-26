@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" width="660" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois façons de ranger des données</title>
+<rect x="1" y="1" width="658" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois façons de ranger des données</text>
+<rect x="14.0" y="50.0" width="632.0" height="120.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="76.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">La liste : des cases numérotées</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="204.0" y="104.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">index 0</text>
+<rect x="164.0" y="112.0" width="80.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="204.0" y="137.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">14</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="294.0" y="104.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">index 1</text>
+<rect x="254.0" y="112.0" width="80.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="294.0" y="137.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">9</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="384.0" y="104.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">index 2</text>
+<rect x="344.0" y="112.0" width="80.0" height="40.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="384.0" y="137.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">16</text>
+<text x="470" y="137" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">notes[0] vaut 14</text>
+<rect x="14.0" y="184.0" width="632.0" height="120.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="210.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Le dictionnaire : des noms et des valeurs</text>
+<rect x="60.0" y="240.0" width="80.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="265.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">&quot;nom&quot;</text>
+<line x1="142.0" y1="260.0" x2="158.0" y2="260.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="160.0" y="240.0" width="80.0" height="40.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="265.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">&quot;Alice&quot;</text>
+<rect x="260.0" y="240.0" width="80.0" height="40.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="300.0" y="265.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">&quot;note&quot;</text>
+<line x1="342.0" y1="260.0" x2="358.0" y2="260.0" stroke="#059669" stroke-width="2" marker-end="url(#m059669)"/>
+<rect x="360.0" y="240.0" width="80.0" height="40.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="265.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">14</text>
+<text x="470" y="265" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">eleve["note"] vaut 14</text>
+<rect x="14.0" y="318.0" width="632.0" height="120.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="344.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Le tuple : un groupe figé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="204.0" y="372.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">index 0</text>
+<rect x="164.0" y="380.0" width="80.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="204.0" y="405.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="294.0" y="372.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">index 1</text>
+<rect x="254.0" y="380.0" width="80.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="294.0" y="405.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<text x="470" y="397" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">x, y = point</text>
+<text x="470" y="419" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">x vaut 3, y vaut 5</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La taille brute d&#x27;une image</title>
+<rect x="1" y="1" width="638" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La taille brute d&#x27;une image</text>
+<line x1="74.0" y1="328.0" x2="530.0" y2="328.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="332.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="74.0" y1="266.5" x2="530.0" y2="266.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="270.5" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="74.0" y1="205.0" x2="530.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="74.0" y1="143.5" x2="530.0" y2="143.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="147.5" font-size="12" fill="#374151" text-anchor="end">30</text>
+<line x1="74.0" y1="82.0" x2="530.0" y2="82.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="86.0" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="74.0" y1="328.0" x2="74.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="188.0" y1="328.0" x2="188.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="302.0" y1="328.0" x2="302.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="302.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="416.0" y1="328.0" x2="416.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="416.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<line x1="530.0" y1="328.0" x2="530.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="74.0" y1="328.0" x2="552.0" y2="328.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="74.0" y1="328.0" x2="74.0" y2="62.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="333.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Mpx</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="70.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">taille (Mo)</text>
+<line x1="74.0" y1="328.0" x2="530.0" y2="106.6" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="74.0" y1="328.0" x2="530.0" y2="318.8" stroke="#ea580c" stroke-width="2.6"/>
+<circle cx="530.0" cy="106.6" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="516.0" y="98.6" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">36 Mo</text>
+<circle cx="530.0" cy="318.8" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="528.0" y="306.8" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">1,5 Mo</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Le noir et blanc pur est 24 fois plus léger : 36 / 1,5 = 24</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="89.2" y="125.1" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">couleur : 3 octets par pixel</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="226.0" y="303.4" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">noir et blanc : 1 bit par pixel</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 390" width="660" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un objet connecté envoie des données</title>
+<rect x="1" y="1" width="658" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un objet connecté envoie des données</text>
+<rect x="14.0" y="60.0" width="170.0" height="120.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Thermostat</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="106.0" font-size="14" fill="#374151" text-anchor="middle">température</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="128.0" font-size="14" fill="#374151" text-anchor="middle">heure</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="150.0" font-size="14" fill="#374151" text-anchor="middle">adresse IP</text>
+<line x1="188.0" y1="120.0" x2="284.0" y2="120.0" stroke="#059669" stroke-width="2.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="236.0" y="104.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">HTTPS</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="236.0" y="146.0" font-size="14" fill="#374151" text-anchor="middle">chiffré</text>
+<rect x="290.0" y="60.0" width="170.0" height="120.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Fabricant</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">garde les données</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="375.0" y="132.0" font-size="14" fill="#374151" text-anchor="middle">sur ses serveurs</text>
+<line x1="464.0" y1="120.0" x2="500.0" y2="120.0" stroke="#6b7280" stroke-width="2.4" marker-end="url(#m6b7280)"/>
+<rect x="504.0" y="60.0" width="142.0" height="120.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Usages</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="106.0" font-size="14" fill="#374151" text-anchor="middle">confort,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="128.0" font-size="14" fill="#374151" text-anchor="middle">statistiques,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="150.0" font-size="14" fill="#374151" text-anchor="middle">parfois publicité</text>
+<rect x="14.0" y="200.0" width="632.0" height="130.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="226.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Vos droits (RGPD)</text>
+<rect x="24.0" y="242.0" width="114.0" height="66.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">accès</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="81.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">voir</text>
+<rect x="148.0" y="242.0" width="114.0" height="66.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="205.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">rectification</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="205.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">corriger</text>
+<rect x="272.0" y="242.0" width="114.0" height="66.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="329.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">effacement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="329.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">supprimer</text>
+<rect x="396.0" y="242.0" width="114.0" height="66.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="453.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">portabilité</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="453.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">récupérer</text>
+<rect x="520.0" y="242.0" width="114.0" height="66.0" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="577.0" y="268.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">opposition</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="577.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">refuser</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">Une donnée personnelle permet de vous reconnaître :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="374.0" font-size="14" fill="#374151" text-anchor="middle">nom, adresse électronique, adresse IP, position.</text>
+</svg>

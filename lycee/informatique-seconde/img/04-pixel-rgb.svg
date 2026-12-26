@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un pixel : trois octets</title>
+<rect x="1" y="1" width="658" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un pixel : trois octets</text>
+<rect x="30.0" y="60.0" width="200.0" height="200.0" rx="0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="30.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="30.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="55.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="80.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="105.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="155.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#ff8000" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="180.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="60.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="85.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="110.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="135.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="160.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="185.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="210.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="205.0" y="235.0" width="25.0" height="25.0" rx="0" fill="#bfdbfe" stroke="#ffffff" stroke-width="1"/>
+<rect x="130.0" y="135.0" width="25.0" height="25.0" rx="0" fill="none" stroke="#1f2937" stroke-width="3"/>
+<line x1="158.0" y1="147.0" x2="268.0" y2="147.0" stroke="#1f2937" stroke-width="2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="284.0" font-size="14" fill="#374151" text-anchor="middle">image : grille de pixels</text>
+<rect x="276.0" y="84.0" width="80.0" height="116.0" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="316.0" y="110.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">rouge</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="316.0" y="144.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">255</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="316.0" y="180.0" font-size="16" fill="#1f2937" text-anchor="middle">FF</text>
+<rect x="364.0" y="84.0" width="80.0" height="116.0" rx="6" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="404.0" y="110.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">vert</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="404.0" y="144.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">128</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="404.0" y="180.0" font-size="16" fill="#1f2937" text-anchor="middle">80</text>
+<rect x="452.0" y="84.0" width="80.0" height="116.0" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="110.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">bleu</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="144.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="492.0" y="180.0" font-size="16" fill="#1f2937" text-anchor="middle">00</text>
+<rect x="548.0" y="104.0" width="84.0" height="76.0" rx="6" fill="#ff8000" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="204.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">#FF8000</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="236.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">3 octets = 24 bits</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="446.0" y="264.0" font-size="15" fill="#374151" text-anchor="middle">2²⁴ = 16 777 216 couleurs possibles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">Chaque octet va de 0 (éteint) à 255 (au maximum).</text>
+</svg>

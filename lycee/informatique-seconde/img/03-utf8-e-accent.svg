@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Coder un caractère en UTF-8</title>
+<rect x="1" y="1" width="658" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Coder un caractère en UTF-8</text>
+<rect x="14.0" y="50.0" width="632.0" height="110.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="112.0" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="108.0" font-size="15" fill="#374151" text-anchor="middle">numéro 65</text>
+<line x1="236.0" y1="103.0" x2="276.0" y2="103.0" stroke="#2563eb" stroke-width="2.4" marker-end="url(#m2563eb)"/>
+<rect x="284.0" y="82.0" width="170.0" height="42.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="369.0" y="108.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">0100 0001</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="108.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">1 octet (41)</text>
+<rect x="14.0" y="174.0" width="632.0" height="130.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="246.0" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">é</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="242.0" font-size="15" fill="#374151" text-anchor="middle">numéro 233</text>
+<line x1="236.0" y1="237.0" x2="276.0" y2="237.0" stroke="#059669" stroke-width="2.4" marker-end="url(#m059669)"/>
+<rect x="284.0" y="192.0" width="170.0" height="42.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="369.0" y="218.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1100 0011</text>
+<rect x="284.0" y="244.0" width="170.0" height="42.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="369.0" y="270.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1010 1001</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="470.0" y="242.0" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">2 octets (C3 A9)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">« élève » : 5 caractères, mais 7 octets</text>
+</svg>
