@@ -43,6 +43,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Quantité de mouvement et pompes](physique/fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md)
 - cours : [Chaleur et transferts thermiques](physique/fil-6-thermique/chaleur-transferts.md)
 - cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
+- cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
 
 ## Secteur : Agroalimentaire
 
@@ -101,6 +102,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Suivre la fabrication chez le fournisseur](conception-industrielle/fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md)
 - cours : [Documents et preuves d'une machine achetée](conception-industrielle/fil-3-acquisition-et-integration/documents-preuves-acquisition.md)
 - cours : [Coût rendu, transport et entrepôt](conception-industrielle/fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md)
+- cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
 
 ## Fonction : Achats industriels
 
@@ -176,6 +178,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Vibrations des poutres](resistance-des-materiaux/fil-6-elements-finis/vibrations-poutres.md)
 - cours : [Au-delà du linéaire](resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md)
 - cours : [Formes quadratiques et éléments finis](mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md)
+- cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
 
 ## Fonction : Méthodes
 
@@ -213,6 +216,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Ordonnancer un atelier](conception-industrielle/fil-4-flux-et-qualite/ordonnancer-un-atelier.md)
 - cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
 - cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
+- cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
+- cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
 
 ## Fonction : Maintenance
 
@@ -243,6 +248,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
 - cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
+- cours : [Du signal au spectre](conception-industrielle/fil-5-signaux-energie-robots/signal-spectre-fourier.md)
+- cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
 
 ## Fonction : Outillage
 
@@ -273,6 +280,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 - cours : [Ordonnancer un atelier](conception-industrielle/fil-4-flux-et-qualite/ordonnancer-un-atelier.md)
 - cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
+- cours : [Fonction de transfert et Laplace](conception-industrielle/fil-5-signaux-energie-robots/fonction-transfert-laplace.md)
 
 ## Fonction : Programmation machine-outil
 
@@ -308,6 +316,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Maintenance prévisionnelle](conception-industrielle/fil-3-acquisition-et-integration/maintenance-previsionnelle.md)
 - cours : [Jumeau numérique d'une machine](conception-industrielle/fil-3-acquisition-et-integration/jumeau-numerique.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
+- cours : [Du signal au spectre](conception-industrielle/fil-5-signaux-energie-robots/signal-spectre-fourier.md)
+- cours : [Fonction de transfert et Laplace](conception-industrielle/fil-5-signaux-energie-robots/fonction-transfert-laplace.md)
+- cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
+- cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
 
 ## Fonction : Électricité
 
@@ -322,6 +334,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Signaux sinusoïdaux](physique/fil-5-electricite-signaux/signaux-sinusoidaux.md)
 - cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
+- cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
 
 ## Fonction : Qualité
 
