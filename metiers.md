@@ -218,6 +218,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
 - cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
 - cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
+- cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
 
 ## Fonction : Maintenance
 
@@ -250,6 +251,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 - cours : [Du signal au spectre](conception-industrielle/fil-5-signaux-energie-robots/signal-spectre-fourier.md)
 - cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
+- cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
 
 ## Fonction : Outillage
 
@@ -355,6 +357,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 - cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
 - cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
+- cours : [Apprendre par l'exemple](informatique/intelligence-artificielle/apprendre-par-l-exemple.md)
 
 ## Fonction : Applications métier
 
@@ -385,6 +388,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Authentification et jetons](informatique/architecture/authentification-oauth-jwt.md)
 - cours : [Observabilité et fiabilité](informatique/architecture/observabilite-fiabilite.md)
 - cours : [Choisir son architecture](informatique/architecture/choisir-son-architecture.md)
+- cours : [Apprendre par l'exemple](informatique/intelligence-artificielle/apprendre-par-l-exemple.md)
+- cours : [Réseaux de neurones](informatique/intelligence-artificielle/reseaux-de-neurones.md)
+- cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
+- cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
 
 ## Fonction : Web design
 
@@ -424,6 +431,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Données justes et vie privée](informatique/bases-de-donnees/qualite-donnees-vie-privee.md)
 - cours : [Sauvegarder et dimensionner](informatique/bases-de-donnees/sauvegarder-dimensionner.md)
 - cours : [Algèbre relationnelle](informatique/bases-de-donnees/algebre-relationnelle.md)
+- cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
 
 ## Fonction : Développement avec l'IA
 
@@ -439,6 +447,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Couplage, cohésion et tests](informatique/architecture/couplage-cohesion-tests.md)
 - cours : [Déploiement continu](informatique/architecture/integration-deploiement-continus.md)
 - cours : [Modèle de langage local](informatique/architecture/modele-de-langage-local.md)
+- cours : [Apprendre par l'exemple](informatique/intelligence-artificielle/apprendre-par-l-exemple.md)
+- cours : [Réseaux de neurones](informatique/intelligence-artificielle/reseaux-de-neurones.md)
+- cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
 
 ## Poste : Compagnon
 

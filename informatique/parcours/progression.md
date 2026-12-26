@@ -18,6 +18,10 @@ flowchart TB
     DDD --> PAT["Design patterns<br/>solutions éprouvées"]
     DDD --> WEB["Développement web<br/>pages et API"]
     PY --> BDD["Bases de données<br/>ranger et interroger"]
+    WEB --> ARC["Architecture<br/>assembler et livrer"]
+    BDD --> ARC
+    BDD --> IA["Intelligence artificielle<br/>apprendre par l'exemple"]
+    ARC --> SEC["Sécurité<br/>réagir à une attaque"]
 ```
 
 # Python
@@ -124,6 +128,24 @@ Assembler les programmes, les livrer et les garder en marche.
 | 12 | [Choisir son architecture, décider et savoir pourquoi](../architecture/choisir-son-architecture.md) | BAC+3 | Comparer, décider et garder les raisons |
 | 13 | [Un modèle de langage sur sa propre machine](../architecture/modele-de-langage-local.md) | BAC+3 | Prévoir la mémoire et la vitesse d'un modèle |
 
+# Intelligence artificielle
+
+Apprendre à partir d'exemples, puis surveiller le résultat.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Apprendre par l'exemple, entraîner et juger un modèle](../intelligence-artificielle/apprendre-par-l-exemple.md) | BAC+3 | Juger un modèle et choisir un seuil selon le coût des erreurs |
+| 2 | [Réseaux de neurones, apprendre en corrigeant ses erreurs](../intelligence-artificielle/reseaux-de-neurones.md) | BAC+3 | Construire un réseau, régler son apprentissage et compter ses paramètres |
+| 3 | [Suivre un modèle en service, quand le monde change sans prévenir](../intelligence-artificielle/suivre-un-modele-en-service.md) | BAC+3 | Mesurer une dérive et remplacer un modèle sans risque |
+
+# Sécurité
+
+Réagir quand une attaque passe malgré les protections.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Réagir à un incident de sécurité, de l'alerte au retour à la normale](../securite/reagir-a-un-incident.md) | BAC+3 | Isoler, prévenir, restaurer, et chiffrer le temps gagné |
+
 # Un chemin court selon votre projet
 
 | Votre projet | Cours à lire, dans l'ordre |
@@ -132,8 +154,11 @@ Assembler les programmes, les livrer et les garder en marche.
 | Interroger une base | [Bases relationnelles](../bases-de-donnees/bases-relationnelles-sql.md), puis [jointures](../bases-de-donnees/jointures-sql.md) |
 | Faire une page web | [HTML](../developpement-web/html-semantique.md), [CSS](../developpement-web/css-mise-en-page.md), puis [accessibilité](../developpement-web/accessibilite-rgaa.md) |
 | Concevoir une application | [Cas d'utilisation](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md), [langage du métier](../conception-logicielle/ddd-langage-et-contextes.md), puis [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) |
+| Prévoir une panne ou un défaut | [Qualité des données](../bases-de-donnees/qualite-donnees-vie-privee.md), [apprendre par l'exemple](../intelligence-artificielle/apprendre-par-l-exemple.md), puis [suivi en service](../intelligence-artificielle/suivre-un-modele-en-service.md) |
+| Préparer une réponse aux attaques | [Sauvegarder](../bases-de-donnees/sauvegarder-dimensionner.md), [observabilité](../architecture/observabilite-fiabilite.md), puis [réagir à un incident](../securite/reagir-a-un-incident.md) |
 
 # Les liens avec les mathématiques
 
 - [Algorithmique et boucles](../../mathematiques/fil-5-algorithmique/algorithmique-boucles.md) prépare le premier cours de Python.
 - [Modéliser des relations avec des graphes](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md) prépare les bases orientées graphe.
+- [Probabilités conditionnelles](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) et [dérivées](../../mathematiques/fil-1-linearite/derivees-differentielles.md) préparent l'intelligence artificielle.
