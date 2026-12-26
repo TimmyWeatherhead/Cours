@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le planning du projet de la cellule</title>
+<rect x="1" y="1" width="678" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le planning du projet de la cellule</text>
+<line x1="200.0" y1="58.0" x2="200.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="262.0" y1="58.0" x2="262.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="324.0" y1="58.0" x2="324.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="386.0" y1="58.0" x2="386.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="448.0" y1="58.0" x2="448.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="448.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="510.0" y1="58.0" x2="510.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">10</text>
+<line x1="572.0" y1="58.0" x2="572.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="572.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">12</text>
+<line x1="634.0" y1="58.0" x2="634.0" y2="356.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">14</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="83.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">A besoin</text>
+<rect x="200.0" y="62.0" width="62.0" height="32.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="231.0" y="83.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">B conception</text>
+<rect x="262.0" y="104.0" width="124.0" height="32.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C capteurs</text>
+<rect x="262.0" y="146.0" width="62.0" height="32.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="293.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="324.0" y="146.0" width="62.0" height="32.0" rx="4" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="167.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">marge 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="209.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">D programme</text>
+<rect x="262.0" y="188.0" width="124.0" height="32.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="209.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="386.0" y="188.0" width="93.0" height="32.0" rx="4" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.5" y="209.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">marge 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="251.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">E assemblage</text>
+<rect x="386.0" y="230.0" width="93.0" height="32.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="432.5" y="251.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="293.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">F recette</text>
+<rect x="479.0" y="272.0" width="62.0" height="32.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="293.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">G mise en série</text>
+<rect x="541.0" y="314.0" width="93.0" height="32.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="587.5" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="417.0" y="398.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">semaines</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">Rouge : chemin critique, 14 semaines. C et D peuvent glisser.</text>
+</svg>

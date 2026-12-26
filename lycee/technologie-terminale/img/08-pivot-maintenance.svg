@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Garder le correctif ou prévoir ?</title>
+<rect x="1" y="1" width="678" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Garder le correctif ou prévoir ?</text>
+<line x1="210.0" y1="60.0" x2="210.0" y2="262.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="338.0" y1="60.0" x2="338.0" y2="262.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="338.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">400</text>
+<line x1="466.0" y1="60.0" x2="466.0" y2="262.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="466.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">800</text>
+<line x1="594.0" y1="60.0" x2="594.0" y2="262.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="594.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">1 200</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="88.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Aujourd&#x27;hui</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="108.0" font-size="14" fill="#1f2937" text-anchor="start">6 pannes</text>
+<rect x="210.0" y="70.0" width="96.0" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="middle">préventif</text>
+<rect x="306.0" y="70.0" width="288.0" height="44.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="450.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="middle">6 pannes : 900 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="604.0" y="98.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">1 200 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="152.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Prédictif, 1re année</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="172.0" font-size="14" fill="#1f2937" text-anchor="start">2 pannes, capteur acheté</text>
+<rect x="210.0" y="134.0" width="96.0" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">préventif</text>
+<rect x="306.0" y="134.0" width="160.0" height="44.0" rx="0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">capteur : 500 €</text>
+<rect x="466.0" y="134.0" width="32.0" height="44.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="482.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle"></text>
+<rect x="498.0" y="134.0" width="96.0" height="44.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="546.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">2 pannes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="604.0" y="162.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">1 200 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="216.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Prédictif, ensuite</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="14.0" y="236.0" font-size="14" fill="#1f2937" text-anchor="start">2 pannes</text>
+<rect x="210.0" y="198.0" width="96.0" height="44.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="middle">préventif</text>
+<rect x="306.0" y="198.0" width="32.0" height="44.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="322.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="middle"></text>
+<rect x="338.0" y="198.0" width="96.0" height="44.0" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="386.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="middle">2 pannes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="226.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">700 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="402.0" y="304.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">coût (€ par an)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="344.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Vert : analyse des mesures, 100 € par an</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="370.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Disponibilité actuelle : 99,49 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Même coût la première année, 500 € d&#x27;économie ensuite.</text>
+</svg>

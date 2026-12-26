@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 400" width="690" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">De la prise au carton : les pertes en route</title>
+<rect x="1" y="1" width="688" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">De la prise au carton : les pertes en route</text>
+<rect x="40.0" y="88.8" width="104.0" height="211.2" rx="3" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="92.0" y="78.8" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">48 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="92.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">absorbée</text>
+<line x1="150.0" y1="200.0" x2="198.0" y2="200.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="174.0" y="188.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">× 0,95</text>
+<rect x="204.0" y="99.4" width="104.0" height="200.6" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="256.0" y="89.4" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">45,6 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="256.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">après le variateur</text>
+<line x1="314.0" y1="200.0" x2="362.0" y2="200.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="338.0" y="188.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">× 0,75</text>
+<rect x="368.0" y="149.5" width="104.0" height="150.5" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="139.5" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">34,2 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="420.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">après le moteur</text>
+<line x1="478.0" y1="200.0" x2="526.0" y2="200.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="502.0" y="188.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">× 0,90</text>
+<rect x="532.0" y="164.5" width="104.0" height="135.5" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="154.5" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">30,8 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="584.0" y="322.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">utile, au tapis</text>
+<line x1="30.0" y1="300.0" x2="660.0" y2="300.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">0,95 × 0,75 × 0,90 = 0,641 : le tapis reçoit 64 % de la puissance.</text>
+</svg>

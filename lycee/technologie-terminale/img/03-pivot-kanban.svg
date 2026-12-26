@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Combien de cartes dans la boucle ?</title>
+<rect x="1" y="1" width="678" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Combien de cartes dans la boucle ?</text>
+<rect x="14.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Besoin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">6 × 12 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">72 cartons</text>
+<line x1="156.5" y1="104.0" x2="176.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="177.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sécurité</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">+ 10 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">79,2 cartons</text>
+<line x1="320.0" y1="104.0" x2="340.0" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="341.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Bacs de 4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">79,2 ÷ 4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">19,8</text>
+<line x1="483.5" y1="104.0" x2="503.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="504.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Cartes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">on arrondit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">20</text>
+<rect x="40.0" y="184.0" width="200.0" height="40.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Choix</text>
+<rect x="240.0" y="184.0" width="130.0" height="40.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cartes</text>
+<rect x="370.0" y="184.0" width="130.0" height="40.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">cartons</text>
+<rect x="500.0" y="184.0" width="140.0" height="40.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">suffisant ?</text>
+<rect x="40.0" y="224.0" width="200.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="249.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">10 cartes, 12 min</text>
+<rect x="240.0" y="224.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="249.0" font-size="14" fill="#1f2937" text-anchor="middle">10</text>
+<rect x="370.0" y="224.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="249.0" font-size="14" fill="#1f2937" text-anchor="middle">40</text>
+<rect x="500.0" y="224.0" width="140.0" height="40.0" rx="0" fill="#fecaca" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.0" y="249.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">non : il en faut 72</text>
+<rect x="40.0" y="264.0" width="200.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="289.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">20 cartes, 12 min</text>
+<rect x="240.0" y="264.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="289.0" font-size="14" fill="#1f2937" text-anchor="middle">20</text>
+<rect x="370.0" y="264.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="289.0" font-size="14" fill="#1f2937" text-anchor="middle">80</text>
+<rect x="500.0" y="264.0" width="140.0" height="40.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.0" y="289.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">oui</text>
+<rect x="40.0" y="304.0" width="200.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">14 cartes, 8 min</text>
+<rect x="240.0" y="304.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="middle">14</text>
+<rect x="370.0" y="304.0" width="130.0" height="40.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="middle">56</text>
+<rect x="500.0" y="304.0" width="140.0" height="40.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">oui : il en faut 53</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">Pour retirer des cartes, il faut d&#x27;abord raccourcir la boucle.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">De la catégorie au niveau de performance</title>
+<rect x="1" y="1" width="678" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">De la catégorie au niveau de performance</text>
+<rect x="20.0" y="54.0" width="120.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Catégorie</text>
+<rect x="140.0" y="54.0" width="330.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">comment est fait le circuit</text>
+<rect x="470.0" y="54.0" width="190.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">meilleur PL possible</text>
+<rect x="20.0" y="96.0" width="120.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="122.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<rect x="140.0" y="96.0" width="330.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="122.0" font-size="14" fill="#1f2937" text-anchor="middle">un seul canal, sans test</text>
+<rect x="470.0" y="96.0" width="190.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="122.0" font-size="14" fill="#1f2937" text-anchor="middle">b</text>
+<rect x="20.0" y="138.0" width="120.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="164.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">1</text>
+<rect x="140.0" y="138.0" width="330.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="164.0" font-size="14" fill="#1f2937" text-anchor="middle">un canal, composants éprouvés</text>
+<rect x="470.0" y="138.0" width="190.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="164.0" font-size="14" fill="#1f2937" text-anchor="middle">c</text>
+<rect x="20.0" y="180.0" width="120.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="206.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">2</text>
+<rect x="140.0" y="180.0" width="330.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="206.0" font-size="14" fill="#1f2937" text-anchor="middle">un canal, testé régulièrement</text>
+<rect x="470.0" y="180.0" width="190.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="206.0" font-size="14" fill="#1f2937" text-anchor="middle">d</text>
+<rect x="20.0" y="222.0" width="120.0" height="42.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="248.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">3</text>
+<rect x="140.0" y="222.0" width="330.0" height="42.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="248.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">deux canaux : une panne ne suffit pas</text>
+<rect x="470.0" y="222.0" width="190.0" height="42.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="248.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">d *</text>
+<rect x="20.0" y="264.0" width="120.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">4</text>
+<rect x="140.0" y="264.0" width="330.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="305.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle">deux canaux qui détectent toutes les pannes</text>
+<rect x="470.0" y="264.0" width="190.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="565.0" y="290.0" font-size="14" fill="#1f2937" text-anchor="middle">e</text>
+<rect x="20.0" y="322.0" width="640.0" height="64.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="347.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">La cellule : catégorie 3, MTTFd 57 ans (élevé), DC 95 %, CCF 70</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="371.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">→ PL d, le niveau requis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">* Avec la méthode simplifiée de la norme.</text>
+</svg>

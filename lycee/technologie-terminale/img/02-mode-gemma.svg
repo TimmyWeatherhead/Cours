@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le cycle dans le temps</title>
+<rect x="1" y="1" width="678" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le cycle dans le temps</text>
+<line x1="60.0" y1="64.0" x2="60.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="112.0" y1="64.0" x2="112.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">1</text>
+<line x1="164.0" y1="64.0" x2="164.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="216.0" y1="64.0" x2="216.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="216.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="268.0" y1="64.0" x2="268.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="268.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="320.0" y1="64.0" x2="320.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">5</text>
+<line x1="372.0" y1="64.0" x2="372.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="372.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="424.0" y1="64.0" x2="424.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="424.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">7</text>
+<line x1="476.0" y1="64.0" x2="476.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="476.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="528.0" y1="64.0" x2="528.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="528.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">9</text>
+<line x1="580.0" y1="64.0" x2="580.0" y2="220.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="580.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">10</text>
+<rect x="60.0" y="92.0" width="104.0" height="56.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">saisir</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle">2 s</text>
+<rect x="164.0" y="92.0" width="182.0" height="56.0" rx="3" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">déplacer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle">3,5 s</text>
+<rect x="346.0" y="92.0" width="130.0" height="56.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">déposer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle">2,5 s</text>
+<rect x="476.0" y="92.0" width="78.0" height="56.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="515.0" y="116.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">évacuer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="515.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle">1,5 s</text>
+<line x1="556.1" y1="76.0" x2="556.1" y2="190.0" stroke="#1f2937" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="554.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">9,54 s</text>
+<line x1="580.0" y1="64.0" x2="580.0" y2="220.0" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="586.0" y="84.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">limite</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="586.0" y="102.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">10 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.0" y="262.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">temps (s)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="300.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">9,54 s par carton : 6,29 cartons par minute</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">Le CdCF demande 6 cartons par minute, soit 10 s au plus par carton.</text>
+</svg>

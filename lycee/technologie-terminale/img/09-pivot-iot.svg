@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 430" width="690" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quatre capteurs font presque tout le débit</title>
+<rect x="1" y="1" width="688" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quatre capteurs font presque tout le débit</text>
+<rect x="20.0" y="54.0" width="250.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Capteurs</text>
+<rect x="270.0" y="54.0" width="130.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">mesures/s</text>
+<rect x="400.0" y="54.0" width="130.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">bits</text>
+<rect x="530.0" y="54.0" width="140.0" height="42.0" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">débit</text>
+<rect x="20.0" y="96.0" width="250.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="122.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">16 capteurs ordinaires</text>
+<rect x="270.0" y="96.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="122.0" font-size="15" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="400.0" y="96.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="122.0" font-size="15" fill="#1f2937" text-anchor="middle">32</text>
+<rect x="530.0" y="96.0" width="140.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="122.0" font-size="15" fill="#1f2937" text-anchor="middle">512 bit/s</text>
+<rect x="20.0" y="138.0" width="250.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">4 capteurs de vibration</text>
+<rect x="270.0" y="138.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle">2 048</text>
+<rect x="400.0" y="138.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle">16</text>
+<rect x="530.0" y="138.0" width="140.0" height="42.0" rx="0" fill="#fecaca" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">131 072 bit/s</text>
+<rect x="20.0" y="180.0" width="250.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Total</text>
+<rect x="270.0" y="180.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle"></text>
+<rect x="400.0" y="180.0" width="130.0" height="42.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle"></text>
+<rect x="530.0" y="180.0" width="140.0" height="42.0" rx="0" fill="#bbf7d0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">131 584 bit/s</text>
+<rect x="14.0" y="248.0" width="196.0" height="76.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.0" y="272.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Par seconde</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="112.0" y="296.0" font-size="14" fill="#374151" text-anchor="middle">16 448 octets</text>
+<line x1="211.0" y1="286.0" x2="231.0" y2="286.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="232.0" y="248.0" width="196.0" height="76.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="272.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Par jour (8 h)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="296.0" font-size="14" fill="#374151" text-anchor="middle">474 Mo</text>
+<line x1="429.0" y1="286.0" x2="449.0" y2="286.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="450.0" y="248.0" width="196.0" height="76.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="548.0" y="272.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Par an (220 j)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="548.0" y="296.0" font-size="14" fill="#374151" text-anchor="middle">104 Go</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="358.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Réseau à 100 Mbit/s : occupé à 0,13 %</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">99,6 % du débit vient des vibrations.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Qui consomme dans la cellule ?</title>
+<rect x="1" y="1" width="678" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Qui consomme dans la cellule ?</text>
+<line x1="190.0" y1="60.0" x2="190.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="275.0" y1="60.0" x2="275.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="275.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">50</text>
+<line x1="360.0" y1="60.0" x2="360.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">100</text>
+<line x1="445.0" y1="60.0" x2="445.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">150</text>
+<line x1="530.0" y1="60.0" x2="530.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">200</text>
+<line x1="615.0" y1="60.0" x2="615.0" y2="256.0" stroke="#e5e7eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="615.0" y="276.0" font-size="14" fill="#1f2937" text-anchor="middle">250</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="88.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Robot</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="108.0" font-size="14" fill="#1f2937" text-anchor="start">500 W, 2 h/jour</text>
+<rect x="190.0" y="70.0" width="374.0" height="44.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="554.0" y="98.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">220</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="150.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Convoyeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="start">48 W, 8 h/jour</text>
+<rect x="190.0" y="132.0" width="143.6" height="44.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="323.6" y="160.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">84,48</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="212.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Automate</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="16.0" y="232.0" font-size="14" fill="#1f2937" text-anchor="start">5 W, jour et nuit</text>
+<rect x="190.0" y="194.0" width="74.5" height="44.0" rx="3" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="254.5" y="222.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">43,8</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="402.5" y="298.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">énergie (kWh par an)</text>
+<rect x="30.0" y="314.0" width="620.0" height="62.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="339.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Total : 348,28 kWh par an, soit 87 € et 19,85 kg CO₂ éq</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="363.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La construction pèse dix fois plus : 200 kg CO₂ éq par an</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Le robot tourne peu, mais il consomme 63 % de l&#x27;énergie.</text>
+</svg>

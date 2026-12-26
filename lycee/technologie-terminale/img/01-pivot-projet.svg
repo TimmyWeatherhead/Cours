@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le réseau des tâches</title>
+<rect x="1" y="1" width="698" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réseau des tâches</text>
+<line x1="114.0" y1="155.0" x2="144.0" y2="92.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<line x1="114.0" y1="180.0" x2="144.0" y2="180.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="114.0" y1="205.0" x2="144.0" y2="268.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="254.0" y1="92.5" x2="294.0" y2="124.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<line x1="254.0" y1="167.5" x2="294.0" y2="136.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="254.0" y1="255.0" x2="434.0" y2="192.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="404.0" y1="142.5" x2="434.0" y2="174.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<line x1="544.0" y1="180.0" x2="574.0" y2="180.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<rect x="8.0" y="144.0" width="104.0" height="72.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="166.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="middle">besoin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">0 → 2</text>
+<rect x="148.0" y="44.0" width="104.0" height="72.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="66.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="86.0" font-size="14" fill="#1f2937" text-anchor="middle">conception</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 → 6</text>
+<rect x="148.0" y="144.0" width="104.0" height="72.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="166.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="middle">capteurs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 → 4</text>
+<rect x="148.0" y="244.0" width="104.0" height="72.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="266.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="286.0" font-size="14" fill="#1f2937" text-anchor="middle">programme</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="306.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 → 6</text>
+<rect x="298.0" y="94.0" width="104.0" height="72.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="116.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="136.0" font-size="14" fill="#1f2937" text-anchor="middle">assemblage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="156.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">6 → 9</text>
+<rect x="438.0" y="144.0" width="104.0" height="72.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="166.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="middle">recette</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">9 → 11</text>
+<rect x="578.0" y="144.0" width="104.0" height="72.0" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="166.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">G</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="middle">série</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="206.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">11 → 14</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="235.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">marge : 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="335.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">marge : 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Dans chaque case : début et fin au plus tôt, en semaines.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="350.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">E attend la fin de B et de C ; F attend la fin de D et de E.</text>
+</svg>

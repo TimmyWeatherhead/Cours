@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quelques modes du GEMMA</title>
+<rect x="1" y="1" width="678" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quelques modes du GEMMA</text>
+<rect x="14.0" y="60.0" width="200.0" height="110.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">A : arrêts</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">A1 état initial</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="114.0" y="136.0" font-size="14" fill="#374151" text-anchor="middle">A6 remise à l&#x27;état initial</text>
+<rect x="240.0" y="60.0" width="200.0" height="110.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">F : marche</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">F1 production</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="136.0" font-size="14" fill="#374151" text-anchor="middle">F2 préparation</text>
+<rect x="466.0" y="60.0" width="200.0" height="110.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">F : essais</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="110.0" font-size="14" fill="#374151" text-anchor="middle">F4 et F5 vérifications</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="566.0" y="136.0" font-size="14" fill="#374151" text-anchor="middle">F6 test</text>
+<rect x="240.0" y="260.0" width="200.0" height="110.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="284.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">D : défaut</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="310.0" font-size="14" fill="#374151" text-anchor="middle">D1 arrêt d&#x27;urgence</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="336.0" font-size="14" fill="#374151" text-anchor="middle">D2 diagnostic</text>
+<line x1="216.0" y1="96.0" x2="238.0" y2="96.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="238.0" y1="136.0" x2="216.0" y2="136.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="466.0" y1="96.0" x2="442.0" y2="96.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="340.0" y1="172.0" x2="340.0" y2="256.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="352.0" y="218.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">danger</text>
+<line x1="238.0" y1="320.0" x2="114.0" y2="320.0" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="114.0" y1="320.0" x2="114.0" y2="172.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="126.0" y="250.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">réarmement</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">La lettre dit la famille : A arrêt, F fonctionnement, D défaillance.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 460" width="690" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">L&#x27;atelier connecté</title>
+<rect x="1" y="1" width="688" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;atelier connecté</text>
+<rect x="14.0" y="54.0" width="430.0" height="330.0" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="78.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">Zone atelier</text>
+<rect x="520.0" y="54.0" width="156.0" height="330.0" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Zone bureaux</text>
+<rect x="30.0" y="96.0" width="180.0" height="84.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">16 capteurs</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="146.0" font-size="14" fill="#374151" text-anchor="middle">1 mesure par seconde</text>
+<rect x="250.0" y="96.0" width="180.0" height="84.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Automate M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="146.0" font-size="14" fill="#374151" text-anchor="middle">192.168.1.10</text>
+<rect x="30.0" y="284.0" width="180.0" height="84.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="308.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4 capteurs vibration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">2 048 mesures/s</text>
+<rect x="250.0" y="284.0" width="180.0" height="84.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="308.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Calcul local (edge)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">alerte tout de suite</text>
+<rect x="250.0" y="196.0" width="180.0" height="72.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Supervision</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="246.0" font-size="14" fill="#374151" text-anchor="middle">SCADA et MES</text>
+<line x1="212.0" y1="138.0" x2="248.0" y2="138.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="212.0" y1="326.0" x2="248.0" y2="326.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="340.0" y1="182.0" x2="340.0" y2="194.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="340.0" y1="282.0" x2="340.0" y2="270.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="464.0" y="150.0" width="36.0" height="164.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="488" y="232" transform="rotate(-90 488 232)" font-size="15" font-weight="bold" text-anchor="middle" fill="#1f2937">pare-feu</text>
+<line x1="432.0" y1="232.0" x2="462.0" y2="232.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="502.0" y1="190.0" x2="528.0" y2="150.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<line x1="502.0" y1="270.0" x2="528.0" y2="310.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="530.0" y="100.0" width="136.0" height="96.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="124.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Gestion</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="148.0" font-size="14" fill="#374151" text-anchor="middle">commandes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="172.0" font-size="14" fill="#374151" text-anchor="middle">des clients</text>
+<rect x="530.0" y="262.0" width="136.0" height="96.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="286.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Cloud</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="310.0" font-size="14" fill="#374151" text-anchor="middle">historique,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="598.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">104 Go/an</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">Un seul passage, contrôlé, relie l&#x27;atelier au reste.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="444.0" font-size="14" fill="#374151" text-anchor="middle">L&#x27;arrêt d&#x27;urgence, lui, reste câblé : il ne passe pas par le réseau.</text>
+</svg>
