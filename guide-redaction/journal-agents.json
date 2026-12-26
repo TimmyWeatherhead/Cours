@@ -103324,6 +103324,142 @@
         "fingerprint": "c37b9398f2cb",
         "invariants": "5dbdf749987c",
         "drawings": "0d06eb33b4cb"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Une phrase ajoutée après le tableau des délais du CSE : l'avis du CSE d'établissement part au moins 7 jours avant la fin du délai. Le reste du cours est inchangé.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Article R2312-6, II, lu le 26 décembre 2026 sur le Code du travail numérique : conforme. 25 adresses sur 26 répondent 200 ; Légifrance refuse les programmes (403).",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : outil lancé, comparaison avec la version précédente : seule la ligne annoncée change.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : rythme de la ligne ajoutée relu, rien à couper.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : ligne relue en silence, pas à voix haute.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : typographie de la ligne ajoutée relue ; avertissements de sigle déjà présents gardés.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : ligne relue pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : la seule valeur ajoutée, 7 jours, est celle de l'article. Les autres calculs n'ont pas été refaits.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : aucune démonstration ne change. Elles n'ont pas été relues.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : énoncés et solutions des exercices ne sont pas touchés par ce délai.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 1 bloc lancé deux fois, avertissements en erreurs, sorties identiques. Non essayé dans le navigateur.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : code identique, concordance inchangée.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : bloc identique à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avis du CSE d'établissement 7 jours avant la fin du délai) : aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "fc6088690b76",
+        "invariants": "1f383cb20239",
+        "drawings": "21b3c8bea39a"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md": [
@@ -104336,6 +104472,142 @@
         "fingerprint": "c78e469295dd",
         "invariants": "2d8445f9c5b7",
         "drawings": "c8b83a61e28c"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Une précision ajoutée au tableau des délais : 9 jours, ou jusqu'à 24 si l'exploitant doit mesurer la position de son réseau. Le reste du cours est inchangé.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Fiche F23491 de Service-Public lue le 26 décembre 2026 : prolongation possible de 15 jours. Article R554-22 non lu sur Légifrance. 17 adresses sur 17 répondent 200.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : outil lancé, comparaison avec la version précédente : seule la ligne annoncée change.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : rythme de la ligne ajoutée relu, rien à couper.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : ligne relue en silence, pas à voix haute.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : typographie de la ligne ajoutée relue ; avertissements de sigle déjà présents gardés.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : ligne relue pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : la seule valeur ajoutée est 9 + 15 = 24 jours, conforme à la source. Les autres calculs n'ont pas été refaits.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : aucune démonstration ne change. Elles n'ont pas été relues.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : énoncés et solutions des exercices ne sont pas touchés par ce délai.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 1 bloc lancé deux fois, avertissements en erreurs, sorties identiques. Non essayé dans le navigateur.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : code identique, concordance inchangée.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : bloc identique à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (délai de la DT porté jusqu'à 24 jours en cas de mesure) : aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "65497f9a71a2",
+        "invariants": "1bc7b73a691b",
+        "drawings": "c26e45142ae6"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/demonter-louer-deplacer-moyen.md": [

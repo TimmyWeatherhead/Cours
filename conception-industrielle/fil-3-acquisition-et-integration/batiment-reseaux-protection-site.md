@@ -200,7 +200,7 @@ Deux déclarations se suivent, par le téléservice [Réseaux et canalisations](
 
 | Déclaration | Qui l'envoie | Réponse, si l'envoi est fait par internet |
 |---|---|---|
-| déclaration de projet de travaux (DT) | le responsable du projet | 9 jours, sans compter les jours fériés |
+| déclaration de projet de travaux (DT) | le responsable du projet | 9 jours, sans compter les jours fériés ; jusqu'à 24 jours si l'exploitant doit venir mesurer la position de son réseau (15 jours de plus) |
 | déclaration d'intention de commencement de travaux (DICT) | l'entreprise qui creuse | 7 jours, sans compter les jours fériés |
 
 Ces déclarations interrogent les exploitants extérieurs. Les réseaux privés de l'usine leur échappent souvent : on cherche donc aussi dans les plans internes, et l'on marque au sol ce que l'on trouve.

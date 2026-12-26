@@ -115,6 +115,8 @@ Sans accord d'entreprise qui en fixe un autre, le CSE est réputé avoir donné 
 | un expert intervient | 2 mois |
 | expertises au niveau central et dans un établissement | 3 mois |
 
+Quand le CSE central est consulté en même temps, celui de l'établissement lui transmet son avis au moins 7 jours avant la fin du délai.
+
 Un avis négatif n'interdit pas le projet. Il dit que des questions restent ouvertes, et l'employeur devra savoir y répondre.
 
 ## Règle 2 : décider si le plan de prévention doit être écrit
