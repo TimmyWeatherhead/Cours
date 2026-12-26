@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La cellule et sa liaison protégée</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La cellule et sa liaison protégée</text>
+<rect x="14.0" y="60.0" width="170.0" height="92.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">supervision</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">vérifie le certificat</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="132.0" font-size="14" fill="#374151" text-anchor="middle">et chiffre</text>
+<rect x="244.0" y="60.0" width="172.0" height="92.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">passerelle</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">serveur HTTPS</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="132.0" font-size="14" fill="#374151" text-anchor="middle">de la cellule</text>
+<rect x="476.0" y="60.0" width="170.0" height="92.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="561.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">automate M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="561.0" y="108.0" font-size="14" fill="#374151" text-anchor="middle">pilote convoyeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="561.0" y="132.0" font-size="14" fill="#374151" text-anchor="middle">et robot</text>
+<line x1="188.0" y1="106.0" x2="240.0" y2="106.0" stroke="#059669" stroke-width="3" marker-end="url(#m059669)" marker-start="url(#m059669)"/>
+<line x1="420.0" y1="106.0" x2="472.0" y2="106.0" stroke="#6b7280" stroke-width="3" marker-end="url(#m6b7280)" marker-start="url(#m6b7280)"/>
+<path d="M207.7 70 v-7.0 a6.3 6.3 0 0 1 12.6 0 v7.0" fill="none" stroke="#059669" stroke-width="2.0999999999999996"/>
+<rect x="204.2" y="70.0" width="19.6" height="15.4" rx="4" fill="#059669" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="446.0" y="134.0" font-size="14" fill="#374151" text-anchor="middle">local</text>
+<rect x="14.0" y="184.0" width="204.0" height="140.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Certificat</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="233.0" font-size="14" fill="#374151" text-anchor="middle">signé par l&#x27;autorité</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="258.0" font-size="14" fill="#374151" text-anchor="middle">de l&#x27;atelier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="283.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">365 jours</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="308.0" font-size="14" fill="#374151" text-anchor="middle">31 536 000 s</text>
+<rect x="228.0" y="184.0" width="204.0" height="140.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Clé RSA</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="236.0" font-size="14" fill="#374151" text-anchor="middle">2 048 bits</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="264.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">256 octets</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="292.0" font-size="14" fill="#374151" text-anchor="middle">soit 0,256 ko</text>
+<rect x="442.0" y="184.0" width="204.0" height="140.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Export de 400 000 o</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="233.0" font-size="14" fill="#374151" text-anchor="middle">à 100 Mbit/s :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="258.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">0,032 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="283.0" font-size="14" fill="#374151" text-anchor="middle">5 W × 0,032 s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="308.0" font-size="14" fill="#374151" text-anchor="middle">= 0,16 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">Le petit automate ne gère pas HTTPS :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">une passerelle, juste devant lui, s&#x27;en charge.</text>
+</svg>

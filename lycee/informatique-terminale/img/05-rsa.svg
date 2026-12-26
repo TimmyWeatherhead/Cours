@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">RSA avec de petits nombres</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">RSA avec de petits nombres</text>
+<rect x="14.0" y="54.0" width="204.0" height="254.0" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Fabriquer les clés</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="112.0" font-size="14" fill="#1f2937" text-anchor="middle">p = 61, q = 53</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="146.0" font-size="14" fill="#1f2937" text-anchor="middle">n = 61 × 53</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">n = 3233</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="214.0" font-size="14" fill="#1f2937" text-anchor="middle">60 × 52 = 3120</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="248.0" font-size="14" fill="#1f2937" text-anchor="middle">17 × 2753 = 46 801</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle">46 801 = 15 × 3120 + 1</text>
+<rect x="240.0" y="54.0" width="190.0" height="116.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">clé publique</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="112.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">(17, 3233)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="146.0" font-size="17" fill="#374151" text-anchor="middle">donnée à tous</text>
+<rect x="240.0" y="192.0" width="190.0" height="116.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="216.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">clé privée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="250.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">(2753, 3233)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="335.0" y="284.0" font-size="17" fill="#374151" text-anchor="middle">gardée secrète</text>
+<rect x="470.0" y="66.0" width="170.0" height="42.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="93.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">message 65</text>
+<rect x="470.0" y="166.0" width="170.0" height="42.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="193.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">chiffré 2790</text>
+<rect x="470.0" y="266.0" width="170.0" height="42.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="555.0" y="293.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">message 65</text>
+<line x1="555.0" y1="110.0" x2="555.0" y2="164.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<line x1="555.0" y1="210.0" x2="555.0" y2="264.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<line x1="432.0" y1="137.0" x2="546.0" y2="137.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<line x1="432.0" y1="237.0" x2="546.0" y2="237.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">On ferme avec la clé publique, on ouvre avec la clé privée.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">En vrai, n compte 2 048 bits, soit 256 octets.</text>
+</svg>

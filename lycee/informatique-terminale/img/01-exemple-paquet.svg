@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Compter les colis, mesurer le paquet</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Compter les colis, mesurer le paquet</text>
+<rect x="14.0" y="54.0" width="300.0" height="290.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Compter par récursivité</text>
+<rect x="330.0" y="54.0" width="316.0" height="290.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="488.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Le paquet palettisation</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="40.0" y="112.0" font-size="15" fill="#1f2937" text-anchor="start">la racine</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="112.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">1 appel</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="40.0" y="144.0" font-size="15" fill="#1f2937" text-anchor="start">production</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="144.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">1 appel</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="40.0" y="176.0" font-size="15" fill="#1f2937" text-anchor="start">2 dates</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="176.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">2 appels</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="40.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="start">3 palettes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="208.0" font-size="15" fill="#2563eb" text-anchor="end" font-weight="bold">3 appels</text>
+<line x1="180.0" y1="222.0" x2="290.0" y2="222.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="290.0" y="246.0" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold">7 appels</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="290.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">3 + 1 + 2 = 6 colis</text>
+<text x="350" y="106" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">__init__.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="106.0" font-size="14" fill="#1f2937" text-anchor="end">120 o</text>
+<text x="350" y="134" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">convoyeur.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="134.0" font-size="14" fill="#1f2937" text-anchor="end">4 096 o</text>
+<text x="350" y="162" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">robot.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="162.0" font-size="14" fill="#1f2937" text-anchor="end">8 192 o</text>
+<text x="350" y="190" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">automate_m221.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="190.0" font-size="14" fill="#1f2937" text-anchor="end">16 384 o</text>
+<text x="350" y="218" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">capteurs.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="end">2 048 o</text>
+<text x="350" y="246" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">utils.py</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="246.0" font-size="14" fill="#1f2937" text-anchor="end">1 024 o</text>
+<line x1="520.0" y1="256.0" x2="630.0" y2="256.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="280.0" font-size="16" fill="#b45309" text-anchor="end" font-weight="bold">31 864 o</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="488.0" y="318.0" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">= 31,9 ko, ou 31,1 Kio</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">1 ko = 1 000 octets ; 1 Kio = 1 024 octets.</text>
+</svg>

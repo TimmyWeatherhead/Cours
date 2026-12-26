@@ -78,7 +78,7 @@ On peut alors trier, filtrer et calculer.
 
 | Grandeur | Formule | Exemple | Unité |
 |---|---|---|---|
-| Effectif | $N = $ nombre de lignes | 6 élèves | — |
+| Effectif | $N$, le nombre de lignes | 6 élèves | — |
 | Moyenne | $\bar{x} = \dfrac{1}{N} \sum x_i$ | $71/6 \approx 11{,}83$ | unité de $x$ |
 | Médiane | valeur centrale de la liste triée | $(11+13)/2 = 12{,}0$ | unité de $x$ |
 | Fréquence | $f = \dfrac{effectif}{N}$ | $4/6 \approx 0{,}67$ | sans unité |

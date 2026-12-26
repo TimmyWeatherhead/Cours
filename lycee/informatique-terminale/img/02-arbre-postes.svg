@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un arbre binaire de 6 nœuds</title>
+<rect x="1" y="1" width="658" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un arbre binaire de 6 nœuds</text>
+<line x1="330.0" y1="86.0" x2="200.0" y2="170.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="330.0" y1="86.0" x2="460.0" y2="170.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="200.0" y1="170.0" x2="130.0" y2="254.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="200.0" y1="170.0" x2="270.0" y2="254.0" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="460.0" y1="170.0" x2="410.0" y2="254.0" stroke="#6b7280" stroke-width="2.2"/>
+<circle cx="330" cy="86" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="91.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="200" cy="170" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="200.0" y="175.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="460" cy="170" r="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="460.0" y="175.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="130" cy="254" r="26" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="259.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A1</text>
+<circle cx="270" cy="254" r="26" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="270.0" y="259.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A2</text>
+<circle cx="410" cy="254" r="26" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="410.0" y="259.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="91.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">niveau 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="175.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">niveau 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="259.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">niveau 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="91.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">la racine</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="259.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3 feuilles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="312.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Parcours préfixe : P, A, A1, A2, B, B1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">3 niveaux : la hauteur vaut 3, avec la convention de ce cours.</text>
+</svg>

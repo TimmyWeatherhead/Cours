@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le pipeline d&#x27;intégration continue</title>
+<rect x="1" y="1" width="658" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le pipeline d&#x27;intégration continue</text>
+<rect x="14.0" y="60.0" width="180.0" height="100.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="104.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">construire</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="104.0" y="124.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">45 s</text>
+<rect x="240.0" y="60.0" width="180.0" height="100.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">tester</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="124.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">120 s</text>
+<rect x="466.0" y="60.0" width="180.0" height="100.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="84.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">déployer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="124.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">30 s</text>
+<line x1="196.0" y1="110.0" x2="238.0" y2="110.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<line x1="422.0" y1="110.0" x2="464.0" y2="110.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="217.0" y="96.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">OK</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="443.0" y="96.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">OK</text>
+<line x1="330.0" y1="164.0" x2="330.0" y2="196.0" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="216.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">un test échoue : on arrête tout</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="256.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">45 + 120 + 30 = 195 s = 3,25 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="284.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">200 W × 195 s = 39 000 J</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">Le transfert des 49,7 ko ne prend que 0,004 s sur les 30 s.</text>
+</svg>

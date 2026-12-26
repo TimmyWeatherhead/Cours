@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La chaîne complète des objets connectés</title>
+<rect x="1" y="1" width="658" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La chaîne complète des objets connectés</text>
+<rect x="30.0" y="120.0" width="250.0" height="20.0" rx="4" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="155.0" y="162.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">convoyeur de 48 W</text>
+<rect x="44.0" y="84.0" width="54.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="71.0" y="107.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">101</text>
+<rect x="110.0" y="84.0" width="54.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="137.0" y="107.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">102</text>
+<rect x="176.0" y="84.0" width="54.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="203.0" y="107.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">104</text>
+<line x1="244.0" y1="102.0" x2="284.0" y2="102.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<line x1="330.0" y1="140.0" x2="330.0" y2="70.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="330.0" y1="70.0" x2="410.0" y2="56.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="410.0" y1="56.0" x2="410.0" y2="84.0" stroke="#2563eb" stroke-width="5"/>
+<circle cx="330.0" cy="70.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="410.0" cy="56.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<rect x="396.0" y="84.0" width="28.0" height="8.0" rx="2" fill="#7c3aed" stroke="#7c3aed" stroke-width="1"/>
+<rect x="306.0" y="140.0" width="48.0" height="10.0" rx="2" fill="#6b7280" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="352.0" y="172.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">robot à ventouses</text>
+<rect x="480.0" y="80.0" width="58.0" height="26.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="542.0" y="80.0" width="58.0" height="26.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="480.0" y="110.0" width="58.0" height="26.0" rx="2" fill="#ffffff" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="542.0" y="110.0" width="58.0" height="26.0" rx="2" fill="#ffffff" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="474.0" y="140.0" width="132.0" height="8.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="170.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">palette 2</text>
+<rect x="14.0" y="196.0" width="204.0" height="128.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Dans l&#x27;atelier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="245.0" font-size="14" fill="#374151" text-anchor="middle">5 messages MQTT</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="270.0" font-size="14" fill="#374151" text-anchor="middle">moyenne sur place :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">−59,3 kPa</text>
+<rect x="228.0" y="196.0" width="204.0" height="128.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Au loin</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="245.0" font-size="14" fill="#374151" text-anchor="middle">LoRaWAN, 2 000 m</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="270.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">66,7 bit/s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="295.0" font-size="14" fill="#374151" text-anchor="middle">une mesure par minute</text>
+<rect x="442.0" y="196.0" width="204.0" height="128.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Les conversions</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="245.0" font-size="14" fill="#374151" text-anchor="middle">0,5 m³/h = 0,000139 m³/s</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="270.0" font-size="14" fill="#374151" text-anchor="middle">23 °C = 296,15 K</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2 h : 0,096 kWh</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">Le serveur distant reçoit seulement les résumés, en HTTPS.</text>
+</svg>

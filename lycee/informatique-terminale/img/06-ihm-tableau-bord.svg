@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Maquette du tableau de bord</title>
+<rect x="1" y="1" width="658" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Maquette du tableau de bord</text>
+<rect x="40.0" y="52.0" width="580.0" height="322.0" rx="10" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="40.0" y="52.0" width="580.0" height="40.0" rx="10" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="78.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Supervision de la cellule</text>
+<rect x="56.0" y="106.0" width="260.0" height="112.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.0" y="130.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Palettes du jour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.0" y="160.0" font-size="15" fill="#1f2937" text-anchor="middle">3 palettes, 6 colis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.0" y="190.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">2 défauts graves</text>
+<rect x="332.0" y="106.0" width="272.0" height="112.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="130.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Défauts graves</text>
+<rect x="346.0" y="140.0" width="244.0" height="30.0" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="160.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Palette 2 : gravité 3</text>
+<rect x="346.0" y="176.0" width="244.0" height="30.0" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="468.0" y="196.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Palette 3 : gravité 4</text>
+<rect x="56.0" y="232.0" width="260.0" height="126.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<rect x="74.0" y="306.0" width="130.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="87.0" cy="319.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="113.0" cy="319.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="139.0" cy="319.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="165.0" cy="319.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<circle cx="191.0" cy="319.0" r="8" fill="#6b7280" stroke="#ffffff" stroke-width="1"/>
+<rect x="86.0" y="266.0" width="40.0" height="38.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<line x1="236.0" y1="330.0" x2="236.0" y2="262.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="236.0" y1="262.0" x2="276.0" y2="256.0" stroke="#2563eb" stroke-width="5"/>
+<line x1="276.0" y1="256.0" x2="276.0" y2="280.0" stroke="#2563eb" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="186.0" y="350.0" font-size="14" fill="#374151" text-anchor="middle">image avec texte alternatif</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="346.0" y="262.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Nombre de palettes</text>
+<rect x="346.0" y="274.0" width="140.0" height="36.0" rx="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="298.0" font-size="16" fill="#1f2937" text-anchor="start">3</text>
+<rect x="500.0" y="274.0" width="90.0" height="36.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="545.0" y="298.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Valider</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="346.0" y="342.0" font-size="14" fill="#374151" text-anchor="start">étiquette reliée au champ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="394.0" font-size="14" fill="#374151" text-anchor="middle">Titres, boutons, étiquettes et images : tout se lit aussi à voix haute.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Les colonnes passent l&#x27;une sous l&#x27;autre sur un téléphone.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La pile d&#x27;appels de factorielle(4)</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La pile d&#x27;appels de factorielle(4)</text>
+<rect x="40.0" y="62.0" width="230.0" height="40.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="56" y="88" font-size="16" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">factorielle(4)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="88.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4 × factorielle(3)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="88.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">rend 24</text>
+<line x1="560.0" y1="120.0" x2="560.0" y2="98.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<rect x="50.0" y="112.0" width="230.0" height="40.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="66" y="138" font-size="16" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">factorielle(3)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="138.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3 × factorielle(2)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="138.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">rend 6</text>
+<line x1="560.0" y1="170.0" x2="560.0" y2="148.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<rect x="60.0" y="162.0" width="230.0" height="40.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="76" y="188" font-size="16" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">factorielle(2)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="188.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 × factorielle(1)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="188.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">rend 2</text>
+<line x1="560.0" y1="220.0" x2="560.0" y2="198.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<rect x="70.0" y="212.0" width="230.0" height="40.0" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="86" y="238" font-size="16" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">factorielle(1)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="238.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1 × factorielle(0)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="238.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">rend 1</text>
+<line x1="560.0" y1="270.0" x2="560.0" y2="248.0" stroke="#059669" stroke-width="2.2" marker-end="url(#m059669)"/>
+<rect x="80.0" y="262.0" width="230.0" height="40.0" rx="5" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text x="96" y="288" font-size="16" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">factorielle(0)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="288.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">cas de base : 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="288.0" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">rend 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les appels s&#x27;empilent vers le bas. Les résultats remontent.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">4 + 1 = 5 cadres. À 256 octets par cadre : 5 × 256 = 1 280 octets.</text>
+</svg>

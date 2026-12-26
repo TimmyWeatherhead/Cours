@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois couleurs de texte sur fond blanc</title>
+<rect x="1" y="1" width="658" height="348" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois couleurs de texte sur fond blanc</text>
+<rect x="20.0" y="66.0" width="70.0" height="44.0" rx="6" fill="#374151" stroke="#6b7280" stroke-width="1"/>
+<text x="102" y="94" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">#374151</text>
+<rect x="190.0" y="72.0" width="309.3" height="32.0" rx="3" fill="#374151" stroke="#374151" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="94.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">10,31</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="640.0" y="94.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">conforme</text>
+<rect x="20.0" y="134.0" width="70.0" height="44.0" rx="6" fill="#ea580c" stroke="#6b7280" stroke-width="1"/>
+<text x="102" y="162" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">#ea580c</text>
+<rect x="190.0" y="140.0" width="106.8" height="32.0" rx="3" fill="#ea580c" stroke="#ea580c" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="162.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">3,56</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="640.0" y="162.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">insuffisant</text>
+<rect x="20.0" y="202.0" width="70.0" height="44.0" rx="6" fill="#9ca3af" stroke="#6b7280" stroke-width="1"/>
+<text x="102" y="230" font-size="15" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">#9ca3af</text>
+<rect x="190.0" y="208.0" width="76.2" height="32.0" rx="3" fill="#9ca3af" stroke="#9ca3af" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="508.0" y="230.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">2,54</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="640.0" y="230.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">insuffisant</text>
+<line x1="325.0" y1="54.0" x2="325.0" y2="262.0" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="329.0" y="282.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">seuil 4,5 : texte normal</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">Grand texte : 3 suffit. L&#x27;orange convient donc à un gros titre.</text>
+</svg>
