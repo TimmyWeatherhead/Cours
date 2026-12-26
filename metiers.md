@@ -103,6 +103,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Documents et preuves d'une machine achetée](conception-industrielle/fil-3-acquisition-et-integration/documents-preuves-acquisition.md)
 - cours : [Coût rendu, transport et entrepôt](conception-industrielle/fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md)
 - cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
+- cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
+- cours : [Transformateur et réseau](conception-industrielle/fil-6-matiere-et-energie/transformateur-et-reseau.md)
+- cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
 
 ## Fonction : Achats industriels
 
@@ -179,6 +182,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Au-delà du linéaire](resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md)
 - cours : [Formes quadratiques et éléments finis](mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md)
 - cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
+- cours : [Traitements thermiques des aciers](conception-industrielle/fil-6-matiere-et-energie/traitements-thermiques-aciers.md)
+- cours : [Choisir un matériau avec un calcul](conception-industrielle/fil-6-matiere-et-energie/choisir-un-materiau.md)
 
 ## Fonction : Méthodes
 
@@ -219,6 +224,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
 - cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
 - cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
+- cours : [Traitements thermiques des aciers](conception-industrielle/fil-6-matiere-et-energie/traitements-thermiques-aciers.md)
+- cours : [Choisir un matériau avec un calcul](conception-industrielle/fil-6-matiere-et-energie/choisir-un-materiau.md)
+- cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
+- cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
 
 ## Fonction : Maintenance
 
@@ -252,6 +261,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Du signal au spectre](conception-industrielle/fil-5-signaux-energie-robots/signal-spectre-fourier.md)
 - cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
 - cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
+- cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
+- cours : [Transformateur et réseau](conception-industrielle/fil-6-matiere-et-energie/transformateur-et-reseau.md)
+- cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
 
 ## Fonction : Outillage
 
@@ -267,6 +279,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Traction et compression](resistance-des-materiaux/fil-1-bases/traction-compression.md)
 - cours : [Cisaillement](resistance-des-materiaux/fil-1-bases/cisaillement.md)
 - cours : [Frottement et adhérence](physique/fil-1-forces-equilibre/frottement-adherence.md)
+- cours : [Traitements thermiques des aciers](conception-industrielle/fil-6-matiere-et-energie/traitements-thermiques-aciers.md)
+- cours : [Choisir un matériau avec un calcul](conception-industrielle/fil-6-matiere-et-energie/choisir-un-materiau.md)
 
 ## Fonction : Réglage machine
 
@@ -337,6 +351,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
 - cours : [Fiabilité des commandes de sécurité](conception-industrielle/fil-3-acquisition-et-integration/fiabilite-commandes-securite.md)
 - cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
+- cours : [Transformateur et réseau](conception-industrielle/fil-6-matiere-et-energie/transformateur-et-reseau.md)
 
 ## Fonction : Qualité
 

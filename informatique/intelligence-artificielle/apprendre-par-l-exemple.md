@@ -44,7 +44,7 @@ Le programme cherche ce qui se répète.
 Ensuite, il répond sur un cas nouveau.
 :::
 
-## Réviser, ou apprendre par cœur
+## Réviser ou réciter
 
 Un élève apprend par cœur les corrigés des années passées. Il a 20 sur 20 aux anciens sujets. Le jour de l'examen, les nombres changent, et il échoue.
 
@@ -424,7 +424,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 **Solution**
 
-1. **Pour savoir s'il a compris ou récité.** À revoir : [Réviser, ou apprendre par cœur](#reviser-ou-apprendre-par-coeur).
+1. **Pour savoir s'il a compris ou récité.** À revoir : [Réviser ou réciter](#reviser-ou-reciter).
 2. **La part des alertes qui sont vraies.** À revoir : [La matrice de confusion](#la-matrice-de-confusion).
 3. **Il a appris par cœur.** À revoir : [Exemple travaillé](#exemple-travaille).
 4. **Quand un cas manqué coûte bien plus qu'une fausse alerte.** À revoir : [Exercice 6](#exercice-6-bouger-le-curseur).
