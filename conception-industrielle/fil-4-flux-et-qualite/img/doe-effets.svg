@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Effets et limite du hasard</title>
+<rect x="1" y="1" width="738" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="38.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="370.0" y="18.0" width="292.8" height="26.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="670.8" y="38.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">+6,10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="74.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">AB</text>
+<rect x="370.0" y="54.0" width="192.0" height="26.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.0" y="74.0" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">+4,00</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="110.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<rect x="185.2" y="90.0" width="184.8" height="26.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="177.2" y="110.0" font-size="17" fill="#ea580c" text-anchor="end" font-weight="bold">−3,85</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="146.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">AC</text>
+<rect x="370.0" y="126.0" width="14.4" height="26.0" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="430.8" y="146.0" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">+0,30</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="182.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">ABC</text>
+<rect x="355.6" y="162.0" width="14.4" height="26.0" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="309.2" y="182.0" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">−0,30</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="218.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<rect x="358.0" y="198.0" width="12.0" height="26.0" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="309.2" y="218.0" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">−0,25</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="48.0" y="254.0" font-size="17.5" fill="#1f2937" text-anchor="middle" font-weight="bold">BC</text>
+<rect x="358.0" y="234.0" width="12.0" height="26.0" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="309.2" y="254.0" font-size="17" fill="#1f2937" text-anchor="end" font-weight="bold">−0,25</text>
+<line x1="317.2" y1="10.0" x2="317.2" y2="275.0" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="422.8" y1="10.0" x2="422.8" y2="275.0" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="370.0" y1="10.0" x2="370.0" y2="275.0" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="300.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">limite du hasard : ± 1,1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="326.0" font-size="16" fill="#1f2937" text-anchor="middle">effet sur la rugosité</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Production et défauts</title>
+<rect x="1" y="1" width="738" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="310.0" x2="600.0" y2="310.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="314.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="85.0" y1="220.3" x2="600.0" y2="220.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="224.3" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="85.0" y1="130.7" x2="600.0" y2="130.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="134.7" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="85.0" y1="310.0" x2="622.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="310.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="628.0" y="315.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">%</text>
+<rect x="115.9" y="85.9" width="51.5" height="224.1" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="141.7" y="76.9" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">50</text>
+<rect x="172.6" y="202.4" width="51.5" height="107.6" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="198.3" y="193.4" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">24</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.8" y="337.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">M1</text>
+<rect x="287.6" y="175.5" width="51.5" height="134.5" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="313.3" y="166.5" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">30</text>
+<rect x="344.2" y="180.0" width="51.5" height="130.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="171.0" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">29</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="342.5" y="337.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">M2</text>
+<rect x="459.2" y="220.3" width="51.5" height="89.7" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="211.3" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">20</text>
+<rect x="515.9" y="94.8" width="51.5" height="215.2" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="541.6" y="85.8" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">48</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="514.2" y="337.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">M3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="385.0" y="372.0" font-size="17" fill="#1f2937" text-anchor="middle">bleu : part de la production ; rouge : part des défauts</text>
+</svg>

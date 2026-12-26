@@ -1,19 +1,20 @@
 ---
-titre: Progression en conception industrielle, du besoin à la mise en service
+titre: Progression en conception industrielle, du besoin à la production
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 28 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 39 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
 
-# Les trois fils rouges
+# Les quatre fils rouges
 
 ```mermaid
 flowchart TB
     F1["Fil 1 · Le besoin<br/>à quoi ça doit servir"] --> F2["Fil 2 · La technique<br/>comment ça marche,<br/>comment ça peut échouer"]
     F2 --> F3["Fil 3 · L'intégration<br/>chantier, essais,<br/>réception"]
+    F3 --> F4["Fil 4 · La production<br/>flux et qualité"]
 ```
 
 # Fil 1 · Analyse fonctionnelle du besoin
@@ -71,6 +72,18 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 22 | [Suivre la fabrication chez le fournisseur](../fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md) | BAC+4 | Placer des contrôles, mesurer un avancement prouvé et prévoir la vraie date |
 | 23 | [Documents et preuves d'une machine achetée](../fil-3-acquisition-et-integration/documents-preuves-acquisition.md) | BAC+4 | Demander les bons documents, juger une preuve et suivre un changement |
 
+# Fil 4 · Flux et qualité en production
+
+La machine tourne. Il reste à lui donner le bon travail, dans le bon ordre, et à empêcher les défauts de revenir. Les exemples prennent des entreprises inventées.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Prévoir la demande](../fil-4-flux-et-qualite/prevision-demande.md) | BAC+3 | Comparer trois méthodes sur le passé et fixer un stock de sécurité |
+| 2 | [Ordonnancer un atelier](../fil-4-flux-et-qualite/ordonnancer-un-atelier.md) | BAC+3 | Choisir une règle de priorité et ranger des pièces sur deux machines |
+| 3 | [Plans d'expériences](../fil-4-flux-et-qualite/plans-experiences.md) | BAC+3 | Trouver un réglage en peu d'essais et repérer deux facteurs qui agissent ensemble |
+| 4 | [Coût rendu, transport et entrepôt](../fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md) | BAC+3 | Comparer deux offres à l'arrivée, douane et délai compris |
+| 5 | [Résoudre un problème en 8D](../fil-4-flux-et-qualite/resoudre-probleme-8d.md) | BAC+3 | Protéger le client, prouver la cause et prouver que l'action marche |
+
 # Par où commencer
 
 | Votre question | Commencez par |
@@ -98,6 +111,11 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Je dois relier une machine à une supervision | [Réseaux industriels et supervision](../fil-3-acquisition-et-integration/reseaux-industriels-supervision.md) |
 | Je dois prévoir une panne avant qu'elle arrive | [Maintenance prévisionnelle](../fil-3-acquisition-et-integration/maintenance-previsionnelle.md) |
 | On me propose un jumeau numérique | [Jumeau numérique d'une machine](../fil-3-acquisition-et-integration/jumeau-numerique.md) |
+| Je dois dire combien commander le mois prochain | [Prévoir la demande](../fil-4-flux-et-qualite/prevision-demande.md) |
+| Trop de commandes attendent la même machine | [Ordonnancer un atelier](../fil-4-flux-et-qualite/ordonnancer-un-atelier.md) |
+| Je cherche le bon réglage d'une machine | [Plans d'expériences](../fil-4-flux-et-qualite/plans-experiences.md) |
+| Un fournisseur lointain est moins cher | [Coût rendu, transport et entrepôt](../fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md) |
+| Un client me renvoie des pièces | [Résoudre un problème en 8D](../fil-4-flux-et-qualite/resoudre-probleme-8d.md) |
 | Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
 | Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 

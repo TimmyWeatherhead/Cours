@@ -100,6 +100,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
 - cours : [Suivre la fabrication chez le fournisseur](conception-industrielle/fil-3-acquisition-et-integration/suivre-fabrication-fournisseur.md)
 - cours : [Documents et preuves d'une machine achetée](conception-industrielle/fil-3-acquisition-et-integration/documents-preuves-acquisition.md)
+- cours : [Coût rendu, transport et entrepôt](conception-industrielle/fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md)
 
 ## Fonction : Achats industriels
 
@@ -130,6 +131,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Lot économique de Wilson](mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md)
 - cours : [Plus court chemin (Dijkstra)](mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md)
 - cours : [Calcul des besoins (MRP)](mathematiques/fil-6-graphes-reseaux/calcul-besoins-mrp.md)
+- cours : [Prévoir la demande](conception-industrielle/fil-4-flux-et-qualite/prevision-demande.md)
+- cours : [Ordonnancer un atelier](conception-industrielle/fil-4-flux-et-qualite/ordonnancer-un-atelier.md)
+- cours : [Coût rendu, transport et entrepôt](conception-industrielle/fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md)
 
 ## Fonction : Qualité fournisseurs
 
@@ -142,6 +146,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 - cours : [Kaizen](management-de-projet/fil-3-qualite-lean/kaizen.md)
 - cours : [Plans d'échantillonnage](mathematiques/fil-4-statistiques/plans-echantillonnage-controle-reception.md)
+- cours : [Coût rendu, transport et entrepôt](conception-industrielle/fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md)
+- cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
 
 ## Fonction : Conception mécanique et calcul
 
@@ -203,6 +209,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Implanter un atelier](conception-industrielle/fil-3-acquisition-et-integration/implanter-un-atelier.md)
 - cours : [Automatismes d'une machine](conception-industrielle/fil-3-acquisition-et-integration/automatismes-grafcet-modes-marche.md)
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
+- cours : [Prévoir la demande](conception-industrielle/fil-4-flux-et-qualite/prevision-demande.md)
+- cours : [Ordonnancer un atelier](conception-industrielle/fil-4-flux-et-qualite/ordonnancer-un-atelier.md)
+- cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
+- cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
 
 ## Fonction : Maintenance
 
@@ -261,6 +271,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Tolérances et cotes limites](mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md)
 - cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
+- cours : [Ordonnancer un atelier](conception-industrielle/fil-4-flux-et-qualite/ordonnancer-un-atelier.md)
+- cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
 
 ## Fonction : Programmation machine-outil
 
@@ -328,6 +340,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Écart type](mathematiques/fil-4-statistiques/ecart-type-dispersion.md)
 - cours : [Incertitude thermique de mesure](physique/fil-6-thermique/incertitude-thermique-mesure.md)
 - cours : [Qualifier un moyen de production](conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md)
+- cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
+- cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
 
 ## Fonction : Applications métier
 

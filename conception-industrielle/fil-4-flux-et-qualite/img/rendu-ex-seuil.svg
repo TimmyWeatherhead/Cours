@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Bateau ou train</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="330.0" x2="600.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="85.0" y1="250.0" x2="600.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="254.0" font-size="12" fill="#374151" text-anchor="end">4000</text>
+<line x1="85.0" y1="170.0" x2="600.0" y2="170.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="174.0" font-size="12" fill="#374151" text-anchor="end">8000</text>
+<line x1="85.0" y1="90.0" x2="600.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="94.0" font-size="12" fill="#374151" text-anchor="end">12000</text>
+<line x1="85.0" y1="330.0" x2="85.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="188.0" y1="330.0" x2="188.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="188.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<line x1="291.0" y1="330.0" x2="291.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="291.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">200</text>
+<line x1="394.0" y1="330.0" x2="394.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="394.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">300</text>
+<line x1="497.0" y1="330.0" x2="497.0" y2="335.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="497.0" y="350.0" font-size="12" fill="#374151" text-anchor="middle">400</text>
+<line x1="85.0" y1="330.0" x2="622.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="330.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="628.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">k€ achetés</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">€ par an</text>
+<line x1="85.0" y1="250.0" x2="579.4" y2="65.4" stroke="#2563eb" stroke-width="3.2"/>
+<line x1="85.0" y1="180.0" x2="579.4" y2="106.2" stroke="#ea580c" stroke-width="3.2"/>
+<line x1="397.4" y1="133.3" x2="397.4" y2="330.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="397.4" cy="133.3" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="407.4" y="300.0" font-size="19" fill="#dc2626" text-anchor="start" font-weight="bold">303 000 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="105.6" y="152.0" font-size="20" fill="#ea580c" text-anchor="start" font-weight="bold">train</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="146.8" y="256.0" font-size="20" fill="#2563eb" text-anchor="start" font-weight="bold">bateau</text>
+</svg>

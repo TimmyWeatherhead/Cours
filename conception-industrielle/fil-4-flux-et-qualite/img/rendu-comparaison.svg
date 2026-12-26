@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 260" width="740" height="260" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Coût rendu par filtre</title>
+<rect x="1" y="1" width="738" height="258" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="63.0" font-size="17.5" fill="#1f2937" text-anchor="end" font-weight="bold">A, Allemagne</text>
+<rect x="150.0" y="25.0" width="496.0" height="62.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="398.0" y="63.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">achat 80 €</text>
+<rect x="646.0" y="25.0" width="12.2" height="62.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="666.2" y="63.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">82 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="163.0" font-size="17.5" fill="#1f2937" text-anchor="end" font-weight="bold">B, Asie</text>
+<rect x="150.0" y="125.0" width="341.0" height="62.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="320.5" y="163.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">achat 55 €</text>
+<rect x="491.0" y="125.0" width="135.9" height="62.0" rx="4" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="559.0" y="163.0" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">22 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.9" y="163.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">77 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="238.0" font-size="17.5" fill="#ea580c" text-anchor="middle" font-weight="bold">orange : transport, douane, réception, stock</text>
+</svg>
