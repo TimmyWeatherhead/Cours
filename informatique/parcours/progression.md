@@ -96,6 +96,9 @@ Ranger les données, puis les retrouver.
 | 16 | [Sauvegarder et dimensionner une base de données](../bases-de-donnees/sauvegarder-dimensionner.md) | BAC+3 | Repartir après une panne et prévoir la charge |
 | 17 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
 | 18 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+| 19 | [Calculer sur un très grand graphe, une étape à la fois](../bases-de-donnees/calculer-sur-un-grand-graphe.md) | BAC+3 | Répartir un calcul de graphe et compter ses messages |
+| 20 | [Protéger une base en profondeur, clés, traces et anonymat](../bases-de-donnees/proteger-une-base-en-profondeur.md) | BAC+3 | Chiffrer, garder des traces et mesurer un anonymat |
+| 21 | [Une base SQL sur plusieurs villes, un seul ordre pour tous](../bases-de-donnees/base-sql-sur-plusieurs-villes.md) | BAC+3 | Survivre à la perte d'une ville et prévoir l'attente |
 
 # Développement web
 

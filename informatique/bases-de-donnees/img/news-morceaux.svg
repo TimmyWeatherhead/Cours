@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" width="740" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois morceaux, trois villes, trois chefs</title>
+<rect x="1" y="1" width="738" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="150.0" y="52.0" width="180.0" height="280.0" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="38.0" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">Lyon</text>
+<rect x="345.0" y="52.0" width="180.0" height="280.0" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="38.0" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">Paris</text>
+<rect x="540.0" y="52.0" width="180.0" height="280.0" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="38.0" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">Francfort</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="100.0" font-size="18.5" fill="#2563eb" text-anchor="middle" font-weight="bold">morceau 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="124.0" font-size="15.5" fill="#1f2937" text-anchor="middle">places 1 à 7 000</text>
+<rect x="165.0" y="72.0" width="150.0" height="64.0" rx="8" fill="#2563eb" stroke="#2563eb" stroke-width="2.4"/>
+<text x="240" y="112" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">chef</text>
+<rect x="360.0" y="72.0" width="150.0" height="64.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="111.0" font-size="19" fill="#2563eb" text-anchor="middle">copie</text>
+<rect x="555.0" y="72.0" width="150.0" height="64.0" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="111.0" font-size="19" fill="#2563eb" text-anchor="middle">copie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="188.0" font-size="18.5" fill="#059669" text-anchor="middle" font-weight="bold">morceau 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="212.0" font-size="15.5" fill="#1f2937" text-anchor="middle">7 001 à 14 000</text>
+<rect x="165.0" y="160.0" width="150.0" height="64.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="199.0" font-size="19" fill="#059669" text-anchor="middle">copie</text>
+<rect x="360.0" y="160.0" width="150.0" height="64.0" rx="8" fill="#059669" stroke="#059669" stroke-width="2.4"/>
+<text x="435" y="200" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">chef</text>
+<rect x="555.0" y="160.0" width="150.0" height="64.0" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="199.0" font-size="19" fill="#059669" text-anchor="middle">copie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="276.0" font-size="18.5" fill="#ea580c" text-anchor="middle" font-weight="bold">morceau 3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="300.0" font-size="15.5" fill="#1f2937" text-anchor="middle">14 001 à 20 000</text>
+<rect x="165.0" y="248.0" width="150.0" height="64.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="287.0" font-size="19" fill="#ea580c" text-anchor="middle">copie</text>
+<rect x="360.0" y="248.0" width="150.0" height="64.0" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="287.0" font-size="19" fill="#ea580c" text-anchor="middle">copie</text>
+<rect x="555.0" y="248.0" width="150.0" height="64.0" rx="8" fill="#ea580c" stroke="#ea580c" stroke-width="2.4"/>
+<text x="630" y="288" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">chef</text>
+</svg>
