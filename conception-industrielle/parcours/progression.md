@@ -3,18 +3,19 @@ titre: Progression en conception industrielle, du besoin à la production
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 39 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 44 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
 
-# Les quatre fils rouges
+# Les cinq fils rouges
 
 ```mermaid
 flowchart TB
     F1["Fil 1 · Le besoin<br/>à quoi ça doit servir"] --> F2["Fil 2 · La technique<br/>comment ça marche,<br/>comment ça peut échouer"]
     F2 --> F3["Fil 3 · L'intégration<br/>chantier, essais,<br/>réception"]
     F3 --> F4["Fil 4 · La production<br/>flux et qualité"]
+    F3 --> F5["Fil 5 · Le calcul<br/>signaux, énergie,<br/>robots"]
 ```
 
 # Fil 1 · Analyse fonctionnelle du besoin
@@ -84,6 +85,18 @@ La machine tourne. Il reste à lui donner le bon travail, dans le bon ordre, et 
 | 4 | [Coût rendu, transport et entrepôt](../fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md) | BAC+3 | Comparer deux offres à l'arrivée, douane et délai compris |
 | 5 | [Résoudre un problème en 8D](../fil-4-flux-et-qualite/resoudre-probleme-8d.md) | BAC+3 | Protéger le client, prouver la cause et prouver que l'action marche |
 
+# Fil 5 · Signaux, énergie et robots
+
+Ce fil ouvre le capot. Il donne les calculs qui expliquent une vibration, un réglage, un variateur, un robot ou un refroidissement.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Du signal au spectre](../fil-5-signaux-energie-robots/signal-spectre-fourier.md) | BAC+3 | Régler une mesure de vibration et lire quelles pièces parlent |
+| 2 | [Fonction de transfert et Laplace](../fil-5-signaux-energie-robots/fonction-transfert-laplace.md) | BAC+3 | Prévoir si une machine réglée se calme, oscille ou s'emballe |
+| 3 | [Électronique de puissance](../fil-5-signaux-energie-robots/electronique-puissance.md) | BAC+3 | Choisir un hacheur ou un variateur, et vérifier sa chaleur et son freinage |
+| 4 | [Géométrie d'un robot](../fil-5-signaux-energie-robots/geometrie-robot.md) | BAC+3 | Passer des angles à la pince, et lire une fiche technique de robot |
+| 5 | [Simuler la chaleur dans une pièce](../fil-5-signaux-energie-robots/equation-chaleur-simulation.md) | BAC+3 | Choisir le bon modèle, découper en cases et vérifier une simulation |
+
 # Par où commencer
 
 | Votre question | Commencez par |
@@ -116,6 +129,11 @@ La machine tourne. Il reste à lui donner le bon travail, dans le bon ordre, et 
 | Je cherche le bon réglage d'une machine | [Plans d'expériences](../fil-4-flux-et-qualite/plans-experiences.md) |
 | Un fournisseur lointain est moins cher | [Coût rendu, transport et entrepôt](../fil-4-flux-et-qualite/cout-rendu-transport-entrepot.md) |
 | Un client me renvoie des pièces | [Résoudre un problème en 8D](../fil-4-flux-et-qualite/resoudre-probleme-8d.md) |
+| Une machine vibre et je cherche quelle pièce | [Du signal au spectre](../fil-5-signaux-energie-robots/signal-spectre-fourier.md) |
+| Mon four ou mon axe oscille | [Fonction de transfert et Laplace](../fil-5-signaux-energie-robots/fonction-transfert-laplace.md) |
+| Je dois faire varier la vitesse d'un moteur | [Électronique de puissance](../fil-5-signaux-energie-robots/electronique-puissance.md) |
+| Je dois choisir ou placer un robot | [Géométrie d'un robot](../fil-5-signaux-energie-robots/geometrie-robot.md) |
+| Je dois savoir quand une pièce sera froide | [Simuler la chaleur dans une pièce](../fil-5-signaux-energie-robots/equation-chaleur-simulation.md) |
 | Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
 | Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 

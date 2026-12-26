@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Doses et retard</title>
+<rect x="1" y="1" width="738" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="350.0" x2="612.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="350.0" x2="85.0" y2="20.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="618.0" y="355.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="28.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">dose</text>
+<line x1="85.0" y1="315.6" x2="675.0" y2="315.6" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="321.6" font-size="16" fill="#1f2937" text-anchor="end">−2</text>
+<line x1="85.0" y1="246.7" x2="675.0" y2="246.7" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="252.7" font-size="16" fill="#1f2937" text-anchor="end">0</text>
+<line x1="85.0" y1="177.8" x2="675.0" y2="177.8" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="183.8" font-size="16" fill="#1f2937" text-anchor="end">2</text>
+<line x1="85.0" y1="108.9" x2="675.0" y2="108.9" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="114.9" font-size="16" fill="#1f2937" text-anchor="end">4</text>
+<line x1="163.9" y1="195.0" x2="242.8" y2="272.5" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="242.8" y1="272.5" x2="321.7" y2="156.2" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="321.7" y1="156.2" x2="400.6" y2="330.6" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="400.6" y1="330.6" x2="479.5" y2="69.1" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5 4"/>
+<circle cx="163.9" cy="195.0" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="242.8" cy="272.5" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="321.7" cy="156.2" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="400.6" cy="330.6" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<circle cx="479.5" cy="69.1" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<line x1="163.9" y1="229.4" x2="242.8" y2="238.1" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="242.8" y1="238.1" x2="321.7" y2="233.8" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="321.7" y1="233.8" x2="400.6" y2="235.9" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5 4"/>
+<line x1="400.6" y1="235.9" x2="479.5" y2="234.8" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="5 4"/>
+<circle cx="163.9" cy="229.4" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="242.8" cy="238.1" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="321.7" cy="233.8" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="400.6" cy="235.9" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="479.5" cy="234.8" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="163.9" y="375.0" font-size="17" fill="#1f2937" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="242.8" y="375.0" font-size="17" fill="#1f2937" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="321.7" y="375.0" font-size="17" fill="#1f2937" text-anchor="middle">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.6" y="375.0" font-size="17" fill="#1f2937" text-anchor="middle">4</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="479.5" y="375.0" font-size="17" fill="#1f2937" text-anchor="middle">5</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="313.8" y="102.0" font-size="18.5" fill="#dc2626" text-anchor="end" font-weight="bold">gain 1,5 : elle s’emballe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.5" y="221.0" font-size="18.5" fill="#2563eb" text-anchor="start" font-weight="bold">gain 0,5</text>
+</svg>
