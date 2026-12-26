@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 362" width="740" height="362" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Serveur simple, machines virtuelles, conteneurs</title>
+<rect x="1" y="1" width="738" height="360" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="128.0" y="34.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">serveur simple</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="34.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">machines virtuelles</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="34.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">conteneurs</text>
+<rect x="20.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="54.0" y="141.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">site</text>
+<rect x="94.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="128.0" y="141.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">base</text>
+<rect x="168.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="202.0" y="141.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">mail</text>
+<rect x="20.0" y="222.0" width="216.0" height="58.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="128.0" y="257.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">système</text>
+<rect x="20.0" y="286.0" width="216.0" height="56.0" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="128.0" y="320.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">matériel</text>
+<rect x="262.0" y="60.0" width="68.0" height="72.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="296.0" y="102.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">site</text>
+<rect x="262.0" y="138.0" width="68.0" height="72.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="296.0" y="180.0" font-size="15.5" fill="#ea580c" text-anchor="middle" font-weight="bold">syst.</text>
+<rect x="336.0" y="60.0" width="68.0" height="72.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="102.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">base</text>
+<rect x="336.0" y="138.0" width="68.0" height="72.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="180.0" font-size="15.5" fill="#ea580c" text-anchor="middle" font-weight="bold">syst.</text>
+<rect x="410.0" y="60.0" width="68.0" height="72.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="102.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">mail</text>
+<rect x="410.0" y="138.0" width="68.0" height="72.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="180.0" font-size="15.5" fill="#ea580c" text-anchor="middle" font-weight="bold">syst.</text>
+<rect x="262.0" y="222.0" width="216.0" height="58.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="257.0" font-size="16.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">hyperviseur</text>
+<rect x="262.0" y="286.0" width="216.0" height="56.0" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="320.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">matériel</text>
+<rect x="504.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="538.0" y="130.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">site</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="538.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">+ biblio.</text>
+<rect x="578.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="130.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">base</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">+ biblio.</text>
+<rect x="652.0" y="60.0" width="68.0" height="150.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="686.0" y="130.0" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">mail</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="686.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">+ biblio.</text>
+<rect x="504.0" y="222.0" width="216.0" height="58.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="257.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">un noyau partagé</text>
+<rect x="504.0" y="286.0" width="216.0" height="56.0" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="612.0" y="320.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="bold">matériel</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Probabilités selon la température</title>
+<rect x="1" y="1" width="738" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="40.0" y="65.9" width="52.0" height="234.1" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="57.9" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">86,7 %</text>
+<rect x="104.0" y="268.4" width="52.0" height="31.6" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="260.4" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">11,7 %</text>
+<rect x="168.0" y="295.7" width="52.0" height="4.3" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="194.0" y="287.7" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">1,6 %</text>
+<line x1="32.0" y1="300.0" x2="232.0" y2="300.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="328.0" font-size="18.5" fill="#1f2937" text-anchor="middle" font-weight="bold">T = 0,5</text>
+<rect x="275.0" y="120.4" width="52.0" height="179.6" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="301.0" y="112.4" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">66,5 %</text>
+<rect x="339.0" y="233.8" width="52.0" height="66.2" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="225.8" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">24,5 %</text>
+<rect x="403.0" y="275.7" width="52.0" height="24.3" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="429.0" y="267.7" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">9,0 %</text>
+<line x1="267.0" y1="300.0" x2="467.0" y2="300.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="328.0" font-size="18.5" fill="#1f2937" text-anchor="middle" font-weight="bold">T = 1</text>
+<rect x="510.0" y="163.4" width="52.0" height="136.6" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="536.0" y="155.4" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">50,6 %</text>
+<rect x="574.0" y="217.1" width="52.0" height="82.9" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="209.1" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">30,7 %</text>
+<rect x="638.0" y="249.8" width="52.0" height="50.2" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="664.0" y="241.8" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">18,6 %</text>
+<line x1="502.0" y1="300.0" x2="702.0" y2="300.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="328.0" font-size="18.5" fill="#1f2937" text-anchor="middle" font-weight="bold">T = 2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="368.0" font-size="16" fill="#1f2937" text-anchor="middle">dans chaque groupe : mot 1, mot 2, mot 3</text>
+</svg>

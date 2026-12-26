@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Pyramide des tests</title>
+<rect x="1" y="1" width="738" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<polygon points="250,25 312,135 188,135" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="118.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">parcours</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="86.0" font-size="18" fill="#dc2626" text-anchor="start" font-weight="bold">bout en bout</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="110.0" font-size="16" fill="#1f2937" text-anchor="start">peu, plusieurs secondes</text>
+<polygon points="186,145 314,145 375,240 125,240" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="203.0" font-size="17" fill="#ea580c" text-anchor="middle" font-weight="bold">intégration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="191.0" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">intégration</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="215.0" font-size="16" fill="#1f2937" text-anchor="start">quelques-uns, 0,1 à 1 s</text>
+<polygon points="121,250 379,250 440,345 60,345" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="308.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">unitaires</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="296.0" font-size="18" fill="#059669" text-anchor="start" font-weight="bold">unitaires</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="465.0" y="320.0" font-size="16" fill="#1f2937" text-anchor="start">beaucoup, quelques ms</text>
+</svg>

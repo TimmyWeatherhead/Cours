@@ -159,6 +159,63 @@ La **signature** d'un message $m$ par la clé privée $d$ de l'émetteur est $s 
 
 $$T_{\text{validité}} = J \times 86\,400\,\text{s}$$
 
+## Force d'un mot de passe
+
+TLS protège le trajet. Il ne protège pas un compte dont le mot de passe se devine. Un mot de passe de $L$ caractères, tirés au hasard parmi $N$, offre $N^L$ possibilités. On exprime sa force en **bits** :
+
+$$E = L\,\log_2 N$$
+
+::: demonstration La force en bits
+
+**Données.** $L$ caractères, chacun tiré au hasard parmi $N$, indépendamment des autres.
+
+**On cherche.** Le nombre $E$ tel que $2^E$ soit égal au nombre de possibilités.
+
+**Raisonnement.** Démonstration directe : on compte les possibilités, puis on prend le logarithme en base 2.
+
+:::: calcul Passer du nombre aux bits
+- [3] Il y a $N$ choix pour chaque caractère, donc $N \times N \times \dots \times N = N^L$ mots.
+- [3] On veut $2^E = N^L$.
+- [4] On prend le logarithme en base 2, avec $\log_2(N^L) = L\,\log_2 N$.
+- [1] On obtient :
+
+  $$E = L\,\log_2 N$$
+
+::::
+
+**Conclusion.** La force est $E = L\,\log_2 N$, en bits. Un bit de plus double le nombre d'essais.
+
+:::
+
+| Mot de passe tiré au hasard | Possibilités | Force |
+|---|---|---|
+| 8 caractères parmi 62 (lettres et chiffres) | $2{,}2 \times 10^{14}$ | 47,6 bits |
+| 12 caractères parmi 62 | $3{,}2 \times 10^{21}$ | 71,5 bits |
+| clé AES de 128 bits | $3{,}4 \times 10^{38}$ | 128 bits |
+
+À 10 milliards d'essais par seconde, les 8 caractères tombent en 6 h au plus. Les 12 caractères tiennent environ 10 000 ans. La clé AES tient $10^{21}$ ans. **La longueur compte plus que les symboles compliqués.**
+
+Un mot du dictionnaire suit une autre règle : il se choisit parmi 40 000 mots environ, soit 15 bits seulement.
+
+**Du côté du serveur**, on garde seulement une empreinte du mot de passe. SHA-256 est trop rapide pour cet usage. On prend une fonction lente, comme Argon2 ou bcrypt, avec un **sel** : une valeur au hasard, différente pour chaque compte. Le cours [authentification, sessions et jetons](../../informatique/architecture/authentification-oauth-jwt.md) va plus loin.
+
+```python run
+import math
+
+RATE = 1e10                            # guesses per second
+for length, alphabet in ((8, 62), (12, 62), (1, 40_000)):
+    count = alphabet ** length
+    bits = length * math.log2(alphabet)
+    seconds = count / RATE
+    hours, years = seconds / 3600, seconds / 3.156e7
+    text = f"{years:.0f} ans" if years > 1 else f"{hours:.1f} h"
+    if seconds < 1:
+        text = "moins d'une seconde"
+    print(length, "parmi", alphabet, ":",
+          f"{bits:.1f} bits,".replace(".", ","),
+          "au plus", text.replace(".", ","))
+```
+
 ## Taille d'une clé et temps de transfert
 
 Une clé de $b$ bits occupe $T = b/8$ octets. Transférer un fichier de $T_f$ octets à un débit $D$ (en bit/s) prend :
@@ -195,6 +252,7 @@ Vérifications : $0{,}032\,\text{s} \times 10^8\,\text{bit}/\text{s} \div 8 = 40
 | $c = m \oplus k$ | octets | o XOR o = o ✓ |
 | $c = m^e \bmod n$ | sans unité (entiers) | puissance modulaire ✓ |
 | $h = H(m)$ | 256 bits (sans dimension) | empreinte de taille fixe ✓ |
+| $E = L\,\log_2 N$ | sans dimension, en bits | nombre × nombre ✓ |
 | $T_{\text{clé}} = b/8$ | bits → octets | 8 bit = 1 o ✓ |
 | $T_{\text{validité}} = J \times 86\,400$ | jours → secondes | 1 j = 86 400 s ✓ |
 | $t = 8\,T_f / D$ | o et bit/s | $\text{bit} \div \text{bit}/\text{s} = \text{s}$ ✓ |
@@ -663,6 +721,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 - **Hachage** : empreinte à sens unique, $\boldsymbol{h = H(m)}$ (256 bits), détecte toute modification.
 - **Certificat** X.509 signé par une autorité de certification : $\boldsymbol{T_{\text{validité}} = J \times 86\,400\,\text{s}}$
 - **TLS/HTTPS** : handshake (certificat + clé de session en RSA) puis session chiffrée en symétrique.
+- **Mot de passe** : $\boldsymbol{E = L\,\log_2 N}$ bits s'il est tiré au hasard ; le serveur en garde une empreinte lente et salée.
 - Image mentale : la clé publique est un cadenas ouvert que l'on distribue à tous ; seule la clé privée peut rouvrir le cadenas fermé.
 - En atelier GMP : échanges HTTPS entre le poste de supervision et la passerelle de l'automate M221 ; clé 2048 bits = 256 o. Export de 400 000 o en 0,032 s à 100 Mbit/s, soit 0,16 J pour l'automate de 5 W.
 
@@ -674,6 +733,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 | Détecter une modification | empreinte $h = H(m)$ | Exercice 2 |
 | Échanger une clé en public | RSA, $c = m^e \bmod n$ | Exercices 3-4 |
 | Authentifier un serveur | certificat X.509 + AC, validité en s | Exercice 5 |
+| Estimer un mot de passe | $E = L\,\log_2 N$ bits, tiré au hasard | Force d'un mot de passe |
 | Convertir tailles et débits | $b/8$ o, $t = 8T_f/D$ s, $E = P \times t$ J | Exercice 6, SI |
 | Sécuriser toute une session | TLS/HTTPS complet | Exercice 7 (pivot) |
 
@@ -683,6 +743,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 - [Ministère de l'Éducation nationale, *Programme de numérique et sciences informatiques de terminale générale*, annexe, 2019](https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/93/3/spe247_annexe_1158933.pdf) : chiffrement symétrique, asymétrique et HTTPS.
 - [Exo7, *Cryptographie*](https://exo7.emath.fr/cours/ch_crypto.pdf) : chiffrement RSA et sa preuve.
+- [CNIL, recommandation sur les mots de passe](https://www.cnil.fr/fr/mots-de-passe-une-nouvelle-recommandation-pour-maitriser-sa-securite) : longueur et conservation.
 - [IETF (groupe de travail de l'ingénierie d'Internet), RFC 8446, *le protocole TLS 1.3*, en anglais](https://www.rfc-editor.org/rfc/rfc8446) : déroulement d'une connexion TLS 1.3.
 - [National Institute of Standards and Technology, *Secure Hash Standard*, FIPS 180-4, en anglais](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf) : fonctions de hachage.
 - [Fondation Python, module *hashlib*, en français](https://docs.python.org/fr/3/library/hashlib.html) : calcul d'empreintes en Python.

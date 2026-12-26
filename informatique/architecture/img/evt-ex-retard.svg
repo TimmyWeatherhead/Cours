@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 410" width="740" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Messages en attente</title>
+<rect x="1" y="1" width="738" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="340.0" x2="610.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="344.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="85.0" y1="267.5" x2="610.0" y2="267.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="271.5" font-size="12" fill="#374151" text-anchor="end">25</text>
+<line x1="85.0" y1="195.0" x2="610.0" y2="195.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="199.0" font-size="12" fill="#374151" text-anchor="end">50</text>
+<line x1="85.0" y1="122.5" x2="610.0" y2="122.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="126.5" font-size="12" fill="#374151" text-anchor="end">75</text>
+<line x1="85.0" y1="50.0" x2="610.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="85.0" y1="340.0" x2="85.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="172.5" y1="340.0" x2="172.5" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="172.5" y="360.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="260.0" y1="340.0" x2="260.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="347.5" y1="340.0" x2="347.5" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="347.5" y="360.0" font-size="12" fill="#374151" text-anchor="middle">45</text>
+<line x1="435.0" y1="340.0" x2="435.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<line x1="522.5" y1="340.0" x2="522.5" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="522.5" y="360.0" font-size="12" fill="#374151" text-anchor="middle">75</text>
+<line x1="610.0" y1="340.0" x2="610.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">90</text>
+<line x1="85.0" y1="340.0" x2="632.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="340.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="638.0" y="345.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">milliers</text>
+<line x1="85.0" y1="340.0" x2="260.0" y2="79.0" stroke="#dc2626" stroke-width="3.4"/>
+<line x1="260.0" y1="79.0" x2="551.7" y2="340.0" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="260.0" y1="79.0" x2="306.1" y2="340.0" stroke="#059669" stroke-width="3.4"/>
+<circle cx="260.0" cy="79.0" r="6" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="65.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">90 000</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.8" y="171.8" font-size="17" fill="#dc2626" text-anchor="end" font-weight="bold">arrêt</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="435.0" y="206.6" font-size="17" fill="#ea580c" text-anchor="start" font-weight="bold">1 lecteur : 50 min</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="277.5" y="313.9" font-size="17" fill="#059669" text-anchor="end" font-weight="bold">3 lecteurs : 8 min</text>
+</svg>

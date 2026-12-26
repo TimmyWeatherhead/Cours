@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Monolithe modulaire et microservices</title>
+<rect x="1" y="1" width="738" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="34.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">monolithe rangé</text>
+<rect x="20.0" y="50.0" width="290.0" height="200.0" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2.6"/>
+<rect x="38.0" y="64.0" width="254.0" height="48.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="94.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">catalogue</text>
+<rect x="38.0" y="124.0" width="254.0" height="48.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="154.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">commande</text>
+<rect x="38.0" y="184.0" width="254.0" height="48.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="214.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">paiement</text>
+<line x1="165.0" y1="252.0" x2="165.0" y2="288.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="75.0" y="292.0" width="180.0" height="60.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="328.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">une base</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="34.0" font-size="18" fill="#ea580c" text-anchor="middle" font-weight="bold">microservices</text>
+<rect x="350.0" y="90.0" width="112.0" height="90.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="406.0" y="141.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">catalogue</text>
+<line x1="406.0" y1="182.0" x2="406.0" y2="228.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="356.0" y="232.0" width="100.0" height="60.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="406.0" y="268.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">base</text>
+<line x1="464.0" y1="135.0" x2="477.0" y2="135.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="480.0" y="90.0" width="112.0" height="90.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="536.0" y="141.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">commande</text>
+<line x1="536.0" y1="182.0" x2="536.0" y2="228.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="486.0" y="232.0" width="100.0" height="60.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="536.0" y="268.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">base</text>
+<line x1="594.0" y1="135.0" x2="607.0" y2="135.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="610.0" y="90.0" width="112.0" height="90.0" rx="7" fill="#fed7aa" stroke="#ea580c" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="666.0" y="141.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">paiement</text>
+<line x1="666.0" y1="182.0" x2="666.0" y2="228.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="616.0" y="232.0" width="100.0" height="60.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="666.0" y="268.0" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="bold">base</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="75.0" font-size="16" fill="#1f2937" text-anchor="middle">appels par le réseau</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="535.0" y="335.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">une base par service</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 330" width="740" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Authentification et autorisation</title>
+<rect x="1" y="1" width="738" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="36.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">authentification</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="525.0" y="36.0" font-size="19" fill="#059669" text-anchor="middle" font-weight="bold">autorisation</text>
+<rect x="40.0" y="60.0" width="240.0" height="100.0" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="94.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">Êtes-vous Léa ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="116.0" font-size="17" fill="#1f2937" text-anchor="middle">mot de passe, code</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="138.0" font-size="17" fill="#1f2937" text-anchor="middle">une fois</text>
+<line x1="160.0" y1="164.0" x2="160.0" y2="206.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<rect x="40.0" y="210.0" width="240.0" height="70.0" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="251.0" font-size="19" fill="#7c3aed" text-anchor="middle" font-weight="bold">badge remis</text>
+<line x1="284.0" y1="245.0" x2="350.0" y2="245.0" stroke="#1f2937" stroke-width="2.6" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="317.0" y="232.0" font-size="15.5" fill="#1f2937" text-anchor="middle">montrer</text>
+<rect x="360.0" y="60.0" width="250.0" height="64.0" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="98.0" font-size="17.5" fill="#059669" text-anchor="middle" font-weight="bold">sa commande</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="98.0" font-size="20" fill="#059669" text-anchor="start" font-weight="bold">oui</text>
+<rect x="360.0" y="138.0" width="250.0" height="64.0" rx="7" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="176.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">la commande de Paul</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="176.0" font-size="20" fill="#dc2626" text-anchor="start" font-weight="bold">non</text>
+<rect x="360.0" y="216.0" width="250.0" height="64.0" rx="7" fill="#fecaca" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="254.0" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">changer un prix</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="254.0" font-size="20" fill="#dc2626" text-anchor="start" font-weight="bold">non</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="318.0" font-size="16.5" fill="#1f2937" text-anchor="middle">le badge est relu à chaque porte, par le serveur</text>
+</svg>

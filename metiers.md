@@ -346,6 +346,18 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Patrons structurels](informatique/design-patterns/design-patterns-structurels.md)
 - cours : [Patrons comportementaux](informatique/design-patterns/design-patterns-comportementaux.md)
 - cours : [Jointures SQL](informatique/bases-de-donnees/jointures-sql.md)
+- cours : [Virtualisation et cloud](informatique/architecture/virtualisation-et-cloud.md)
+- cours : [Architecture en trois couches](informatique/architecture/architecture-trois-couches.md)
+- cours : [Contrats d'API](informatique/architecture/contrats-api-openapi.md)
+- cours : [Couplage, cohésion et tests](informatique/architecture/couplage-cohesion-tests.md)
+- cours : [Monolithe ou microservices](informatique/architecture/monolithe-ou-microservices.md)
+- cours : [Conteneurs et Kubernetes](informatique/architecture/conteneurs-kubernetes.md)
+- cours : [Déploiement continu](informatique/architecture/integration-deploiement-continus.md)
+- cours : [Architecture événementielle](informatique/architecture/architecture-evenementielle.md)
+- cours : [Monter en charge](informatique/architecture/monter-en-charge.md)
+- cours : [Authentification et jetons](informatique/architecture/authentification-oauth-jwt.md)
+- cours : [Observabilité et fiabilité](informatique/architecture/observabilite-fiabilite.md)
+- cours : [Choisir son architecture](informatique/architecture/choisir-son-architecture.md)
 
 ## Fonction : Web design
 
@@ -358,6 +370,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Accessibilité et RGAA](informatique/developpement-web/accessibilite-rgaa.md)
 - cours : [HTTP et API REST](informatique/developpement-web/http-api-rest.md)
 - cours : [MVP et PoC](management-de-projet/fil-2-agilite/mvp-poc.md)
+- cours : [Architecture en trois couches](informatique/architecture/architecture-trois-couches.md)
+- cours : [Contrats d'API](informatique/architecture/contrats-api-openapi.md)
 
 ## Fonction : Bases de données
 
@@ -395,6 +409,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Moindres carrés](mathematiques/fil-5-algorithmique/moindres-carres.md)
 - cours : [Boucles en Python](informatique/python/boucles-python.md)
 - cours : [Graphes de connaissance](informatique/bases-de-donnees/graphes-de-connaissance.md)
+- cours : [Couplage, cohésion et tests](informatique/architecture/couplage-cohesion-tests.md)
+- cours : [Déploiement continu](informatique/architecture/integration-deploiement-continus.md)
+- cours : [Modèle de langage local](informatique/architecture/modele-de-langage-local.md)
 
 ## Poste : Compagnon
 

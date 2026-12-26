@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 410" width="740" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Coût cumulé de deux options</title>
+<rect x="1" y="1" width="738" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="340.0" x2="600.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="344.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="85.0" y1="291.7" x2="600.0" y2="291.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="295.7" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="85.0" y1="243.3" x2="600.0" y2="243.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="247.3" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="85.0" y1="195.0" x2="600.0" y2="195.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="199.0" font-size="12" fill="#374151" text-anchor="end">30</text>
+<line x1="85.0" y1="146.7" x2="600.0" y2="146.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="150.7" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="85.0" y1="98.3" x2="600.0" y2="98.3" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="102.3" font-size="12" fill="#374151" text-anchor="end">50</text>
+<line x1="85.0" y1="50.0" x2="600.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<line x1="85.0" y1="340.0" x2="85.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="170.8" y1="340.0" x2="170.8" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.8" y="360.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="256.7" y1="340.0" x2="256.7" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="256.7" y="360.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="342.5" y1="340.0" x2="342.5" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="342.5" y="360.0" font-size="12" fill="#374151" text-anchor="middle">18</text>
+<line x1="428.3" y1="340.0" x2="428.3" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="428.3" y="360.0" font-size="12" fill="#374151" text-anchor="middle">24</text>
+<line x1="514.2" y1="340.0" x2="514.2" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="514.2" y="360.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="600.0" y1="340.0" x2="600.0" y2="345.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="360.0" font-size="12" fill="#374151" text-anchor="middle">36</text>
+<line x1="85.0" y1="340.0" x2="622.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="340.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="628.0" y="345.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">milliers d’€</text>
+<line x1="85.0" y1="195.0" x2="600.0" y2="108.0" stroke="#2563eb" stroke-width="3.2"/>
+<line x1="85.0" y1="282.0" x2="600.0" y2="73.2" stroke="#ea580c" stroke-width="3.2"/>
+<circle cx="452.8" cy="132.8" r="6" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="452.8" y1="132.8" x2="452.8" y2="340.0" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="460.8" y="311.0" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">26 mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="142.2" y="122.5" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">A : 30 000 € puis 500 €/mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="442.6" y="277.2" font-size="17" fill="#ea580c" text-anchor="end" font-weight="bold">B : 12 000 € puis 1 200 €/mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="345.0" y="396.0" font-size="16" fill="#1f2937" text-anchor="middle">avant 26 mois, B coûte moins ; après, A coûte moins</text>
+</svg>

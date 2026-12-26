@@ -412,7 +412,7 @@ print("coût elec =", fr(Ce, 2), "€/an ; coût possession =", fr(Cpos, 2),
 
 **On cherche.** $C_{elec}$ et sa part dans $C_{pos}$.
 
-**Raisonnement.** Démonstration directe : $C_{elec} = E \times \text{prix}$ ; $C_{pos} = $ amortissement + maintenance + $C_{elec}$.
+**Raisonnement.** Démonstration directe : $C_{elec} = E \times \text{prix}$ ; $C_{pos}$ est la somme de l'amortissement, de la maintenance et de $C_{elec}$.
 
 **Conclusion.** $C_{elec} = 87{,}07\,\text{€/an}$ ; part 2,26 % de 3 847,07 €/an. Analyse d'unités : € ✓.
 :::

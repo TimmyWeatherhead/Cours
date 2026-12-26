@@ -104,6 +104,26 @@ Montrer l'application à l'utilisateur.
 | 3 | [L'accessibilité numérique et le RGAA](../developpement-web/accessibilite-rgaa.md) | BAC+2 | Rendre la page utilisable par tous |
 | 4 | [HTTP et API REST : exposer le domaine sur le web](../developpement-web/http-api-rest.md) | BAC+2 | Faire dialoguer la page et le serveur |
 
+# Architecture des applications
+
+Assembler les programmes, les livrer et les garder en marche.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Virtualisation et cloud, partager des machines et payer à l'usage](../architecture/virtualisation-et-cloud.md) | BAC+2 | Partager une machine et prévoir la facture |
+| 2 | [Architecture en trois couches et MVC, séparer l'écran, les règles et les données](../architecture/architecture-trois-couches.md) | BAC+2 | Séparer l'affichage, le métier et les données |
+| 3 | [Contrats d'API, JSON et OpenAPI pour échanger sans surprise](../architecture/contrats-api-openapi.md) | BAC+2 | Écrire un contrat que les deux côtés respectent |
+| 4 | [Couplage, cohésion et tests, écrire du code qui se modifie sans crainte](../architecture/couplage-cohesion-tests.md) | BAC+2 | Découper pour modifier et tester sans crainte |
+| 5 | [Monolithe ou microservices, découper une application au bon moment](../architecture/monolithe-ou-microservices.md) | BAC+3 | Décider s'il faut séparer l'application |
+| 6 | [Conteneurs et Kubernetes, livrer la même chose partout](../architecture/conteneurs-kubernetes.md) | BAC+3 | Livrer le même programme partout, sans coupure |
+| 7 | [Intégration et déploiement continus, livrer souvent sans trembler](../architecture/integration-deploiement-continus.md) | BAC+3 | Tester et livrer chaque modification |
+| 8 | [Architecture événementielle, annoncer un fait au lieu d'appeler chacun](../architecture/architecture-evenementielle.md) | BAC+3 | Publier un fait et supporter les doublons |
+| 9 | [Monter en charge, servir dix fois plus de visiteurs](../architecture/monter-en-charge.md) | BAC+3 | Servir plus de monde sans gaspiller |
+| 10 | [Authentification, sessions, jetons et OAuth](../architecture/authentification-oauth-jwt.md) | BAC+3 | Vérifier qui parle et ce qu'il peut faire |
+| 11 | [Observabilité et fiabilité, savoir avant le client que le site va mal](../architecture/observabilite-fiabilite.md) | BAC+3 | Suivre un service et régler ses alertes |
+| 12 | [Choisir son architecture, décider et savoir pourquoi](../architecture/choisir-son-architecture.md) | BAC+3 | Comparer, décider et garder les raisons |
+| 13 | [Un modèle de langage sur sa propre machine](../architecture/modele-de-langage-local.md) | BAC+3 | Prévoir la mémoire et la vitesse d'un modèle |
+
 # Un chemin court selon votre projet
 
 | Votre projet | Cours à lire, dans l'ordre |

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 370" width="740" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Modules très liés et modules groupés</title>
+<rect x="1" y="1" width="738" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="237.5" y1="289.6" x2="295.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="289.6" x2="295.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="289.6" x2="237.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="65.0" y1="190.0" x2="295.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="65.0" y1="190.0" x2="237.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="65.0" y1="190.0" x2="122.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="90.4" x2="295.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="90.4" x2="237.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="90.4" x2="122.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="122.5" y1="90.4" x2="65.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="237.5" y1="90.4" x2="295.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="237.5" y1="90.4" x2="237.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="237.5" y1="90.4" x2="122.5" y2="289.6" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="237.5" y1="90.4" x2="65.0" y2="190.0" stroke="#dc2626" stroke-width="1.8"/>
+<line x1="237.5" y1="90.4" x2="122.5" y2="90.4" stroke="#dc2626" stroke-width="1.8"/>
+<circle cx="295" cy="190" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="238" cy="290" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="123" cy="290" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="65" cy="190" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="122" cy="90" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="237" cy="90" r="23" fill="#fecaca" stroke="#dc2626" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="34.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">tout dépend de tout</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="180.0" y="352.0" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">15 liens</text>
+<line x1="425.0" y1="270.0" x2="425.0" y2="110.0" stroke="#059669" stroke-width="2"/>
+<line x1="495.0" y1="190.0" x2="425.0" y2="110.0" stroke="#059669" stroke-width="2"/>
+<line x1="495.0" y1="190.0" x2="425.0" y2="270.0" stroke="#059669" stroke-width="2"/>
+<line x1="695.0" y1="270.0" x2="695.0" y2="110.0" stroke="#059669" stroke-width="2"/>
+<line x1="625.0" y1="190.0" x2="695.0" y2="110.0" stroke="#059669" stroke-width="2"/>
+<line x1="625.0" y1="190.0" x2="695.0" y2="270.0" stroke="#059669" stroke-width="2"/>
+<line x1="495.0" y1="190.0" x2="625.0" y2="190.0" stroke="#ea580c" stroke-width="3.4"/>
+<circle cx="425" cy="110" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<circle cx="425" cy="270" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<circle cx="495" cy="190" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<circle cx="695" cy="110" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<circle cx="695" cy="270" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<circle cx="625" cy="190" r="23" fill="#d1fae5" stroke="#059669" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="150.0" font-size="16.5" fill="#ea580c" text-anchor="middle" font-weight="bold">interface</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="34.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">deux groupes</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="352.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">7 liens</text>
+</svg>
