@@ -125,7 +125,7 @@ P = 150 * (Vc / 60)
 print("N =", fr(N, 1), "tr/min ; Vf =", fr(Vf, 2), "mm/min =",
       fr(Vf / 1000, 4), "m/min")
 print("t rainure 200 mm =", fr(t, 2), "s ; P coupe = Fc x Vc/60 =", fr(P, 1),
-      "W = ", fr(P / 1000, 2), "kW)")
+      "W =", fr(P / 1000, 3), "kW")
 ```
 
 ![Une droite donne le temps selon la longueur : 7,54 s pour 200 mm ; une droite pointillée, deux fois moins raide, correspond à une avance doublée](img/06-graphe-temps.svg)
