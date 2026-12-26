@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Arbre</title>
+<rect x="1" y="1" width="738" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="80.0" y1="165.0" x2="270.0" y2="65.0" stroke="#2563eb" stroke-width="3"/>
+<circle cx="270.0" cy="65.0" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="51.0" font-size="19" fill="#2563eb" text-anchor="end" font-weight="bold">entrée 1</text>
+<line x1="270.0" y1="65.0" x2="470.0" y2="32.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="470.0" cy="32.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="65.0" x2="470.0" y2="54.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="470.0" cy="54.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="65.0" x2="470.0" y2="76.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="470.0" cy="76.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="65.0" x2="470.0" y2="98.0" stroke="#2563eb" stroke-width="2"/>
+<circle cx="470.0" cy="98.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="72.0" font-size="19" fill="#2563eb" text-anchor="start" font-weight="bold">4 menus</text>
+<line x1="80.0" y1="165.0" x2="270.0" y2="165.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="270.0" cy="165.0" r="7" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="151.0" font-size="19" fill="#ea580c" text-anchor="end" font-weight="bold">entrée 2</text>
+<line x1="270.0" y1="165.0" x2="470.0" y2="132.0" stroke="#ea580c" stroke-width="2"/>
+<circle cx="470.0" cy="132.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="165.0" x2="470.0" y2="154.0" stroke="#ea580c" stroke-width="2"/>
+<circle cx="470.0" cy="154.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="165.0" x2="470.0" y2="176.0" stroke="#ea580c" stroke-width="2"/>
+<circle cx="470.0" cy="176.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="165.0" x2="470.0" y2="198.0" stroke="#ea580c" stroke-width="2"/>
+<circle cx="470.0" cy="198.0" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="172.0" font-size="19" fill="#ea580c" text-anchor="start" font-weight="bold">4 menus</text>
+<line x1="80.0" y1="165.0" x2="270.0" y2="265.0" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="270.0" cy="265.0" r="7" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="289.0" font-size="19" fill="#7c3aed" text-anchor="end" font-weight="bold">entrée 3</text>
+<line x1="270.0" y1="265.0" x2="470.0" y2="232.0" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="470.0" cy="232.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="265.0" x2="470.0" y2="254.0" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="470.0" cy="254.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="265.0" x2="470.0" y2="276.0" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="470.0" cy="276.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<line x1="270.0" y1="265.0" x2="470.0" y2="298.0" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="470.0" cy="298.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="272.0" font-size="19" fill="#7c3aed" text-anchor="start" font-weight="bold">4 menus</text>
+<circle cx="80.0" cy="165.0" r="8" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="66.0" y="200.0" font-size="18" fill="#1f2937" text-anchor="middle">départ</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="328.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">3 × 4 = 12 chemins, puis × 2 desserts = 24</text>
+</svg>

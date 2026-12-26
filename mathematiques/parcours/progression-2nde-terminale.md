@@ -75,6 +75,8 @@ flowchart TB
 > **Cours** : [Fonctions de référence et second degré : carré, inverse, racine, parabole](../fil-1-linearite/fonctions-reference-second-degre.md)
 >
 > **Suite en première** : [Polynômes du second degré : trois écritures d'une même parabole](../fil-1-linearite/polynomes-second-degre.md) (forme canonique, discriminant, somme et produit des racines, signe)
+>
+> **À lire aussi** : [Intervalles et valeur absolue](../../lycee/mathematiques-seconde/01-intervalles-valeur-absolue.md), [Inéquations et tableaux de signes](../../lycee/mathematiques-seconde/02-inequations-tableaux-de-signes.md)
 
 - **Prérequis** : fonctions (P1.3).
 - **Extension** : dérivation (P2.2) — qui *automatise* la lecture des variations.
@@ -96,6 +98,8 @@ flowchart TB
 # P2.2 · Dérivation *(fil 1, 1ère)* ⭐ pivot du palier
 
 > **Cours** : [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md)
+>
+> **À lire aussi** : [Convexité et point d'inflexion](../../lycee/mathematiques-terminale/03-convexite-point-inflexion.md)
 
 - **Prérequis** : variations (P2.1), proportionnalité locale.
 - **Extension** : intégrales (P2.5), équations différentielles (BUT : via mécanique/électricité).
@@ -113,6 +117,8 @@ $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h} \qquad (x^n)' = n\,x^{n-1} \qqu
 # P2.3 · Suites arithmétiques, géométriques, limites *(fil 1, 1ère-Tle)*
 
 > **Cours** : [Suites arithmétiques, géométriques et limites](../fil-1-linearite/suites-limites.md)
+>
+> **À lire aussi** : [Raisonnement par récurrence](../../lycee/mathematiques-terminale/01-raisonnement-par-recurrence.md)
 
 - **Prérequis** : fonctions (P1.3), proportionnalité (P1.1).
 - **Extension** : limites de fonctions, séries (BUT), calcul d'intérêts et de production cumulée.
@@ -184,6 +190,8 @@ flowchart TB
 # P2.6 · Produit scalaire *(fil 2, 1ère)*
 
 > **Cours** : [Produit scalaire : projeter, mesurer un angle, tester l'orthogonalité](../fil-2-geometrie-vecteurs/produit-scalaire.md)
+>
+> **À lire aussi** : [Équations de droites](../../lycee/mathematiques-seconde/03-equations-de-droites.md)
 
 - **Prérequis** : vecteurs (P1.7), cosinus (P1.8).
 - **Extension** : orthogonalité dans l'espace (P2.7), projections et torseurs (BUT).
@@ -257,6 +265,8 @@ flowchart TB
 # P2.9 · Radians, cercle trigonométrique, formules *(fil 3, 1ère)*
 
 > **Cours** : [Radians et cercle trigonométrique : faire tourner l'angle](../fil-3-trigonometrie/radians-cercle-trigo.md) et, pour les formules, [Formules d'addition : enchaîner deux rotations, additionner deux vibrations](../fil-3-trigonometrie/formules-addition.md)
+>
+> **À lire aussi** : [Fonctions sinus et cosinus](../../lycee/mathematiques-terminale/05-sinus-cosinus-equations.md)
 
 - **Prérequis** : cos/sin/tan du triangle rectangle (P1.8).
 - **Extension** : forme exponentielle des complexes (P2.10), engrenages et vibrations (BUT).
@@ -329,6 +339,8 @@ flowchart TB
 # P2.12 · Loi binomiale *(fil 4, Tle)*
 
 > **Cours** : [Probabilités conditionnelles et loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md)
+>
+> **À lire aussi** : [Dénombrement et combinaisons](../../lycee/mathematiques-terminale/04-denombrement-combinaisons.md)
 
 - **Prérequis** : probas conditionnelles (P2.11), écart type (P1.9).
 - **Programme officiel** : la loi binomiale (schéma de Bernoulli, épreuves indépendantes) est au programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019). La **loi normale n'y figure pas** : elle s'étudie en BAC+1, dans la ressource R1.03 du BUT GMP (voir la [progression BUT GMP](progression-but-gmp.md)).
@@ -357,6 +369,8 @@ flowchart TB
 # P2.13 · Algorithmique : fonctions, listes, résolution approchée *(fil 5, 1ère-Tle)*
 
 > **Cours** (dichotomie) : [Dichotomie : la boucle qui coupe en deux](../fil-5-algorithmique/dichotomie.md)
+>
+> **À lire aussi** : [Continuité et valeurs intermédiaires](../../lycee/mathematiques-terminale/02-continuite-valeurs-intermediaires.md)
 
 - **Prérequis** : boucles et tests (P1.11), fonctions (P2.1).
 - **Extension** : moindres carrés, simulation, méthodes numériques (BUT).

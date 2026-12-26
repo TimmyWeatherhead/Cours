@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" width="740" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Bus</title>
+<rect x="1" y="1" width="738" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<line x1="85.0" y1="320.0" x2="590.0" y2="320.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="324.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="85.0" y1="252.5" x2="590.0" y2="252.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="256.5" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="85.0" y1="212.0" x2="590.0" y2="212.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="216.0" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="85.0" y1="185.0" x2="590.0" y2="185.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="189.0" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="85.0" y1="117.5" x2="590.0" y2="117.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="76.0" y="121.5" font-size="12" fill="#374151" text-anchor="end">15</text>
+<line x1="85.0" y1="320.0" x2="85.0" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="85.0" y="340.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="133.1" y1="320.0" x2="133.1" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="133.1" y="340.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="277.4" y1="320.0" x2="277.4" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="277.4" y="340.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="517.9" y1="320.0" x2="517.9" y2="325.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.9" y="340.0" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<line x1="85.0" y1="320.0" x2="612.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="85.0" y1="320.0" x2="85.0" y2="30.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="618.0" y="325.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">km</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="38.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">total (km)</text>
+<line x1="85.0" y1="131.0" x2="133.1" y2="171.5" stroke="#2563eb" stroke-width="3.8"/>
+<line x1="133.1" y1="171.5" x2="277.4" y2="212.0" stroke="#2563eb" stroke-width="3.8"/>
+<line x1="277.4" y1="212.0" x2="517.9" y2="144.5" stroke="#2563eb" stroke-width="3.8"/>
+<line x1="517.9" y1="144.5" x2="566.0" y2="104.0" stroke="#2563eb" stroke-width="3.8"/>
+<rect x="120.1" y="362.0" width="26.0" height="20.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<line x1="115.1" y1="362.0" x2="133.1" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="151.1" y1="362.0" x2="133.1" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<rect x="264.4" y="362.0" width="26.0" height="20.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<line x1="259.4" y1="362.0" x2="277.4" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="295.4" y1="362.0" x2="277.4" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<rect x="504.9" y="362.0" width="26.0" height="20.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="2.4"/>
+<line x1="499.9" y1="362.0" x2="517.9" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="535.9" y1="362.0" x2="517.9" y2="350.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="277.4" y1="212.0" x2="277.4" y2="320.0" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 5"/>
+<circle cx="277.4" cy="212.0" r="8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="291.4" y="237.7" font-size="19.5" fill="#dc2626" text-anchor="start" font-weight="bold">8 km : le minimum</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="551.9" y="379.0" font-size="18" fill="#ea580c" text-anchor="start" font-weight="bold">maisons</text>
+</svg>
