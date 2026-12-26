@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le choix du moment</title>
+<rect x="1" y="1" width="658" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le choix du moment</text>
+<rect x="14.0" y="54.0" width="310.0" height="236.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Rendre 38 €</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="100.0" font-size="16" fill="#374151" text-anchor="middle">on prend toujours le plus gros possible</text>
+<rect x="60.0" y="112.0" width="70.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="131.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">20 €</text>
+<line x1="136.0" y1="126.0" x2="176.0" y2="126.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="131.0" font-size="15" fill="#1f2937" text-anchor="start">reste 18 €</text>
+<rect x="60.0" y="146.0" width="70.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="165.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">10 €</text>
+<line x1="136.0" y1="160.0" x2="176.0" y2="160.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="165.0" font-size="15" fill="#1f2937" text-anchor="start">reste 8 €</text>
+<rect x="60.0" y="180.0" width="70.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="199.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">5 €</text>
+<line x1="136.0" y1="194.0" x2="176.0" y2="194.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="199.0" font-size="15" fill="#1f2937" text-anchor="start">reste 3 €</text>
+<rect x="60.0" y="214.0" width="70.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2 €</text>
+<line x1="136.0" y1="228.0" x2="176.0" y2="228.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="start">reste 1 €</text>
+<rect x="60.0" y="248.0" width="70.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="95.0" y="267.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1 €</text>
+<line x1="136.0" y1="262.0" x2="176.0" y2="262.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="267.0" font-size="15" fill="#1f2937" text-anchor="start">reste 0 €</text>
+<rect x="336.0" y="54.0" width="310.0" height="236.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="78.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Rendre 6 avec 4, 3 et 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="100.0" font-size="16" fill="#374151" text-anchor="middle">le glouton se trompe ici</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="146.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">glouton</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="360.0" y="216.0" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">optimal</text>
+<rect x="436.0" y="126.0" width="44.0" height="32.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="458.0" y="147.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="488.0" y="126.0" width="44.0" height="32.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="147.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<rect x="540.0" y="126.0" width="44.0" height="32.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="562.0" y="147.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<rect x="436.0" y="196.0" width="44.0" height="32.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="458.0" y="217.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<rect x="488.0" y="196.0" width="44.0" height="32.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="510.0" y="217.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="147.0" font-size="17" fill="#dc2626" text-anchor="start" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="217.0" font-size="17" fill="#059669" text-anchor="start" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="324.0" font-size="14" fill="#374151" text-anchor="middle">38 = 20 + 10 + 5 + 2 + 1 : 5 unités, le minimum.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">6 = 3 + 3 : 2 unités suffisent.</text>
+</svg>

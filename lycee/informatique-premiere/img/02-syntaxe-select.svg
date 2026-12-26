@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 390" width="660" height="390" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Anatomie d&#x27;une requête SQL</title>
+<rect x="1" y="1" width="658" height="388" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Anatomie d&#x27;une requête SQL</text>
+<rect x="14.0" y="56.0" width="632.0" height="38.0" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="26" y="80" font-size="15" fill="#2563eb" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT</text>
+<text x="112" y="80" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_colis, masse_kg, D.type_defaut</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">quelles colonnes ?</text>
+<rect x="14.0" y="100.0" width="632.0" height="38.0" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="26" y="124" font-size="15" fill="#6b7280" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">FROM</text>
+<text x="112" y="124" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">COLIS AS C</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">quelle table ?</text>
+<rect x="14.0" y="144.0" width="632.0" height="38.0" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="26" y="168" font-size="15" fill="#7c3aed" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">JOIN</text>
+<text x="112" y="168" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">DEFAUT AS D ON D.id_colis = C.id_colis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="168.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">reliée à quoi ?</text>
+<rect x="14.0" y="188.0" width="632.0" height="38.0" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+<text x="26" y="212" font-size="15" fill="#ea580c" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">WHERE</text>
+<text x="112" y="212" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">C.masse_kg > 20</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="212.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">quelles lignes ?</text>
+<rect x="14.0" y="232.0" width="632.0" height="38.0" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="26" y="256" font-size="15" fill="#059669" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">ORDER BY</text>
+<text x="112" y="256" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">C.masse_kg DESC</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">dans quel ordre ?</text>
+<rect x="14.0" y="276.0" width="632.0" height="38.0" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="26" y="300" font-size="15" fill="#dc2626" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">LIMIT</text>
+<text x="112" y="300" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">3;</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">combien ?</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">On écrit les clauses dans cet ordre.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="374.0" font-size="14" fill="#374151" text-anchor="middle">La base calcule dans l&#x27;ordre FROM, JOIN, WHERE, SELECT, ORDER BY, LIMIT.</text>
+</svg>

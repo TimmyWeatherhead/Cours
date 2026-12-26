@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les trois états d&#x27;un processus</title>
+<rect x="1" y="1" width="658" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les trois états d&#x27;un processus</text>
+<rect x="45.0" y="95.0" width="130.0" height="50.0" rx="25.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="125.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">prêt</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="110.0" y="168.0" font-size="14" fill="#374151" text-anchor="middle">attend le processeur</text>
+<rect x="265.0" y="95.0" width="130.0" height="50.0" rx="25.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="125.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">élu</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="168.0" font-size="14" fill="#374151" text-anchor="middle">s&#x27;exécute</text>
+<rect x="485.0" y="95.0" width="130.0" height="50.0" rx="25.0" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="125.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">bloqué</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="550.0" y="168.0" font-size="14" fill="#374151" text-anchor="middle">attend un capteur</text>
+<line x1="178.0" y1="110.0" x2="260.0" y2="110.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<line x1="260.0" y1="130.0" x2="178.0" y2="130.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<line x1="398.0" y1="120.0" x2="480.0" y2="120.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="219.0" y="98.0" font-size="14" fill="#1f2937" text-anchor="middle">son tour</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="219.0" y="150.0" font-size="14" fill="#1f2937" text-anchor="middle">fin du temps</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="439.0" y="108.0" font-size="14" fill="#1f2937" text-anchor="middle">attente</text>
+<path d="M550,92 C520,46 140,46 112,90" fill="none" stroke="#6b7280" stroke-width="2.2"/>
+<line x1="114.0" y1="84.0" x2="111.0" y2="93.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle">la mesure est arrivée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="232.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">File des prêts :</text>
+<rect x="190.0" y="210.0" width="80.0" height="36.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="230.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="282.0" y="210.0" width="80.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="322.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="374.0" y="210.0" width="80.0" height="36.0" rx="3" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="414.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<line x1="466.0" y1="228.0" x2="516.0" y2="228.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="526.0" y="233.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">10 ms chacun</text>
+<path d="M560,246 C540,290 230,290 214,254" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="216.0" y1="262.0" x2="213.0" y2="250.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="385.0" y="300.0" font-size="14" fill="#374151" text-anchor="middle">puis retour au bout de la file</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">Tourniquet : chacun son tour, pendant un temps fixé (le quantum).</text>
+</svg>

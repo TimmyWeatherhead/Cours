@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 480" width="660" height="480" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le réseau pondéré de la cellule</title>
+<rect x="1" y="1" width="658" height="478" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réseau pondéré de la cellule</text>
+<line x1="250.0" y1="170.0" x2="80.0" y2="90.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="250.0" y1="170.0" x2="170.0" y2="280.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="250.0" y1="170.0" x2="400.0" y2="230.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="170.0" y1="280.0" x2="400.0" y2="230.0" stroke="#dc2626" stroke-width="4"/>
+<line x1="170.0" y1="280.0" x2="60.0" y2="370.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="400.0" y1="230.0" x2="400.0" y2="370.0" stroke="#dc2626" stroke-width="4"/>
+<rect x="139.0" y="117.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="165.0" y="135.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5 ms</text>
+<rect x="184.0" y="212.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="210.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">12 ms</text>
+<rect x="299.0" y="187.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="325.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">20 ms</text>
+<rect x="259.0" y="242.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="285.0" y="260.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">8 ms</text>
+<rect x="89.0" y="312.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="115.0" y="330.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3 ms</text>
+<rect x="374.0" y="287.0" width="52.0" height="26.0" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="305.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5 ms</text>
+<rect x="213.0" y="152.0" width="74.0" height="36.0" rx="18.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="250.0" y="144.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">0 ms</text>
+<rect x="48.0" y="72.0" width="64.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">IHM</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="80.0" y="64.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">5 ms</text>
+<rect x="118.0" y="262.0" width="104.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">convoyeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="316.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">12 ms</text>
+<rect x="363.0" y="212.0" width="74.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">robot</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="204.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">20 ms</text>
+<rect x="12.0" y="352.0" width="96.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="375.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">vitesse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="60.0" y="406.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">15 ms</text>
+<rect x="352.0" y="352.0" width="96.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="375.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">pression</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="406.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">25 ms</text>
+<rect x="474.0" y="70.0" width="172.0" height="144.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux chemins</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Par le robot :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="146.0" font-size="15" fill="#374151" text-anchor="middle">2 sauts, 25 ms</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="172.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Par le convoyeur :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="560.0" y="198.0" font-size="15" fill="#374151" text-anchor="middle">3 sauts, 25 ms</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="444.0" font-size="14" fill="#374151" text-anchor="middle">En violet : la distance depuis M221.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="464.0" font-size="14" fill="#374151" text-anchor="middle">En rouge : le chemin par le convoyeur, aussi court que l&#x27;autre.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Charger la palette : les plus lourds en bas</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Charger la palette : les plus lourds en bas</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="72.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Ordre d&#x27;arrivée sur le convoyeur (kg)</text>
+<rect x="78.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="106.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">18</text>
+<rect x="142.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">22</text>
+<rect x="206.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="234.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">19</text>
+<rect x="270.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="298.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">24</text>
+<rect x="334.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="362.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">18</text>
+<rect x="398.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="426.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">21</text>
+<rect x="462.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">20</text>
+<rect x="526.0" y="84.0" width="56.0" height="34.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="554.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">23</text>
+<line x1="330.0" y1="122.0" x2="330.0" y2="142.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="162.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Tri décroissant</text>
+<rect x="78.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="106.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">24</text>
+<rect x="142.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">23</text>
+<rect x="206.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="234.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">22</text>
+<rect x="270.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="298.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">21</text>
+<rect x="334.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="362.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">20</text>
+<rect x="398.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="426.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">19</text>
+<rect x="462.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="490.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">18</text>
+<rect x="526.0" y="174.0" width="56.0" height="34.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="554.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">18</text>
+<line x1="330.0" y1="212.0" x2="330.0" y2="232.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="296.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">3. Palette chargée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="318.0" font-size="14" fill="#374151" text-anchor="start">les légers en haut,</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="338.0" font-size="14" fill="#374151" text-anchor="start">les lourds en bas</text>
+<rect x="290.0" y="340.0" width="100.0" height="28.0" rx="3" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="359.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">24 kg</text>
+<rect x="394.0" y="340.0" width="100.0" height="28.0" rx="3" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="359.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">23 kg</text>
+<rect x="290.0" y="308.0" width="100.0" height="28.0" rx="3" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="327.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">22 kg</text>
+<rect x="394.0" y="308.0" width="100.0" height="28.0" rx="3" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="327.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">21 kg</text>
+<rect x="290.0" y="276.0" width="100.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">20 kg</text>
+<rect x="394.0" y="276.0" width="100.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">19 kg</text>
+<rect x="290.0" y="244.0" width="100.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="340.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">18 kg</text>
+<rect x="394.0" y="244.0" width="100.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="444.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">18 kg</text>
+<rect x="284.0" y="372.0" width="216.0" height="10.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">La masse totale est conservée : 165 kg.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le réseau 192.168.10.0/24</title>
+<rect x="1" y="1" width="658" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réseau 192.168.10.0/24</text>
+<rect x="84.0" y="60.0" width="114.0" height="44.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="141.0" y="87.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">192</text>
+<rect x="210.0" y="60.0" width="114.0" height="44.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="267.0" y="87.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">168</text>
+<rect x="336.0" y="60.0" width="114.0" height="44.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="393.0" y="87.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<rect x="462.0" y="60.0" width="114.0" height="44.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="519.0" y="87.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="267.0" y="128.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">réseau : 24 bits</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="519.0" y="128.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">machine : 8 bits</text>
+<rect x="30.0" y="156.0" width="40.0" height="44.0" rx="3" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.6"/>
+<rect x="70.0" y="156.0" width="520.0" height="44.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<rect x="590.0" y="156.0" width="40.0" height="44.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="184.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">machines : de .1 à .254, soit 254</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="50.0" y="184.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">.0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="184.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">.255</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="30.0" y="222.0" font-size="14" fill="#374151" text-anchor="start">adresse du réseau</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="222.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">diffusion</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="262.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">M221 : 192.168.10.1. Masque : 255.255.255.0</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="324.0" font-size="14" fill="#374151" text-anchor="middle">Trame de 1500 octets à 100 Mbit/s :</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">8 × 1500 / 10⁸ = 1,2 × 10⁻⁴ s = 0,12 ms</text>
+</svg>

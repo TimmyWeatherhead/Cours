@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Choisir des tâches sans chevauchement</title>
+<rect x="1" y="1" width="658" height="318" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Choisir des tâches sans chevauchement</text>
+<line x1="150.0" y1="84.0" x2="150.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="150.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">8 h</text>
+<line x1="246.0" y1="84.0" x2="246.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">9 h</text>
+<line x1="342.0" y1="84.0" x2="342.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="342.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">10 h</text>
+<line x1="438.0" y1="84.0" x2="438.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="438.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">11 h</text>
+<line x1="534.0" y1="84.0" x2="534.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">12 h</text>
+<line x1="630.0" y1="84.0" x2="630.0" y2="258.0" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="76.0" font-size="14" fill="#374151" text-anchor="middle">13 h</text>
+<rect x="150.0" y="92.0" width="192.0" height="30.0" rx="4" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.0" y="112.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="112.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">ventouses</text>
+<rect x="246.0" y="132.0" width="192.0" height="30.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="342.0" y="152.0" font-size="14" fill="#1f2937" text-anchor="middle">écartée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="152.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">convoyeur</text>
+<rect x="342.0" y="172.0" width="192.0" height="30.0" rx="4" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="438.0" y="192.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">gardée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">contrôle M221</text>
+<rect x="438.0" y="212.0" width="192.0" height="30.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="534.0" y="232.0" font-size="14" fill="#1f2937" text-anchor="middle">écartée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="140.0" y="232.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">vidange</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="284.0" font-size="14" fill="#374151" text-anchor="middle">On trie par heure de fin, puis on garde si la tâche est compatible.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="304.0" font-size="14" fill="#374151" text-anchor="middle">Résultat : 2 tâches, le maximum.</text>
+</svg>

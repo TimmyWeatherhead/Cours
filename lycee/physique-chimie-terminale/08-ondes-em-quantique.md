@@ -296,7 +296,7 @@ $$E = \frac{hc}{\lambda} = \frac{1{,}988 \times 10^{-25}}{2{,}50 \times 10^{-7}}
 $$E = \frac{7{,}95 \times 10^{-19}}{1{,}602 \times 10^{-19}} = 4{,}96\ \text{eV}$$
 
 ::: demonstration
-**Données.** $\lambda = 250$ nm = 2,50×10⁻⁷ m ; $h = 6,626×10⁻³⁴ J·s ; $c = 3,00×10⁸ m/s.
+**Données.** $\lambda = 250$ nm = 2,50×10⁻⁷ m ; $h = 6{,}626 \times 10^{-34}\ \text{J·s}$ ; $c = 3{,}00 \times 10^{8}\ \text{m/s}$.
 
 **On cherche.** $E$ en J puis en eV.
 
@@ -528,7 +528,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 2. Un électron est arraché, avec au plus 1,0 eV d'énergie cinétique. À revoir : [Effet photoélectrique : hν = W + E_c,max](#effet-photoelectrique-h-w-e-c-max).
 3. Non. Il y a plus de photons, mais chacun reste trop faible. À revoir : [Pièges classiques](#pieges-classiques).
 4. Ses niveaux d'énergie sont fixes : seuls certains écarts existent. À revoir : [Niveaux d'énergie de l'atome : ΔE = hν](#niveaux-d-energie-de-l-atome-e-h).
-5. Il se déplace vers les courtes longueurs d'onde. À revoir : [Loi de Wien : λ_max·T = 2,898×10⁻³ m·K](#loi-de-wien-max-t-2-898-10-m-k).
+5. Il se déplace vers les courtes longueurs d'onde. À revoir : [Loi de Wien : λ_max·T = 2,898×10⁻³ m·K](#loi-de-wien-maxt-2-898-10-mk).
 
 ## L'essentiel
 

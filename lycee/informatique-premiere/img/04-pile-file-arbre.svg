@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois façons de ranger</title>
+<rect x="1" y="1" width="658" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois façons de ranger</text>
+<rect x="14.0" y="54.0" width="204.0" height="248.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La pile</text>
+<rect x="228.0" y="54.0" width="204.0" height="248.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La file</text>
+<rect x="442.0" y="54.0" width="204.0" height="248.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;arbre</text>
+<rect x="41.0" y="112.0" width="110.0" height="36.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="96.0" y="135.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">palette 3</text>
+<rect x="41.0" y="154.0" width="110.0" height="36.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="96.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">palette 2</text>
+<rect x="41.0" y="196.0" width="110.0" height="36.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="96.0" y="219.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">palette 1</text>
+<line x1="156.0" y1="130.0" x2="206.0" y2="106.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#m2563eb)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="268.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">sortie : 3, 2, 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="290.0" font-size="14" fill="#374151" text-anchor="middle">on reprend par le dessus</text>
+<rect x="258.0" y="150.0" width="44.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="175.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">101</text>
+<rect x="308.0" y="150.0" width="44.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="175.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">102</text>
+<rect x="358.0" y="150.0" width="44.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="175.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">104</text>
+<line x1="254.0" y1="208.0" x2="232.0" y2="208.0" stroke="#ea580c" stroke-width="2.2" marker-end="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="262.0" y="213.0" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">sortie</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="400.0" y="140.0" font-size="14" fill="#b45309" text-anchor="end" font-weight="bold">entrée</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="268.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">sortie : 101, 102, 104</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="290.0" font-size="14" fill="#374151" text-anchor="middle">on reprend par l&#x27;avant</text>
+<rect x="469.0" y="108.0" width="150.0" height="36.0" rx="18.0" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="131.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">masse &gt; 20 kg ?</text>
+<line x1="516.0" y1="146.0" x2="490.0" y2="192.0" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#m7c3aed)"/>
+<line x1="572.0" y1="146.0" x2="598.0" y2="192.0" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#m7c3aed)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="484.0" y="166.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">non</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="604.0" y="166.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">oui</text>
+<rect x="446.0" y="194.0" width="84.0" height="36.0" rx="18.0" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="488.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">60 kPa</text>
+<rect x="558.0" y="194.0" width="84.0" height="36.0" rx="18.0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="600.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">80 kPa</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="268.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3 nœuds, hauteur 1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="290.0" font-size="14" fill="#374151" text-anchor="middle">une question suffit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="334.0" font-size="14" fill="#374151" text-anchor="middle">Pile : dernier entré, premier sorti (LIFO).</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">File : premier entré, premier sorti (FIFO).</text>
+</svg>

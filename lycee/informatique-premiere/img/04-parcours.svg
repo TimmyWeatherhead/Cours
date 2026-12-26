@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quatre façons de parcourir un arbre</title>
+<rect x="1" y="1" width="658" height="368" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quatre façons de parcourir un arbre</text>
+<line x1="170.0" y1="90.0" x2="100.0" y2="180.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="170.0" y1="90.0" x2="240.0" y2="180.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="100.0" y1="180.0" x2="56.0" y2="270.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="100.0" y1="180.0" x2="144.0" y2="270.0" stroke="#6b7280" stroke-width="2"/>
+<circle cx="170" cy="90" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="170.0" y="95.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="100" cy="180" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="100.0" y="185.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="240" cy="180" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="240.0" y="185.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="56" cy="270" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="56.0" y="275.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="144" cy="270" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="144.0" y="275.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<rect x="310.0" y="56.0" width="336.0" height="58.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="80.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">préfixe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="101.0" font-size="14" fill="#374151" text-anchor="start">racine, gauche, droite</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="92.0" font-size="18" fill="#2563eb" text-anchor="end" font-weight="bold">A B D E C</text>
+<rect x="310.0" y="122.0" width="336.0" height="58.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="146.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">infixe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="167.0" font-size="14" fill="#374151" text-anchor="start">gauche, racine, droite</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="158.0" font-size="18" fill="#ea580c" text-anchor="end" font-weight="bold">D B E A C</text>
+<rect x="310.0" y="188.0" width="336.0" height="58.0" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="212.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">postfixe</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="233.0" font-size="14" fill="#374151" text-anchor="start">gauche, droite, racine</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="224.0" font-size="18" fill="#7c3aed" text-anchor="end" font-weight="bold">D E B C A</text>
+<rect x="310.0" y="254.0" width="336.0" height="58.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="278.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">en largeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="324.0" y="299.0" font-size="14" fill="#374151" text-anchor="start">niveau par niveau</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="632.0" y="290.0" font-size="18" fill="#059669" text-anchor="end" font-weight="bold">A B C D E</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="354.0" font-size="14" fill="#374151" text-anchor="middle">A est la racine ; C, D et E sont des feuilles.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 450" width="660" height="450" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Le plan d&#x27;adressage de la cellule</title>
+<rect x="1" y="1" width="658" height="448" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le plan d&#x27;adressage de la cellule</text>
+<rect x="14.0" y="56.0" width="430.0" height="236.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="82.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Cellule : 192.168.10.0/24</text>
+<line x1="34.0" y1="196.0" x2="424.0" y2="196.0" stroke="#6b7280" stroke-width="4"/>
+<rect x="30.0" y="102.0" width="126.0" height="54.0" rx="5" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="93.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">IHM</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="93.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle">.10</text>
+<line x1="93.0" y1="156.0" x2="93.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="166.0" y="102.0" width="126.0" height="54.0" rx="5" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">convoyeur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle">.20</text>
+<line x1="229.0" y1="156.0" x2="229.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="302.0" y="102.0" width="126.0" height="54.0" rx="5" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">vitesse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle">.21</text>
+<line x1="365.0" y1="156.0" x2="365.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="30.0" y="224.0" width="126.0" height="54.0" rx="5" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="93.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">robot</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="93.0" y="267.0" font-size="14" fill="#1f2937" text-anchor="middle">.30</text>
+<line x1="93.0" y1="224.0" x2="93.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="166.0" y="224.0" width="126.0" height="54.0" rx="5" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">pression</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.0" y="267.0" font-size="14" fill="#1f2937" text-anchor="middle">.31</text>
+<line x1="229.0" y1="224.0" x2="229.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="302.0" y="224.0" width="126.0" height="54.0" rx="5" fill="#93c5fd" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="365.0" y="267.0" font-size="14" fill="#1f2937" text-anchor="middle">.1</text>
+<line x1="365.0" y1="224.0" x2="365.0" y2="196.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="504.0" y="150.0" width="142.0" height="100.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="174.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Atelier</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.0" y="206.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">10.0.0.0/8</text>
+<line x1="430.0" y1="250.0" x2="500.0" y2="220.0" stroke="#6b7280" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="472.0" y="280.0" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">passerelle</text>
+<rect x="60.0" y="310.0" width="230.0" height="28.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="175.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">destination</text>
+<rect x="290.0" y="310.0" width="310.0" height="28.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">sortie, pour l&#x27;IHM</text>
+<rect x="60.0" y="338.0" width="230.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="175.0" y="357.0" font-size="14" fill="#1f2937" text-anchor="middle">192.168.10.0/24</text>
+<rect x="290.0" y="338.0" width="310.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="357.0" font-size="14" fill="#1f2937" text-anchor="middle">directe</text>
+<rect x="60.0" y="366.0" width="230.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="175.0" y="385.0" font-size="14" fill="#1f2937" text-anchor="middle">0.0.0.0/0</text>
+<rect x="290.0" y="366.0" width="310.0" height="28.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="445.0" y="385.0" font-size="14" fill="#1f2937" text-anchor="middle">par la passerelle 192.168.10.1</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#374151" text-anchor="middle">Masque : 255.255.255.0. Au plus 254 machines.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="434.0" font-size="14" fill="#374151" text-anchor="middle">Une page de 120 ko demande 80 trames et 9,6 ms.</text>
+</svg>

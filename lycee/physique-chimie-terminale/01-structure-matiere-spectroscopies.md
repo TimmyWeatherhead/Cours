@@ -523,7 +523,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 **Solution**
 
-1. L'absorbance $A$ : elle est proportionnelle à $c$, tant que la solution est diluée. À revoir : [Loi de Beer-Lambert : A = ε·l·c](#loi-de-beer-lambert-a-l-c).
+1. L'absorbance $A$ : elle est proportionnelle à $c$, tant que la solution est diluée. À revoir : [Loi de Beer-Lambert : A = ε·l·c](#loi-de-beer-lambert-a-lc).
 2. $0{,}24/12 = 0{,}020\,\text{mol/L}$. À revoir : [Exemple travaillé](#exemple-travaille).
 3. L'infrarouge : bande forte vers 1 700 cm⁻¹. À revoir : [Le spectre infrarouge : nombre d'onde ν̃ = 1/λ](#le-spectre-infrarouge-nombre-d-onde-1).
 4. Pour garder une absorbance inférieure à 2 environ, là où la mesure est fiable. À revoir : [Exercice 3 — Dosage d'un bain de traitement de surface (dilution)](#exercice-3-dosage-d-un-bain-de-traitement-de-surface-dilution).

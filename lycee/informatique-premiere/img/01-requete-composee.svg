@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Les colis de plus de 20 kg du 2 décembre 2026</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les colis de plus de 20 kg du 2 décembre 2026</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="72.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les cinq colis et leur palette</text>
+<rect x="70.0" y="86.0" width="110.0" height="28.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">id_colis</text>
+<rect x="180.0" y="86.0" width="110.0" height="28.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">id_palette</text>
+<rect x="290.0" y="86.0" width="130.0" height="28.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">masse_kg</text>
+<rect x="420.0" y="86.0" width="170.0" height="28.0" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">date_prod</text>
+<rect x="70.0" y="114.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="133.0" font-size="14" fill="#1f2937" text-anchor="middle">101</text>
+<rect x="180.0" y="114.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="133.0" font-size="14" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="290.0" y="114.0" width="130.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="133.0" font-size="14" fill="#1f2937" text-anchor="middle">18</text>
+<rect x="420.0" y="114.0" width="170.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="133.0" font-size="14" fill="#1f2937" text-anchor="middle">2026-12-01</text>
+<rect x="70.0" y="142.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">102</text>
+<rect x="180.0" y="142.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="290.0" y="142.0" width="130.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">22</text>
+<rect x="420.0" y="142.0" width="170.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle">2026-12-01</text>
+<rect x="70.0" y="170.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="189.0" font-size="14" fill="#1f2937" text-anchor="middle">103</text>
+<rect x="180.0" y="170.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="189.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="290.0" y="170.0" width="130.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="189.0" font-size="14" fill="#1f2937" text-anchor="middle">19</text>
+<rect x="420.0" y="170.0" width="170.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="189.0" font-size="14" fill="#1f2937" text-anchor="middle">2026-12-02</text>
+<rect x="70.0" y="198.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">104</text>
+<rect x="180.0" y="198.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="290.0" y="198.0" width="130.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">24</text>
+<rect x="420.0" y="198.0" width="170.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle">2026-12-02</text>
+<rect x="70.0" y="226.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="125.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle">105</text>
+<rect x="180.0" y="226.0" width="110.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="235.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="290.0" y="226.0" width="130.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="355.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle">18</text>
+<rect x="420.0" y="226.0" width="170.0" height="28.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle">2026-12-02</text>
+<rect x="70.0" y="198.0" width="520.0" height="28.0" rx="0" fill="none" stroke="#059669" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="282.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">Résultat : 1 ligne</text>
+<rect x="165.0" y="292.0" width="110.0" height="24.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="309.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">id_palette</text>
+<rect x="275.0" y="292.0" width="110.0" height="24.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="309.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">id_colis</text>
+<rect x="385.0" y="292.0" width="110.0" height="24.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="309.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">masse_kg</text>
+<rect x="165.0" y="316.0" width="110.0" height="24.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.0" y="333.0" font-size="14" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="275.0" y="316.0" width="110.0" height="24.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="333.0" font-size="14" fill="#1f2937" text-anchor="middle">104</text>
+<rect x="385.0" y="316.0" width="110.0" height="24.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="440.0" y="333.0" font-size="14" fill="#1f2937" text-anchor="middle">24</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Le colis 102 pèse 22 kg, mais sa palette date du 1er décembre.</text>
+</svg>

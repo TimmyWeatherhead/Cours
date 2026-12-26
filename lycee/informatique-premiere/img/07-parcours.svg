@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Deux parcours depuis M221</title>
+<rect x="1" y="1" width="658" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux parcours depuis M221</text>
+<rect x="14.0" y="52.0" width="310.0" height="264.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="169.0" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">En largeur (BFS) : une file</text>
+<line x1="164.0" y1="114.0" x2="260.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="164.0" y1="114.0" x2="74.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="164.0" y1="114.0" x2="164.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="74.0" y1="204.0" x2="164.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="74.0" y1="204.0" x2="74.0" y2="294.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="164.0" y1="204.0" x2="184.0" y2="294.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="124.0" y="97.0" width="80.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="119.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. M221</text>
+<rect x="21.0" y="187.0" width="106.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. conv.</text>
+<rect x="132.0" y="187.0" width="64.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="164.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3. robot</text>
+<rect x="225.0" y="187.0" width="70.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="260.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4. IHM</text>
+<rect x="28.0" y="277.0" width="92.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="299.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5. vitesse</text>
+<rect x="138.0" y="277.0" width="92.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="184.0" y="299.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6. pression</text>
+<rect x="336.0" y="52.0" width="310.0" height="264.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="491.0" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">En profondeur (DFS) : une pile</text>
+<line x1="486.0" y1="114.0" x2="582.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="486.0" y1="114.0" x2="396.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="486.0" y1="114.0" x2="486.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="396.0" y1="204.0" x2="486.0" y2="204.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="396.0" y1="204.0" x2="396.0" y2="294.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="486.0" y1="204.0" x2="506.0" y2="294.0" stroke="#6b7280" stroke-width="2"/>
+<rect x="446.0" y="97.0" width="80.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="486.0" y="119.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1. M221</text>
+<rect x="343.0" y="187.0" width="106.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="396.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2. conv.</text>
+<rect x="454.0" y="187.0" width="64.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="486.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4. robot</text>
+<rect x="547.0" y="187.0" width="70.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="582.0" y="209.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6. IHM</text>
+<rect x="350.0" y="277.0" width="92.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="396.0" y="299.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">3. vitesse</text>
+<rect x="460.0" y="277.0" width="92.0" height="34.0" rx="17.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="506.0" y="299.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">5. pression</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="344.0" font-size="14" fill="#374151" text-anchor="middle">Les numéros donnent l&#x27;ordre de visite. « conv. » : convoyeur.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">En largeur, on visite niveau par niveau.</text>
+</svg>

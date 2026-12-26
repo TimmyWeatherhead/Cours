@@ -534,7 +534,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. La tache centrale s'élargit : $\theta \approx \lambda/a$. À revoir : [La diffraction : l'onde « contourne » les obstacles](#la-diffraction-l-onde-contourne-les-obstacles).
 2. La différence de marche est un multiple entier de la longueur d'onde. À revoir : [Les interférences de Young et l'effet Doppler](#les-interferences-de-young-et-l-effet-doppler).
-3. Il double : $i = \lambda D/d$. À revoir : [Interférences de Young : δ ≈ d·x/D et i = λD/d](#interferences-de-young-d-x-d-et-i-d-d).
+3. Il double : $i = \lambda D/d$. À revoir : [Interférences de Young : δ ≈ d·x/D et i = λD/d](#interferences-de-young-dx-d-et-i-d-d).
 4. Plus grave : la fréquence reçue est plus petite. À revoir : [Effet Doppler : f_r ≈ f_e·(1 + v/c)](#effet-doppler-f-r-f-e-1-v-c).
 5. L'onde fait l'aller et le retour, et chaque trajet ajoute un décalage. À revoir : [Exercice 7 — Mesurer distance et vitesse des caisses de la cellule de palettisation par ultrasons (exercice pivot : capteur à ultrasons en atelier)](#exercice-7-mesurer-distance-et-vitesse-des-caisses-de-la-cellule-de-palettisation-par-ultrasons-exercice-pivot-capteur-a-ultrasons-en-atelier).
 

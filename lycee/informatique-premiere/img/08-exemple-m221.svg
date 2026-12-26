@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Trois tâches sur un seul processeur</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Trois tâches sur un seul processeur</text>
+<rect x="14.0" y="60.0" width="170.0" height="36.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="83.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">capteur de pression</text>
+<line x1="188.0" y1="78.0" x2="246.0" y2="92.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="14.0" y="104.0" width="170.0" height="36.0" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="99.0" y="127.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">capteur de vitesse</text>
+<line x1="188.0" y1="122.0" x2="246.0" y2="108.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="250.0" y="58.0" width="160.0" height="84.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="82.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Automate M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="104.0" font-size="16" fill="#374151" text-anchor="middle">processeur et</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="126.0" font-size="16" fill="#374151" text-anchor="middle">mémoire</text>
+<rect x="476.0" y="60.0" width="170.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="561.0" y="83.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">ventouses, convoyeur</text>
+<line x1="414.0" y1="92.0" x2="472.0" y2="78.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<rect x="476.0" y="104.0" width="170.0" height="36.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="561.0" y="127.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">IHM (écran)</text>
+<line x1="414.0" y1="108.0" x2="472.0" y2="122.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="194.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">pression</text>
+<line x1="130.0" y1="206.0" x2="630.0" y2="206.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="130.0" y="174.0" width="62.5" height="30.0" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="161.2" y="194.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="236.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">ventouse</text>
+<line x1="130.0" y1="248.0" x2="630.0" y2="248.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="192.5" y="216.0" width="62.5" height="30.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="223.8" y="236.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<rect x="317.5" y="216.0" width="62.5" height="30.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="348.8" y="236.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="120.0" y="278.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">IHM</text>
+<line x1="130.0" y1="290.0" x2="630.0" y2="290.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="255.0" y="258.0" width="62.5" height="30.0" rx="3" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="286.2" y="278.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<rect x="380.0" y="258.0" width="250.0" height="30.0" rx="3" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="278.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">40</text>
+<line x1="130.0" y1="172.0" x2="130.0" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="130.0" y="316.0" font-size="14" fill="#374151" text-anchor="middle">0</text>
+<line x1="192.5" y1="172.0" x2="192.5" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="192.5" y="316.0" font-size="14" fill="#374151" text-anchor="middle">10</text>
+<line x1="255.0" y1="172.0" x2="255.0" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="255.0" y="316.0" font-size="14" fill="#374151" text-anchor="middle">20</text>
+<line x1="317.5" y1="172.0" x2="317.5" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="317.5" y="316.0" font-size="14" fill="#374151" text-anchor="middle">30</text>
+<line x1="380.0" y1="172.0" x2="380.0" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="380.0" y="316.0" font-size="14" fill="#374151" text-anchor="middle">40</text>
+<line x1="442.5" y1="172.0" x2="442.5" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="442.5" y="316.0" font-size="14" fill="#374151" text-anchor="middle">50</text>
+<line x1="505.0" y1="172.0" x2="505.0" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="505.0" y="316.0" font-size="14" fill="#374151" text-anchor="middle">60</text>
+<line x1="567.5" y1="172.0" x2="567.5" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="567.5" y="316.0" font-size="14" fill="#374151" text-anchor="middle">70</text>
+<line x1="630.0" y1="172.0" x2="630.0" y2="298.0" stroke="#d1d5db" stroke-width="1" stroke-dasharray="3 4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="316.0" font-size="14" fill="#374151" text-anchor="middle">80</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="630.0" y="336.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">temps (ms)</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">Chacun travaille 10 ms, puis laisse la place.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Fin : pression à 10 ms, ventouse à 40 ms, IHM à 80 ms</text>
+</svg>

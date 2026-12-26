@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Schéma relationnel de la cellule de palettisation</title>
+<rect x="1" y="1" width="658" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Schéma relationnel de la cellule de palettisation</text>
+<rect x="14.0" y="60.0" width="180.0" height="190.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="104.0" y="84.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">PALETTE</text>
+<text x="28" y="112" font-size="14" fill="#2563eb" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_palette</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="182.0" y="112.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">PK</text>
+<text x="28" y="136" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">date_prod</text>
+<text x="28" y="160" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">nb_colis</text>
+<text x="28" y="184" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">masse_totale_kg</text>
+<text x="28" y="208" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">etat</text>
+<rect x="240.0" y="60.0" width="180.0" height="190.0" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="84.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">COLIS</text>
+<text x="254" y="112" font-size="14" fill="#2563eb" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_colis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.0" y="112.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">PK</text>
+<text x="254" y="136" font-size="14" fill="#b45309" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_palette</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="408.0" y="136.0" font-size="14" fill="#b45309" text-anchor="end" font-weight="bold">FK</text>
+<text x="254" y="160" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">longueur_mm</text>
+<text x="254" y="184" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">largeur_mm</text>
+<text x="254" y="208" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">hauteur_mm</text>
+<text x="254" y="232" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">masse_kg</text>
+<rect x="466.0" y="60.0" width="180.0" height="190.0" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="84.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">DEFAUT</text>
+<text x="480" y="112" font-size="14" fill="#2563eb" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_defaut</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="112.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">PK</text>
+<text x="480" y="136" font-size="14" fill="#b45309" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">id_colis</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="634.0" y="136.0" font-size="14" fill="#b45309" text-anchor="end" font-weight="bold">FK</text>
+<text x="480" y="160" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">type_defaut</text>
+<text x="480" y="184" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">heure</text>
+<text x="480" y="208" font-size="14" fill="#1f2937" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">gravite</text>
+<line x1="238.0" y1="131.0" x2="198.0" y2="110.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<line x1="464.0" y1="131.0" x2="424.0" y2="110.0" stroke="#6b7280" stroke-width="2.2" marker-end="url(#m6b7280)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="284.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">PK : clé primaire. Elle identifie la ligne.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="308.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">FK : clé étrangère. Elle désigne une ligne d&#x27;une autre table.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="364.0" font-size="14" fill="#374151" text-anchor="middle">Chaque table décrit une seule sorte d&#x27;objets.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="384.0" font-size="14" fill="#374151" text-anchor="middle">Les flèches vont de la clé étrangère à la clé primaire.</text>
+</svg>
