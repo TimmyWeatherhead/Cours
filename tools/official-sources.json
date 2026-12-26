@@ -383,6 +383,18 @@
       "replaced_by": null,
       "verified": "2026-12-13",
       "note": "Fiche nationale « Master Mathématiques et applications », niveau 7, active ; publiée le 19-07-2024, échéance de l'enregistrement le 31-08-2029, dernière délivrance possible le 31-08-2032. Référentiel de compétences (pas de programme de contenu national)."
+    },
+    {
+      "id": "master-informatique-rncp39278",
+      "citation": "Master Informatique, fiche nationale RNCP39278 (France compétences)",
+      "authority": "france",
+      "url": "https://www.francecompetences.fr/recherche/rncp/39278/",
+      "status": "en vigueur",
+      "applies_from": null,
+      "applies_until": "2029-08-31",
+      "replaced_by": null,
+      "verified": "2026-12-26",
+      "note": "Fiche nationale « Master Informatique », niveau 7, active ; échéance de l'enregistrement le 31-08-2029 ; remplace la fiche RNCP34126. Sept blocs BC01 à BC07, dont BC05 « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux et avancés de l'informatique », BC06 « Concevoir des systèmes complexes et conduire des projets collaboratifs avancés » et BC07 « Analyser, valider et vérifier des résultats complexes ». Référentiel de compétences (pas de programme de contenu national)."
     }
   ]
 }

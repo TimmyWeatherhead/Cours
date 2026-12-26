@@ -6633,6 +6633,142 @@
         "fingerprint": "3504eee25687",
         "invariants": "cff3c1a425aa",
         "drawings": "bffaabe6c394"
+      },
+      {
+        "agent": "prof",
+        "pass": 23,
+        "date": "2026-12-26",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "sources",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 6 sur 7 répondent 200 ; la dernière est injoignable ce jour, à revérifier.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 13,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 28,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 29,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 30,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 31,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 8 blocs sur 8 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 32,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 33,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 15,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "1fa9cc420c64",
+        "invariants": "5cb7e4e64ef5",
+        "drawings": "7d5a9fed1486"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -7421,6 +7557,142 @@
         "fingerprint": "08b35f8ff6cc",
         "invariants": "5f688d7e5471",
         "drawings": "46e24a1e1d3d"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 8 sur 8 répondent 200.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 13,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Exécution : 8 blocs sur 8 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 26,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "f8a5f8f0efc2",
+        "invariants": "84d03528ce2b",
+        "drawings": "8cb053b9325d"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -17500,6 +17772,142 @@
         "fingerprint": "b716d70d6a5e",
         "invariants": "25f71ea51d70",
         "drawings": "b8431b19fedb"
+      },
+      {
+        "agent": "prof",
+        "pass": 25,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "sources",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 9 sur 9 répondent 200.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 26,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 27,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 28,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 29,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 8 blocs sur 8 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 30,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 31,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "99d44e7094c1",
+        "invariants": "cb4b256d2909",
+        "drawings": "56de41e5ea33"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
@@ -19465,6 +19873,142 @@
         "fingerprint": "d7ad5f2369c1",
         "invariants": "469711807db3",
         "drawings": "122d050559fa"
+      },
+      {
+        "agent": "prof",
+        "pass": 27,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "sources",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 8 sur 8 répondent 200.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 26,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 27,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 28,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 29,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 9 blocs sur 9 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 30,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 31,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "e74004a5264f",
+        "invariants": "496907131e32",
+        "drawings": "2e376f31e604"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md": [
@@ -20489,6 +21033,142 @@
         "fingerprint": "1170235c7647",
         "invariants": "3b31837dcc7c",
         "drawings": "a88808166dae"
+      },
+      {
+        "agent": "prof",
+        "pass": 27,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "sources",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 7 sur 8 répondent 200 ; la dernière est injoignable ce jour, à revérifier.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 29,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 30,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 31,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 32,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 7 blocs sur 7 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 33,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 34,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de"
+      },
+      {
+        "agent": "schemas",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "99136af7cfa6",
+        "invariants": "ebccde20b8de",
+        "drawings": "a2148363293d"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
@@ -22270,6 +22950,142 @@
         "fingerprint": "7497985d1d26",
         "invariants": "f225352a91c5",
         "drawings": "f793ece7b959"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "sources",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 9 sur 9 répondent 200.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 26,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 27,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 28,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 29,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 7 blocs sur 7 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 30,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 31,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "a335c1f3d0e4",
+        "invariants": "a4c3837d9f0d",
+        "drawings": "819f3bf7f9df"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [
@@ -23447,6 +24263,142 @@
         "fingerprint": "130f5f0abdca",
         "invariants": "32afe336df24",
         "drawings": "da73af73ceae"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Code de l'ancien programme du DUT (2010) retiré du titre, à la demande de Timmy ; il reste dans l'en-tête du cours. Le corps du cours est identique.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée. Adresses appelées de nouveau : 9 sur 9 répondent 200.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Exécution : 8 blocs sur 8 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : Aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "0ad32cd36512",
+        "invariants": "551c6b90f9b4",
+        "drawings": "e5a9e67eefb6"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md": [
@@ -43143,6 +44095,16 @@
         "fingerprint": "b366d81afcc1",
         "invariants": "937a3bb3cdcf",
         "drawings": "f9c766070ded"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, le corps du cours est identique ; aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "434108b20e1a",
+        "invariants": "f1b0d777ef23",
+        "drawings": "9313cfa2655f"
       }
     ],
     "physique/fil-2-mouvement/cinematique-point-solide.md": [
@@ -43603,6 +44565,16 @@
         "fingerprint": "7834770fe776",
         "invariants": "1ec3c96c8d14",
         "drawings": "57dfe93f13c3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, le corps du cours est identique ; aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "f986164b4d50",
+        "invariants": "7a78fa5cf586",
+        "drawings": "a88564276b81"
       }
     ],
     "physique/fil-2-mouvement/dynamique-solide.md": [
@@ -44055,6 +45027,16 @@
         "fingerprint": "e5ee1efef03e",
         "invariants": "c9e83fa0faeb",
         "drawings": "24f573964d16"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, le corps du cours est identique ; aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "8d950f7553eb",
+        "invariants": "db72f25377c3",
+        "drawings": "a785c7175310"
       }
     ],
     "physique/fil-2-mouvement/mouvement-parabolique-plan-incline.md": [
@@ -80186,6 +81168,16 @@
         "fingerprint": "c6bdf1645fb9",
         "invariants": "557daaf9ba20",
         "drawings": "e9d0b5c5a30c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (code de l'ancien DUT retiré du titre) : comparaison automatique, le corps du cours est identique ; aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "9fad33c15825",
+        "invariants": "8e4d80f12c9c",
+        "drawings": "3f349c3301e4"
       }
     ],
     "resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md": [
@@ -135344,6 +136336,142 @@
         "fingerprint": "ffe666b3c06f",
         "invariants": "8d9a78d8f839",
         "drawings": "d4fc157f40ce"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Reclassement en BAC+5 : le contenu (la surveillance d'un modèle, que le programme du BUT ne nomme pas) dépasse le programme du BUT et répond à la fiche nationale du master Informatique. Classe, filière, étiquette, programme et schéma du fil rouge changés ; les liens « Sert à » vers des cours de BAC+3 sont retirés. Le reste du cours est inchangé.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Fiche RNCP39278 lue sur francecompetences.fr le 26 décembre 2026 : active jusqu'au 31-08-2029, compétences citées mot à mot. Adresses appelées : 4 sur 5 répondent 200 ; EUR-Lex répond 202 aux programmes.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 2 blocs sur 2 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : Aucun dessin ne change ; le schéma du fil rouge a été relu dans le texte. Les dessins n'ont pas été relus.",
+        "fingerprint": "291b46bbc6e5",
+        "invariants": "c98a5643abac",
+        "drawings": "1101abcee9a7"
       }
     ],
     "informatique/securite/reagir-a-un-incident.md": [
@@ -138640,6 +139768,142 @@
         "fingerprint": "4bcb878fe382",
         "invariants": "0f3133997db5",
         "drawings": "1b836e8c8f39"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Reclassement en BAC+5 : le contenu (le consensus, l'horloge à intervalle et la transaction répartie) dépasse le programme du BUT et répond à la fiche nationale du master Informatique. Classe, filière, étiquette, programme et schéma du fil rouge changés ; les liens « Sert à » vers des cours de BAC+3 sont retirés. Le reste du cours est inchangé.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Fiche RNCP39278 lue sur francecompetences.fr le 26 décembre 2026 : active jusqu'au 31-08-2029, compétences citées mot à mot. Adresses appelées : 7 sur 7 répondent 200.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 2 blocs sur 2 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+5, filière master, programme cité et schéma du fil rouge) : Aucun dessin ne change ; le schéma du fil rouge a été relu dans le texte. Les dessins n'ont pas été relus.",
+        "fingerprint": "241c49063b43",
+        "invariants": "b4872a2c0243",
+        "drawings": "559861a35877"
       }
     ],
     "informatique/bases-de-donnees/calculer-sur-un-grand-graphe.md": [
@@ -138796,6 +140060,142 @@
         "fingerprint": "cfbd31926f8f",
         "invariants": "7143a5584c83",
         "drawings": "db2ecf0e0bb5"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Reclassement en BAC+4 : le contenu (le calcul réparti par messages et le découpage d'un graphe entre serveurs) dépasse le programme du BUT et répond à la fiche nationale du master Informatique. Classe, filière, étiquette, programme et schéma du fil rouge changés ; les liens « Sert à » vers des cours de BAC+3 sont retirés. Le reste du cours est inchangé.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Fiche RNCP39278 lue sur francecompetences.fr le 26 décembre 2026 : active jusqu'au 31-08-2029, compétences citées mot à mot. Adresses appelées : 9 sur 9 répondent 200.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 2 blocs sur 2 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : Aucun dessin ne change ; le schéma du fil rouge a été relu dans le texte. Les dessins n'ont pas été relus.",
+        "fingerprint": "8457fb241cb0",
+        "invariants": "b69b54d54bef",
+        "drawings": "5a76f12021ed"
       }
     ],
     "informatique/bases-de-donnees/proteger-une-base-en-profondeur.md": [
@@ -138952,6 +140352,142 @@
         "fingerprint": "cb2f64b3a91d",
         "invariants": "7ef2d41c0090",
         "drawings": "68b48bcc115d"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Reclassement en BAC+4 : le contenu (l'enveloppe de clés, le journal chaîné et la mesure de l'anonymat) dépasse le programme du BUT et répond à la fiche nationale du master Informatique. Classe, filière, étiquette, programme et schéma du fil rouge changés ; les liens « Sert à » vers des cours de BAC+3 sont retirés. Le reste du cours est inchangé.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Fiche RNCP39278 lue sur francecompetences.fr le 26 décembre 2026 : active jusqu'au 31-08-2029, compétences citées mot à mot. Adresses appelées : 8 sur 8 répondent 200.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique avec la version précédente, seules les lignes annoncées changent.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : aucune phrase du cours n'est réécrite, rythme inchangé.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : lignes changées relues en silence, pas à voix haute.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : typographie et sigles des lignes changées relus ; les avertissements de sigle déjà présents sont gardés.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : lignes changées relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique, aucune valeur ni formule du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : comparaison automatique, les démonstrations sont identiques. Elles n'ont pas été relues.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : aucun résultat ne change, donc pas de nouveau contre-calcul.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 2 blocs sur 2 lancés deux fois, avertissements en erreurs, sorties identiques. Non essayés dans le navigateur.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : code et texte identiques à la version précédente, concordance inchangée.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : blocs de code identiques à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (classe BAC+4, filière master, programme cité et schéma du fil rouge) : Aucun dessin ne change ; le schéma du fil rouge a été relu dans le texte. Les dessins n'ont pas été relus.",
+        "fingerprint": "da7a1dd6da58",
+        "invariants": "098d4bb526d3",
+        "drawings": "7c39c16b22d7"
       }
     ]
   }

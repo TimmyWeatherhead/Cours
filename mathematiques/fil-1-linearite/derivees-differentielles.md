@@ -1,6 +1,6 @@
 ---
 id: Timmy-MAT-LIN-DDIF-001
-titre: Dérivées et différentielles (F111)
+titre: Dérivées et différentielles
 niveau: avance
 classe: BAC+1
 filiere: [BUT, prépa, licence]

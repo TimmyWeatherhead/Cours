@@ -1,6 +1,6 @@
 ---
 id: Timmy-MAT-GEO-CPAR-001
-titre: Courbes paramétrées (F411) : trajectoires, longueur, courbure
+titre: Courbes paramétrées : trajectoires, longueur, courbure
 niveau: avance
 classe: BAC+2
 filiere: [BUT]

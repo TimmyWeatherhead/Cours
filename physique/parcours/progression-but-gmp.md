@@ -60,9 +60,9 @@ flowchart TB
     click N12 href "../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md"
 ```
 
-# Statique du solide (F113) : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
+# Statique du solide : liaisons, PFS et hyperstatisme *(fil 1, BAC+1)*
 
-- **Cours** : [Statique du solide (F113) : liaisons, PFS et hyperstatisme](../fil-1-forces-equilibre/statique-solide-liaisons.md)
+- **Cours** : [Statique du solide : liaisons, PFS et hyperstatisme](../fil-1-forces-equilibre/statique-solide-liaisons.md)
 - **Vient de** : [frottement et adhérence](../fil-1-forces-equilibre/frottement-adherence.md) (Tle), [lois de Newton et équilibre](../fil-1-forces-equilibre/lois-newton-equilibre.md) (1ère)
 - **Outil maths** : [torseurs et statique](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport des moments), [algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) (systèmes d'équations)
 - **Sert à** : RDM, dimensionnement des montages d'usinage, dynamique du solide
@@ -72,9 +72,9 @@ $$\sum X = 0 \quad \sum Y = 0 \quad \sum M_A = 0$$
 
 - **Exercice pivot, plaque sur trois appuis** : $R_1 = R_2 = 130$ N et $R_3 = 260$ N : l'appui $A_3$ porte la moitié du poids.
 
-# Cinématique du point et du solide (F214) *(fil 2, BAC+1)*
+# Cinématique du point et du solide *(fil 2, BAC+1)*
 
-- **Cours** : [Cinématique du point et du solide (F214)](../fil-2-mouvement/cinematique-point-solide.md)
+- **Cours** : [Cinématique du point et du solide](../fil-2-mouvement/cinematique-point-solide.md)
 - **Vient de** : [mouvement dans le champ de pesanteur et sur un plan incliné](../fil-2-mouvement/mouvement-parabolique-plan-incline.md) (Tle)
 - **Outil maths** : [dérivées et différentielles](../../mathematiques/fil-1-linearite/derivees-differentielles.md), [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport), [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md)
 - **Sert à** : [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT), analyse des mécanismes, lois entrée-sortie
@@ -84,9 +84,9 @@ $$V = R \, \omega$$
 
 - **Exercice pivot, le coulisseau d'une presse** : $V_B \approx 3{,}07$ m/s à 60° et 3,14 m/s à 90°.
 
-# Dynamique du solide (F313) *(fil 2, BAC+1)*
+# Dynamique du solide *(fil 2, BAC+1)*
 
-- **Cours** : [Dynamique du solide (F313)](../fil-2-mouvement/dynamique-solide.md)
+- **Cours** : [Dynamique du solide](../fil-2-mouvement/dynamique-solide.md)
 - **Vient de** : [cinématique du point et du solide](../fil-2-mouvement/cinematique-point-solide.md) (BUT), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT)
 - **Outil maths** : [dérivées et différentielles](../../mathematiques/fil-1-linearite/derivees-differentielles.md), [intégrales](../../mathematiques/fil-1-linearite/integrales.md) (moment d'inertie)
 - **Sert à** : choix des motorisations, dimensionnement des guidages, équilibrage des rotors
@@ -156,9 +156,9 @@ $$F = \rho \, g \, h_G \, S$$
 
 - **Exercice pivot, la trappe de vidange de la cuve de trempe** : Le verrou reprend 1 309 N, 1 963 N avec la sécurité : le modèle de 1,6 kN ne suffit pas, on monte le verrou de 2,5 kN.
 
-# Énergétique (F314) : bilans de puissance et choix d'un moteur *(fil 3, BAC+2)*
+# Énergétique : bilans de puissance et choix d'un moteur *(fil 3, BAC+2)*
 
-- **Cours** : [Énergétique (F314) : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md)
+- **Cours** : [Énergétique : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md)
 - **Vient de** : [puissance et rendement](../fil-3-energie-puissance/puissance-rendement.md) (Tle), [poulies, palans et courroies](../fil-3-energie-puissance/poulies-palans-courroies.md) (BUT), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT)
 - **Outil maths** : [intégrales](../../mathematiques/fil-1-linearite/integrales.md)
 - **Sert à** : choix des motorisations, audit énergétique d'un atelier, coût de revient d'une pièce

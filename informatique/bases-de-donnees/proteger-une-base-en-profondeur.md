@@ -2,17 +2,17 @@
 id: Timmy-INF-BDD-PROF-001
 titre: Protéger une base en profondeur, clés, traces et anonymat
 niveau: expert
-classe: BAC+3
-filiere: [BUT]
-tags: [but-informatique, base de données, sécurité, chiffrement, clé, journal, anonymisation, vie privée]
+classe: BAC+4
+filiere: [master]
+tags: [master, base de données, sécurité, chiffrement, clé, journal, anonymisation, vie privée]
 metiers: [Bases de données]
 ordre: 9
 resume: Les droits sont bien réglés, les requêtes sont préparées, et pourtant les fiches sortent. Un disque part à la benne, une copie de test traîne, un export sans noms permet de reconnaître son voisin. Ce cours montre quoi chiffrer, où ranger la clé, comment rendre un journal difficile à falsifier, et comment mesurer l'anonymat d'une table.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [protéger une base](proteger-une-base.md), [données justes et vie privée](qualite-donnees-vie-privee.md), [clés, signatures et certificats](../securite/cles-signatures-certificats.md) · **Sert à** : [réagir à un incident](../securite/reagir-a-un-incident.md), [sauvegarder et dimensionner](sauvegarder-dimensionner.md)
+> **Fil rouge Bases de données** · **Vient de** : [protéger une base](proteger-une-base.md), [données justes et vie privée](qualite-donnees-vie-privee.md), [clés, signatures et certificats](../securite/cles-signatures-certificats.md)
 
-> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R6.Admin.05 « Administration des bases de données » ; compétence « Gérer », niveau 2, « AC24.02 : Assurer la sécurité des données (intégrité et confidentialité) »
+> **Programme officiel** · Master Informatique, fiche nationale RNCP39278 (France compétences) · bloc de compétences 5 (BC05) « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux et avancés de l'informatique » : « Maîtriser les grands enjeux de la sécurité des systèmes informatiques et de la protection des données »
 
 **À la fin de ce cours, vous saurez :**
 
@@ -154,11 +154,9 @@ La CNIL (Commission nationale de l'informatique et des libertés) demande de vé
 
 ```mermaid
 flowchart TB
-    A["Protéger une base<br/>(BAC+2)"] --> C["Protéger une base<br/>en profondeur (BAC+3)"]
+    A["Protéger une base<br/>(BAC+2)"] --> C["Protéger une base<br/>en profondeur (BAC+4)"]
     B["Données justes<br/>et vie privée (BAC+2)"] --> C
     K["Clés et signatures<br/>(BAC+2)"] --> C
-    C --> D["Réagir à un incident<br/>(BAC+3)"]
-    C --> E["Sauvegarder et dimensionner<br/>(BAC+3)"]
 ```
 
 # Exemple travaillé
@@ -487,7 +485,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 ## Sources du cours
 
-- [Ministère de l'Enseignement supérieur, programme national du BUT Informatique (2023)](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/informatique-30855.pdf) : ressource R6.Admin.05.
+- [France compétences, fiche nationale du master Informatique (RNCP39278)](https://www.francecompetences.fr/recherche/rncp/39278/) : bloc BC05.
 - [CNIL, l'anonymisation de données personnelles](https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles) : les trois critères et les techniques.
 - [CNIL, guide de la sécurité des données personnelles](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles) : chiffrement, traces, sauvegardes et essais.
 - [Documentation de PostgreSQL : les options de chiffrement](https://www.postgresql.org/docs/current/encryption-options.html) : ce que chaque niveau protège, en anglais.

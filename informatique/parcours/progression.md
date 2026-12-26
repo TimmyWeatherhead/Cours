@@ -96,9 +96,9 @@ Ranger les données, puis les retrouver.
 | 16 | [Sauvegarder et dimensionner une base de données](../bases-de-donnees/sauvegarder-dimensionner.md) | BAC+3 | Repartir après une panne et prévoir la charge |
 | 17 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
 | 18 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
-| 19 | [Calculer sur un très grand graphe, une étape à la fois](../bases-de-donnees/calculer-sur-un-grand-graphe.md) | BAC+3 | Répartir un calcul de graphe et compter ses messages |
-| 20 | [Protéger une base en profondeur, clés, traces et anonymat](../bases-de-donnees/proteger-une-base-en-profondeur.md) | BAC+3 | Chiffrer, garder des traces et mesurer un anonymat |
-| 21 | [Une base SQL sur plusieurs villes, un seul ordre pour tous](../bases-de-donnees/base-sql-sur-plusieurs-villes.md) | BAC+3 | Survivre à la perte d'une ville et prévoir l'attente |
+| 19 | [Calculer sur un très grand graphe, une étape à la fois](../bases-de-donnees/calculer-sur-un-grand-graphe.md) | BAC+4 | Répartir un calcul de graphe et compter ses messages |
+| 20 | [Protéger une base en profondeur, clés, traces et anonymat](../bases-de-donnees/proteger-une-base-en-profondeur.md) | BAC+4 | Chiffrer, garder des traces et mesurer un anonymat |
+| 21 | [Une base SQL sur plusieurs villes, un seul ordre pour tous](../bases-de-donnees/base-sql-sur-plusieurs-villes.md) | BAC+5 | Survivre à la perte d'une ville et prévoir l'attente |
 
 # Développement web
 
@@ -139,7 +139,7 @@ Apprendre à partir d'exemples, puis surveiller le résultat.
 |---|---|---|---|
 | 1 | [Apprendre par l'exemple, entraîner et juger un modèle](../intelligence-artificielle/apprendre-par-l-exemple.md) | BAC+3 | Juger un modèle et choisir un seuil selon le coût des erreurs |
 | 2 | [Réseaux de neurones, apprendre en corrigeant ses erreurs](../intelligence-artificielle/reseaux-de-neurones.md) | BAC+3 | Construire un réseau, régler son apprentissage et compter ses paramètres |
-| 3 | [Suivre un modèle en service, quand le monde change sans prévenir](../intelligence-artificielle/suivre-un-modele-en-service.md) | BAC+3 | Mesurer une dérive et remplacer un modèle sans risque |
+| 3 | [Suivre un modèle en service, quand le monde change sans prévenir](../intelligence-artificielle/suivre-un-modele-en-service.md) | BAC+5 | Mesurer une dérive et remplacer un modèle sans risque |
 | 4 | [Réduire les dimensions, résumer cinquante mesures en deux](../intelligence-artificielle/reduire-les-dimensions.md) | BAC+3 | Résumer un tableau large et repérer une pièce anormale |
 
 # Sécurité

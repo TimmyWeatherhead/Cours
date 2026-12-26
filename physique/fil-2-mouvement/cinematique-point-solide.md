@@ -1,6 +1,6 @@
 ---
 id: Timmy-PHY-MVT-CPOI-001
-titre: Cinématique du point et du solide (F214)
+titre: Cinématique du point et du solide
 niveau: avance
 classe: BAC+1
 filiere: [BUT]

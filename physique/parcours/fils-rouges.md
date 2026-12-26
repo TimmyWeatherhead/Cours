@@ -36,7 +36,7 @@ flowchart TB
 | [Principe d'inertie et schéma des forces](../fil-1-forces-equilibre/principe-inertie-forces.md) | Seconde | $\vec{v} \text{ constante} \iff \sum \vec{F} = \vec{0}$ | La glissière d'alimentation |
 | [Lois de Newton et équilibre d'un solide](../fil-1-forces-equilibre/lois-newton-equilibre.md) | Première | $\vec{F}_{A/B} = -\,\vec{F}_{B/A}$ | L'effort de coupe et la butée |
 | [Frottement et adhérence : quand une pièce glisse-t-elle ?](../fil-1-forces-equilibre/frottement-adherence.md) | Terminale | $T \leq f \times N$ | Un bridage tenu par la seule friction |
-| [Statique du solide (F113) : liaisons, PFS et hyperstatisme](../fil-1-forces-equilibre/statique-solide-liaisons.md) | BAC+1 | $\sum X = 0 \quad \sum Y = 0 \quad \sum M_A = 0$ | Plaque sur trois appuis |
+| [Statique du solide : liaisons, PFS et hyperstatisme](../fil-1-forces-equilibre/statique-solide-liaisons.md) | BAC+1 | $\sum X = 0 \quad \sum Y = 0 \quad \sum M_A = 0$ | Plaque sur trois appuis |
 
 # Fil rouge 2 · Mouvement
 
@@ -69,8 +69,8 @@ flowchart TB
 | [Vitesse instantanée et vecteur vitesse](../fil-2-mouvement/mouvement-vitesse-instantanee.md) | Seconde | $v = \mathrm{d}x / \mathrm{d}t$ | La table en fin de course |
 | [Mouvement rectiligne uniformément accéléré et chute libre](../fil-2-mouvement/mrua-chute-libre.md) | Première | $x = x_0 + v_0 \, t + a \, t^2 / 2$ | Le déplacement d'un axe de machine |
 | [Mouvement dans le champ de pesanteur et sur un plan incliné](../fil-2-mouvement/mouvement-parabolique-plan-incline.md) | Terminale | $\sum \vec{F}_{\text{ext}} = m \, \vec{a}$ | Du plan de chargement au bac |
-| [Cinématique du point et du solide (F214)](../fil-2-mouvement/cinematique-point-solide.md) | BAC+1 | $V = R \, \omega$ | Le coulisseau d'une presse |
-| [Dynamique du solide (F313)](../fil-2-mouvement/dynamique-solide.md) | BAC+1 | $\sum M_\Delta = J_\Delta \, \ddot{\theta}$ | Le démarrage d'une broche de tour |
+| [Cinématique du point et du solide](../fil-2-mouvement/cinematique-point-solide.md) | BAC+1 | $V = R \, \omega$ | Le coulisseau d'une presse |
+| [Dynamique du solide](../fil-2-mouvement/dynamique-solide.md) | BAC+1 | $\sum M_\Delta = J_\Delta \, \ddot{\theta}$ | Le démarrage d'une broche de tour |
 
 # Fil rouge 3 · Énergie et puissance
 
@@ -104,7 +104,7 @@ flowchart TB
 | [Énergie cinétique, énergie mécanique et conservation](../fil-3-energie-puissance/energie-cinetique-potentielle.md) | Première | $E_c = m \, v^2 / 2$ | Le freinage du chariot |
 | [Puissance, couple et rendement d'une chaîne](../fil-3-energie-puissance/puissance-rendement.md) | Terminale | $P = C \, \omega$ | Le convoyeur de l'atelier |
 | [Poulies, palans et transmissions par courroie](../fil-3-energie-puissance/poulies-palans-courroies.md) | BAC+1 | $F = P / n \qquad N_2 / N_1 = d_1 / d_2$ | Le palan électrique de l'atelier |
-| [Énergétique (F314) : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) | BAC+2 | $P_{\text{absorbée}} = P_{\text{utile}} / \eta$ | Le bilan annuel d'une fraiseuse |
+| [Énergétique : bilans de puissance et choix d'un moteur](../fil-3-energie-puissance/energetique-bilans-puissance.md) | BAC+2 | $P_{\text{absorbée}} = P_{\text{utile}} / \eta$ | Le bilan annuel d'une fraiseuse |
 
 # Fil rouge 4 · Matière sous contrainte
 

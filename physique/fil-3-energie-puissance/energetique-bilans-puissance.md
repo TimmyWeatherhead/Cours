@@ -1,6 +1,6 @@
 ---
 id: Timmy-PHY-ENE-EBIL-001
-titre: Énergétique (F314) : bilans de puissance et choix d'un moteur
+titre: Énergétique : bilans de puissance et choix d'un moteur
 niveau: avance
 classe: BAC+2
 filiere: [BUT]

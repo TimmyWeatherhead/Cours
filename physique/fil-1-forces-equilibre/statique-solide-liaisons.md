@@ -1,6 +1,6 @@
 ---
 id: Timmy-PHY-FOR-SSOL-001
-titre: Statique du solide (F113) : liaisons, PFS et hyperstatisme
+titre: Statique du solide : liaisons, PFS et hyperstatisme
 niveau: avance
 classe: BAC+1
 filiere: [BUT]

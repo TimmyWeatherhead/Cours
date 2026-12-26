@@ -2,17 +2,17 @@
 id: Timmy-INF-IAR-MLOP-003
 titre: Suivre un modèle en service, quand le monde change sans prévenir
 niveau: expert
-classe: BAC+3
-filiere: [BUT]
-tags: [but-informatique, apprentissage automatique, dérive, surveillance, déploiement, reproductibilité]
+classe: BAC+5
+filiere: [master]
+tags: [master, apprentissage automatique, dérive, surveillance, déploiement, reproductibilité]
 metiers: [Développement avec l'IA, Applications métier, Méthodes]
 ordre: 3
 resume: Le modèle marchait très bien en janvier. En juin, il se trompe une fois sur trois, et aucun voyant ne s'est allumé. Le code n'a pas bougé, le monde a changé. Ce cours apprend à mesurer ce changement, à retrouver comment un modèle a été fabriqué, à le remplacer sans risque, et à savoir combien de cas vérifier avant de s'inquiéter.
 ---
 
-> **Fil rouge Intelligence artificielle** · **Vient de** : [apprendre par l'exemple](apprendre-par-l-exemple.md), [réseaux de neurones](reseaux-de-neurones.md), [intégration et déploiement continus](../architecture/integration-deploiement-continus.md) · **Sert à** : [réagir à un incident](../securite/reagir-a-un-incident.md)
+> **Fil rouge Intelligence artificielle** · **Vient de** : [apprendre par l'exemple](apprendre-par-l-exemple.md), [réseaux de neurones](reseaux-de-neurones.md), [intégration et déploiement continus](../architecture/integration-deploiement-continus.md)
 
-> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Admin.08 « Techniques d'intelligence artificielle » : « Sensibilisation au passage à l'échelle des techniques et algorithmes », complément sur la surveillance d'un modèle, qui n'est pas nommée dans ce programme
+> **Programme officiel** · Master Informatique, fiche nationale RNCP39278 (France compétences) · bloc de compétences 7 (BC07) « Analyser, valider et vérifier des résultats complexes » : « Valider le fonctionnement d'un système informatique complexe par des tests et par l'analyse des résultats produits » et « Veiller à l'évolution dans le temps des systèmes mis en place »
 
 **À la fin de ce cours, vous saurez :**
 
@@ -132,9 +132,8 @@ Pour les usages dits à haut risque, le règlement européen sur l'intelligence 
 
 ```mermaid
 flowchart TB
-    A["Apprendre par l'exemple<br/>(BAC+3)"] --> C["Suivre un modèle<br/>en service (BAC+3)"]
+    A["Apprendre par l'exemple<br/>(BAC+3)"] --> C["Suivre un modèle<br/>en service (BAC+5)"]
     B["Déploiement continu<br/>(BAC+3)"] --> C
-    C --> D["Réagir à un incident<br/>(BAC+3)"]
 ```
 
 # Exemple travaillé
@@ -451,7 +450,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 ## Sources du cours
 
-- [Ministère de l'Enseignement supérieur, programme national du BUT Informatique (2023)](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/informatique-30855.pdf) : ressource R5.Admin.08.
+- [France compétences, fiche nationale du master Informatique (RNCP39278)](https://www.francecompetences.fr/recherche/rncp/39278/) : bloc BC07.
 - [Google, livraison continue et automatisation pour l'apprentissage automatique](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) : les étapes, du fait main à l'automatique, en anglais.
 - [Institut de mesure américain (NIST), gestion des risques de l'intelligence artificielle](https://www.nist.gov/itl/ai-risk-management-framework) : une méthode publique, en anglais.
 - [Union européenne, règlement 2024/1689 sur l'intelligence artificielle](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689) : le texte officiel.

@@ -130,6 +130,7 @@ La liste exacte est dans `writing.vocabulary` de `tools/format-rules.json`. Un t
 - **Programme** : BUT GMP, ressource R2.12 « Informatique » ; PPN 2010 F116 « Informatique générale » (langage structuré, tableur) et F317 « Base de données » ; Python suit le vocabulaire du lycée (§ 3.2).
 - **Référentiels** : UML 2.5.1 (OMG) pour les diagrammes, documentation officielle de Python pour le langage.
 - **BUT Informatique** (chapitre `informatique/conception-logicielle/`) : on cite le « Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) », dont l'annexe remplace l'annexe 15 de l'arrêté du 15 avril 2022 : compétence, niveau, ressource (R3.03, R3.04, R4.01, R5.Real.08…) et apprentissage critique entre guillemets (« AC21.04 : … »).
+- **Master Informatique** (BAC+4 et BAC+5) : on cite « Master Informatique, fiche nationale RNCP39278 (France compétences) », le bloc (BC05, BC06, BC07) et la compétence entre guillemets. C'est un référentiel de compétences, sans programme de contenu national : un cours n'y passe que si son contenu dépasse le programme du BUT.
 - **Développement en DDD** (règle de Timmy, 7 décembre 2026) : le code d'exemple des cours d'informatique applique le Domain-Driven Design : domaine sans dépendance à l'infrastructure, objets-valeurs immuables, noms du langage omniprésent en anglais, textes affichés en français.
 
 ## 4. La démonstration pas à pas

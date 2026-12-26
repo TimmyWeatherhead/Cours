@@ -2,17 +2,17 @@
 id: Timmy-INF-BDD-GRAN-001
 titre: Calculer sur un très grand graphe, une étape à la fois
 niveau: expert
-classe: BAC+3
-filiere: [BUT]
-tags: [but-informatique, base de données, graphe, calcul réparti, Pregel, PageRank, partitionnement, message]
+classe: BAC+4
+filiere: [master]
+tags: [master, base de données, graphe, calcul réparti, Pregel, PageRank, partitionnement, message]
 metiers: [Bases de données, Développement avec l'IA]
 ordre: 8
 resume: Votre graphe compte trois milliards de liens. Un seul serveur ne le garde plus en mémoire, et chaque question fait le tour du réseau. Ce cours montre comment confier un petit calcul à chaque nœud, faire circuler des messages par étapes, couper le graphe au bon endroit, et savoir quand s'arrêter.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [bases orientées graphe](bases-orientees-graphe.md), [répartir une base](repartir-une-base.md), [mesurer l'importance d'un sommet](../../mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md) (terminale) · **Sert à** : [graphes de connaissance](graphes-de-connaissance.md)
+> **Fil rouge Bases de données** · **Vient de** : [bases orientées graphe](bases-orientees-graphe.md), [répartir une base](repartir-une-base.md), [mesurer l'importance d'un sommet](../../mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md) (terminale)
 
-> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Real.10 « Nouveaux paradigmes de base de données » ; compétence « Gérer », niveau 3, « AC34.01 : Capturer et stocker des ensembles volumineux et complexes de données hétérogènes »
+> **Programme officiel** · Master Informatique, fiche nationale RNCP39278 (France compétences) · bloc de compétences 5 (BC05) « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux et avancés de l'informatique » : « Identifier un problème pouvant être parallélisé ou réparti, choisir et mettre en œuvre le modèle de calcul adapté pour le résoudre »
 
 **À la fin de ce cours, vous saurez :**
 
@@ -170,10 +170,9 @@ Un calcul de deux heures sur cent machines a de bonnes chances de rencontrer une
 
 ```mermaid
 flowchart TB
-    A["Bases orientées graphe<br/>(BAC+2)"] --> C["Calculer sur un<br/>très grand graphe (BAC+3)"]
+    A["Bases orientées graphe<br/>(BAC+2)"] --> C["Calculer sur un<br/>très grand graphe (BAC+4)"]
     B["Répartir une base<br/>(BAC+3)"] --> C
     P["Importance d'un sommet<br/>(Terminale)"] --> C
-    C --> D["Graphes de connaissance<br/>(BAC+3)"]
 ```
 
 # Exemple travaillé
@@ -501,7 +500,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 ## Sources du cours
 
-- [Ministère de l'Enseignement supérieur, programme national du BUT Informatique (2023)](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/informatique-30855.pdf) : ressource R5.Real.10.
+- [France compétences, fiche nationale du master Informatique (RNCP39278)](https://www.francecompetences.fr/recherche/rncp/39278/) : bloc BC05.
 - [Google Research, *Pregel: A System for Large-Scale Graph Processing* (2010)](https://research.google/pubs/pregel-a-system-for-large-scale-graph-processing/) : l'article d'origine, en anglais.
 - [Université Stanford, *The PageRank Citation Ranking*](http://ilpubs.stanford.edu:8090/422/) : le classement, l'amortissement et les impasses, en anglais.
 - [D. Easley et J. Kleinberg, université Cornell, *Networks, Crowds, and Markets*, chapitre 14](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch14.pdf) : une explication pas à pas, en anglais.

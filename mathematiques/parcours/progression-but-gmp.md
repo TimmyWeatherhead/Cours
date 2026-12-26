@@ -75,7 +75,7 @@ flowchart TB
 
 # R1.03 · Dérivées et différentielles *(S1 — fil 1 · repère F111)*
 
-> **Cours** : [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md), puis [Formule de Taylor : remplacer une fonction par un polynôme](../fil-1-linearite/formule-taylor.md)
+> **Cours** : [Dérivées et différentielles](../fil-1-linearite/derivees-differentielles.md), puis [Formule de Taylor : remplacer une fonction par un polynôme](../fil-1-linearite/formule-taylor.md)
 
 - **Prérequis** : dérivation du lycée (P2.2), trigonométrie (P2.9).
 - **Extension** : calcul intégral (F211), fonctions de plusieurs variables (F311).
@@ -121,7 +121,7 @@ flowchart TB
 
 # R1.03 · Estimation et tests *(S1 — fil 4 · repère F115)* ⭐ cœur du métier
 
-> **Cours** : [Estimation et tests d'hypothèse (F115)](../fil-4-statistiques/estimation-tests-hypothese.md)
+> **Cours** : [Estimation et tests d'hypothèse](../fil-4-statistiques/estimation-tests-hypothese.md)
 
 - **Prérequis** : loi binomiale (P2.12), loi normale (R1.03, ci-dessus).
 - **Extension** : métrologie et contrôle qualité (modules métrologie/qualité), fonctions de plusieurs variables et incertitudes (F311), fiabilité.
@@ -146,7 +146,7 @@ flowchart TB
 
 # R1.03 puis R2.04 · Calcul intégral *(S1-S2 — fil 1 · repère F211)*
 
-> **Cours** : [Calcul intégral (F211)](../fil-1-linearite/calcul-integral.md)
+> **Cours** : [Calcul intégral](../fil-1-linearite/calcul-integral.md)
 
 - **Prérequis** : F111, intégrales du lycée (P2.5).
 - **Extension** : intégrales doubles et triples (F311), courbes (F411).
@@ -161,7 +161,7 @@ $$\int_a^b u\,\mathrm{d}v = [uv]_a^b - \int_a^b v\,\mathrm{d}u \qquad \int_0^{+\
 
 # R2.04 · Algèbre linéaire *(S2 — fil 2 · repère F212)*
 
-> **Cours** : [Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md)
+> **Cours** : [Algèbre linéaire : résoudre, inverser, trouver les bonnes directions](../fil-2-geometrie-vecteurs/algebre-lineaire.md)
 
 - **Prérequis** : matrices (P2.8), changement de base (voir [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)).
 - **Extension** : fonctions de plusieurs variables (F311), courbes (F411), mécanique (torseurs, RDM).
@@ -176,7 +176,7 @@ $$\vec{v}' = R\,\vec{v} \qquad A\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\vec{b} \
 
 # R3.04 · Fonctions de plusieurs variables et incertitudes *(S3 — fils 1 et 4 · repère F311)*
 
-> **Cours** : [Fonctions de plusieurs variables (F311)](../fil-1-linearite/fonctions-plusieurs-variables.md)
+> **Cours** : [Fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md)
 
 - **Prérequis** : F111, F211, F212.
 - **Extension** : optimisation, métrologie, calcul de volumes et centres de gravité.
@@ -199,7 +199,7 @@ flowchart TB
 
 # Maths de 2e année · Courbes *(S3-S4 — fils 2 et 3 · repère F411)*
 
-> **Cours** : [Courbes paramétrées (F411) : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md)
+> **Cours** : [Courbes paramétrées : trajectoires, longueur, courbure](../fil-2-geometrie-vecteurs/courbes-parametrees.md)
 
 - **Prérequis** : F111, F211, F212.
 - **Extension** : CAO/FAO (la fiche F411 citait CAO, FAO et métrologie comme disciplines utilisatrices), cinématique des mécanismes.
@@ -268,7 +268,7 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 
 ## Moindres carrés et ajustement *(via métrologie — fil 5)*
 
-> **Cours** : [Moindres carrés (F115) : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md), puis [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md)
+> **Cours** : [Moindres carrés : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md), puis [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md)
 
 - **Prérequis** : dichotomie (P2.13), statistiques (P1.9), estimation (F115).
 - **Formule clé** : $a = \frac{\text{cov}(x,y)}{\text{var}(x)}$, $b = \bar{y} - a\bar{x}$, $r^2$.

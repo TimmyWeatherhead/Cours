@@ -461,12 +461,14 @@
       "BAC+4": [
         "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
         "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)",
-        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)"
+        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)",
+        "Master Informatique, fiche nationale RNCP39278 (France compétences)"
       ],
       "BAC+5": [
         "Master Mécanique, fiche nationale RNCP38682 (France compétences)",
         "Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)",
-        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)"
+        "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)",
+        "Master Informatique, fiche nationale RNCP39278 (France compétences)"
       ]
     },
     "demonstration_conclusion": "**Conclusion.**",
@@ -1566,6 +1568,7 @@
         ],
         "programmes": [
           "Master Mathématiques et applications, fiche nationale RNCP39416 (France compétences)",
+          "Master Informatique, fiche nationale RNCP39278 (France compétences)",
           "Master Mécanique, fiche nationale RNCP38682 (France compétences)"
         ]
       },
@@ -1782,6 +1785,12 @@
         "first_tags": {
           "Terminale": [
             "terminale"
+          ],
+          "BAC+4": [
+            "master"
+          ],
+          "BAC+5": [
+            "master"
           ],
           "*": [
             "but-informatique",

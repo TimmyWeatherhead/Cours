@@ -2,17 +2,17 @@
 id: Timmy-INF-BDD-SQLR-001
 titre: Une base SQL sur plusieurs villes, un seul ordre pour tous
 niveau: expert
-classe: BAC+3
-filiere: [BUT]
-tags: [but-informatique, base de données, SQL, système réparti, NewSQL, consensus, horloge, latence]
+classe: BAC+5
+filiere: [master]
+tags: [master, base de données, SQL, système réparti, NewSQL, consensus, horloge, latence]
 metiers: [Bases de données]
 ordre: 10
 resume: Deux personnes achètent la même place de concert, l'une à Lyon, l'autre à Montréal. Une seule doit l'obtenir, même si un centre de données brûle à cet instant. Ce cours explique comment une base SQL s'étend sur plusieurs villes sans perdre ses garanties, à quoi sert une horloge qui avoue son erreur, et ce que coûte la distance.
 ---
 
-> **Fil rouge Bases de données** · **Vient de** : [répartir une base](repartir-une-base.md), [transactions et accès simultanés](transactions-acces-simultanes.md) · **Sert à** : [sauvegarder et dimensionner](sauvegarder-dimensionner.md), [choisir son architecture](../architecture/choisir-son-architecture.md)
+> **Fil rouge Bases de données** · **Vient de** : [répartir une base](repartir-une-base.md), [transactions et accès simultanés](transactions-acces-simultanes.md)
 
-> **Programme officiel** · Programme national du BUT Informatique (arrêté du 8 août 2023, BO n° 32 du 31 août 2023) · ressource R5.Real.10 « Nouveaux paradigmes de base de données » ; compétence « Gérer », niveau 3, « AC34.04 : Mettre en production et optimiser le système de gestion de données de l'entreprise »
+> **Programme officiel** · Master Informatique, fiche nationale RNCP39278 (France compétences) · bloc de compétences 6 (BC06) « Concevoir des systèmes complexes et conduire des projets collaboratifs avancés » : « Connaître et mettre en œuvre les principes de gestion des bases de données structurées ou non » ; bloc de compétences 7 (BC07) : analyser une solution du point de vue « performance, scalabilité »
 
 **À la fin de ce cours, vous saurez :**
 
@@ -164,10 +164,8 @@ Le chef compte pour une copie. Avec cinq copies, il attend donc la **deuxième**
 
 ```mermaid
 flowchart TB
-    A["Transactions<br/>(BAC+2)"] --> C["Une base SQL sur<br/>plusieurs villes (BAC+3)"]
+    A["Transactions<br/>(BAC+2)"] --> C["Une base SQL sur<br/>plusieurs villes (BAC+5)"]
     B["Répartir une base<br/>(BAC+3)"] --> C
-    C --> D["Sauvegarder<br/>et dimensionner (BAC+3)"]
-    C --> E["Choisir son architecture<br/>(BAC+3)"]
 ```
 
 # Exemple travaillé
@@ -494,7 +492,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 ## Sources du cours
 
-- [Ministère de l'Enseignement supérieur, programme national du BUT Informatique (2023)](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/informatique-30855.pdf) : ressource R5.Real.10.
+- [France compétences, fiche nationale du master Informatique (RNCP39278)](https://www.francecompetences.fr/recherche/rncp/39278/) : blocs BC06 et BC07.
 - [Google Research, *Spanner: Google's Globally-Distributed Database* (2012)](https://research.google/pubs/spanner-googles-globally-distributed-database-2/) : l'horloge à intervalle et l'attente, en anglais.
 - [Notes du cours de systèmes répartis sur Spanner, MIT](http://nil.csail.mit.edu/6.824/2021/notes/l-spanner.txt) : une explication par questions, en anglais.
 - [D. Ongaro et J. Ousterhout, *In Search of an Understandable Consensus Algorithm*, université Stanford](https://web.stanford.edu/~ouster/cgi-bin/papers/raft-atc14.pdf) : le chef et la majorité, en anglais.

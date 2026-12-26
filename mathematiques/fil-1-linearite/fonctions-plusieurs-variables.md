@@ -1,6 +1,6 @@
 ---
 id: Timmy-MAT-LIN-FPLU-001
-titre: Fonctions de plusieurs variables (F311)
+titre: Fonctions de plusieurs variables
 niveau: avance
 classe: BAC+2
 filiere: [BUT, prépa, licence]
