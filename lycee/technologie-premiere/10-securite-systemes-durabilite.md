@@ -79,6 +79,8 @@ $$S = K \times T + C$$
 - $T$ est le **temps d'arrêt total** : capteur, automate et freinage.
 - $C$ est la distance déjà franchie avant la détection. Pour une barrière qui voit un doigt de 14 mm, $C = 0$.
 
+Ce calcul est un minimum : l'édition 2024 de la norme ajoute des marges. Pour une vraie machine, on demande le calcul au fabricant de la barrière.
+
 Le convoyeur de la cellule s'arrête en $T = 0{,}375\,\text{s}$ (mesuré au chapitre 4 de 2de).
 
 ![Une personne marche à 1 600 mm/s vers le convoyeur ; la barrière immatérielle est à 600 mm de la zone dangereuse ; l'arrêt prend 50 ms, 10 ms et 315 ms](img/10-securite-acv.svg)

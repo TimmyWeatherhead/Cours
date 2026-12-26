@@ -268,6 +268,8 @@ $$S = K \times (t_1 + t_2) + 8 \times (d - 14)$$
 
 Le cours [Sécurité d'une machine](securite-machine-marquage-ce.md) l'applique à une cellule. Si le résultat dépasse 500 mm, on peut refaire le calcul avec 1 600 mm/s, sans descendre sous 500 mm.
 
+Ce résultat est un minimum. L'édition 2024 de la norme ISO 13855 ajoute des marges, par exemple pour l'incertitude de mesure. Pour un vrai poste, on demande au fabricant de la barrière un calcul fait avec l'édition en vigueur.
+
 ![Barrière immatérielle vue de côté : la main traverse le faisceau, puis avance pendant le temps de réponse et le temps d'arrêt ; la distance entre la barrière et l'outil doit rester supérieure](img/pls-distance.svg)
 
 **Sur le schéma.**

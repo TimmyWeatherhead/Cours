@@ -112600,6 +112600,142 @@
         "fingerprint": "d6499574b2d2",
         "invariants": "ee10e9ab73aa",
         "drawings": "ac053871f2c4"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Avertissement ajouté sous la formule de la distance de sécurité : le résultat est un minimum, l'édition 2024 de la norme ajoute des marges. Le reste du cours est inchangé.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ajout appuyé sur des extraits de recherche de deux fabricants de barrières, Pilz et Leuze, lus le 26 décembre 2026 ; leurs pages refusent les programmes. La norme, payante, n'a pas été lue. 7 adresses sur 9 répondent 200, les 2 d'EUR-Lex répondent 202 aux programmes.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : outil lancé, comparaison avec la version précédente : seul l'avertissement change.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : rythme des phrases ajoutées relu, rien à couper.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : phrases relues en silence, pas à voix haute.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : typographie des phrases ajoutées relue ; avertissements déjà présents gardés.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : phrases relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucune formule ni valeur calculée ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucune démonstration ne change. Elles n'ont pas été relues.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : l'avertissement ne contredit ni la formule ni les exercices, qui donnent un minimum.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 1 bloc lancé deux fois, avertissements en erreurs, sorties identiques. Non essayé dans le navigateur.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : code identique, concordance inchangée.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : code identique à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "21f99ca544e6",
+        "invariants": "06f6ab003b63",
+        "drawings": "5881c796f823"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/qualifier-moyen-production.md": [
@@ -130791,6 +130927,142 @@
         "fingerprint": "721b72d15108",
         "invariants": "20783f1c37b0",
         "drawings": "8c2112f3cc25"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Avertissement ajouté sous la formule de la distance de sécurité : le résultat est un minimum, l'édition 2024 de la norme ajoute des marges. Le reste du cours est inchangé.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ajout appuyé sur des extraits de recherche de deux fabricants de barrières, Pilz et Leuze, lus le 26 décembre 2026 ; leurs pages refusent les programmes. La norme, payante, n'a pas été lue. 9 adresses sur 10 répondent 200, celle de l'ISO refuse les programmes (403).",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : outil lancé, comparaison avec la version précédente : seul l'avertissement change.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : rythme des phrases ajoutées relu, rien à couper.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : phrases relues en silence, pas à voix haute.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : contrôle du français relancé sur tout le cours : aucune erreur.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : typographie des phrases ajoutées relue ; avertissements déjà présents gardés.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : phrases relues pour le lecteur ; textes faciles à lire inchangés.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucune formule ni valeur calculée ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucune démonstration ne change. Elles n'ont pas été relues.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : l'avertissement ne contredit ni la formule ni les exercices, qui donnent un minimum.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-26",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 8 blocs lancés deux fois, avertissements en erreurs, sorties identiques. Non essayé dans le navigateur.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-26",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : code identique, concordance inchangée.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-26",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : code identique à la version précédente, pas de nouvelle lecture.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-26",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 26 décembre 2026 (avertissement sur l'édition 2024 de la norme ISO 13855) : aucun dessin ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "30fa04652cc5",
+        "invariants": "cf15a84c6dba",
+        "drawings": "0f8935b0c565"
       }
     ],
     "lycee/technologie-terminale/01-projet-industriel.md": [
