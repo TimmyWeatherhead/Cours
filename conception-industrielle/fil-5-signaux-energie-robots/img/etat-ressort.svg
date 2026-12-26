@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 300" width="740" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ressort et amortisseur imités</title>
+<rect x="1" y="1" width="738" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="30.0" y="50.0" width="18.0" height="170.0" rx="2" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<line x1="30.0" y1="222.0" x2="715.0" y2="222.0" stroke="#1f2937" stroke-width="3"/>
+<rect x="400.0" y="80.0" width="170.0" height="118.0" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="485.0" y="146.0" font-size="22" fill="#059669" text-anchor="middle" font-weight="bold">40 kg</text>
+<circle cx="435.0" cy="208.0" r="13" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<circle cx="535.0" cy="208.0" r="13" fill="#1f2937" stroke="#ffffff" stroke-width="1"/>
+<line x1="48.0" y1="105.0" x2="110.0" y2="105.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="110.0" y1="105.0" x2="125.0" y2="125.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="125.0" y1="125.0" x2="147.0" y2="85.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="147.0" y1="85.0" x2="169.0" y2="125.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="169.0" y1="125.0" x2="191.0" y2="85.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="191.0" y1="85.0" x2="213.0" y2="125.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="213.0" y1="125.0" x2="235.0" y2="85.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="235.0" y1="85.0" x2="257.0" y2="125.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="257.0" y1="125.0" x2="279.0" y2="85.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="279.0" y1="85.0" x2="301.0" y2="125.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="301.0" y1="125.0" x2="323.0" y2="85.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="323.0" y1="85.0" x2="338.0" y2="105.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="338.0" y1="105.0" x2="400.0" y2="105.0" stroke="#2563eb" stroke-width="3.4"/>
+<line x1="48.0" y1="170.0" x2="190.0" y2="170.0" stroke="#ea580c" stroke-width="3.4"/>
+<rect x="190.0" y="150.0" width="90.0" height="40.0" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="2.6"/>
+<line x1="245.0" y1="170.0" x2="400.0" y2="170.0" stroke="#ea580c" stroke-width="3.4"/>
+<line x1="245.0" y1="154.0" x2="245.0" y2="186.0" stroke="#ea580c" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="224.0" y="68.0" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">rappel : k₁ × écart</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="224.0" y="213.0" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">frein : k₂ × vitesse</text>
+<line x1="560.0" y1="60.0" x2="660.0" y2="60.0" stroke="#059669" stroke-width="3.6" marker-end="url(#m059669)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="610.0" y="44.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">vitesse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="370.0" y="268.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">le moteur imite les deux, par le calcul</text>
+</svg>

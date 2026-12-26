@@ -3,7 +3,7 @@ titre: Progression en conception industrielle, du besoin à la production
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 49 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 52 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
@@ -97,6 +97,8 @@ Ce fil ouvre le capot. Il donne les calculs qui expliquent une vibration, un ré
 | 3 | [Électronique de puissance](../fil-5-signaux-energie-robots/electronique-puissance.md) | BAC+3 | Choisir un hacheur ou un variateur, et vérifier sa chaleur et son freinage |
 | 4 | [Géométrie d'un robot](../fil-5-signaux-energie-robots/geometrie-robot.md) | BAC+3 | Passer des angles à la pince, et lire une fiche technique de robot |
 | 5 | [Simuler la chaleur dans une pièce](../fil-5-signaux-energie-robots/equation-chaleur-simulation.md) | BAC+3 | Choisir le bon modèle, découper en cases et vérifier une simulation |
+| 6 | [Motoriser un axe](../fil-5-signaux-energie-robots/motoriser-un-axe.md) | BAC+2 | Choisir un moteur et un réducteur, phase par phase |
+| 7 | [Représentation d'état](../fil-5-signaux-energie-robots/representation-d-etat.md) | BAC+3 | Régler un axe avec sa position et sa vitesse, et deviner ce que l'on ne mesure pas |
 
 # Fil 6 · Matière, énergie et bruit d'atelier
 
@@ -109,6 +111,7 @@ Ce fil regarde ce que la machine reçoit et ce qu'elle rejette : du métal, de l
 | 3 | [Pompe à chaleur et rendement](../fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md) | BAC+3 | Calculer la limite d'une machine thermique et chiffrer une récupération de chaleur |
 | 4 | [Transformateur et réseau](../fil-6-matiere-et-energie/transformateur-et-reseau.md) | BAC+3 | Calculer un courant, corriger un facteur de puissance et choisir un transformateur |
 | 5 | [Bruit dans l'atelier](../fil-6-matiere-et-energie/bruit-atelier.md) | BAC+3 | Additionner des niveaux sonores et calculer une exposition |
+| 6 | [Échangeur de chaleur](../fil-6-matiere-et-energie/echangeur-de-chaleur.md) | BAC+3 | Calculer une surface et repérer un appareil encrassé |
 
 # Par où commencer
 
@@ -152,6 +155,9 @@ Ce fil regarde ce que la machine reçoit et ce qu'elle rejette : du métal, de l
 | Je veux réduire la facture de chauffage | [Pompe à chaleur et rendement](../fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md) |
 | Je dois raccorder une machine puissante | [Transformateur et réseau](../fil-6-matiere-et-energie/transformateur-et-reseau.md) |
 | L'atelier est trop bruyant | [Bruit dans l'atelier](../fil-6-matiere-et-energie/bruit-atelier.md) |
+| Je dois choisir un moteur pour un axe | [Motoriser un axe](../fil-5-signaux-energie-robots/motoriser-un-axe.md) |
+| Un réglage classique ne suffit plus | [Représentation d'état](../fil-5-signaux-energie-robots/representation-d-etat.md) |
+| Mon refroidisseur faiblit, ou je jette de l'eau chaude | [Échangeur de chaleur](../fil-6-matiere-et-energie/echangeur-de-chaleur.md) |
 | Je dois juger un circuit de sécurité | [Fiabilité des commandes de sécurité](../fil-3-acquisition-et-integration/fiabilite-commandes-securite.md) |
 | Je dois prouver qu'une machine produit bon | [Qualifier un moyen de production](../fil-3-acquisition-et-integration/qualifier-moyen-production.md) |
 

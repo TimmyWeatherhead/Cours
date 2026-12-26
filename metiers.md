@@ -106,6 +106,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
 - cours : [Transformateur et réseau](conception-industrielle/fil-6-matiere-et-energie/transformateur-et-reseau.md)
 - cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
+- cours : [Échangeur de chaleur](conception-industrielle/fil-6-matiere-et-energie/echangeur-de-chaleur.md)
 
 ## Fonction : Achats industriels
 
@@ -184,6 +185,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Simuler la chaleur dans une pièce](conception-industrielle/fil-5-signaux-energie-robots/equation-chaleur-simulation.md)
 - cours : [Traitements thermiques des aciers](conception-industrielle/fil-6-matiere-et-energie/traitements-thermiques-aciers.md)
 - cours : [Choisir un matériau avec un calcul](conception-industrielle/fil-6-matiere-et-energie/choisir-un-materiau.md)
+- cours : [Motoriser un axe](conception-industrielle/fil-5-signaux-energie-robots/motoriser-un-axe.md)
+- cours : [Représentation d'état](conception-industrielle/fil-5-signaux-energie-robots/representation-d-etat.md)
 
 ## Fonction : Méthodes
 
@@ -228,6 +231,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Choisir un matériau avec un calcul](conception-industrielle/fil-6-matiere-et-energie/choisir-un-materiau.md)
 - cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
 - cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
+- cours : [Échangeur de chaleur](conception-industrielle/fil-6-matiere-et-energie/echangeur-de-chaleur.md)
 
 ## Fonction : Maintenance
 
@@ -264,6 +268,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Pompe à chaleur et rendement](conception-industrielle/fil-6-matiere-et-energie/pompe-a-chaleur-et-rendement.md)
 - cours : [Transformateur et réseau](conception-industrielle/fil-6-matiere-et-energie/transformateur-et-reseau.md)
 - cours : [Bruit dans l'atelier](conception-industrielle/fil-6-matiere-et-energie/bruit-atelier.md)
+- cours : [Motoriser un axe](conception-industrielle/fil-5-signaux-energie-robots/motoriser-un-axe.md)
+- cours : [Représentation d'état](conception-industrielle/fil-5-signaux-energie-robots/representation-d-etat.md)
+- cours : [Échangeur de chaleur](conception-industrielle/fil-6-matiere-et-energie/echangeur-de-chaleur.md)
 
 ## Fonction : Outillage
 
@@ -336,6 +343,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Fonction de transfert et Laplace](conception-industrielle/fil-5-signaux-energie-robots/fonction-transfert-laplace.md)
 - cours : [Électronique de puissance](conception-industrielle/fil-5-signaux-energie-robots/electronique-puissance.md)
 - cours : [Géométrie d'un robot](conception-industrielle/fil-5-signaux-energie-robots/geometrie-robot.md)
+- cours : [Motoriser un axe](conception-industrielle/fil-5-signaux-energie-robots/motoriser-un-axe.md)
+- cours : [Représentation d'état](conception-industrielle/fil-5-signaux-energie-robots/representation-d-etat.md)
 
 ## Fonction : Électricité
 
