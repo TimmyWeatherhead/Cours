@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">De la dépression à l&#x27;affichage</title>
+<rect x="1" y="1" width="658" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">De la dépression à l&#x27;affichage</text>
+<rect x="14.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Capteur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">0 à 1 bar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">→ 4 à 20 mA</text>
+<line x1="156.5" y1="104.0" x2="176.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="177.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Résistance</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">250 Ω</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">→ 1 à 5 V</text>
+<line x1="320.0" y1="104.0" x2="340.0" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="341.0" y="52.0" width="141.5" height="104.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Convertisseur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">12 bits</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">→ un nombre</text>
+<line x1="483.5" y1="104.0" x2="503.5" y2="104.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="504.5" y="52.0" width="141.5" height="104.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Automate</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">calcule</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">la pression</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="188.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;échelle 4-20 mA</text>
+<line x1="90.0" y1="226.0" x2="600.0" y2="226.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="90.0" y1="216.0" x2="90.0" y2="236.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">0 mA</text>
+<line x1="190.0" y1="216.0" x2="190.0" y2="236.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4 mA</text>
+<line x1="390.0" y1="216.0" x2="390.0" y2="236.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">12 mA</text>
+<line x1="590.0" y1="216.0" x2="590.0" y2="236.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="208.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">20 mA</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="90.0" y="258.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">fil coupé</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="190.0" y="258.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">0 bar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.0" y="258.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">0,5 bar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="590.0" y="258.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">1 bar</text>
+<rect x="60.0" y="284.0" width="540.0" height="88.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Après étalonnage : I = 15,96 p + 4,038</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="335.0" font-size="15" fill="#1f2937" text-anchor="middle">On lit 12,10 mA : p = (12,10 − 4,038) / 15,96</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="360.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">p = 0,505 bar, à 0,003 bar près</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">4 mA pour « zéro » : une panne ne ressemble pas à une mesure.</text>
+</svg>

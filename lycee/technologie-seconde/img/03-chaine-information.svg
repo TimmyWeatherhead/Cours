@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La chaîne d&#x27;information du capteur de pression</title>
+<rect x="1" y="1" width="658" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La chaîne d&#x27;information du capteur de pression</text>
+<rect x="14.0" y="52.0" width="141.5" height="124.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Acquérir</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">capteur</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">0 à 10 bar</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.8" y="148.0" font-size="14" fill="#374151" text-anchor="middle">→ 0 à 10 V</text>
+<line x1="156.5" y1="114.0" x2="176.5" y2="114.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="177.5" y="52.0" width="141.5" height="124.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Conditionner</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">filtre : ôte</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="248.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">les parasites</text>
+<line x1="320.0" y1="114.0" x2="340.0" y2="114.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="341.0" y="52.0" width="141.5" height="124.0" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Convertir</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="100.0" font-size="14" fill="#374151" text-anchor="middle">12 bits</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="411.8" y="124.0" font-size="14" fill="#374151" text-anchor="middle">4 096 niveaux</text>
+<line x1="483.5" y1="114.0" x2="503.5" y2="114.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="504.5" y="52.0" width="141.5" height="124.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="76.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Traiter</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="100.0" font-size="14" fill="#374151" text-anchor="middle">automate M221</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="575.2" y="124.0" font-size="14" fill="#374151" text-anchor="middle">toutes les 10 ms</text>
+<line x1="560.0" y1="178.0" x2="560.0" y2="212.0" stroke="#1f2937" stroke-width="2.2" marker-end="url(#m1f2937)"/>
+<rect x="470.0" y="214.0" width="176.0" height="62.0" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="240.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Communiquer</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="262.0" font-size="14" fill="#1f2937" text-anchor="middle">écran, réseau</text>
+<rect x="14.0" y="200.0" width="434.0" height="176.0" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="231.0" y="226.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Un agrandissement de l&#x27;échelle de 10 V</text>
+<line x1="70.0" y1="350.0" x2="250.0" y2="350.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="end">2048</text>
+<line x1="70.0" y1="324.0" x2="250.0" y2="324.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="329.0" font-size="14" fill="#1f2937" text-anchor="end">2049</text>
+<line x1="70.0" y1="298.0" x2="250.0" y2="298.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="303.0" font-size="14" fill="#1f2937" text-anchor="end">2050</text>
+<line x1="70.0" y1="272.0" x2="250.0" y2="272.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="277.0" font-size="14" fill="#1f2937" text-anchor="end">2051</text>
+<line x1="70.0" y1="246.0" x2="250.0" y2="246.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="62.0" y="251.0" font-size="14" fill="#1f2937" text-anchor="end">2052</text>
+<path d="M76.0 346.0 L110.0 330.0 L140.0 300.0 L170.0 290.0 L200.0 268.0 L240.0 256.0" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" />
+<line x1="262.0" y1="298.0" x2="262.0" y2="324.0" stroke="#ea580c" stroke-width="2" marker-end="url(#mea580c)" marker-start="url(#mea580c)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="276.0" y="306.0" font-size="15" fill="#b45309" text-anchor="start" font-weight="bold">1 quantum</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="276.0" y="328.0" font-size="14" fill="#1f2937" text-anchor="start">10 V / 4 096 = 2,44 mV</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="312.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Un écart plus petit</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="334.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">que 2,44 mV</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="558.0" y="356.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">reste invisible.</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="424.0" font-size="14" fill="#374151" text-anchor="middle">2,44 mV correspondent ici à 2,44 mbar.</text>
+</svg>

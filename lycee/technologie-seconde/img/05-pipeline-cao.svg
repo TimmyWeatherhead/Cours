@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 480" width="660" height="480" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">De l&#x27;esquisse à la pièce imprimée</title>
+<rect x="1" y="1" width="658" height="478" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">De l&#x27;esquisse à la pièce imprimée</text>
+<rect x="14.0" y="50.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Esquisse</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle">un carré coté</text>
+<rect x="76.0" y="96.0" width="80.0" height="80.0" rx="0" fill="#f9fafb" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="196.0" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">50</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="168.0" y="142.0" font-size="15" fill="#b45309" text-anchor="start" font-weight="bold">50</text>
+<rect x="228.0" y="50.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Volume</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle">on extrude de 20 mm</text>
+<rect x="276.0" y="142.0" width="80.0" height="34.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M276 142 l26 -26 h80 v34 l-26 26 M356 142 l26 -26" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="264.0" y1="142.0" x2="264.0" y2="176.0" stroke="#b45309" stroke-width="1.8" marker-end="url(#mb45309)" marker-start="url(#mb45309)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="258.0" y="164.0" font-size="15" fill="#b45309" text-anchor="end" font-weight="bold">20</text>
+<rect x="442.0" y="50.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Assemblage</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle">support + capteur</text>
+<rect x="490.0" y="156.0" width="80.0" height="34.0" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M490 156 l26 -26 h80 v34 l-26 26 M570 156 l26 -26" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="534.0" y="102.0" width="22.0" height="40.0" rx="3" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<rect x="540.0" y="92.0" width="10.0" height="10.0" rx="0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="14.0" y="246.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="270.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4. Plan</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="116.0" y="414.0" font-size="14" fill="#1f2937" text-anchor="middle">cotes et tolérances</text>
+<rect x="44.0" y="286.0" width="144.0" height="106.0" rx="0" fill="#ffffff" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="60.0" y="300.0" width="44.0" height="44.0" rx="0" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="60.0" y="358.0" width="44.0" height="18.0" rx="0" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="144.0" y="326.0" font-size="14" fill="#1f2937" text-anchor="middle">50 ± 0,2</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="144.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="middle">20 ± 0,2</text>
+<rect x="228.0" y="246.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="270.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">5. Fichier STL</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="414.0" font-size="14" fill="#1f2937" text-anchor="middle">une peau de triangles</text>
+<rect x="276.0" y="338.0" width="80.0" height="34.0" rx="0" fill="#fed7aa" stroke="#ea580c" stroke-width="1.8"/>
+<path d="M276 338 l26 -26 h80 v34 l-26 26 M356 338 l26 -26" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<line x1="276.0" y1="372.0" x2="356.0" y2="338.0" stroke="#ea580c" stroke-width="1.4"/>
+<line x1="276.0" y1="338.0" x2="382.0" y2="312.0" stroke="#ea580c" stroke-width="1.4"/>
+<line x1="356.0" y1="372.0" x2="382.0" y2="312.0" stroke="#ea580c" stroke-width="1.4"/>
+<rect x="442.0" y="246.0" width="204.0" height="182.0" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="270.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">6. Tranches</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="544.0" y="414.0" font-size="14" fill="#1f2937" text-anchor="middle">100 couches de 0,2 mm</text>
+<rect x="494.0" y="368.0" width="100.0" height="9.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="359.0" width="100.0" height="9.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="350.0" width="100.0" height="9.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="341.0" width="100.0" height="9.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="332.0" width="100.0" height="9.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="323.0" width="100.0" height="9.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="314.0" width="100.0" height="9.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="305.0" width="100.0" height="9.0" rx="0" fill="#bbf7d0" stroke="#059669" stroke-width="1.2"/>
+<rect x="494.0" y="296.0" width="100.0" height="9.0" rx="0" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<path d="M528 280 h22 v8 l-11 8 l-11 -8 z" fill="#6b7280"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="464.0" font-size="14" fill="#374151" text-anchor="middle">Support de capteur en PLA : 12,4 g de matière, environ 46 minutes de dépose.</text>
+</svg>

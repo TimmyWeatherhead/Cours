@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 410" width="660" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La puissance qui reste après chaque étage</title>
+<rect x="1" y="1" width="658" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La puissance qui reste après chaque étage</text>
+<line x1="74.0" y1="330.0" x2="626.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="74.0" y1="270.9" x2="626.0" y2="270.9" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="274.9" font-size="12" fill="#374151" text-anchor="end">500</text>
+<line x1="74.0" y1="211.8" x2="626.0" y2="211.8" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="215.8" font-size="12" fill="#374151" text-anchor="end">1000</text>
+<line x1="74.0" y1="152.7" x2="626.0" y2="152.7" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="156.7" font-size="12" fill="#374151" text-anchor="end">1500</text>
+<line x1="74.0" y1="93.6" x2="626.0" y2="93.6" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="97.6" font-size="12" fill="#374151" text-anchor="end">2000</text>
+<line x1="74.0" y1="330.0" x2="648.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="74.0" y1="330.0" x2="74.0" y2="50.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="654.0" y="335.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="58.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">P (W)</text>
+<rect x="92.0" y="91.1" width="100.0" height="238.9" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="142.0" y="115.1" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2 021 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="142.0" y="350.0" font-size="14" fill="#1f2937" text-anchor="middle">absorbée</text>
+<rect x="230.0" y="98.3" width="100.0" height="231.7" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="122.3" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1 961 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="350.0" font-size="14" fill="#1f2937" text-anchor="middle">après le variateur</text>
+<rect x="230.0" y="91.1" width="100.0" height="7.2" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="280.0" y="83.1" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">− 61 W</text>
+<rect x="368.0" y="133.0" width="100.0" height="197.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.0" y="157.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1 667 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.0" y="350.0" font-size="14" fill="#1f2937" text-anchor="middle">après le moteur</text>
+<rect x="368.0" y="91.1" width="100.0" height="41.9" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="418.0" y="83.1" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">− 294 W</text>
+<rect x="506.0" y="152.7" width="100.0" height="177.3" rx="3" fill="#bbf7d0" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="176.7" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1 500 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="350.0" font-size="14" fill="#1f2937" text-anchor="middle">après le réducteur</text>
+<rect x="506.0" y="91.1" width="100.0" height="61.6" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="556.0" y="83.1" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">− 167 W</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="394.0" font-size="14" fill="#374151" text-anchor="middle">En rouge, tout ce qui est déjà parti en chaleur : 521 W à la fin.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Quand le projet est-il remboursé ?</title>
+<rect x="1" y="1" width="658" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="m1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="m6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quand le projet est-il remboursé ?</text>
+<line x1="74.0" y1="348.0" x2="540.0" y2="348.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="352.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="74.0" y1="300.5" x2="540.0" y2="300.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="304.5" font-size="12" fill="#374151" text-anchor="end">10000</text>
+<line x1="74.0" y1="253.0" x2="540.0" y2="253.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="257.0" font-size="12" fill="#374151" text-anchor="end">20000</text>
+<line x1="74.0" y1="205.5" x2="540.0" y2="205.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="209.5" font-size="12" fill="#374151" text-anchor="end">30000</text>
+<line x1="74.0" y1="158.0" x2="540.0" y2="158.0" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="162.0" font-size="12" fill="#374151" text-anchor="end">40000</text>
+<line x1="74.0" y1="110.5" x2="540.0" y2="110.5" stroke="#e5e7eb" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="65.0" y="114.5" font-size="12" fill="#374151" text-anchor="end">50000</text>
+<line x1="74.0" y1="348.0" x2="74.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="74.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="151.7" y1="348.0" x2="151.7" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="151.7" y="368.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="229.3" y1="348.0" x2="229.3" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="229.3" y="368.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="307.0" y1="348.0" x2="307.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="307.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="384.7" y1="348.0" x2="384.7" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="384.7" y="368.0" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<line x1="462.3" y1="348.0" x2="462.3" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="462.3" y="368.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="540.0" y1="348.0" x2="540.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="540.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">24</text>
+<line x1="74.0" y1="348.0" x2="562.0" y2="348.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<line x1="74.0" y1="348.0" x2="74.0" y2="62.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#m1f2937)"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="568.0" y="353.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="84.0" y="70.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">gain (€)</text>
+<line x1="74.0" y1="348.0" x2="540.0" y2="97.2" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="74.0" y1="276.8" x2="540.0" y2="276.8" stroke="#ea580c" stroke-width="2.6" stroke-dasharray="7 4"/>
+<line x1="74.0" y1="170.3" x2="540.0" y2="170.3" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="7 4"/>
+<line x1="206.4" y1="348.0" x2="206.4" y2="276.8" stroke="#b45309" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="74.0" y1="276.8" x2="206.4" y2="276.8" stroke="#b45309" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="206.4" cy="276.8" r="4.5" fill="#b45309" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="220.4" y="296.8" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">machine seule : 6,8 mois</text>
+<line x1="404.1" y1="348.0" x2="404.1" y2="170.3" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="74.0" y1="170.3" x2="404.1" y2="170.3" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="404.1" cy="170.3" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="390.1" y="158.3" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">projet complet : 17 mois</text>
+<text stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="330.0" y="404.0" font-size="14" fill="#374151" text-anchor="middle">Gain : 2 200 € par mois. Machine : 15 000 €. Avec le travail : 37 400 €.</text>
+</svg>
