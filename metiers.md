@@ -358,6 +358,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Plans d'expériences](conception-industrielle/fil-4-flux-et-qualite/plans-experiences.md)
 - cours : [Résoudre un problème en 8D](conception-industrielle/fil-4-flux-et-qualite/resoudre-probleme-8d.md)
 - cours : [Apprendre par l'exemple](informatique/intelligence-artificielle/apprendre-par-l-exemple.md)
+- cours : [Réduire les dimensions](informatique/intelligence-artificielle/reduire-les-dimensions.md)
 
 ## Fonction : Applications métier
 
@@ -392,6 +393,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Réseaux de neurones](informatique/intelligence-artificielle/reseaux-de-neurones.md)
 - cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
 - cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
+- cours : [Clés, signatures et certificats](informatique/securite/cles-signatures-certificats.md)
+- cours : [Livrer sans ouvrir la porte](informatique/securite/livrer-sans-ouvrir-la-porte.md)
 
 ## Fonction : Web design
 
@@ -432,6 +435,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Sauvegarder et dimensionner](informatique/bases-de-donnees/sauvegarder-dimensionner.md)
 - cours : [Algèbre relationnelle](informatique/bases-de-donnees/algebre-relationnelle.md)
 - cours : [Réagir à un incident de sécurité](informatique/securite/reagir-a-un-incident.md)
+- cours : [Réduire les dimensions](informatique/intelligence-artificielle/reduire-les-dimensions.md)
+- cours : [Clés, signatures et certificats](informatique/securite/cles-signatures-certificats.md)
 
 ## Fonction : Développement avec l'IA
 
@@ -450,6 +455,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Apprendre par l'exemple](informatique/intelligence-artificielle/apprendre-par-l-exemple.md)
 - cours : [Réseaux de neurones](informatique/intelligence-artificielle/reseaux-de-neurones.md)
 - cours : [Suivre un modèle en service](informatique/intelligence-artificielle/suivre-un-modele-en-service.md)
+- cours : [Réduire les dimensions](informatique/intelligence-artificielle/reduire-les-dimensions.md)
+- cours : [Livrer sans ouvrir la porte](informatique/securite/livrer-sans-ouvrir-la-porte.md)
 
 ## Poste : Compagnon
 

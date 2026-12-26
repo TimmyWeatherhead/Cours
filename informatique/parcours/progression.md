@@ -137,14 +137,17 @@ Apprendre à partir d'exemples, puis surveiller le résultat.
 | 1 | [Apprendre par l'exemple, entraîner et juger un modèle](../intelligence-artificielle/apprendre-par-l-exemple.md) | BAC+3 | Juger un modèle et choisir un seuil selon le coût des erreurs |
 | 2 | [Réseaux de neurones, apprendre en corrigeant ses erreurs](../intelligence-artificielle/reseaux-de-neurones.md) | BAC+3 | Construire un réseau, régler son apprentissage et compter ses paramètres |
 | 3 | [Suivre un modèle en service, quand le monde change sans prévenir](../intelligence-artificielle/suivre-un-modele-en-service.md) | BAC+3 | Mesurer une dérive et remplacer un modèle sans risque |
+| 4 | [Réduire les dimensions, résumer cinquante mesures en deux](../intelligence-artificielle/reduire-les-dimensions.md) | BAC+3 | Résumer un tableau large et repérer une pièce anormale |
 
 # Sécurité
 
-Réagir quand une attaque passe malgré les protections.
+Protéger ce que l'on livre, et réagir quand une attaque passe quand même.
 
 | Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
 |---|---|---|---|
 | 1 | [Réagir à un incident de sécurité, de l'alerte au retour à la normale](../securite/reagir-a-un-incident.md) | BAC+3 | Isoler, prévenir, restaurer, et chiffrer le temps gagné |
+| 2 | [Clés, signatures et certificats, se parler en secret sans s'être rencontrés](../securite/cles-signatures-certificats.md) | BAC+2 | Convenir d'un secret et vérifier une signature |
+| 3 | [Livrer un logiciel sans ouvrir la porte, du code au serveur](../securite/livrer-sans-ouvrir-la-porte.md) | BAC+3 | Protéger la chaîne de livraison et trier les failles |
 
 # Un chemin court selon votre projet
 
